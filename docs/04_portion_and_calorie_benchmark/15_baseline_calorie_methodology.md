@@ -1,139 +1,136 @@
-# METODOLOGI ESTIMASI KALORI BASELINE (TAHAP 5E)
-**Formulasi Matematika Tiga Baseline (B0, B1, B2), Mitigasi Risiko Dobel Hitung, dan Skema Output Terstruktur**
+# METODOLOGI ESTIMASI KALORI BASELINE (TAHAP 5E FASE 1.1)
+**Formulasi Matematika, Koreksi Dependensi B1 Terhadap B2, Mitigasi Dobel Hitung `gunkan_nori`, dan 6 Status Validitas**
 
 **Penelitian:** Evaluation of Image-Based Sushi Calorie Estimation Using Detection and Portion Regression  
 **Dokumen:** `BASELINE_CALORIE_METHODOLOGY.md`  
 **Tanggal:** 18 November 2026  
-**Status:** Metodologi Baseline Terkunci untuk Fase 1  
+**Status:** Metodologi Baseline Fase 1.1 Terkunci  
 
 ---
 
-## 1. Perbandingan Tiga Pendekatan Baseline
+## 1. Hubungan Metodologis Antara B0, B1, dan B2
 
-Estimasi kalori sushi berbasis citra tanpa penimbangan fisik (Tahap 5E) dirancang melalui 3 pendekatan baseline dengan tingkat granularitas berbeda:
+Pada audit Tahap 5E Fase 1.1, hubungan konseptual dan dependensi antar ketiga metode diperjelas secara transparan:
 
-| Karakteristik | Baseline B0 (Direct Piece Calorie) | Baseline B1 (Reference Weight × USDA Density) | Baseline B2 (Component Mass Decomposition) |
-| :--- | :--- | :--- | :--- |
-| **Deskripsi Inti** | Kalori referensi langsung per potong hidangan. | Berat standar per potong dikalikan densitas energi USDA (kcal/100g). | Dekomposisi massa per bahan penyusun (nasi, neta, nori, saus) dikalikan energi masing-masing. |
-| **Formulasi Utama** | $E_{\text{dish}} = K_c^{\text{ref}}$ | $E_{\text{dish}} = W_c^{\text{ref}} \times \left(\frac{\rho_c^{\text{kcal}}}{100}\right)$ | $E_{\text{dish}} = \sum_{k} W_{c, k} \times \left(\frac{\rho_k^{\text{kcal}}}{100}\right)$ |
-| **Kebutuhan Data** | Tabel kalori per potong tunggal. | Berat referensi per kelas ($W_c^{\text{ref}}$) + Densitas USDA per 100g. | Resep dekonstruksi gramasi shari, neta, nori, saus + FDC ID tiap bahan. |
-| **Asumsi Geometri** | Nol asumsi (murni pengenalan kelas dan jumlah). | Berat diasumsikan seragam per kelas sesuai porsi standar. | Rasio bahan diasumsikan tetap sesuai resep kuliner baku. |
-| **Kelebihan** | Sangat sederhana, tidak rentan distorsi skala kamera. | Transparan, memisahkan massa fisik dari profil nutrisi USDA, mudah diaudit. | Paling granular, merefleksikan pengaruh kalori saus mayones dan variasi topping. |
-| **Kelemahan** | Mengabaikan variabilitas porsi fisik sama sekali. | Belum menyesuaikan ukuran porsi individual jika ada porsi jumbo/kecil. | Sangat sensitif terhadap variasi resep antar restoran sushi. |
-| **Tingkat Kelayakan** | **Layak (Cepat)** | **PALING LAYAK (Metodologi Utama JOUTICA)** | **Layak (Sebagai Analisis Komparatif)** |
+```
+[Bahan Dasar USDA FDC] + [Resep Dekomposisi Komponen]
+                         │
+                         ▼
+           ┌───────────────────────────────┐
+           │   Baseline B2 (Core Engine)   │
+           │  Dekomposisi Massa Komponen   │
+           │   E = Σ (W_k * rho_k / 100)   │
+           └──────────────┬────────────────┘
+                          │
+            (Menghitung Rata-rata Tertimbang)
+            rho_komposit = E_B2 / W_total * 100
+                          │
+                          ▼
+           ┌───────────────────────────────┐
+           │     Baseline B1 (Turunan)     │
+           │      Recipe-Derived Proxy     │
+           │    E = W_total * rho_komp     │
+           └───────────────────────────────┘
 
-> [!IMPORTANT]
-> **Rekomendasi Pemilihan:** **Baseline B1** dipilih sebagai **Baseline Utama (Primary Baseline)** karena memberikan keseimbangan optimal antara transparansi nutrisi analitis USDA dan kesiapan data tanpa spekulasi resep mikroskopis. **Baseline B0** dan **B2** diimplementasikan sebagai komparator (*secondary baselines*).
-
----
-
-## 2. Formulasi Matematika Rinci
-
-Misalkan sebuah citra menghasilkan $N$ deteksi bounding box yang lolos ambang batas keyakinan ($\text{conf} \ge \tau$):
-$$\mathcal{D} = \left\{ (b_i, c_i, s_i) \mid i = 1, \dots, N \right\}$$
-di mana $b_i = (x_1, y_1, x_2, y_2)$ adalah koordinat bounding box, $c_i \in \{0, \dots, 10\}$ adalah kelas Private11, dan $s_i \in [0, 1]$ adalah skor keyakinan deteksi YOLO.
-
-### A. Baseline B0: Direct Energy Lookup
-$$E_{\text{total}}^{(B0)} = \sum_{i=1}^{N} K_{c_i}^{\text{ref}}$$
-di mana $K_c^{\text{ref}}$ diambil langsung dari nilai kalori rata-rata per porsi menu.
-
-### B. Baseline B1: Mass $\times$ USDA Composite Density (Primary Baseline)
-$$W_{\text{total}}^{(B1)} = \sum_{i=1}^{N} W_{c_i}^{\text{ref}}$$
-$$E_{\text{total}}^{(B1)} = \sum_{i=1}^{N} \left[ W_{c_i}^{\text{ref}} \times \frac{\rho_{c_i}^{\text{kcal}}}{100} \right]$$
-di mana:
-- $W_c^{\text{ref}}$ adalah berat standar kelas $c$ dalam gram (contoh: $34.0\text{ g}$ untuk `aburi_salmon_nigiri`, $38.0\text{ g}$ untuk `tamago_nigiri`).
-- $\rho_c^{\text{kcal}}$ adalah densitas energi komposit dalam $\text{kcal}/100\text{g}$ dari USDA FoodData Central (contoh: $172.0\text{ kcal}/100\text{g}$ untuk `aburi_salmon_nigiri`).
-
-### C. Baseline B2: Constituent Recipe Decomposition
-$$W_{\text{total}}^{(B2)} = \sum_{i=1}^{N} \left( W_{c_i, \text{shari}} + W_{c_i, \text{neta}} + W_{c_i, \text{nori}} + W_{c_i, \text{sauce}} \right)$$
-$$E_{\text{total}}^{(B2)} = \sum_{i=1}^{N} \left[ \sum_{k \in \mathcal{K}} W_{c_i, k} \times \frac{\rho_k^{\text{kcal}}}{100} \right]$$
-di mana $\mathcal{K} = \{\text{shari}, \text{neta}, \text{nori}, \text{sauce}\}$ dengan nilai densitas spesifik per bahan murni:
-- $\rho_{\text{shari}} = 145.0\text{ kcal}/100\text{g}$ (Nasi bumbu cuka, USDA #170495)
-- $\rho_{\text{nori}} = 35.0\text{ kcal}/100\text{g}$ (Lembaran rumput laut kering)
-- $\rho_{\text{mayo}} = 680.0\text{ kcal}/100\text{g}$ (Kewpie Japanese mayonnaise, USDA #174036)
-
----
-
-## 3. Protokol Mitigasi Risiko Penghitungan
-
-Untuk menjaga ketat validitas ilmiah, sistem mengimplementasikan lima filter proteksi:
-
-### 1. Mitigasi Duplikasi Deteksi (Overlapping NMS Filter)
-Jika dua bounding box $b_i$ dan $b_j$ mendeteksi objek yang sama dengan $\text{IoU}(b_i, b_j) \ge 0.50$:
-- Bounding box dengan skor keyakinan lebih rendah dieliminasi.
-- Mencegah penghitungan porsi ganda pada satu potong sushi yang sama.
-
-### 2. Penanganan Khusus Kelas Ambigu `gunkan_nori`
-- Kelas `gunkan_nori` (ID 3) **TIDAK BOLEH** dihitung otomatis sebagai hidangan tambahan jika terdeteksi tumpang-tindih atau bersinggungan dengan kelas gunkan lain (`corn_mayo_gunkan`, `tobiko_gunkan`).
-- Jika sebuah bounding box `gunkan_nori` memiliki rasio penyerapan spatial (*spatial containment*) $\ge 0.40$ dengan porsi gunkan hidangan utuh, maka `gunkan_nori` diserap (*subsumed*) dan kalorinya **tidak ditambahkan**.
-- Jika `gunkan_nori` terdeteksi mandiri tanpa gunkan lain, ia diberi penanda `status: "COMPONENT_ONLY_WARNING"` dengan nilai berat wadah $22\text{ g}$ ($31.9\text{ kcal}$).
-
-### 3. Pemisahan Skor Keyakinan YOLO vs Akurasi Kalori
-- **Larangan Metodologis:** Skor keyakinan YOLO ($s_i \in [0, 1]$) hanya menunjukkan keyakinan fitur visual detektor objek, **BUKAN** ketepatan atau kepastian estimasi kalori!
-- Laporan output wajib memisahkan secara tegas:
-  - `detection_confidence`: $0.94$ (Keyakinan visi)
-  - `calorie_validity_status`: `"VERIFIED_REFERENCE"` (Status referensi gizi)
-  - `estimation_uncertainty_note`: `"Dietary reference estimate without direct physical weighing"`
-
-### 4. Pembedaan Tegas Terminologi Massa
-Dalam seluruh visualisasi dan output data:
-- `actual_weight_g`: Selalu bernilai `null` / `None` pada Tahap 5E (karena tanpa penimbangan fisik).
-- `reference_weight_g`: Nilai berat standar literatur kuliner per potong.
-- `predicted_weight_g`: Nilai berat jika menggunakan estimasi visual regresi (belum diterapkan pada baseline).
-- `estimated_kcal`: Hasil perhitungan kalori baseline.
-
-### 5. Pernyataan Non-Ground Truth
-Seluruh artefak JSON, CSV, dan laporan menyertakan metadata:
-```json
-"ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+           ┌───────────────────────────────┐
+           │     Baseline B0 (Terpisah)    │
+           │   Direct Whole-Dish Lookup    │
+           │     (FNDDS / Survei Gizi)     │
+           └───────────────────────────────┘
 ```
 
----
-
-## 4. Spesifikasi Skema Output Terstruktur
-
-Output sistem estimasi kalori baseline wajib mematuhi skema JSON standar berikut:
-
-```json
-{
-  "image_path": "extracted/sushi_dua_tahap/private11/test/images/sample_01.jpg",
-  "model_checkpoint": "runs/sushi/E2_stage2_private11/weights/best.pt",
-  "baseline_method": "B1_REFERENCE_WEIGHT_X_USDA_DENSITY",
-  "timestamp": "2026-11-18T13:14:19+07:00",
-  "summary": {
-    "total_pieces_detected": 4,
-    "total_estimated_weight_g": 144.0,
-    "total_estimated_kcal": 242.0,
-    "unique_classes_count": 2,
-    "contains_component_only_detections": false,
-    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
-  },
-  "detections": [
-    {
-      "detection_id": 1,
-      "class_id": 0,
-      "class_name": "aburi_salmon_nigiri",
-      "confidence": 0.932,
-      "bbox_xyxy": [124.5, 210.0, 310.2, 450.8],
-      "reference_weight_g": 34.0,
-      "usda_fdc_id": "175167",
-      "kcal_density_per_100g": 172.0,
-      "estimated_kcal": 58.48,
-      "validity_status": "VERIFIED_REFERENCE",
-      "notes": "Standard torched salmon nigiri piece"
-    }
-  ]
-}
-```
+### A. Baseline B2 (Core Component Engine - Metodologi Inti)
+Setiap hidangan sushi $c$ didekomposisi ke dalam 4 komponen fisik: nasi (*shari*), lauk (*neta*), rumput laut (*nori*), dan saus (*mayo/dressing*):
+$$E_{\text{dish}}^{(B2)} = \sum_{k \in \{\text{shari}, \text{neta}, \text{nori}, \text{sauce}\}} \left[ W_{c, k} \times \frac{\rho_k^{\text{USDA}}}{100} \right]$$
+di mana $\rho_k^{\text{USDA}}$ adalah densitas energi analitis resmi per 100 gram dari USDA SR Legacy:
+- $\rho_{\text{shari}} = 130.0\text{ kcal}/100\text{g}$ (USDA #168930)
+- $\rho_{\text{salmon}} = 208.0\text{ kcal}/100\text{g}$ (USDA #175167)
+- $\rho_{\text{mayo}} = 680.0\text{ kcal}/100\text{g}$ (USDA #171009)
+- $\rho_{\text{nori}} = 35.0\text{ kcal}/100\text{g}$ (USDA #168458)
+- $\rho_{\text{surimi}} = 95.0\text{ kcal}/100\text{g}$ (USDA #174203)
+- $\rho_{\text{tamago}} = 154.0\text{ kcal}/100\text{g}$ (USDA #172185)
+- $\rho_{\text{inari}} = 270.0\text{ kcal}/100\text{g}$ (USDA #172451)
+- $\rho_{\text{corn}} = 96.0\text{ kcal}/100\text{g}$ (USDA #169999)
+- $\rho_{\text{cucumber}} = 15.0\text{ kcal}/100\text{g}$ (USDA #168409)
+- $\rho_{\text{tobiko}} = 143.0\text{ kcal}/100\text{g}$ (USDA #175132)
 
 ---
 
-## 5. Kriteria PASS / FAIL untuk Implementasi Fase 2
+### B. Baseline B1 (Recipe-Derived Proxy - Dependen pada B2)
+$$E_{\text{dish}}^{(B1)} = W_c^{\text{ref}} \times \left( \frac{\rho_c^{\text{komposit}}}{100} \right)$$
+> [!WARNING]
+> **Deklarasi Keterikatan Matematis:** Nilai $\rho_c^{\text{komposit}}$ diturunkan langsung dari formula B2:
+> $$\rho_c^{\text{komposit}} = \frac{E_{\text{dish}}^{(B2)}}{W_c^{\text{ref}}} \times 100$$
+> Kita secara terbuka menyatakan bahwa **B1 BUKAN model independen dari B2**, melainkan representasi kompak dari B2 yang diabstraksikan ke tingkat hidangan lengkap berstatus `RECIPE_DERIVED_PROXY`. Kita **TIDAK MENGALIKAN** berat total sushi dengan densitas satu bahan mentah!
 
-Implementasi kode pada Fase 2 dinyatakan **PASS** apabila memenuhi seluruh parameter berikut:
+---
 
-1. **Class Integrity:** 100% deteksi terpetakan ke 11 kelas resmi Private11 tanpa KeyError atau fallback tak terdefinisi.
-2. **IoU Suppression:** Tidak ada bounding box duplikat yang lolos jika IoU $\ge 0.50$.
-3. **Gunkan Nori Safety:** Tidak ada pembengkakan kalori ganda akibat anotasi `gunkan_nori` yang tumpang-tindih dengan gunkan utuh.
-4. **Calculated Discrepancy:** Selisih antara perhitungan manual $W \times \rho / 100$ dan output modul adalah $0.00$ (toleransi rounding $< 0.01$).
-5. **Format Validation:** Output JSON dan CSV tervalidasi skema dan dapat dibaca oleh modul evaluasi tanpa galat parsing.
+### C. Baseline B0 (Direct Complete Dish Lookup)
+$$E_{\text{dish}}^{(B0)} = K_c^{\text{survey}}$$
+Hanya digunakan bila terdapat survei gizi hidangan utuh resmi (misal USDA FNDDS atau menu resmi kaitenzushi Jepang). Bila hidangan tertentu belum memiliki entri survei utuh, statusnya ditandai:
+$$\text{Status}_{B0} = \text{"REFERENCE_UNAVAILABLE"}$$
+
+---
+
+## 2. Protokol Khusus Penanganan `gunkan_nori`
+
+Kelas `gunkan_nori` (ID 3) pada Private11 memiliki 14 anotasi yang secara visual melingkari mangkok rumput laut, bukan porsi hidangan makanan konsumen.
+
+### Aturan Eksekusi:
+1. **Kasus Tumpang Tindih (Spatial Containment):**
+   Jika terdeteksi objek `gunkan_nori` ($B_{\text{gn}}$) dan objek gunkan isi ($B_{\text{dish}}$) dengan rasio penyerapan:
+   $$\text{Containment}(B_{\text{gn}}, B_{\text{dish}}) = \frac{\text{Area}(B_{\text{gn}} \cap B_{\text{dish}})}{\text{Area}(B_{\text{gn}})} \ge 0.40$$
+   Maka objek `gunkan_nori` **wajib diserap (*subsumed*)**. Bounding box `gunkan_nori` dieliminasi dari daftar porsi piring dan energinya bernilai $0.0\text{ kcal}$ agar tidak mendobelkan kalori nori yang sudah dihitung dalam hidangan gunkan isi.
+2. **Kasus Mandiri (Isolated Detection):**
+   Jika `gunkan_nori` terdeteksi sendiri tanpa gunkan isi di dekatnya:
+   - Sistem **TIDAK MENAMBAHKANNYA** ke total porsi hidangan (`total_portions`).
+   - Sistem menandai status `AMBIGUOUS_COMPONENT` dengan peringatan: `[COMPONENT_ONLY_WARNING] Isolated nori cup detected; excluded from main dish count`.
+   - Estimasi wadah kosong ($25.75\text{ kcal}$) hanya dicatat pada log diagnostik.
+
+---
+
+## 3. Pembedaan Objek: Duplikat vs Komponen vs Porsi Berdekatan
+
+Pipeline inferensi membedakan tiga jenis interaksi spasial:
+
+1. **Objek Duplikat (Duplicate Predictions):**
+   - Bounding box dari kelas yang sama atau berbeda yang melingkupi objek fisik yang sama persis ($\text{IoU} \ge 0.50$).
+   - *Tindakan:* Bounding box dengan keyakinan lebih rendah dibuang melalui Non-Maximum Suppression (NMS).
+2. **Objek Komponen (Component-Dish Hierarchy):**
+   - Bounding box komponen (`gunkan_nori`) berada di dalam batas hidangan gunkan utama ($\text{Containment} \ge 0.40$).
+   - *Tindakan:* Komponen diserap (*subsumed*) ke dalam hidangan utama.
+3. **Porsi Sushi Berdekatan (Adjacent Pieces):**
+   - Dua potong sushi nigiri atau maki yang bersentuhan di piring saji ($\text{IoU} < 0.35$ dan rasio area sebanding).
+   - *Tindakan:* Keduanya dipertahankan sebagai dua porsi terpisah yang masing-masing menyumbang kalori.
+
+---
+
+## 4. Enam Tingkatan Status Validitas Ilmiah
+
+Untuk menjamin kejujuran publikasi ilmiah, setiap parameter dan hasil estimasi diberi label dari 6 status resmi:
+
+1. **`VERIFIED_EXACT_MATCH`**: Bahan USDA FoodData Central 100% cocok nama, bentuk, dan keadaan pangan (misal: raw Atlantic salmon, cooked yellow sweet corn, raw laver nori).
+2. **`VERIFIED_COMPARABLE_REFERENCE`**: Rujukan pangan yang sangat mirip dan setara (misal: cooked medium-grain white rice untuk nasi sushi, regular mayonnaise untuk mayo jepang, cooked omelet untuk tamagoyaki).
+3. **`RECIPE_DERIVED_PROXY`**: Nilai komposit hidangan yang diturunkan dari asumsi resep komponen B2.
+4. **`UNVERIFIED_PORTION_ASSUMPTION`**: Berat porsi (gram) yang masih berbasis aturan praktis kuliner (*rule of thumb*) dan belum ditimbang secara empiris di laboratorium.
+5. **`REFERENCE_UNAVAILABLE`**: Tidak tersedianya rujukan resmi yang setara (misal pada Baseline B0 untuk hidangan tertentu).
+6. **`AMBIGUOUS_COMPONENT`**: Label yang mewakili anatomi komponen atau anotasi ambigu (`gunkan_nori`).
+
+---
+
+## 5. Kriteria PASS / WARNING / FAIL untuk Implementasi Fase 2
+
+Implementasi kode pada Fase 2 wajib memenuhi tolok ukur:
+
+- **PASS (Lolos Sempurna):**
+  - 100% deteksi YOLO E2 terpetakan ke 11 kelas Private11 tanpa KeyError.
+  - Perhitungan B2 sesuai eksak dengan formula $\sum [W_k \times \rho_k / 100]$ (selisih $< 0.01\text{ kcal}$).
+  - `gunkan_nori` yang tumpang tindih berhasil diserap tanpa menambah kalori ganda.
+  - Status validitas tersemat jelas pada setiap entri output JSON/CSV.
+- **WARNING (Tinjauan Diperlukan):**
+  - Deteksi terisolasi `gunkan_nori` memicu peringatan `AMBIGUOUS_COMPONENT`.
+  - Confidence YOLO $< 0.40$ dicatat sebagai low confidence tanpa menggugurkan perhitungan.
+- **FAIL (Gagal & Wajib Perbaikan):**
+  - Mengalikan berat total sushi dengan densitas satu topping mentah murni.
+  - Mengklaim Baseline B1 independen dari B2.
+  - Klaim output baseline sebagai "ground truth".

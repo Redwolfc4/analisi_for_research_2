@@ -4,7 +4,7 @@
 [![Ultralytics YOLOv8](https://img.shields.io/badge/Ultralytics-YOLOv8-blue?logo=yolo)](https://github.com/ultralytics/ultralytics)
 [![Hardware: NVIDIA RTX 3080](https://img.shields.io/badge/Hardware-RTX%203080%20(8GB)-76B900?logo=nvidia)](https://nvidia.com)
 [![Architecture: Clean & Modular](https://img.shields.io/badge/Architecture-Clean%20Code%20%26%20Modular-success)]()
-[![Tests: 31 Passing](https://img.shields.io/badge/Tests-31%20Passed%20(100%25)-brightgreen)]()
+[![Tests: 42 Passing](https://img.shields.io/badge/Tests-42%20Passed%20(100%25)-brightgreen)]()
 [![SOTA mAP50: 96.28%](https://img.shields.io/badge/SOTA%20mAP50-96.28%25%20(E2%20Stage%202)-brightgreen)]()
 [![Portion Bench: Modular Ready](https://img.shields.io/badge/Portion%20Bench-Modular%20%26%20Clean-success)]()
 
@@ -51,7 +51,7 @@ flowchart TD
 
 ## 🗂️ Struktur Repositori Modular & Clean Code
 
-Kode program, konfigurasi, skema data, bobot pretrained, dan seluruh **38 laporan riset** ditata modular sesuai prinsip **Clean Architecture & Separation of Concerns**:
+Kode program, konfigurasi, skema data, bobot pretrained, dan seluruh **42 laporan riset** ditata modular sesuai prinsip **Clean Architecture & Separation of Concerns**:
 
 ```text
 analisi_for_research_2/
@@ -64,15 +64,16 @@ analisi_for_research_2/
 │   └── yolov8n.pt                          # Bobot Pretrained Dasar YOLOv8n
 ├── data/
 │   ├── manifests/                          # Manifest Checksum SHA-256 Arsip Dataset
-│   ├── schemas/                            # Skema CSV Resmi (sushi_portion, nutrition, form)
+│   ├── schemas/                            # Skema CSV Resmi (sushi_portion, nutrition, usda_5e, form)
 │   └── sushiportion_bench_real/            # Repositori Data Pengukuran Fisik Lab & Foto
-├── docs/                                   # Dokumentasi Riset Modular (38 Dokumen)
+├── docs/                                   # Dokumentasi Riset Modular (42 Dokumen)
 │   ├── README.md                           # Indeks Navigasi & Matriks Pemetaan Lengkap
 │   ├── 01_audits_and_integrity/            # 6 Dokumen Audit Sistem, Hardware, & Integritas Data
 │   ├── 02_architecture_and_plans/          # 9 Dokumen Desain Arsitektur, Protokol, & Dataset Baru
 │   ├── 03_experiment_reports/              # 7 Dokumen Laporan Eksekusi & Benchmark Model
-│   └── 04_portion_and_calorie_benchmark/   # 16 Dokumen SushiPortion-Bench, Validasi Gizi, & Tahap 5E
+│   └── 04_portion_and_calorie_benchmark/   # 20 Dokumen SushiPortion-Bench, Validasi Gizi, & Tahap 5E
 ├── runs/
+│   ├── baseline_5e/                        # Output Evaluasi Baseline Kalori Tahap 5E (JSON/CSV)
 │   ├── detect/                             # Output Kurva & Confusion Matrix Validasi YOLO
 │   ├── sushi/                              # Checkpoints E1 Full, E2 Stage 1, & E2 Stage 2 SOTA
 │   └── synthetic_software_bench/           # Artefak Terisolasi Uji Software Sintetis
@@ -80,22 +81,22 @@ analisi_for_research_2/
 │   ├── data/                               # Validasi Skema & Sample Ingestion Gate
 │   ├── features/                           # Ekstraksi Fitur Geometri & ArUco 50mm
 │   ├── training/                           # Training E1, E2, E3, & Portion Regression
-│   ├── evaluation/                         # Evaluasi Deteksi E4 & Estimasi Kalori
+│   ├── evaluation/                         # Evaluasi Deteksi E4, Kalori, & Baseline 5E
 │   └── utils/                              # Verifikasi Hardware & Runtime
 ├── sushi_ai/                               # Core Python Package (Reusable Modular Code)
 │   ├── cli/                                # Unified CLI Entry Points (python -m sushi_ai)
 │   ├── core/                               # Konfigurasi, Class Mapping, & Runtime Diagnostics
 │   ├── evaluation/                         # Geometri, Fusi E4, Resep, & Nutrisi USDA
-│   ├── portion/                            # Skema, ArUco, Fitur, Regresi, Kalori, & Ingestion
+│   ├── portion/                            # Skema, ArUco, Fitur, Regresi, Kalori 5E, & Ingestion
 │   └── training/                           # Trainer YOLOv8 & Experiment Pipelines
-└── tests/                                  # Unit Test Suite (31 Automated Tests, 100% PASS)
+└── tests/                                  # Unit Test Suite (42 Automated Tests, 100% PASS)
 ```
 
 ---
 
 ## 📑 Katalog & Matriks Pemetaan Laporan Riset (`docs/`)
 
-Seluruh **38 dokumen riset** terkatalogisasi rapi berdasarkan peruntukan dan fungsinya (indeks lengkap tersedia di [docs/README.md](docs/README.md)):
+Seluruh **42 dokumen riset** terkatalogisasi rapi berdasarkan peruntukan dan fungsinya (indeks lengkap tersedia di [docs/README.md](docs/README.md)):
 
 | Kelompok | Dokumen Modular Baru | Kategori / Asal | Status & Ringkasan |
 |---|---|---|:---:|
@@ -151,7 +152,7 @@ Env/bin/python -m sushi_ai verify
 Env/bin/python scripts/utils/verify_runtime.py
 ```
 
-### 2. Menjalankan Unit Tests (31 Tests Automated)
+### 2. Menjalankan Unit Tests (42 Tests Automated)
 ```bash
 Env/bin/python -m unittest discover tests -v
 ```
@@ -199,4 +200,7 @@ Env/bin/python scripts/training/train_portion_regression.py --mode production
 
 # Evaluasi Prediksi Kalori End-to-End Berbasis USDA FDC
 Env/bin/python scripts/evaluation/evaluate_calorie_estimation.py --mode production
+
+# Inferensi Baseline Estimasi Kalori Tahap 5E (B0/B1/B2)
+Env/bin/python scripts/evaluation/estimate_calories_baseline.py --images-dir extracted/sushi_dua_tahap/private11/test/images --baseline B2 --output-json runs/baseline_5e/output.json
 ```

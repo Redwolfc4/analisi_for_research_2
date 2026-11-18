@@ -40,6 +40,7 @@ from sushi_ai.portion.calorie import (
     USDA_KCAL_PER_100G,
     DEFAULT_KCAL_PER_100G,
     compute_calorie_predictions,
+    BaselineCalorieEstimator,
 )
 from sushi_ai.portion.ingestion import (
     run_sample_ingestion_check,
