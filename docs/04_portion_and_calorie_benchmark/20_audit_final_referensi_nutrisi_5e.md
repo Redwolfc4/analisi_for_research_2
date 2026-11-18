@@ -41,17 +41,17 @@ Tabel berikut dirangkum langsung dari file master schema `data/schemas/usda_veri
 
 | Class ID | Nama Kelas | Tipe Kuliner | Komponen Utama | Dekonstruksi Berat Asumsi ($g$) | Total Berat ($g$) | B2 / B1 (kcal/pc) | B1 Densitas (kcal/100g) | B0 Direct (kcal) | Status Validitas |
 |:--:|---|:---:|---|---|:---:|:---:|:---:|:---:|:---:|
-| 0 | `aburi_salmon_nigiri` | Complete Dish | Rice + Salmon + Sauce | 18g shari + 14g salmon + 2g mayo | 34.0 | 55.12 | 162.12 | `null` | `RECIPE_DERIVED_PROXY` |
-| 1 | `aburi_salmon_nigiri_mayo` | Complete Dish | Rice + Salmon + Extra Mayo | 18g shari + 13g salmon + 4g mayo | 35.0 | 67.84 | 193.83 | `null` | `RECIPE_DERIVED_PROXY` |
-| 2 | `corn_mayo_gunkan` | Complete Dish | Rice + Nori + Corn + Mayo | 18g shari + 1g nori + 12g corn + 5g mayo | 36.0 | 68.40 | 190.00 | `null` | `RECIPE_DERIVED_PROXY` |
-| 3 | `inari_sushi` | Complete Dish | Rice + Seasoned Tofu Pouch | 30g shari + 15g aburaage | 45.0 | 79.50 | 176.67 | `null` | `RECIPE_DERIVED_PROXY` |
-| 4 | `kani_nigiri` | Complete Dish | Rice + Imitation Crab | 18g shari + 16g surimi | 34.0 | 41.32 | 121.53 | `null` | `RECIPE_DERIVED_PROXY` |
-| 5 | `kani_tamago_sushi` | Complete Dish | Rice + Surimi + Egg Omelet | 18g shari + 8g surimi + 10g tamago | 36.0 | 46.40 | 128.89 | `null` | `RECIPE_DERIVED_PROXY` |
-| 6 | `kappa_maki` | Complete Dish | Rice + Nori + Cucumber | 12g shari + 1g nori + 5g timun | 18.0 | 19.32 | 107.33 | `null` | `RECIPE_DERIVED_PROXY` |
-| 7 | `salmon_nigiri` | Complete Dish | Rice + Raw Atlantic Salmon | 18g shari + 16g salmon | 34.0 | 56.68 | 166.71 | `null` | `RECIPE_DERIVED_PROXY` |
-| 8 | `salmon_roll` | Complete Dish | Rice + Nori + Salmon | 12g shari + 1g nori + 6g salmon | 19.0 | 31.05 | 163.42 | `null` | `RECIPE_DERIVED_PROXY` |
-| 9 | `tamago_sushi` | Complete Dish | Rice + Cooked Egg Omelet | 18g shari + 18g tamago | 36.0 | 51.12 | 142.00 | `null` | `RECIPE_DERIVED_PROXY` |
-| 10 | `tobiko_gunkan` | Complete Dish | Rice + Nori + Fish Roe | 18g shari + 1g nori + 17g tobiko | 36.0 | 52.09 | 144.69 | `null` | `RECIPE_DERIVED_PROXY` |
+| 0 | `aburi_salmon_nigiri` | Complete Dish | Rice + Salmon (No Sauce) | 20g shari + 14g salmon + 0g mayo | 34.0 | 55.12 | 162.12 | 52.0 | `RECIPE_DERIVED_PROXY` |
+| 1 | `aburi_salmon_nigiri_mayo` | Complete Dish | Rice + Salmon + Mayo Sauce | 20g shari + 14g salmon + 4g mayo | 38.0 | 82.32 | 216.63 | `null` | `RECIPE_DERIVED_PROXY` |
+| 2 | `corn_mayo_gunkan` | Complete Dish | Rice + Nori + Corn + Mayo | 19g shari + 11g corn + 2g nori + 4g mayo | 36.0 | 68.40 | 190.00 | `null` | `RECIPE_DERIVED_PROXY` |
+| 3 | `gunkan_nori` | Ambiguous Component | Rice + Nori (Cup Base) | 19g shari + 3g nori | 22.0 | 33.61 | 152.77 | `null` | `AMBIGUOUS_COMPONENT` |
+| 4 | `kani_nigiri` | Complete Dish | Rice + Imitation Crab + Nori | 20g shari + 13g surimi + 1g nori | 34.0 | 41.32 | 121.53 | 42.0 | `RECIPE_DERIVED_PROXY` |
+| 5 | `kani_salad_inari` | Complete Dish | Rice + Inari/Surimi + Mayo | 24g shari + 24g inari/surimi + 4g mayo | 52.0 | 109.20 | 210.00 | `null` | `RECIPE_DERIVED_PROXY` |
+| 6 | `kappa_maki` | Complete Dish | Rice + Nori + Cucumber | 12g shari + 5g timun + 1g nori | 18.0 | 19.32 | 107.33 | 18.0 | `RECIPE_DERIVED_PROXY` |
+| 7 | `tamago_kani_uramaki` | Complete Dish | Rice + Tamago/Surimi + Nori | 18g shari + 11g tamago/surimi + 1g nori | 30.0 | 40.36 | 134.53 | `null` | `RECIPE_DERIVED_PROXY` |
+| 8 | `tamago_maki` | Complete Dish | Rice + Tamago + Nori | 12g shari + 6g tamago + 1g nori | 19.0 | 27.81 | 146.37 | 26.0 | `RECIPE_DERIVED_PROXY` |
+| 9 | `tamago_nigiri` | Complete Dish | Rice + Tamago + Nori | 20g shari + 17g tamago + 1g nori | 38.0 | 55.15 | 145.13 | 52.0 | `RECIPE_DERIVED_PROXY` |
+| 10 | `tobiko_gunkan` | Complete Dish | Rice + Tobiko + Nori | 19g shari + 15g tobiko + 2g nori | 36.0 | 52.09 | 144.69 | `null` | `RECIPE_DERIVED_PROXY` |
 
 ---
 
@@ -67,9 +67,11 @@ Tabel berikut dirangkum langsung dari file master schema `data/schemas/usda_veri
 - **Koreksi Ilmiah:** FDC 171987 dihapus total. Tobiko dipetakan ke **FDC 175132** (*Fish, roe, mixed species, raw*) dengan energi **143 kcal/100g**.
 - **Status Provenance:** Ditandai sebagai `VERIFIED_COMPARABLE_REFERENCE` karena USDA SR Legacy tidak mengisolasi spesies spesifik *flying fish roe* (*Cypselurus heterurus*), melainkan menggunakan campuran spesies telur ikan laut.
 
-### 4.3 Pembedaan Salmon Aburi vs Salmon Mentah
-- **Kondisi Lama:** Dianggap memiliki kalori yang identik.
-- **Koreksi Ilmiah:** Proses *aburi* (pemanggangan cepat dengan blowtorch) umumnya disertai olesan saus mayones Jepang di atas neta salmon sebelum ditorch. Oleh karena itu, `aburi_salmon_nigiri` dimodelkan memiliki komponen 2g saus mayones (FDC 171009, 680 kcal/100g), dan varian `aburi_salmon_nigiri_mayo` dimodelkan memiliki 4g mayones ekstra. Hal ini menghasilkan perbedaan energi yang signifikan (55.12 kcal vs 67.84 kcal vs 56.68 kcal untuk salmon nigiri mentah polos).
+### 4.3 Pembedaan Salmon Aburi Polos vs Salmon Aburi Mayo
+- **Pembedaan Kuliner:**
+  - `aburi_salmon_nigiri` (ID 0) adalah nigiri salmon yang di-seared langsung dengan blowtorch tanpa saus mayones (20g shari + 14g salmon = 34g, **55.12 kcal**).
+  - `aburi_salmon_nigiri_mayo` (ID 1) adalah varian dengan tambahan olesan 4g saus mayones Jepang (FDC 171009, 680 kcal/100g) sebelum di-torch (20g shari + 14g salmon + 4g mayo = 38g, **82.32 kcal**, densitas $216.63$ kcal/100g).
+  - Pembedaan ini menjamin konsistensi numerik mutlak antara formula dekonstruksi bahan, skema CSV runtime, dan kode evaluasi.
 
 ### 4.4 Beras Putih Matang vs Nasi Sushi Berbumbu (*Su-meshi*)
 - **Referensi Terpasang:** FDC 168930 (*Rice, white, medium-grain, cooked*) = **130 kcal/100g**.

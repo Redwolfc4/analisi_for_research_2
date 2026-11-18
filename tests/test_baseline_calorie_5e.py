@@ -109,7 +109,7 @@ class TestBaselineCalorie5E(unittest.TestCase):
 
     def test_05_handling_gunkan_nori_subsumption_and_isolated(self):
         """Condition 5: gunkan_nori is subsumed when overlapping, or flagged when isolated."""
-        # Case A: gunkan_nori inside tobiko_gunkan -> Subsumed (0 extra kcal)
+        # Case A: gunkan_nori inside tobiko_gunkan -> Subsumed (excluded from total, estimated_kcal=None)
         dish_box = [100, 100, 250, 250]
         nori_box = [110, 110, 240, 240]  # Fully contained within dish
         dets_subsumed = [
@@ -119,11 +119,14 @@ class TestBaselineCalorie5E(unittest.TestCase):
         res_a = self.estimator.estimate_plate(dets_subsumed, method="B2")
         self.assertEqual(res_a["summary"]["total_pieces_detected"], 1)
         self.assertEqual(len(res_a["detections"]), 2)
-        # The gunkan_nori detection must have estimated_quantity = 0 and estimated_kcal = 0.0
+        # The gunkan_nori detection must have estimated_quantity = 0, estimated_kcal = None, and contribution = 0.0
         nori_det = [d for d in res_a["detections"] if d["detected_class"] == "gunkan_nori"][0]
         self.assertEqual(nori_det["estimated_quantity"], 0)
-        self.assertEqual(nori_det["estimated_kcal"], 0.0)
-        self.assertEqual(nori_det["validity_status"], "SUBSUMED_COMPONENT")
+        self.assertIsNone(nori_det["estimated_kcal"])
+        self.assertEqual(nori_det["contribution_to_total_kcal"], 0.0)
+        self.assertTrue(nori_det["excluded_from_total"])
+        self.assertEqual(nori_det["suppression_reason"], "SUBSUMED_INTO_GUNKAN_DISH")
+        self.assertEqual(nori_det["validity_status"], "AMBIGUOUS_COMPONENT")
 
         # Case B: Isolated gunkan_nori -> Excluded from piece count, status AMBIGUOUS_COMPONENT
         dets_isolated = [
@@ -133,6 +136,10 @@ class TestBaselineCalorie5E(unittest.TestCase):
         self.assertEqual(res_b["summary"]["total_pieces_detected"], 0)
         self.assertIsNone(res_b["summary"]["total_estimated_kcal"])
         self.assertTrue(any("Isolated gunkan_nori detected" in w for w in res_b["warnings"]))
+        iso_det = res_b["detections"][0]
+        self.assertTrue(iso_det["excluded_from_total"])
+        self.assertIsNone(iso_det["estimated_kcal"])
+        self.assertEqual(iso_det["suppression_reason"], "ISOLATED_AMBIGUOUS_COMPONENT")
 
     def test_06_missing_nutrition_references_handling(self):
         """Condition 6: Missing nutrition references return null, not zero."""
@@ -213,6 +220,160 @@ class TestBaselineCalorie5E(unittest.TestCase):
                 delta=0.1,
                 msg=f"Class '{cls_name}' B1 ({k_b1}) does not match B2 ({k_b2})!",
             )
+
+    def test_12_aburi_salmon_mayo_distinction(self):
+        """Condition 12: Independent verification that aburi salmon plain has no mayo, while aburi mayo has 4g mayo."""
+        plain_ref = self.estimator.reference_data["aburi_salmon_nigiri"]
+        mayo_ref = self.estimator.reference_data["aburi_salmon_nigiri_mayo"]
+
+        # Plain aburi: 20g shari + 14g salmon + 0g mayo
+        self.assertEqual(plain_ref["shari_weight_g"], 20.0)
+        self.assertEqual(plain_ref["topping_weight_g"], 14.0)
+        self.assertEqual(plain_ref["sauce_weight_g"], 0.0)
+        self.assertEqual(plain_ref["total_weight_g"], 34.0)
+        expected_plain_kcal = round(20.0 * 1.30 + 14.0 * 2.08, 2)  # 26.0 + 29.12 = 55.12
+        self.assertEqual(expected_plain_kcal, 55.12)
+        self.assertAlmostEqual(plain_ref["b2_calculated_kcal"], 55.12, places=2)
+
+        # Mayo aburi: 20g shari + 14g salmon + 4g mayo
+        self.assertEqual(mayo_ref["shari_weight_g"], 20.0)
+        self.assertEqual(mayo_ref["topping_weight_g"], 14.0)
+        self.assertEqual(mayo_ref["sauce_weight_g"], 4.0)
+        self.assertEqual(mayo_ref["total_weight_g"], 38.0)
+        expected_mayo_kcal = round(20.0 * 1.30 + 14.0 * 2.08 + 4.0 * 6.80, 2)  # 26.0 + 29.12 + 27.20 = 82.32
+        self.assertEqual(expected_mayo_kcal, 82.32)
+        self.assertAlmostEqual(mayo_ref["b2_calculated_kcal"], 82.32, places=2)
+
+        # They must be strictly distinct
+        self.assertNotEqual(plain_ref["b2_calculated_kcal"], mayo_ref["b2_calculated_kcal"])
+
+    def test_13_exact_csv_runtime_arithmetic(self):
+        """Condition 13: Exact mathematical verification of all CSV rows against independent calculation."""
+        for cls_name, row in self.estimator.reference_data.items():
+            shari_w = row["shari_weight_g"]
+            shari_k = row["shari_kcal_100g"]
+            top_w = row["topping_weight_g"]
+            top_k = row["topping_kcal_100g"]
+            nori_w = row["nori_weight_g"]
+            nori_k = row["nori_kcal_100g"]
+            sauce_w = row["sauce_weight_g"]
+            sauce_k = row["sauce_kcal_100g"]
+            tot_w = row["total_weight_g"]
+            b2_csv = row["b2_calculated_kcal"]
+            b1_csv = row["b1_composite_density_kcal_100g"]
+
+            # Independent expected calculation
+            expected_tot_w = shari_w + top_w + nori_w + sauce_w
+            self.assertAlmostEqual(tot_w, expected_tot_w, places=2, msg=f"Weight mismatch in {cls_name}")
+
+            expected_b2 = (shari_w * shari_k + top_w * top_k + nori_w * nori_k + sauce_w * sauce_k) / 100.0
+            self.assertAlmostEqual(b2_csv, expected_b2, places=2, msg=f"B2 calorie mismatch in {cls_name}")
+
+            if tot_w > 0:
+                expected_b1_dens = (expected_b2 / tot_w) * 100.0
+                self.assertAlmostEqual(b1_csv, expected_b1_dens, places=2, msg=f"B1 density mismatch in {cls_name}")
+
+    def test_14_subsumed_component_semantics(self):
+        """Condition 14: Subsumed component has excluded_from_total=True, estimated_kcal=None, contribution=0.0."""
+        dets = [
+            {"bbox": [100, 100, 250, 250], "class_name": "corn_mayo_gunkan", "confidence": 0.90},
+            {"bbox": [110, 110, 240, 240], "class_name": "gunkan_nori", "confidence": 0.70},
+        ]
+        res = self.estimator.estimate_plate(dets, method="B2")
+        self.assertEqual(res["summary"]["total_pieces_detected"], 1)
+        subsumed = [d for d in res["detections"] if d["detected_class"] == "gunkan_nori"][0]
+        self.assertTrue(subsumed["excluded_from_total"])
+        self.assertIsNone(subsumed["estimated_kcal"])
+        self.assertEqual(subsumed["contribution_to_total_kcal"], 0.0)
+        self.assertEqual(subsumed["suppression_reason"], "SUBSUMED_INTO_GUNKAN_DISH")
+        self.assertEqual(subsumed["validity_status"], "AMBIGUOUS_COMPONENT")
+
+    def test_15_isolated_gunkan_nori_semantics(self):
+        """Condition 15: Isolated gunkan_nori has excluded_from_total=True, reason=ISOLATED_AMBIGUOUS_COMPONENT."""
+        dets = [
+            {"bbox": [200, 200, 300, 300], "class_name": "gunkan_nori", "confidence": 0.85}
+        ]
+        res = self.estimator.estimate_plate(dets, method="B2")
+        self.assertEqual(res["summary"]["total_pieces_detected"], 0)
+        self.assertIsNone(res["summary"]["total_estimated_kcal"])
+        iso = res["detections"][0]
+        self.assertTrue(iso["excluded_from_total"])
+        self.assertIsNone(iso["estimated_kcal"])
+        self.assertEqual(iso["contribution_to_total_kcal"], 0.0)
+        self.assertEqual(iso["suppression_reason"], "ISOLATED_AMBIGUOUS_COMPONENT")
+        self.assertEqual(iso["validity_status"], "AMBIGUOUS_COMPONENT")
+
+    def test_16_adjacent_gunkan_no_false_subsumption(self):
+        """Condition 16: Two adjacent distinct gunkan pieces are not falsely suppressed or subsumed."""
+        dets = [
+            {"bbox": [50, 50, 150, 150], "class_name": "tobiko_gunkan", "confidence": 0.92},
+            {"bbox": [155, 50, 255, 150], "class_name": "corn_mayo_gunkan", "confidence": 0.89},
+        ]
+        res = self.estimator.estimate_plate(dets, method="B2")
+        self.assertEqual(res["summary"]["total_pieces_detected"], 2)
+        self.assertEqual(len(res["detections"]), 2)
+        # Expected total calories: 52.09 + 68.40 = 120.49
+        self.assertAlmostEqual(res["summary"]["total_estimated_kcal"], 120.49, places=2)
+        for d in res["detections"]:
+            self.assertFalse(d["excluded_from_total"])
+            self.assertIsNone(d["suppression_reason"])
+
+    def test_17_nori_mext_energy_density_lock(self):
+        """Condition 17: Roasted nori is locked to MEXT 09004 (297 kcal/100g) and tobiko to FDC 175132 (143 kcal)."""
+        for cls_name, row in self.estimator.reference_data.items():
+            if row["nori_weight_g"] > 0:
+                self.assertEqual(row["nori_kcal_100g"], 297.0, msg=f"Nori density not locked in {cls_name}")
+                self.assertNotEqual(row["nori_kcal_100g"], 35.0, msg=f"Raw laver 35 kcal incorrectly used in {cls_name}")
+
+        tobiko_row = self.estimator.reference_data["tobiko_gunkan"]
+        self.assertEqual(tobiko_row["topping_kcal_100g"], 143.0)
+        self.assertEqual(tobiko_row["fdc_id_topping"], "175132")
+
+    def test_18_json_csv_serialization_consistency(self):
+        """Condition 18: Exact field consistency between JSON plate estimation and exported CSV rows."""
+        import tempfile
+        from scripts.evaluation.estimate_calories_baseline import export_results_csv
+        import csv
+
+        dets = [
+            {"bbox": [50, 50, 150, 150], "class_name": "aburi_salmon_nigiri", "confidence": 0.94},
+            {"bbox": [200, 50, 300, 150], "class_name": "tobiko_gunkan", "confidence": 0.85},
+            {"bbox": [210, 60, 290, 140], "class_name": "gunkan_nori", "confidence": 0.70},  # Subsumed
+        ]
+        plate_eval = self.estimator.estimate_plate(dets, method="B2")
+        mock_result = [{
+            "image_id": "test_plate_001.jpg",
+            "image_path": "/fake/path/test_plate_001.jpg",
+            "model_checkpoint": "best.pt",
+            "baseline_method": "B2",
+            "status": "SUCCESS",
+            "summary": plate_eval["summary"],
+            "detections": plate_eval["detections"],
+            "warnings": plate_eval["warnings"],
+        }]
+
+        with tempfile.NamedTemporaryFile("w+", suffix=".csv", delete=False) as tmp:
+            tmp_path = tmp.name
+
+        try:
+            export_results_csv(mock_result, tmp_path)
+            with open(tmp_path, "r", encoding="utf-8") as f:
+                reader = list(csv.DictReader(f))
+
+            self.assertEqual(len(reader), 3)
+            # Row 0: aburi_salmon_nigiri
+            self.assertEqual(reader[0]["detected_class"], "aburi_salmon_nigiri")
+            self.assertEqual(float(reader[0]["estimated_kcal"]), 55.12)
+            self.assertEqual(reader[0]["execution_status"], "SUCCESS")
+            self.assertEqual(reader[0]["excluded_from_total"], "False")
+
+            # Row 2: gunkan_nori (subsumed)
+            self.assertEqual(reader[2]["detected_class"], "gunkan_nori")
+            self.assertEqual(reader[2]["excluded_from_total"], "True")
+            self.assertEqual(reader[2]["suppression_reason"], "SUBSUMED_INTO_GUNKAN_DISH")
+            self.assertEqual(reader[2]["validity_status"], "AMBIGUOUS_COMPONENT")
+        finally:
+            Path(tmp_path).unlink(missing_ok=True)
 
 
 if __name__ == "__main__":

@@ -261,6 +261,8 @@ class BaselineCalorieEstimator:
         detections: List[Dict[str, Any]],
         method: str = "B2",
         iou_threshold: float = 0.50,
+        # Note: 0.40 is a heuristic containment threshold, documented as such and
+        # not yet proven scientifically optimal across all imaging angles.
         gunkan_containment_threshold: float = 0.40,
     ) -> Dict[str, Any]:
         """
@@ -274,6 +276,9 @@ class BaselineCalorieEstimator:
             Structured plate dictionary conforming to Section D requirements.
         """
         warnings: List[str] = []
+        estimate_type = "REFERENCE_BASED_ESTIMATE" if method == "B0" else "RECIPE_DERIVED_PROXY"
+        empirical_validation_status = "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH"
+
         if not detections:
             return {
                 "summary": {
@@ -281,6 +286,9 @@ class BaselineCalorieEstimator:
                     "total_estimated_weight_g": 0.0,
                     "total_estimated_kcal": 0.0,
                     "baseline_method": method,
+                    "execution_status": "SUCCESS",
+                    "estimate_type": estimate_type,
+                    "empirical_validation_status": empirical_validation_status,
                     "has_unverified_assumptions": False,
                     "has_missing_references": False,
                     "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth",
@@ -353,11 +361,17 @@ class BaselineCalorieEstimator:
                         "baseline_method": method,
                         "reference_weight_g": 22.0,
                         "actual_weight_g": None,
-                        "estimated_kcal": 0.0,
+                        "estimated_kcal": None,
+                        "contribution_to_total_kcal": 0.0,
+                        "excluded_from_total": True,
+                        "suppression_reason": "SUBSUMED_INTO_GUNKAN_DISH",
                         "nutrition_provenance": "SUBSUMED_COMPONENT",
                         "weight_provenance": "AMBIGUOUS_COMPONENT",
-                        "validity_status": "SUBSUMED_COMPONENT",
-                        "warnings": ["Subsumed into gunkan dish; no extra calories attributed."],
+                        "validity_status": "AMBIGUOUS_COMPONENT",
+                        "execution_status": "SUCCESS",
+                        "estimate_type": estimate_type,
+                        "empirical_validation_status": empirical_validation_status,
+                        "warnings": ["Subsumed into gunkan dish; excluded from plate calorie sum."],
                     })
                     continue
                 else:
@@ -377,9 +391,15 @@ class BaselineCalorieEstimator:
                         "reference_weight_g": 22.0,
                         "actual_weight_g": None,
                         "estimated_kcal": None,
+                        "contribution_to_total_kcal": 0.0,
+                        "excluded_from_total": True,
+                        "suppression_reason": "ISOLATED_AMBIGUOUS_COMPONENT",
                         "nutrition_provenance": "AMBIGUOUS_COMPONENT",
                         "weight_provenance": "AMBIGUOUS_COMPONENT",
                         "validity_status": "AMBIGUOUS_COMPONENT",
+                        "execution_status": "SUCCESS",
+                        "estimate_type": estimate_type,
+                        "empirical_validation_status": empirical_validation_status,
                         "warnings": ["Isolated gunkan_nori component excluded from plate calorie sum."],
                     })
                     continue
@@ -406,9 +426,15 @@ class BaselineCalorieEstimator:
                 "reference_weight_g": w_ref if w_ref > 0 else None,
                 "actual_weight_g": None,
                 "estimated_kcal": kcal,
+                "contribution_to_total_kcal": round(kcal, 2) if kcal is not None else 0.0,
+                "excluded_from_total": False,
+                "suppression_reason": None,
                 "nutrition_provenance": n_prov,
                 "weight_provenance": w_prov,
                 "validity_status": v_stat,
+                "execution_status": "SUCCESS",
+                "estimate_type": estimate_type,
+                "empirical_validation_status": empirical_validation_status,
                 "warnings": piece_warnings,
             })
 
@@ -436,6 +462,9 @@ class BaselineCalorieEstimator:
                 "total_estimated_weight_g": round(total_weight, 2),
                 "total_estimated_kcal": total_kcal,
                 "baseline_method": method,
+                "execution_status": "SUCCESS",
+                "estimate_type": estimate_type,
+                "empirical_validation_status": empirical_validation_status,
                 "has_unverified_assumptions": any(p["weight_provenance"] == "UNVERIFIED_PORTION_ASSUMPTION" for p in valid_pieces),
                 "has_missing_references": has_null_kcal,
                 "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth",

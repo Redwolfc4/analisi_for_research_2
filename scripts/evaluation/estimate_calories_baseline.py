@@ -123,7 +123,7 @@ def run_baseline_inference(
 
 def export_results_csv(results: List[Dict[str, Any]], csv_path: str):
     """
-    Exports plate results to CSV strictly adhering to Section D fields.
+    Exports plate results to CSV strictly adhering to Section D fields and 3-dimension status tracking.
     """
     fieldnames = [
         "image_id",
@@ -135,9 +135,15 @@ def export_results_csv(results: List[Dict[str, Any]], csv_path: str):
         "reference_weight_g",
         "actual_weight_g",
         "estimated_kcal",
+        "contribution_to_total_kcal",
+        "excluded_from_total",
+        "suppression_reason",
         "nutrition_provenance",
         "weight_provenance",
         "validity_status",
+        "execution_status",
+        "estimate_type",
+        "empirical_validation_status",
         "warnings",
     ]
 
@@ -147,6 +153,12 @@ def export_results_csv(results: List[Dict[str, Any]], csv_path: str):
         for res in results:
             img_id = res["image_id"]
             dets = res.get("detections", [])
+            summary = res.get("summary", {})
+            b_method = res.get("baseline_method", "B2")
+            exec_status = summary.get("execution_status", res.get("status", "SUCCESS"))
+            est_type = summary.get("estimate_type", "RECIPE_DERIVED_PROXY")
+            emp_status = summary.get("empirical_validation_status", "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH")
+
             if not dets:
                 writer.writerow({
                     "image_id": img_id,
@@ -154,13 +166,19 @@ def export_results_csv(results: List[Dict[str, Any]], csv_path: str):
                     "class_id": -1,
                     "detection_confidence": 0.0,
                     "estimated_quantity": 0,
-                    "baseline_method": res["baseline_method"],
+                    "baseline_method": b_method,
                     "reference_weight_g": None,
                     "actual_weight_g": None,
                     "estimated_kcal": None,
+                    "contribution_to_total_kcal": 0.0,
+                    "excluded_from_total": False,
+                    "suppression_reason": None,
                     "nutrition_provenance": "NONE",
                     "weight_provenance": "NONE",
                     "validity_status": "NO_DETECTION",
+                    "execution_status": exec_status,
+                    "estimate_type": est_type,
+                    "empirical_validation_status": emp_status,
                     "warnings": "; ".join(res.get("warnings", [])),
                 })
                 continue
@@ -176,9 +194,15 @@ def export_results_csv(results: List[Dict[str, Any]], csv_path: str):
                     "reference_weight_g": d["reference_weight_g"],
                     "actual_weight_g": d["actual_weight_g"],
                     "estimated_kcal": d["estimated_kcal"],
+                    "contribution_to_total_kcal": d.get("contribution_to_total_kcal", 0.0),
+                    "excluded_from_total": d.get("excluded_from_total", False),
+                    "suppression_reason": d.get("suppression_reason"),
                     "nutrition_provenance": d["nutrition_provenance"],
                     "weight_provenance": d["weight_provenance"],
                     "validity_status": d["validity_status"],
+                    "execution_status": d.get("execution_status", exec_status),
+                    "estimate_type": d.get("estimate_type", est_type),
+                    "empirical_validation_status": d.get("empirical_validation_status", emp_status),
                     "warnings": "; ".join(d.get("warnings", [])),
                 })
 
