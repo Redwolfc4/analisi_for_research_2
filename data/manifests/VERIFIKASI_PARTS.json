@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "manifest_name": "VERIFIKASI_PARTS.json",
+  "dataset": "Sushi Training Dua Tahap (public10, private11)",
+  "hash_algorithm": "SHA-256",
+  "hash_scope": "entire ZIP binary file (not extracted contents)",
+  "hash_provenance": "SHA-256 dihitung ulang dari enam ZIP yang tersedia pada lingkungan ChatGPT pada saat manifest dibuat; tidak tersedia checksum independen dari pengunggah asal.",
+  "archive_type": "six independent ZIPs; not a split/multipart ZIP",
+  "extract_instructions": "Extract all six archives into the SAME parent directory; allow folder merge, but reject any overwrite with different contents.",
+  "required_parts": 6,
+  "parts": [
+    {
+      "part_number": 1,
+      "filename": "Sushi_Training_Dua_Tahap_Part_01_of_06.zip",
+      "size_bytes": 18993003,
+      "sha256": "f05c98604c362d014018ab2c793ef253d43ade273277c2523e364ac1f445a343",
+      "zip_crc_test": "PASS",
+      "non_directory_entries": 1081,
+      "image_files": 537,
+      "annotation_txt_files": 537,
+      "metadata_files": 7
+    },
+    {
+      "part_number": 2,
+      "filename": "Sushi_Training_Dua_Tahap_Part_02_of_06.zip",
+      "size_bytes": 18997484,
+      "sha256": "edb17b138fe2092f0449814f81d4731ee7e1ed2f549e1a13d8ad4b277ca057ca",
+      "zip_crc_test": "PASS",
+      "non_directory_entries": 1082,
+      "image_files": 541,
+      "annotation_txt_files": 541,
+      "metadata_files": 0
+    },
+    {
+      "part_number": 3,
+      "filename": "Sushi_Training_Dua_Tahap_Part_03_of_06.zip",
+      "size_bytes": 19100957,
+      "sha256": "9518ad5a25f287e64382cfa65fd181e075c015cff756e533b29d47fac85fffe6",
+      "zip_crc_test": "PASS",
+      "non_directory_entries": 1192,
+      "image_files": 596,
+      "annotation_txt_files": 596,
+      "metadata_files": 0
+    },
+    {
+      "part_number": 4,
+      "filename": "Sushi_Training_Dua_Tahap_Part_04_of_06.zip",
+      "size_bytes": 19082899,
+      "sha256": "e69345399ee4bf75d470e29dacaa5ffdced44ba81244511915ba039db4d45766",
+      "zip_crc_test": "PASS",
+      "non_directory_entries": 1180,
+      "image_files": 590,
+      "annotation_txt_files": 590,
+      "metadata_files": 0
+    },
+    {
+      "part_number": 5,
+      "filename": "Sushi_Training_Dua_Tahap_Part_05_of_06.zip",
+      "size_bytes": 19087834,
+      "sha256": "1e9d6d142cf062be12b9a9b72da1cfd0df805db6e2245c91c1caaa55929b844e",
+      "zip_crc_test": "PASS",
+      "non_directory_entries": 1172,
+      "image_files": 586,
+      "annotation_txt_files": 586,
+      "metadata_files": 0
+    },
+    {
+      "part_number": 6,
+      "filename": "Sushi_Training_Dua_Tahap_Part_06_of_06.zip",
+      "size_bytes": 17567345,
+      "sha256": "f172f2f73c52a9c3efdd7ba48f6c0bc36650e2c0072434f51554f9bf44087a44",
+      "zip_crc_test": "PASS",
+      "non_directory_entries": 1156,
+      "image_files": 578,
+      "annotation_txt_files": 578,
+      "metadata_files": 0
+    }
+  ],
+  "merged_integrity": {
+    "part_count": 6,
+    "total_zip_size_bytes": 112829522,
+    "sum_entries": 6863,
+    "distinct_file_paths": 6863,
+    "repeated_file_paths_count": 0,
+    "conflicting_file_paths_count": 0,
+    "total_image_files": 3428,
+    "total_annotation_txt_files": 3428,
+    "images_without_annotation_count": 0,
+    "annotations_without_image_count": 0,
+    "status": "PASS",
+    "notes": "Angka 3.430 TXT (bukan label) pada laporan awal mencakup requirements.txt dan contoh_perintah_training.txt. Anotasi YOLO di dalam folder labels berjumlah 3.428."
+  },
+  "verification_limitations": [
+    "PASS di manifest berarti arsip yang tersedia di lingkungan pembuat lolos uji CRC dan pemeriksaan pasangan nama, bukan bukti independensi train/val/test, kualitas label, atau kesesuaian keaslian dataset dengan sumber primer.",
+    "Hash SHA-256 untuk unduhan di komputer pengguna baru dinyatakan MATCH jika diverifikasi ulang terhadap berkas ZIP lokal.",
+    "Jika salah satu ZIP direpack, diubah, atau diunduh dengan konten berbeda, hash tidak akan cocok."
+  ]
+}

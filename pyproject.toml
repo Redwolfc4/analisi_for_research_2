@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sushi-ai"
+version = "1.1.0"
+description = "Sushi AI: Image-Based Sushi Calorie Estimation & Two-Stage Object Detection"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "Rinna-chan & Research Team" }
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+sushi-ai = "sushi_ai.cli.main:main"
+
+[tool.setuptools.packages.find]
+include = ["sushi_ai*"]
+

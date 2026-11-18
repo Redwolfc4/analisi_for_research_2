@@ -1,0 +1,184 @@
+# ==============================================================================
+# KONFIGURASI EKSPERIMEN SUSHI AI - TAHAP 3 PERSIAPAN TRAINING (AUDITED)
+# ==============================================================================
+# Penulis: Rinna-chan & Research Team
+# Status: PRE-FLIGHT AUDITED (Menunggu APPROVE PILOT TRAINING)
+# Target Hardware: NVIDIA GeForce RTX 3080 Laptop GPU (8GB VRAM), AMD Ryzen 7 5800H
+# Audit Memori: RAM 14 GB (Avail ~2.0 GB), Swap 30 GB (13 GB Used) -> workers=2, batch=8/4
+# ==============================================================================
+
+project_meta:
+  name: "Sushi_AI_Calorie_Estimation"
+  stage: "Stage 3 - Training & Architecture Preparation (Audited)"
+  version: "1.1.0"
+  canonical_root: "/data/workspace/sushi_dataset"
+  workspace_root: "/run/media/salahudin/New Volume1/github/analisi_for_research_2"
+  seed: 42
+  reproducibility_seeds: [42, 100, 2026]
+  deterministic: true
+
+hardware:
+  device: "0"                  # CUDA GPU device index
+  accelerator: "cuda"
+  vram_limit_gb: 8.0
+  workers: 2                   # PENTING: Dibatasi ke 2 untuk menghemat shared memory & RAM sistem (Avail ~2GB)
+  precision: "fp16"            # Automatic Mixed Precision (AMP) wajib aktif untuk efisiensi VRAM
+  cache: false                 # DILARANG cache ke RAM (risiko tinggi swap thrashing dan Linux OOM killer)
+
+pilot_profile:
+  enabled: true
+  description: "Profil pengujian pilot beban rendah untuk verifikasi kestabilan runtime"
+  model: "weights/yolov8n.pt"
+  epochs: 5
+  batch_size: 4
+  imgsz: 640
+
+full_profile:
+  enabled: false
+  description: "Profil pelatihan penuh setelah pilot disetujui"
+  model: "yolov8s.pt"
+  epochs: 60
+  batch_size: 8
+  fallback_batch_size: 4
+  imgsz: 640
+
+datasets:
+  private11:
+    yaml_path: "extracted/sushi_dua_tahap/private11/data.yaml"
+    num_classes: 11
+    description: "Dataset utama hidangan sushi berbasis resep (dish-level)"
+    train_images: 731
+    valid_images: 144
+    test_images: 137
+  public10:
+    yaml_path: "extracted/sushi_dua_tahap/public10/data.yaml"
+    num_classes: 10
+    description: "Dataset bahan dan topping sushi (ingredient-level)"
+    train_images: 1636
+    valid_images: 433
+    test_images: 347
+  combined21:
+    yaml_path: "extracted/combined21/data.yaml"
+    num_classes: 21
+    description: "Dataset pembanding eksperimental (tidak digunakan sebagai model utama)"
+    train_images: 2367
+    valid_images: 577
+    test_images: 484
+
+experiments:
+  # ----------------------------------------------------------------------------
+  # E1: Pretrained YOLO -> Private11 (Baseline Hidangan)
+  # ----------------------------------------------------------------------------
+  E1_private11:
+    experiment_id: "E1"
+    name: "baseline_private11"
+    description: "Pelatihan langsung backbone YOLOv8 pretrained COCO ke 11 kelas hidangan privat"
+    base_model: "weights/yolov8n.pt"
+    dataset: "private11"
+    epochs: 60
+    pilot_epochs: 5
+    batch_size: 8              # Disesuaikan dari 16 ke 8 untuk keamanan VRAM & RAM
+    fallback_batch_size: 4
+    imgsz: 640
+    patience: 15
+    optimizer: "AdamW"
+    lr0: 0.001
+    lrf: 0.01
+    weight_decay: 0.0005
+    momentum: 0.937
+    warmup_epochs: 3.0
+    box: 7.5
+    cls: 0.5
+    dfl: 1.5
+    augmentations:
+      hsv_h: 0.015
+      hsv_s: 0.7
+      hsv_v: 0.4
+      degrees: 15.0
+      translate: 0.1
+      scale: 0.5
+      fliplr: 0.5
+      mosaic: 1.0
+      mixup: 0.1
+    output_dir_pilot: "runs/sushi/E1_baseline_private11"
+    output_dir_full: "runs/sushi/E1_full_private11"
+    output_dir: "runs/sushi/E1_full_private11"
+
+  # ----------------------------------------------------------------------------
+  # E2: Pretrained YOLO -> Public10 (Stage 1) -> Private11 (Stage 2)
+  # ----------------------------------------------------------------------------
+  E2_transfer:
+    experiment_id: "E2"
+    name: "transfer_public_to_private"
+    description: "Transfer learning dua tahap: pra-latih fitur bahan pada Public10, adaptasi ke Private11"
+    stage1:
+      base_model: "weights/yolov8n.pt"
+      dataset: "public10"
+      epochs: 60
+      pilot_epochs: 5
+      batch_size: 8
+      fallback_batch_size: 4
+      imgsz: 640
+      patience: 15
+      optimizer: "AdamW"
+      lr0: 0.001
+      lrf: 0.01
+      output_dir: "runs/sushi/E2_stage1_public10"
+    stage2:
+      checkpoint_from_stage1: "runs/sushi/E2_stage1_public10/weights/best.pt"
+      dataset: "private11"
+      freeze_layers: 0           # Eksperimen komparatif utama: full fine-tuning (freeze=0 sebanding dengan E1)
+      epochs: 60
+      pilot_epochs: 5
+      batch_size: 8
+      fallback_batch_size: 4
+      imgsz: 640
+      patience: 15
+      optimizer: "AdamW"
+      lr0: 0.001                # Disamakan dengan E1 (0.001) untuk komparasi adil
+      lrf: 0.01                 # Disamakan dengan E1 (0.01) untuk komparasi adil
+      output_dir: "runs/sushi/E2_stage2_private11"
+
+  # ----------------------------------------------------------------------------
+  # E3: Pretrained YOLO -> Public10 (Deteksi Bahan Standalone)
+  # ----------------------------------------------------------------------------
+  E3_public10:
+    experiment_id: "E3"
+    name: "standalone_public10"
+    description: "Detektor bahan dan topping 10 kelas independen untuk modul validasi sekunder"
+    base_model: "weights/yolov8n.pt"
+    dataset: "public10"
+    epochs: 60
+    pilot_epochs: 5
+    batch_size: 8
+    fallback_batch_size: 4
+    imgsz: 640
+    patience: 15
+    optimizer: "AdamW"
+    lr0: 0.001
+    lrf: 0.01
+    output_dir: "runs/sushi/E3_standalone_public10"
+
+  # ----------------------------------------------------------------------------
+  # E4: Integrasi Dua Model & Pencegahan Double-Counting
+  # ----------------------------------------------------------------------------
+  E4_integration:
+    experiment_id: "E4"
+    name: "dual_model_fusion"
+    description: "Integrasi inferensi Private11 (Dish) + Public10 (Topping) dengan aturan anti-double counting"
+    private_model_weights: "runs/sushi/E1_baseline_private11/weights/best.pt"
+    public_model_weights: "runs/sushi/E3_standalone_public10/weights/best.pt"
+    test_dataset: "extracted/sushi_dua_tahap/private11/data.yaml"
+    iou_containment_threshold: 0.65
+    dish_conf_threshold: 0.35
+    topping_conf_threshold: 0.30
+    nutrition_schema_path: "data/schemas/nutrition_dataset_schema.csv"
+    anti_double_counting_strategy: "hierarchical_suppression" # Topping kalori ditekan jika dish sudah terdeteksi
+    output_dir: "runs/sushi/E4_dual_fusion_eval"
+
+portion_and_calorie:
+  default_pixel_to_mm_ratio: 0.35   # Estimasi default (0.35 mm/px) - WAJIB kalibrasi ulang via marker
+  shari_density_g_cm3: 1.18
+  fish_density_g_cm3: 1.05
+  egg_density_g_cm3: 1.02
+  volume_shape_alpha: 0.72

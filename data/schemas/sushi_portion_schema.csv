@@ -1,0 +1,7 @@
+portion_id,session_id,image_id,sushi_class,view_angle,quantity,measured_weight_g,rice_weight_g,topping_weight_g,sauce_weight_g,reconciliation_delta_g,scale_reference,camera_angle,lighting_condition,kcal_per_100g,reference_kcal,nutrition_source,measurement_method,ground_truth_status
+sample_p001,sess_test_01,sample_p001_90deg.jpg,aburi_salmon_nigiri,top_down_90deg,1,35.2,21.0,14.2,0.0,0.0,aruco_marker_50mm,top_down_90deg,diffuse_indoor_5000k,165.0,58.08,usda_fdc_172000,digital_scale_0.1g_deconstructive,synthetic_software_test_only
+sample_p001,sess_test_01,sample_p001_45deg.jpg,aburi_salmon_nigiri,oblique_45deg,1,35.2,21.0,14.2,0.0,0.0,aruco_marker_50mm,oblique_45deg,diffuse_indoor_5000k,165.0,58.08,usda_fdc_172000,digital_scale_0.1g_deconstructive,synthetic_software_test_only
+sample_p002,sess_test_01,sample_p002_90deg.jpg,aburi_salmon_nigiri_mayo,top_down_90deg,1,38.6,20.8,14.5,3.3,0.0,aruco_marker_50mm,top_down_90deg,diffuse_indoor_5000k,195.0,75.27,usda_fdc_172000,digital_scale_0.1g_deconstructive,synthetic_software_test_only
+sample_p003,sess_test_01,sample_p003_90deg.jpg,tobiko_gunkan,top_down_90deg,1,37.8,22.0,13.5,2.3,0.0,aruco_marker_50mm,top_down_90deg,diffuse_indoor_5000k,148.0,55.94,usda_fdc_172000,digital_scale_0.1g_deconstructive,synthetic_software_test_only
+sample_p004,sess_test_02,sample_p004_90deg.jpg,tamago_nigiri,top_down_90deg,2,72.4,42.0,30.4,0.0,0.0,aruco_marker_50mm,top_down_90deg,diffuse_indoor_5000k,152.0,110.05,usda_fdc_172000,digital_scale_0.1g_deconstructive,synthetic_software_test_only
+
