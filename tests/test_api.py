@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Sushi AI FastAPI Integration & Contract Tests (Tahap 5G Sprint 1)
+=================================================================
+Automated test suite verifying API endpoints, Pydantic schemas,
+YOLO E2 model integration, baseline calorie consistency, and error handling.
+"""
+
+import io
+import unittest
+from pathlib import Path
+from fastapi.testclient import TestClient
+
+from apps.api.main import app
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+TEST_IMAGE_PATH = (
+    PROJECT_ROOT
+    / "extracted/sushi_dua_tahap/private11/test/images/private__WIN_20260701_13_58_36_Pro_0344_jpg.rf.08ad30a796eee349efa1308af0a97cae.jpg"
+)
+
+
+class TestSushiAiApi(unittest.TestCase):
+    """Integration and contract test suite for Sushi AI Backend."""
+
+    @classmethod
+    def setUpClass(cls):
+        """Initializes TestClient using lifespan context."""
+        cls.client = TestClient(app)
+
+    def test_01_root_endpoint(self):
+        """Verify GET / returns API metadata and online status."""
+        response = self.client.get("/")
+        self.assertEqual(response.status_code, 200)
+        data = response.json()
+        self.assertEqual(data["status"], "ONLINE")
+        self.assertIn("/api/v1/health", data["endpoints"]["health"])
+        self.assertIn("/api/v1/inference/analyze", data["endpoints"]["inference_analyze"])
+
+    def test_02_health_endpoint(self):
+        """Verify GET /api/v1/health returns healthy status and loaded engine."""
+        response = self.client.get("/api/v1/health")
+        self.assertEqual(response.status_code, 200)
+        data = response.json()
+        self.assertEqual(data["status"], "HEALTHY")
+        self.assertEqual(data["engine_status"], "READY")
+        self.assertTrue(data["model_loaded"])
+        self.assertIn("device", data)
+        self.assertIn("timestamp", data)
+
+    def test_03_model_info_endpoint(self):
+        """Verify GET /api/v1/model/info returns SOTA E2 metadata and 11 canonical classes."""
+        response = self.client.get("/api/v1/model/info")
+        self.assertEqual(response.status_code, 200)
+        data = response.json()
+        self.assertEqual(data["target_classes_count"], 11)
+        self.assertEqual(len(data["canonical_classes"]), 11)
+        self.assertIn("aburi_salmon_nigiri", data["canonical_classes"])
+        self.assertIn("tobiko_gunkan", data["canonical_classes"])
+        self.assertAlmostEqual(data["performance_metrics"]["mAP50"], 0.9628, places=4)
+
+    def test_04_inference_analyze_success(self):
+        """Verify POST /api/v1/inference/analyze produces exact 7 pieces and 274.89 kcal."""
+        if not TEST_IMAGE_PATH.exists():
+            self.skipTest(f"Test image not found at: {TEST_IMAGE_PATH}")
+
+        with open(TEST_IMAGE_PATH, "rb") as f:
+            file_bytes = f.read()
+
+        response = self.client.post(
+            "/api/v1/inference/analyze",
+            files={"image": ("plate.jpg", file_bytes, "image/jpeg")},
+            data={
+                "conf_thresh": 0.25,
+                "iou_thresh": 0.50,
+                "containment_thresh": 0.40,
+                "baseline_method": "B2",
+            },
+        )
+        self.assertEqual(response.status_code, 200)
+        data = response.json()
+
+        # 1. Summary validation
+        summary = data["summary"]
+        self.assertEqual(summary["total_pieces_detected"], 7)
+        self.assertAlmostEqual(summary["total_estimated_weight_g"], 194.0, places=1)
+        self.assertAlmostEqual(summary["total_estimated_kcal"], 274.89, places=2)
+        self.assertEqual(summary["execution_status"], "SUCCESS")
+        self.assertEqual(summary["estimate_type"], "RECIPE_DERIVED_PROXY")
+        self.assertEqual(
+            summary["empirical_validation_status"],
+            "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+        )
+
+        # 2. Baseline comparison validation
+        baseline_comp = data["baseline_comparison"]
+        self.assertAlmostEqual(baseline_comp["b1_composite_total_kcal"], 274.89, places=2)
+        self.assertAlmostEqual(baseline_comp["b2_deconstructed_total_kcal"], 274.89, places=2)
+        self.assertEqual(baseline_comp["b1_status"], "DERIVED_FROM_B2")
+        self.assertEqual(baseline_comp["b0_coverage_pieces"], "5/7")
+
+        # 3. Detections list validation
+        detections = data["detections"]
+        self.assertEqual(len(detections), 7)
+        for det in detections:
+            # STRICT GUARDRAIL: actual_weight_g must be null
+            self.assertIsNone(det["actual_weight_g"])
+            self.assertIsNotNone(det["estimated_kcal"])
+            self.assertGreater(det["detection_confidence"], 0.25)
+            self.assertEqual(len(det["bbox"]), 4)
+            self.assertIsNotNone(det["components_breakdown"])
+
+    def test_05_inference_b0_method_handling(self):
+        """Verify baseline B0 properly reports incomplete coverage on missing survey classes."""
+        if not TEST_IMAGE_PATH.exists():
+            self.skipTest(f"Test image not found at: {TEST_IMAGE_PATH}")
+
+        with open(TEST_IMAGE_PATH, "rb") as f:
+            file_bytes = f.read()
+
+        response = self.client.post(
+            "/api/v1/inference/analyze",
+            files={"image": ("plate.jpg", file_bytes, "image/jpeg")},
+            data={"baseline_method": "B0"},
+        )
+        self.assertEqual(response.status_code, 200)
+        data = response.json()
+        self.assertEqual(data["baseline_comparison"]["b0_coverage_pieces"], "5/7")
+        self.assertEqual(data["baseline_comparison"]["b0_status"], "INCOMPLETE_PLATE_COVERAGE")
+
+    def test_06_unsupported_file_extension_error(self):
+        """Verify uploading an unsupported file format returns 400 Bad Request."""
+        dummy_file = io.BytesIO(b"dummy text content")
+        response = self.client.post(
+            "/api/v1/inference/analyze",
+            files={"image": ("document.txt", dummy_file, "text/plain")},
+        )
+        self.assertEqual(response.status_code, 400)
+        data = response.json()
+        self.assertEqual(data["status"], "ERROR")
+        self.assertEqual(data["error"]["code"], "BAD_REQUEST")
+        self.assertIn("Unsupported image extension", data["error"]["message"])
+
+    def test_07_corrupted_image_error(self):
+        """Verify uploading a corrupted image returns 422 Unprocessable Entity."""
+        corrupted_bytes = io.BytesIO(b"not an actual jpeg image data header")
+        response = self.client.post(
+            "/api/v1/inference/analyze",
+            files={"image": ("corrupted.jpg", corrupted_bytes, "image/jpeg")},
+        )
+        self.assertEqual(response.status_code, 422)
+        data = response.json()
+        self.assertEqual(data["status"], "ERROR")
+        self.assertEqual(data["error"]["code"], "VALIDATION_OR_DECODE_ERROR")
+        self.assertIn("Failed to decode image file", data["error"]["message"])
+
+    def test_08_parameter_validation_error(self):
+        """Verify out-of-bounds parameters return 422 Validation Error."""
+        if not TEST_IMAGE_PATH.exists():
+            self.skipTest(f"Test image not found at: {TEST_IMAGE_PATH}")
+
+        with open(TEST_IMAGE_PATH, "rb") as f:
+            file_bytes = f.read()
+
+        response = self.client.post(
+            "/api/v1/inference/analyze",
+            files={"image": ("plate.jpg", file_bytes, "image/jpeg")},
+            data={"conf_thresh": 2.5},  # Invalid: must be <= 0.99
+        )
+        self.assertEqual(response.status_code, 422)
+
+
+if __name__ == "__main__":
+    unittest.main()
+

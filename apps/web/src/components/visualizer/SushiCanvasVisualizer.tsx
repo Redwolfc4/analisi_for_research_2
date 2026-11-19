@@ -1,0 +1,276 @@
+"use client";
+
+import React, { useRef, useState, useEffect, useMemo } from "react";
+import {
+  DishDetectionItem,
+  ImageMetadataResponse,
+} from "@/types/api";
+import {
+  calculateContainGeometry,
+  transformBoundingBox,
+  getClassColor,
+  RenderedGeometry,
+} from "@/lib/coordinate-math";
+import { Badge } from "@/components/ui/Badge";
+import { Eye, EyeOff, Layers, Filter } from "lucide-react";
+
+interface SushiCanvasVisualizerProps {
+  imageUrl: string;
+  detections: DishDetectionItem[];
+  metadata?: ImageMetadataResponse;
+  selectedDetectionId: number | null;
+  hoveredDetectionId: number | null;
+  onSelectDetection: (id: number | null) => void;
+  onHoverDetection: (id: number | null) => void;
+  selectedClassFilter: string;
+  onClassFilterChange: (className: string) => void;
+}
+
+export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
+  imageUrl,
+  detections,
+  metadata,
+  selectedDetectionId,
+  hoveredDetectionId,
+  onSelectDetection,
+  onHoverDetection,
+  selectedClassFilter,
+  onClassFilterChange,
+}) => {
+  const containerRef = useRef<HTMLDivElement | null>(null);
+  const imageRef = useRef<HTMLImageElement | null>(null);
+
+  const [containerSize, setContainerSize] = useState({ width: 0, height: 0 });
+  const [imageNaturalSize, setImageNaturalSize] = useState({
+    width: metadata?.width || 0,
+    height: metadata?.height || 0,
+  });
+
+  const [showSuppressed, setShowSuppressed] = useState(true);
+  const [showLabels, setShowLabels] = useState(true);
+
+  // Responsive container observer
+  useEffect(() => {
+    const updateSize = () => {
+      if (containerRef.current) {
+        setContainerSize({
+          width: containerRef.current.clientWidth,
+          height: containerRef.current.clientHeight,
+        });
+      }
+    };
+
+    updateSize();
+    window.addEventListener("resize", updateSize);
+    return () => window.removeEventListener("resize", updateSize);
+  }, []);
+
+  const handleImageLoad = () => {
+    if (imageRef.current) {
+      setImageNaturalSize({
+        width: imageRef.current.naturalWidth,
+        height: imageRef.current.naturalHeight,
+      });
+      if (containerRef.current) {
+        setContainerSize({
+          width: containerRef.current.clientWidth,
+          height: containerRef.current.clientHeight,
+        });
+      }
+    }
+  };
+
+  const geometry: RenderedGeometry = useMemo(() => {
+    return calculateContainGeometry(containerSize, imageNaturalSize);
+  }, [containerSize, imageNaturalSize]);
+
+  const isSuppressed = (d: DishDetectionItem) =>
+    d.excluded_from_total || Boolean(d.suppression_reason) || Boolean(d.is_suppressed);
+
+  // Distinct classes present in detections
+  const availableClasses = useMemo(() => {
+    const set = new Set<string>();
+    for (const d of detections) {
+      set.add(d.detected_class);
+    }
+    return Array.from(set).sort();
+  }, [detections]);
+
+  // Filter detections based on toggle and class filter
+  const visibleDetections = useMemo(() => {
+    return detections.filter((d) => {
+      if (!showSuppressed && isSuppressed(d)) return false;
+      if (selectedClassFilter !== "ALL" && d.detected_class !== selectedClassFilter) return false;
+      return true;
+    });
+  }, [detections, showSuppressed, selectedClassFilter]);
+
+  return (
+    <div className="flex flex-col h-full bg-slate-950 border border-slate-800 rounded-lg overflow-hidden">
+      {/* Visualizer Toolbar */}
+      <div className="flex flex-wrap items-center justify-between px-4 py-2.5 bg-slate-900 border-b border-slate-800 text-xs gap-2">
+        <div className="flex items-center gap-2">
+          <Layers className="w-4 h-4 text-sky-400" />
+          <span className="font-semibold text-slate-200">YOLO Visualizer</span>
+          <Badge variant="info" size="sm">
+            {detections.filter((d) => !isSuppressed(d)).length} Aktif
+          </Badge>
+          {detections.some((d) => isSuppressed(d)) && (
+            <Badge variant="warning" size="sm">
+              {detections.filter((d) => isSuppressed(d)).length} Disupresi
+            </Badge>
+          )}
+        </div>
+
+        <div className="flex items-center gap-3">
+          {/* Class Filter Dropdown */}
+          {availableClasses.length > 0 && (
+            <div className="flex items-center gap-1.5 text-slate-300">
+              <Filter className="w-3.5 h-3.5 text-slate-400" />
+              <select
+                value={selectedClassFilter}
+                onChange={(e) => onClassFilterChange(e.target.value)}
+                aria-label="Filter berdasarkan kelas sushi"
+                className="bg-slate-950 border border-slate-800 rounded px-2 py-1 text-xs text-slate-200 focus:outline-none focus:border-sky-500 font-mono"
+              >
+                <option value="ALL">Semua Kelas ({detections.length})</option>
+                {availableClasses.map((cls) => (
+                  <option key={cls} value={cls}>
+                    {cls}
+                  </option>
+                ))}
+              </select>
+            </div>
+          )}
+
+          <button
+            type="button"
+            onClick={() => setShowLabels(!showLabels)}
+            className="flex items-center gap-1 text-slate-400 hover:text-slate-200 transition-colors"
+            title="Sembunyikan/Tampilkan Label Kelas"
+          >
+            {showLabels ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5" />}
+            <span>Label</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setShowSuppressed(!showSuppressed)}
+            className="flex items-center gap-1 text-slate-400 hover:text-slate-200 transition-colors"
+            title="Tampilkan Komponen Tertutup (gunkan_nori)"
+          >
+            {showSuppressed ? (
+              <Eye className="w-3.5 h-3.5 text-amber-400" />
+            ) : (
+              <EyeOff className="w-3.5 h-3.5" />
+            )}
+            <span>Diagnostik</span>
+          </button>
+        </div>
+      </div>
+
+      {/* Main Canvas Viewport */}
+      <div
+        ref={containerRef}
+        className="relative flex-1 min-h-[380px] sm:min-h-[460px] flex items-center justify-center bg-black/60 overflow-hidden select-none"
+      >
+        {/* Rendered Image */}
+        <img
+          ref={imageRef}
+          src={imageUrl}
+          alt="Sushi inference preview"
+          onLoad={handleImageLoad}
+          className="max-h-full max-w-full object-contain pointer-events-none"
+        />
+
+        {/* Empty state when no detections match */}
+        {visibleDetections.length === 0 && detections.length > 0 && (
+          <div className="absolute inset-0 flex items-center justify-center bg-slate-950/70 p-4 text-center">
+            <p className="text-xs text-slate-400">
+              Tidak ada objek yang sesuai dengan filter kelas &quot;{selectedClassFilter}&quot;.
+            </p>
+          </div>
+        )}
+
+        {/* Bounding Box Overlay Layer */}
+        {geometry.scale > 0 &&
+          visibleDetections.map((det) => {
+            const screenBox = transformBoundingBox(det.bbox, geometry);
+            const color = getClassColor(det.detected_class);
+            const isSelected = selectedDetectionId === det.detection_id;
+            const isHovered = hoveredDetectionId === det.detection_id;
+            const suppressed = isSuppressed(det);
+
+            return (
+              <div
+                key={det.detection_id}
+                tabIndex={0}
+                role="button"
+                aria-label={`Deteksi ${det.detected_class} #${det.detection_id}`}
+                onClick={() =>
+                  onSelectDetection(isSelected ? null : det.detection_id)
+                }
+                onMouseEnter={() => onHoverDetection(det.detection_id)}
+                onMouseLeave={() => onHoverDetection(null)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    onSelectDetection(isSelected ? null : det.detection_id);
+                  }
+                }}
+                style={{
+                  left: `${screenBox.left}px`,
+                  top: `${screenBox.top}px`,
+                  width: `${screenBox.width}px`,
+                  height: `${screenBox.height}px`,
+                }}
+                className={`absolute cursor-pointer transition-all border-2 focus:outline-none ${
+                  suppressed
+                    ? "border-emerald-500/80 border-dashed bg-emerald-500/10 hover:bg-emerald-500/20"
+                    : `${color.border} ${color.bg} hover:border-white hover:bg-white/20`
+                } ${
+                  isSelected
+                    ? "ring-2 ring-white border-white scale-[1.01] z-30"
+                    : isHovered
+                    ? "ring-2 ring-sky-300 border-sky-300 scale-[1.005] z-20"
+                    : "z-10"
+                }`}
+              >
+                {/* Box Tag/Label */}
+                {showLabels && (
+                  <div
+                    className={`absolute -top-6 left-0 px-1.5 py-0.5 text-[10px] font-mono font-medium rounded shadow flex items-center gap-1 whitespace-nowrap z-20 ${
+                      suppressed
+                        ? "bg-slate-900/95 text-emerald-300 border border-emerald-600/60"
+                        : "bg-slate-900/95 text-slate-100 border border-slate-700"
+                    }`}
+                  >
+                    <span className="font-semibold">{det.detected_class}</span>
+                    <span className="opacity-80">
+                      {(det.detection_confidence * 100).toFixed(0)}%
+                    </span>
+                    {suppressed && (
+                      <span className="text-[9px] text-amber-400 font-sans">
+                        [Subsumed]
+                      </span>
+                    )}
+                  </div>
+                )}
+              </div>
+            );
+          })}
+      </div>
+
+      {/* Canvas Footer Status */}
+      <div className="px-4 py-2 bg-slate-950 border-t border-slate-900 text-[11px] text-slate-500 flex justify-between items-center font-mono">
+        <div>
+          Resolusi Asli: {imageNaturalSize.width} × {imageNaturalSize.height} px
+        </div>
+        <div>
+          Skala Render: {(geometry.scale * 100).toFixed(1)}% | Offsets: (
+          {geometry.offsetX.toFixed(0)}, {geometry.offsetY.toFixed(0)})
+        </div>
+      </div>
+    </div>
+  );
+};

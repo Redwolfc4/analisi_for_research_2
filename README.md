@@ -97,32 +97,18 @@ analisi_for_research_2/
 
 ## 📑 Katalog & Matriks Pemetaan Laporan Riset (`docs/`)
 
-Seluruh **48 dokumen riset** terkatalogisasi rapi berdasarkan peruntukan dan fungsinya (indeks lengkap tersedia di [docs/README.md](docs/README.md)):
+Seluruh **54 dokumen riset** terkatalogisasi rapi berdasarkan peruntukan dan fungsinya (indeks lengkap dan detail tersedia di [docs/README.md](docs/README.md)):
 
-| Kelompok | Dokumen Modular Baru | Kategori / Asal | Status & Ringkasan |
-|---|---|---|:---:|
-| **01. Audits & Integrity** | [01_preflight_system_audit.md](docs/01_audits_and_integrity/01_preflight_system_audit.md) | Preflight Audit | **PASS** — Audit kesiapan dataset, YAML, dan dependensi |
-| | [02_hardware_runtime_audit.md](docs/01_audits_and_integrity/02_hardware_runtime_audit.md) | Hardware Audit | **PASS** — Audit runtime PyTorch, RTX 3080 CUDA, dan RAM |
-| | [03_dataset_combined21_audit.md](docs/01_audits_and_integrity/03_dataset_combined21_audit.md) | Data Audit | **PASS** — Ekstraksi ZIP & analisis Zero Co-occurrence |
-| | [04_annotation_gunkan_nori_audit.md](docs/01_audits_and_integrity/04_annotation_gunkan_nori_audit.md) | Annotation Audit | **FLAGGED** — Audit 14 BBox anomali label test set E1 |
-| | [05_e2_weight_transfer_tensor_audit.md](docs/01_audits_and_integrity/05_e2_weight_transfer_tensor_audit.md) | Tensor Audit | **PASS** — Audit 89.86% bobot ditransfer utuh ke Private11 |
-| | [06_final_scientific_comparison_e1_vs_e2_audit.md](docs/01_audits_and_integrity/06_final_scientific_comparison_e1_vs_e2_audit.md) | Metric Audit | **VERIFIED** — Rekonsiliasi metrik E1 vs E2 & analisis distribusi |
-| **02. Architecture & Plans** | [01_system_architecture_option_c.md](docs/02_architecture_and_plans/01_system_architecture_option_c.md) | Architecture | **APPROVED** — Desain sistem pipeline hierarkis Opsi C |
-| | [02_experiment_readiness_plan.md](docs/02_architecture_and_plans/02_experiment_readiness_plan.md) | Readiness Plan | **PLANNED** — Matriks hyperparameter & isolasi memori |
-| | [03_e2_transfer_learning_plan.md](docs/02_architecture_and_plans/03_e2_transfer_learning_plan.md) | Protocol Plan | **PROTOCOL** — Hipotesis transfer learning Public10 $\to$ Private11 |
-| | [04_e2_stage1_readiness_plan.md](docs/02_architecture_and_plans/04_e2_stage1_readiness_plan.md) | Pre-flight Plan | **PASS** — Kesiapan eksekusi pre-training Stage 1 |
-| | [05_e2_stage2_fine_tuning_plan.md](docs/02_architecture_and_plans/05_e2_stage2_fine_tuning_plan.md) | Protocol Plan | **PROTOCOL** — Desain fine-tuning Stage 2 (`freeze=0` vs `10`) |
-| | [06_ground_truth_weight_calorie_acquisition_plan.md](docs/02_architecture_and_plans/06_ground_truth_weight_calorie_acquisition_plan.md) | SOP Acquisition | **STANDARDIZED** — SOP timbangan analitik riil shari vs neta |
-| | [07_sushiportion_bench_dataset_plan.md](docs/02_architecture_and_plans/07_sushiportion_bench_dataset_plan.md) | Dataset Spec | **DESIGNED** — Desain benchmark dataset SushiPortion-Bench |
-| | [08_multi_seed_stability_validation_plan.md](docs/02_architecture_and_plans/08_multi_seed_stability_validation_plan.md) | Stat Protocol | **READY** — Protokol uji stabilitas multi-seed (42, 100, 2026) |
-| | [09_portion_weight_and_calorie_regression_plan.md](docs/02_architecture_and_plans/09_portion_weight_and_calorie_regression_plan.md) | Method Plan | **DESIGNED** — Desain komparasi 3 metode regresi kalori |
-| **03. Experiment Reports** | [01_e1_pilot_execution_report.md](docs/03_experiment_reports/01_e1_pilot_execution_report.md) | Pilot Report | **COMPLETED** — Pilot 5 epochs; stabilitas loss diverifikasi |
-| | [02_e1_pilot_reconciliation_report.md](docs/03_experiment_reports/02_e1_pilot_reconciliation_report.md) | Reconcile Report | **RECONCILED** — Verifikasi 2.083 BBox test set & deklarasi |
-| | [03_e1_full_training_report.md](docs/03_experiment_reports/03_e1_full_training_report.md) | Full Report | **COMPLETED** — Full 60 epochs Private11 ($\text{mAP}_{50}: 94.85\%$) |
-| | [04_e1_gunkan_nori_diagnostic_report.md](docs/03_experiment_reports/04_e1_gunkan_nori_diagnostic_report.md) | Diagnostic | **DIAGNOSED** — Penyebab recall 0.00%: anomali label test set |
-| | [05_e2_stage1_public10_report.md](docs/03_experiment_reports/05_e2_stage1_public10_report.md) | Full Report | **COMPLETED** — Full 60 epochs Public10 ($\text{mAP}_{50}: 95.09\%$) |
-| | [06_e2_stage2_private11_report.md](docs/03_experiment_reports/06_e2_stage2_private11_report.md) | SOTA Report | **SOTA MODEL** — Full Fine-Tuning 58 epochs ($\text{mAP}_{50}: \mathbf{96.28\%}$) |
-| | [07_comparative_benchmark_e1_vs_e2.md](docs/03_experiment_reports/07_comparative_benchmark_e1_vs_e2.md) | Benchmark | **COMPLETED** — Head-to-Head: lonjakan drastis kelas ambigu (+14.89%) |
+| Kelompok | Ruang Lingkup & Fokus Utama | Jumlah Dokumen | Status |
+|---|---|:---:|:---:|
+| **01. Audits & Integrity** | Audit sistem, runtime RTX 3080, dataset Combined21, tensor bobot transfer E2, dan perbandingan E1 vs E2 | 6 Dokumen | **LOCKED & VERIFIED** |
+| **02. Architecture & Plans** | Desain pipeline Opsi C, transfer learning E2, benchmark SushiPortion-Bench, protokol multi-seed, dan regresi | 9 Dokumen | **APPROVED & PLANNED** |
+| **03. Experiment Reports** | Laporan eksekusi pelatihan E1, E2 Stage 1, E2 Stage 2 SOTA (mAP50 96.28%), dan diagnostik gunkan_nori | 7 Dokumen | **COMPLETED & SOTA** |
+| **04. Portion & Calorie Benchmark** | Validasi nutrisi USDA FDC/MEXT, SOP lapangan, quality gate 5C.1, baseline B0/B1/B2 (Tahap 5E), dan uji sensitivitas (Tahap 5F) | 26 Dokumen | **COMPLETED (49/49 TESTS)** |
+| **05. Web App & Demonstration** | Arsitektur decoupled FastAPI + Next.js 15, spesifikasi UI/UX ilmiah, standar clean code, hierarki komponen, & implementasi Sprint 1 API | 6 Dokumen | **SPRINT 1 COMPLETED (57/57 TESTS)** |
+
+> [!NOTE]
+> Seluruh rincian nomor, tautan langsung ke masing-masing dokumen, matriks konvergensi, dan status kesiapan per dokumen dapat dilihat langsung pada master katalog: **[docs/README.md](docs/README.md)**.
 
 ---
 
