@@ -1,15 +1,15 @@
 # 📚 SUSHI AI: INDEKS DOKUMENTASI & LAPORAN AUDIT RISET
 
 **Proyek:** Sushi AI — Estimasi Kalori & Makronutrisi Berbasis Citra Menggunakan Deteksi Objek Multi-Tahap (Opsi C)  
-**Arsitektur Dokumen:** Modular Clean Documentation (43 Dokumen Terkatalogisasi)  
-**Terakhir Diperbarui:** 18 November 2026  
-**Status Keseluruhan:** MODEL SOTA E2 STAGE 2 DITETAPKAN (mAP50 96.28%) — PROTOKOL AKUISISI, QUALITY GATE 5C.1, & TAHAP 5E FASE 2.2 SELESAI (PASS 49/49 TESTS)  
+**Arsitektur Dokumen:** Modular Clean Documentation (48 Dokumen Terkatalogisasi)  
+**Terakhir Diperbarui:** 19 November 2026  
+**Status Keseluruhan:** MODEL SOTA E2 STAGE 2 DITETAPKAN (mAP50 96.28%) — PROTOKOL AKUISISI, QUALITY GATE 5C.1, & TAHAP 5F LENGKAP SELESAI (ANALISIS SENSITIVITAS 300 BARIS & GAP ANALYSIS TERKUNCI)  
 
 ---
 
 ## 🧭 Panduan Navigasi Dokumentasi
 
-Seluruh 42 dokumen teknis, audit data, desain dataset, protokol lapangan, dan laporan eksperimen dikelompokkan secara modular ke dalam 4 direktori utama:
+Seluruh 48 dokumen teknis, audit data, desain dataset, protokol lapangan, dan laporan eksperimen dikelompokkan secara modular ke dalam 4 direktori utama:
 
 ```
 docs/
@@ -38,7 +38,7 @@ docs/
 │   ├── 05_e2_stage1_public10_report.md
 │   ├── 06_e2_stage2_private11_report.md
 │   └── 07_comparative_benchmark_e1_vs_e2.md
-└── 04_portion_and_calorie_benchmark/ # 📁 22 Dokumen Implementasi SushiPortion-Bench, Validasi Gizi, & Tahap 5E
+└── 04_portion_and_calorie_benchmark/ # 📁 26 Dokumen Implementasi SushiPortion-Bench, Validasi Gizi, & Tahap 5E-5F
     ├── 01_roadmap_penelitian_joutica.md
     ├── 02_sushiportion_bench_implementation.md
     ├── 03_nutrition_reference_validation.md
@@ -60,7 +60,11 @@ docs/
     ├── 19_laporan_pengujian_inferensi_kalori.md
     ├── 20_audit_final_referensi_nutrisi_5e.md
     ├── 21_audit_numerik_dan_inferensi_tahap5e_2_1.md
-    └── 22_laporan_final_koreksi_tahap5e_2_2.md
+    ├── 22_laporan_final_koreksi_tahap5e_2_2.md
+    ├── 23_rencana_analisis_sensitivitas_tahap5f.md
+    ├── 24_audit_ketidakpastian_baseline_kalori.md
+    ├── 25_gap_validasi_regresi_porsi.md
+    └── 26_laporan_analisis_sensitivitas_tahap5f.md
 ```
 
 ---
@@ -142,6 +146,10 @@ Fokus: Implementasi dataset SushiPortion-Bench, verifikasi nutrisi USDA FDC, kal
 | 20 | [20_audit_final_referensi_nutrisi_5e.md](04_portion_and_calorie_benchmark/20_audit_final_referensi_nutrisi_5e.md) | 18 Nov 2026 | Audit final terkunci 11 kelas Private11, eliminasi anomali FDC masa lalu, status MEXT nori, dan 6 taksonomi validitas. | **LOCKED & VERIFIED** |
 | 21 | [21_audit_numerik_dan_inferensi_tahap5e_2_1.md](04_portion_and_calorie_benchmark/21_audit_numerik_dan_inferensi_tahap5e_2_1.md) | 18 Nov 2026 | Audit investigasi formula B2, rekonsiliasi salmon aburi mayo, bukti reproduksi inferensi E2, dan usulan semantik gunkan_nori. | **AUDITED & APPROVED** |
 | 22 | [22_laporan_final_koreksi_tahap5e_2_2.md](04_portion_and_calorie_benchmark/22_laporan_final_koreksi_tahap5e_2_2.md) | 18 Nov 2026 | Laporan final implementasi semantik gunkan_nori, pelacakan 3 dimensi status, penambahan 7 unit test baru, dan uji inferensi. | **IMPLEMENTATION LOCKED (49/49)** |
+| 23 | [23_rencana_analisis_sensitivitas_tahap5f.md](04_portion_and_calorie_benchmark/23_rencana_analisis_sensitivitas_tahap5f.md) | 19 Nov 2026 | Desain eksperimen sensitivitas berat, variasi rasio resep saus/nasi, dan penyapuan threshold deteksi YOLO. | **DESIGN APPROVED (STANDBY)** |
+| 24 | [24_audit_ketidakpastian_baseline_kalori.md](04_portion_and_calorie_benchmark/24_audit_ketidakpastian_baseline_kalori.md) | 19 Nov 2026 | Audit matematika propagasi galat Taylor, pembuktian dominasi varians mayones ($27.4\times$), dan isolasi CI statistik. | **VERIFIED AUDIT** |
+| 25 | [25_gap_validasi_regresi_porsi.md](04_portion_and_calorie_benchmark/25_gap_validasi_regresi_porsi.md) | 19 Nov 2026 | Kajian kritis 6 pertanyaan mendasar judul JOUTICA, dekonstruksi status empiris deteksi vs regresi porsi fisik. | **GAP IDENTIFIED (LOCKED)** |
+| 26 | [26_laporan_analisis_sensitivitas_tahap5f.md](04_portion_and_calorie_benchmark/26_laporan_analisis_sensitivitas_tahap5f.md) | 19 Nov 2026 | Laporan hasil empiris analisis sensitivitas berat, variasi saus mayones, sweep deteksi YOLO E2, dan gap JOUTICA. | **COMPLETE & VERIFIED (300 ROWS)** |
 
 ---
 
