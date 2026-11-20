@@ -2,7 +2,10 @@ import path from "path";
 import crypto from "crypto";
 import fs from "fs";
 
-export const PROJECT_ROOT = path.resolve(__dirname, "../../../../");
+const currentDir = path.resolve(__dirname);
+export const PROJECT_ROOT = currentDir.includes("apps/web")
+  ? path.resolve(__dirname, "../../../../")
+  : path.resolve(__dirname, "../../../");
 export const FIXTURES_DIR = path.resolve(__dirname, "../fixtures");
 
 export const TEST_IMAGES = {
