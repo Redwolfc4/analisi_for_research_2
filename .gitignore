@@ -11,6 +11,11 @@ dist/
 Env/
 .venv/
 venv/
+backend/Env/
+backend/.venv/
+**/Env/
+**/.venv/
+**/venv/
 
 # Test caches, coverage & tool artifacts
 .pytest_cache/
@@ -22,12 +27,24 @@ coverage/
 test-results/
 playwright-report/
 .vitest/
+**/test-results/
+**/playwright-report/
 
 # Large datasets, pretrained weights & experiment artifacts
 extracted/
 weights/*.pt
 runs/detect/
 runs/portion_bench/
+backend/extracted/
+backend/weights/*.pt
+backend/runs/detect/
+backend/runs/portion_bench/
+**/extracted/
+**/weights/*.pt
+**/runs/detect/
+**/runs/portion_bench/
+data/sushiportion_bench_real/
+backend/data/sushiportion_bench_real/
 
 # OS & IDE files
 .DS_Store

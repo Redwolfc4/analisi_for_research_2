@@ -1,1 +1,0 @@
-session_id,portion_id,image_id,sushi_class,view_angle,quantity,measured_weight_g,rice_weight_g,topping_weight_g,sauce_weight_g,reconciliation_delta_g,scale_reference,camera_angle,lighting_condition,kcal_per_100g,reference_kcal,nutrition_source,measurement_method,ground_truth_status,notes

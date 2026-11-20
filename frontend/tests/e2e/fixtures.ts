@@ -2,19 +2,22 @@ import path from "path";
 import crypto from "crypto";
 import fs from "fs";
 
-const currentDir = path.resolve(__dirname);
-export const PROJECT_ROOT = currentDir.includes("apps/web")
-  ? path.resolve(__dirname, "../../../../")
-  : path.resolve(__dirname, "../../../");
+export const PROJECT_ROOT = path.resolve(__dirname, "../../../");
 export const FIXTURES_DIR = path.resolve(__dirname, "../fixtures");
 
+function resolveDatasetImage(relSubpath: string): string {
+  const backendPath = path.resolve(PROJECT_ROOT, "backend", relSubpath);
+  if (fs.existsSync(backendPath)) {
+    return backendPath;
+  }
+  return path.resolve(PROJECT_ROOT, relSubpath);
+}
+
 export const TEST_IMAGES = {
-  GOLDEN_0344: path.resolve(
-    PROJECT_ROOT,
+  GOLDEN_0344: resolveDatasetImage(
     "extracted/sushi_dua_tahap/private11/test/images/private__WIN_20260701_13_58_36_Pro_0344_jpg.rf.08ad30a796eee349efa1308af0a97cae.jpg"
   ),
-  MULTI_CLASS_0408: path.resolve(
-    PROJECT_ROOT,
+  MULTI_CLASS_0408: resolveDatasetImage(
     "extracted/sushi_dua_tahap/private11/test/images/private__WIN_20260701_13_58_36_Pro_0408_jpg.rf.0426dd2e834fe7704f3ede4daeef1131.jpg"
   ),
   VALID_PNG: path.resolve(FIXTURES_DIR, "valid_sample.png"),

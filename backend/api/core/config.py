@@ -12,19 +12,30 @@ import sys
 from pathlib import Path
 from typing import List
 
-# Dynamic project root resolution (parents[3] from backend/api/core/config.py)
+# Dynamic project root & backend dir resolution
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
+BACKEND_DIR = Path(__file__).resolve().parents[2]
 
-# Ensure project root is in sys.path
-if str(PROJECT_ROOT) not in sys.path:
-    sys.path.insert(0, str(PROJECT_ROOT))
+# Ensure project root and backend dir are in sys.path
+for path_to_add in (str(PROJECT_ROOT), str(BACKEND_DIR)):
+    if path_to_add not in sys.path:
+        sys.path.insert(0, path_to_add)
+
+
+def _resolve_asset_path(*relative_parts: str) -> Path:
+    """Helper to resolve asset from backend/ first, then PROJECT_ROOT."""
+    candidate = BACKEND_DIR.joinpath(*relative_parts)
+    if candidate.exists():
+        return candidate
+    return PROJECT_ROOT.joinpath(*relative_parts)
 
 
 class Settings:
     """Central configuration for Sushi AI FastAPI backend."""
 
-    # Project Root
+    # Project Root & Backend Dir
     PROJECT_ROOT: Path = PROJECT_ROOT
+    BACKEND_DIR: Path = BACKEND_DIR
 
     # API Metadata
     API_TITLE: str = "Sushi AI Scientific Inference API"
@@ -56,14 +67,14 @@ class Settings:
     ALLOWED_IMAGE_TYPES: List[str] = ["image/jpeg", "image/png", "image/webp"]
     ALLOWED_IMAGE_EXTENSIONS: List[str] = [".jpg", ".jpeg", ".png", ".webp"]
 
-    # Model & Schema Paths (Dynamically relative to PROJECT_ROOT)
+    # Model & Schema Paths (Dynamically relative to BACKEND_DIR or PROJECT_ROOT)
     MODEL_PATH: Path = Path(os.getenv(
         "SUSHI_MODEL_PATH",
-        str(PROJECT_ROOT / "runs/sushi/E2_stage2_private11/weights/best.pt"),
+        str(_resolve_asset_path("runs", "sushi", "E2_stage2_private11", "weights", "best.pt")),
     ))
     SCHEMA_PATH: Path = Path(os.getenv(
         "SUSHI_SCHEMA_PATH",
-        str(PROJECT_ROOT / "data/schemas/usda_verified_nutrition_reference.csv"),
+        str(_resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference.csv")),
     ))
 
     # Inference Default Parameters
