@@ -1,9 +1,11 @@
 # 📚 SUSHI AI: INDEKS DOKUMENTASI & LAPORAN AUDIT RISET
 
 **Proyek:** Sushi AI — Estimasi Kalori & Makronutrisi Berbasis Citra Menggunakan Deteksi Objek Multi-Tahap (Opsi C)  
-**Arsitektur Dokumen:** Modular Clean Documentation (54 Dokumen Terkatalogisasi)  
+**Arsitektur Dokumen:** Modular Clean Documentation (63 Dokumen Terkatalogisasi)  
+**Arsitektur Dokumen:** Modular Clean Documentation (64 Dokumen Terkatalogisasi)  
 **Terakhir Diperbarui:** 19 November 2026  
-**Status Keseluruhan:** MODEL SOTA E2 STAGE 2 DITETAPKAN (mAP50 96.28%) — PROTOKOL AKUISISI, QUALITY GATE 5C.1, SENSITIVITAS 5F, & SPRINT 1 BACKEND FASTAPI TAHAP 5G SELESAI LENGKAP (57/57 TESTS PASS)  
+**Status Keseluruhan:** MODEL SOTA E2 STAGE 2 DITETAPKAN (mAP50 96.28%) — TAHAP 5G SPRINT 1-4.1 PASS PENUH — TAHAP 5H E2E FULL PASS (100%) — TAHAP 6 FASE 1 AUDIT PUBLIKASI SELESAI (CONDITIONAL GO OPSI B)  
+**Status Keseluruhan:** MODEL SOTA E2 STAGE 2 DITETAPKAN (mAP50 96.28%) — TAHAP 5G SPRINT 1-4.1 PASS PENUH — TAHAP 5H E2E FULL PASS (100%) — TAHAP 6 FASE 2 BLUEPRINT MANUSKRIP JOUTICA APPROVED-READY (OPSI B)  
 
 ---
 
@@ -65,17 +67,26 @@ docs/
 │   ├── 24_audit_ketidakpastian_baseline_kalori.md
 │   ├── 25_gap_validasi_regresi_porsi.md
 │   └── 26_laporan_analisis_sensitivitas_tahap5f.md
-└── 05_web_application_and_demonstration/ # 📁 10 Dokumen Perencanaan & Implementasi Aplikasi Web (Tahap 5G-5H)
-    ├── 01_rencana_pengembangan_aplikasi_tahap5g.md
-    ├── 02_arsitektur_sistem_sushi_ai.md
-    ├── 03_spesifikasi_ui_ux_sushi_ai.md
-    ├── 04_rencana_pengujian_aplikasi_tahap5h.md
-    ├── 05_standar_clean_code_dan_naming_konvensi.md
-    ├── 06_laporan_implementasi_backend_tahap5g_sprint1.md
-    ├── 07_laporan_implementasi_frontend_tahap5g_sprint2.md
-    ├── 08_laporan_implementasi_tahap5g_sprint3.md
-    ├── 09_audit_sprint3_dan_rencana_export_sprint4.md
-    └── 10_audit_final_agregasi_nutrisi_dan_export_gate.md
+├── 05_web_application_and_demonstration/ # 📁 14 Dokumen Perencanaan & Implementasi Aplikasi Web (Tahap 5G-5H)
+│   ├── 01_rencana_pengembangan_aplikasi_tahap5g.md
+│   ├── 02_arsitektur_sistem_sushi_ai.md
+│   ├── 03_spesifikasi_ui_ux_sushi_ai.md
+│   ├── 04_rencana_pengujian_aplikasi_tahap5h.md
+│   ├── 05_standar_clean_code_dan_naming_konvensi.md
+│   ├── 06_laporan_implementasi_backend_tahap5g_sprint1.md
+│   ├── 07_laporan_implementasi_frontend_tahap5g_sprint2.md
+│   ├── 08_laporan_implementasi_tahap5g_sprint3.md
+│   ├── 09_audit_sprint3_dan_rencana_export_sprint4.md
+│   ├── 10_audit_final_agregasi_nutrisi_dan_export_gate.md
+│   ├── 11_laporan_implementasi_tahap5g_sprint4.md
+│   ├── 12_laporan_quality_gate_sprint4_1.md
+│   ├── 13_rencana_final_testing_tahap5h.md
+│   └── 14_laporan_final_pengujian_tahap5h.md
+└── 06_scientific_validation/           # 📁 1 Dokumen Validasi Ilmiah & Kesiapan Publikasi (Tahap 6)
+    └── 01_audit_publication_readiness.md
+└── 06_scientific_validation/           # 📁 2 Dokumen Validasi Ilmiah & Kesiapan Publikasi (Tahap 6)
+    ├── 01_audit_publication_readiness.md
+    └── 02_literature_gap_and_manuscript_blueprint.md
 ```
 
 ---
@@ -180,6 +191,21 @@ Fokus: Arsitektur aplikasi web fullstack (Next.js 15 + FastAPI), spesifikasi UI/
 | 08 | [08_laporan_implementasi_tahap5g_sprint3.md](05_web_application_and_demonstration/08_laporan_implementasi_tahap5g_sprint3.md) | 19 Nov 2026 | Laporan eksekusi Sprint 3: Calorie Dashboard, Scientific Diagnostics, Bidirectional Sync, 15 Vitest PASS, multi-viewport responsive. | **IMPLEMENTED & VERIFIED** |
 | 09 | [09_audit_sprint3_dan_rencana_export_sprint4.md](05_web_application_and_demonstration/09_audit_sprint3_dan_rencana_export_sprint4.md) | 19 Nov 2026 | Audit numerik Sprint 3 (persentase & shari 114g vs 122g), reproduksibilitas browser test, dan master plan ekspor Sprint 4 (JSON/CSV/Image/Manifest). | **AUDIT VERIFIED & PLAN READY** |
 | 10 | [10_audit_final_agregasi_nutrisi_dan_export_gate.md](05_web_application_and_demonstration/10_audit_final_agregasi_nutrisi_dan_export_gate.md) | 19 Nov 2026 | Audit final dekonstruksi bahan (194g & 274.89 kcal), rekonsiliasi genealogi 5F (114g vs 122g), dan arsitektur ekspor kanvas presisi. | **QUALITY GATE PASS** |
+| 11 | [11_laporan_implementasi_tahap5g_sprint4.md](05_web_application_and_demonstration/11_laporan_implementasi_tahap5g_sprint4.md) | 19 Nov 2026 | Laporan eksekusi Sprint 4: Ekspor Riset Ilmiah JOUTICA (JSON/CSV/PNG/Manifest), SHA-256 Checksum, Anti-DDE, 24 Vitest PASS. | **IMPLEMENTED & VERIFIED** |
+| 12 | [12_laporan_quality_gate_sprint4_1.md](05_web_application_and_demonstration/12_laporan_quality_gate_sprint4_1.md) | 19 Nov 2026 | Audit Identitas Checkpoint (YOLOv8n vs YOLOv11x), Provenans Nutrisi Granular (USDA FDC & MEXT), dan Verifikasi Integritas Ekspor. | **QUALITY GATE PASS** |
+| 13 | [13_rencana_final_testing_tahap5h.md](05_web_application_and_demonstration/13_rencana_final_testing_tahap5h.md) | 19 Nov 2026 | Master Test Readiness Audit, 20 Functional E2E Scenarios, Scientific Integrity Protocol, and Benchmarking Plan. | **PLAN APPROVED-READY** |
+| 14 | [14_laporan_final_pengujian_tahap5h.md](05_web_application_and_demonstration/14_laporan_final_pengujian_tahap5h.md) | 19 Nov 2026 | Laporan Final Pengujian Otomatis Playwright E2E (22/22 PASS), Verifikasi Independen SHA-256 Ekspor, dan Benchmark Performa GPU. | **FULL PASS (100%)** |
+
+---
+
+## 6. Kelompok 06: Validasi Ilmiah & Kesiapan Publikasi (`06_scientific_validation/`)
+
+Fokus: Audit bukti ilmiah, keselarasan pertanyaan penelitian, evaluasi kelayakan jurnal (JOUTICA - SINTA 2), matriks keterlacakan bukti, dan perancangan jalur publikasi.
+
+| No | Dokumen | Tanggal | Ruang Lingkup & Fokus Utama | Status Kesiapan |
+|:--:|---|:---:|---|:---:|
+| 01 | [01_audit_publication_readiness.md](06_scientific_validation/01_audit_publication_readiness.md) | 19 Nov 2026 | Audit Kelayakan Publikasi Ilmiah, Matriks Keterlacakan Bukti, Gap Analysis, Opsi A vs B, dan Rekomendasi JOUTICA. | **CONDITIONAL GO (OPSI B)** |
+| 02 | [02_literature_gap_and_manuscript_blueprint.md](06_scientific_validation/02_literature_gap_and_manuscript_blueprint.md) | 19 Nov 2026 | Tinjauan Literatur 10 Artikel (2023–2026), Koreksi 10 Klaim, Novelty Audit, dan Blueprint Naskah IMRAD JOUTICA. | **BLUEPRINT READY (FASE 3)** |
 
 ---
 

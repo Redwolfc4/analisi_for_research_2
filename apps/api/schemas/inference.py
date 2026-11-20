@@ -22,13 +22,24 @@ class ComponentBreakdown(BaseModel):
 
     shari_weight_g: float
     shari_kcal: float
+    shari_ref_id: Optional[str] = Field(default="USDA FDC 168930", description="Nutritional database item reference")
+    shari_energy_density_kcal_100g: Optional[float] = Field(default=130.0, description="Reference energy density per 100g")
+
     topping_weight_g: float
     topping_name: str
     topping_kcal: float
+    topping_ref_id: Optional[str] = Field(default=None, description="Nutritional database item reference for topping")
+    topping_energy_density_kcal_100g: Optional[float] = Field(default=None, description="Reference energy density per 100g")
+
     nori_weight_g: float
     nori_kcal: float
+    nori_ref_id: Optional[str] = Field(default=None, description="Nutritional database item reference for nori")
+    nori_energy_density_kcal_100g: Optional[float] = Field(default=None, description="Reference energy density per 100g")
+
     sauce_weight_g: float
     sauce_kcal: float
+    sauce_ref_id: Optional[str] = Field(default=None, description="Nutritional database item reference for sauce")
+    sauce_energy_density_kcal_100g: Optional[float] = Field(default=None, description="Reference energy density per 100g")
 
 
 class DishDetectionItem(BaseModel):

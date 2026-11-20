@@ -211,5 +211,329 @@ describe("Sprint 3 Dashboard Metrics & Scientific Calculations", () => {
 
     expect(nonInferenceApproxMs).toBeCloseTo(75.5);
   });
+
+  it("should pass golden quality gate for real test plate 0344 (7 active dishes, 194.0g, 274.89 kcal)", () => {
+    // Exact 7 active detections from WIN_20260701_13_58_36_Pro_0344_jpg
+    const plate0344Detections: DishDetectionItem[] = [
+      {
+        detection_id: 1,
+        detected_class: "aburi_salmon_nigiri",
+        class_id: 0,
+        detection_confidence: 0.9388,
+        bbox: [312.46, 421.94, 361.09, 552.97],
+        estimated_quantity: 1,
+        reference_weight_g: 34.0,
+        actual_weight_g: null,
+        estimated_kcal: 55.12,
+        contribution_to_total_kcal: 55.12,
+        excluded_from_total: false,
+        suppression_reason: null,
+        components_breakdown: {
+          shari_weight_g: 20.0,
+          shari_kcal: 26.0,
+          shari_ref_id: "USDA FDC 168930",
+          shari_energy_density_kcal_100g: 130.0,
+          topping_weight_g: 14.0,
+          topping_name: "Atlantic salmon raw/seared",
+          topping_kcal: 29.12,
+          topping_ref_id: "USDA FDC 175167",
+          topping_energy_density_kcal_100g: 208.0,
+          nori_weight_g: 0.0,
+          nori_kcal: 0.0,
+          nori_ref_id: null,
+          nori_energy_density_kcal_100g: null,
+          sauce_weight_g: 0.0,
+          sauce_kcal: 0.0,
+          sauce_ref_id: null,
+          sauce_energy_density_kcal_100g: null,
+        },
+        nutrition_provenance: "RECIPE_DERIVED_PROXY",
+        weight_provenance: "UNVERIFIED_PORTION_ASSUMPTION",
+        validity_status: "RECIPE_DERIVED_PROXY",
+      },
+      {
+        detection_id: 2,
+        detected_class: "kani_nigiri",
+        class_id: 4,
+        detection_confidence: 0.9387,
+        bbox: [339.18, 97.79, 388.87, 252.16],
+        estimated_quantity: 1,
+        reference_weight_g: 34.0,
+        actual_weight_g: null,
+        estimated_kcal: 41.32,
+        contribution_to_total_kcal: 41.32,
+        excluded_from_total: false,
+        suppression_reason: null,
+        components_breakdown: {
+          shari_weight_g: 20.0,
+          shari_kcal: 26.0,
+          shari_ref_id: "USDA FDC 168930",
+          shari_energy_density_kcal_100g: 130.0,
+          topping_weight_g: 13.0,
+          topping_name: "Surimi imitation crab",
+          topping_kcal: 12.35,
+          topping_ref_id: "USDA FDC 174203",
+          topping_energy_density_kcal_100g: 95.0,
+          nori_weight_g: 1.0,
+          nori_kcal: 2.97,
+          nori_ref_id: "MEXT Item 09004 (Roasted Yaki-Nori)",
+          nori_energy_density_kcal_100g: 297.0,
+          sauce_weight_g: 0.0,
+          sauce_kcal: 0.0,
+          sauce_ref_id: null,
+          sauce_energy_density_kcal_100g: null,
+        },
+        nutrition_provenance: "RECIPE_DERIVED_PROXY",
+        weight_provenance: "UNVERIFIED_PORTION_ASSUMPTION",
+        validity_status: "RECIPE_DERIVED_PROXY",
+      },
+      {
+        detection_id: 3,
+        detected_class: "corn_mayo_gunkan",
+        class_id: 2,
+        detection_confidence: 0.9168,
+        bbox: [225.43, 401.76, 281.36, 513.7],
+        estimated_quantity: 1,
+        reference_weight_g: 36.0,
+        actual_weight_g: null,
+        estimated_kcal: 68.4,
+        contribution_to_total_kcal: 68.4,
+        excluded_from_total: false,
+        suppression_reason: null,
+        components_breakdown: {
+          shari_weight_g: 19.0,
+          shari_kcal: 24.7,
+          shari_ref_id: "USDA FDC 168930",
+          shari_energy_density_kcal_100g: 130.0,
+          topping_weight_g: 11.0,
+          topping_name: "Sweet corn cooked",
+          topping_kcal: 10.56,
+          topping_ref_id: "USDA FDC 169999",
+          topping_energy_density_kcal_100g: 96.0,
+          nori_weight_g: 2.0,
+          nori_kcal: 5.94,
+          nori_ref_id: "MEXT Item 09004 (Roasted Yaki-Nori)",
+          nori_energy_density_kcal_100g: 297.0,
+          sauce_weight_g: 4.0,
+          sauce_kcal: 27.2,
+          sauce_ref_id: "USDA FDC 171009 (Mayonnaise Regular)",
+          sauce_energy_density_kcal_100g: 680.0,
+        },
+        nutrition_provenance: "RECIPE_DERIVED_PROXY",
+        weight_provenance: "UNVERIFIED_PORTION_ASSUMPTION",
+        validity_status: "RECIPE_DERIVED_PROXY",
+      },
+      {
+        detection_id: 4,
+        detected_class: "kappa_maki",
+        class_id: 6,
+        detection_confidence: 0.8872,
+        bbox: [216.73, 206.59, 269.86, 271.97],
+        estimated_quantity: 1,
+        reference_weight_g: 18.0,
+        actual_weight_g: null,
+        estimated_kcal: 19.32,
+        contribution_to_total_kcal: 19.32,
+        excluded_from_total: false,
+        suppression_reason: null,
+        components_breakdown: {
+          shari_weight_g: 12.0,
+          shari_kcal: 15.6,
+          shari_ref_id: "USDA FDC 168930",
+          shari_energy_density_kcal_100g: 130.0,
+          topping_weight_g: 5.0,
+          topping_name: "Cucumber with peel raw",
+          topping_kcal: 0.75,
+          topping_ref_id: "USDA FDC 168409",
+          topping_energy_density_kcal_100g: 15.0,
+          nori_weight_g: 1.0,
+          nori_kcal: 2.97,
+          nori_ref_id: "MEXT Item 09004 (Roasted Yaki-Nori)",
+          nori_energy_density_kcal_100g: 297.0,
+          sauce_weight_g: 0.0,
+          sauce_kcal: 0.0,
+          sauce_ref_id: null,
+          sauce_energy_density_kcal_100g: null,
+        },
+        nutrition_provenance: "RECIPE_DERIVED_PROXY",
+        weight_provenance: "UNVERIFIED_PORTION_ASSUMPTION",
+        validity_status: "RECIPE_DERIVED_PROXY",
+      },
+      {
+        detection_id: 5,
+        detected_class: "kappa_maki",
+        class_id: 6,
+        detection_confidence: 0.8654,
+        bbox: [214.39, 265.41, 269.45, 332.32],
+        estimated_quantity: 1,
+        reference_weight_g: 18.0,
+        actual_weight_g: null,
+        estimated_kcal: 19.32,
+        contribution_to_total_kcal: 19.32,
+        excluded_from_total: false,
+        suppression_reason: null,
+        components_breakdown: {
+          shari_weight_g: 12.0,
+          shari_kcal: 15.6,
+          shari_ref_id: "USDA FDC 168930",
+          shari_energy_density_kcal_100g: 130.0,
+          topping_weight_g: 5.0,
+          topping_name: "Cucumber with peel raw",
+          topping_kcal: 0.75,
+          topping_ref_id: "USDA FDC 168409",
+          topping_energy_density_kcal_100g: 15.0,
+          nori_weight_g: 1.0,
+          nori_kcal: 2.97,
+          nori_ref_id: "MEXT Item 09004 (Roasted Yaki-Nori)",
+          nori_energy_density_kcal_100g: 297.0,
+          sauce_weight_g: 0.0,
+          sauce_kcal: 0.0,
+          sauce_ref_id: null,
+          sauce_energy_density_kcal_100g: null,
+        },
+        nutrition_provenance: "RECIPE_DERIVED_PROXY",
+        weight_provenance: "UNVERIFIED_PORTION_ASSUMPTION",
+        validity_status: "RECIPE_DERIVED_PROXY",
+      },
+      {
+        detection_id: 6,
+        detected_class: "kappa_maki",
+        class_id: 6,
+        detection_confidence: 0.8412,
+        bbox: [216.51, 329.12, 270.83, 396.44],
+        estimated_quantity: 1,
+        reference_weight_g: 18.0,
+        actual_weight_g: null,
+        estimated_kcal: 19.32,
+        contribution_to_total_kcal: 19.32,
+        excluded_from_total: false,
+        suppression_reason: null,
+        components_breakdown: {
+          shari_weight_g: 12.0,
+          shari_kcal: 15.6,
+          shari_ref_id: "USDA FDC 168930",
+          shari_energy_density_kcal_100g: 130.0,
+          topping_weight_g: 5.0,
+          topping_name: "Cucumber with peel raw",
+          topping_kcal: 0.75,
+          topping_ref_id: "USDA FDC 168409",
+          topping_energy_density_kcal_100g: 15.0,
+          nori_weight_g: 1.0,
+          nori_kcal: 2.97,
+          nori_ref_id: "MEXT Item 09004 (Roasted Yaki-Nori)",
+          nori_energy_density_kcal_100g: 297.0,
+          sauce_weight_g: 0.0,
+          sauce_kcal: 0.0,
+          sauce_ref_id: null,
+          sauce_energy_density_kcal_100g: null,
+        },
+        nutrition_provenance: "RECIPE_DERIVED_PROXY",
+        weight_provenance: "UNVERIFIED_PORTION_ASSUMPTION",
+        validity_status: "RECIPE_DERIVED_PROXY",
+      },
+      {
+        detection_id: 7,
+        detected_class: "tobiko_gunkan",
+        class_id: 10,
+        detection_confidence: 0.8123,
+        bbox: [289.44, 252.18, 342.89, 368.12],
+        estimated_quantity: 1,
+        reference_weight_g: 36.0,
+        actual_weight_g: null,
+        estimated_kcal: 52.09,
+        contribution_to_total_kcal: 52.09,
+        excluded_from_total: false,
+        suppression_reason: null,
+        components_breakdown: {
+          shari_weight_g: 19.0,
+          shari_kcal: 24.7,
+          shari_ref_id: "USDA FDC 168930",
+          shari_energy_density_kcal_100g: 130.0,
+          topping_weight_g: 15.0,
+          topping_name: "Fish roe mixed species raw",
+          topping_kcal: 21.45,
+          topping_ref_id: "USDA FDC 175132",
+          topping_energy_density_kcal_100g: 143.0,
+          nori_weight_g: 2.0,
+          nori_kcal: 5.94,
+          nori_ref_id: "MEXT Item 09004 (Roasted Yaki-Nori)",
+          nori_energy_density_kcal_100g: 297.0,
+          sauce_weight_g: 0.0,
+          sauce_kcal: 0.0,
+          sauce_ref_id: null,
+          sauce_energy_density_kcal_100g: null,
+        },
+        nutrition_provenance: "RECIPE_DERIVED_PROXY",
+        weight_provenance: "UNVERIFIED_PORTION_ASSUMPTION",
+        validity_status: "RECIPE_DERIVED_PROXY",
+      },
+    ];
+
+    expect(plate0344Detections.length).toBe(7);
+
+    // Sum total reference weight & calories
+    const totalWeight = plate0344Detections.reduce((sum, d) => sum + d.reference_weight_g, 0);
+    const totalKcal = plate0344Detections.reduce((sum, d) => sum + (d.estimated_kcal ?? 0), 0);
+
+    expect(totalWeight).toBe(194.0);
+    expect(totalKcal).toBeCloseTo(274.89, 2);
+
+    // Deconstruct by category
+    let shariWeight = 0;
+    let shariKcal = 0;
+    let toppingWeight = 0;
+    let toppingKcal = 0;
+    let noriWeight = 0;
+    let noriKcal = 0;
+    let sauceWeight = 0;
+    let sauceKcal = 0;
+
+    for (const d of plate0344Detections) {
+      if (d.excluded_from_total || !d.components_breakdown) continue;
+      const c = d.components_breakdown;
+      shariWeight += c.shari_weight_g;
+      shariKcal += c.shari_kcal;
+      toppingWeight += c.topping_weight_g;
+      toppingKcal += c.topping_kcal;
+      noriWeight += c.nori_weight_g;
+      noriKcal += c.nori_kcal;
+      sauceWeight += c.sauce_weight_g;
+      sauceKcal += c.sauce_kcal;
+
+      // Invariant: actual_weight_g must remain strictly null
+      expect(d.actual_weight_g).toBeNull();
+    }
+
+    // Mathematical verification against canonical recipes
+    expect(shariWeight).toBe(114.0);
+    expect(shariKcal).toBeCloseTo(148.20, 2);
+
+    expect(toppingWeight).toBe(68.0);
+    expect(toppingKcal).toBeCloseTo(75.73, 2);
+
+    expect(noriWeight).toBe(8.0);
+    expect(noriKcal).toBeCloseTo(23.76, 2);
+
+    expect(sauceWeight).toBe(4.0);
+    expect(sauceKcal).toBeCloseTo(27.20, 2);
+
+    // Sum of components must equal total
+    expect(shariWeight + toppingWeight + noriWeight + sauceWeight).toBe(194.0);
+    expect(shariKcal + toppingKcal + noriKcal + sauceKcal).toBeCloseTo(274.89, 2);
+
+    // Provenance Verification
+    const shariRefs = plate0344Detections.map((d) => d.components_breakdown?.shari_ref_id).filter(Boolean);
+    expect(shariRefs.every((ref) => ref === "USDA FDC 168930")).toBe(true);
+
+    const noriRefs = plate0344Detections
+      .filter((d) => (d.components_breakdown?.nori_weight_g ?? 0) > 0)
+      .map((d) => d.components_breakdown?.nori_ref_id);
+    expect(noriRefs.every((ref) => ref?.includes("MEXT Item 09004"))).toBe(true);
+
+    const sauceRefs = plate0344Detections
+      .filter((d) => (d.components_breakdown?.sauce_weight_g ?? 0) > 0)
+      .map((d) => d.components_breakdown?.sauce_ref_id);
+    expect(sauceRefs.every((ref) => ref?.includes("USDA FDC 171009"))).toBe(true);
+  });
 });
 

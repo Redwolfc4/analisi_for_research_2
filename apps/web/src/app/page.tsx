@@ -14,6 +14,7 @@ import { EnergyDistributionBar } from "@/components/plate/EnergyDistributionBar"
 import { IngredientDeconstructionSummary } from "@/components/plate/IngredientDeconstructionSummary";
 import { ScientificBanner } from "@/components/scientific/ScientificBanner";
 import { ScientificDiagnosticsPanel } from "@/components/scientific/ScientificDiagnosticsPanel";
+import { ExportExperimentDialog } from "@/components/export/ExportExperimentDialog";
 import { Button } from "@/components/ui/Button";
 import { Badge } from "@/components/ui/Badge";
 import {
@@ -23,6 +24,7 @@ import {
   RotateCcw,
   AlertTriangle,
   Server,
+  Download,
 } from "lucide-react";
 
 export default function SushiAiStudioPage() {
@@ -48,6 +50,7 @@ export default function SushiAiStudioPage() {
   const [backendHealth, setBackendHealth] = useState<HealthResponse | null>(null);
   const [modelInfo, setModelInfo] = useState<ModelInfoResponse | null>(null);
   const [isHealthChecking, setIsHealthChecking] = useState(false);
+  const [isExportDialogOpen, setIsExportDialogOpen] = useState(false);
 
   // Poll backend health & model info on initial load
   useEffect(() => {
@@ -177,18 +180,33 @@ export default function SushiAiStudioPage() {
             />
 
             {/* Action Bar */}
-            <div className="flex items-center justify-between pt-1">
-              <Button
-                type="button"
-                variant="outline"
-                size="sm"
-                onClick={reset}
-                disabled={!selectedFile && !result}
-                className="text-slate-400"
-              >
-                <RotateCcw className="w-4 h-4 mr-1.5" />
-                Reset Semua
-              </Button>
+            <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+              <div className="flex items-center gap-2">
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="sm"
+                  onClick={reset}
+                  disabled={!selectedFile && !result}
+                  className="text-slate-400"
+                >
+                  <RotateCcw className="w-4 h-4 mr-1.5" />
+                  Reset
+                </Button>
+
+                {result && selectedFile && (
+                  <Button
+                    type="button"
+                    variant="outline"
+                    size="sm"
+                    onClick={() => setIsExportDialogOpen(true)}
+                    className="border-sky-700/60 text-sky-300 hover:bg-sky-950/60"
+                  >
+                    <Download className="w-4 h-4 mr-1.5" />
+                    Ekspor Riset (JOUTICA)
+                  </Button>
+                )}
+              </div>
 
               <Button
                 type="button"
@@ -287,6 +305,17 @@ export default function SushiAiStudioPage() {
             )}
           </section>
         </div>
+
+        {/* Scientific Export Dialog */}
+        {result && selectedFile && (
+          <ExportExperimentDialog
+            isOpen={isExportDialogOpen}
+            onClose={() => setIsExportDialogOpen(false)}
+            inferenceResponse={result}
+            inputImageBlob={selectedFile}
+            inputImageFilename={selectedFile.name}
+          />
+        )}
       </div>
     </main>
   );

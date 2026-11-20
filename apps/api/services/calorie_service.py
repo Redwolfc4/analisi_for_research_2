@@ -119,16 +119,45 @@ class CalorieEstimationService:
                 w_sauce = float(ref_info["sauce_weight_g"])
                 k_sauce = float(ref_info["sauce_kcal_100g"])
 
+                shari_ref = f"USDA FDC {ref_info.get('fdc_id_shari', '168930')}"
+                
+                fdc_top = ref_info.get("fdc_id_topping")
+                top_ref = (
+                    f"USDA FDC {int(float(fdc_top))}"
+                    if (pd.notna(fdc_top) and w_top > 0)
+                    else None
+                )
+                
+                nori_ref = (
+                    "MEXT Item 09004 (Roasted Yaki-Nori)"
+                    if w_nori > 0
+                    else None
+                )
+                
+                sauce_ref = (
+                    "USDA FDC 171009 (Mayonnaise Regular)"
+                    if w_sauce > 0
+                    else None
+                )
+
                 component_breakdown = ComponentBreakdown(
                     shari_weight_g=w_shari,
                     shari_kcal=round(w_shari * (k_shari / 100.0), 2),
+                    shari_ref_id=shari_ref,
+                    shari_energy_density_kcal_100g=k_shari,
                     topping_weight_g=w_top,
                     topping_name=str(ref_info.get("topping_name") or "None"),
                     topping_kcal=round(w_top * (k_top / 100.0), 2),
+                    topping_ref_id=top_ref,
+                    topping_energy_density_kcal_100g=k_top if w_top > 0 else None,
                     nori_weight_g=w_nori,
                     nori_kcal=round(w_nori * (k_nori / 100.0), 2),
+                    nori_ref_id=nori_ref,
+                    nori_energy_density_kcal_100g=k_nori if w_nori > 0 else None,
                     sauce_weight_g=w_sauce,
                     sauce_kcal=round(w_sauce * (k_sauce / 100.0), 2),
+                    sauce_ref_id=sauce_ref,
+                    sauce_energy_density_kcal_100g=k_sauce if w_sauce > 0 else None,
                 )
 
             item = DishDetectionItem(

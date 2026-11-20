@@ -29,13 +29,21 @@ export interface MacroNutrients {
 export interface ComponentBreakdown {
   shari_weight_g: number;
   shari_kcal: number;
+  shari_ref_id?: string | null;
+  shari_energy_density_kcal_100g?: number | null;
   topping_weight_g: number;
   topping_name: string;
   topping_kcal: number;
+  topping_ref_id?: string | null;
+  topping_energy_density_kcal_100g?: number | null;
   nori_weight_g: number;
   nori_kcal: number;
+  nori_ref_id?: string | null;
+  nori_energy_density_kcal_100g?: number | null;
   sauce_weight_g: number;
   sauce_kcal: number;
+  sauce_ref_id?: string | null;
+  sauce_energy_density_kcal_100g?: number | null;
 }
 
 export interface DishDetectionItem {
@@ -113,6 +121,8 @@ export interface InferenceAnalyzeResponse {
   warnings: string[];
   client_performance?: ClientPerformanceMetrics;
 }
+
+export type InferenceResponse = InferenceAnalyzeResponse;
 
 export interface HealthResponse {
   status: string;
