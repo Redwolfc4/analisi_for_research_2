@@ -17,11 +17,7 @@ backend/.venv/
 **/.venv/
 **/venv/
 
-# Test directories, caches, coverage & tool artifacts
-tests/
-backend/tests/
-frontend/tests/
-**/tests/
+# Test caches, coverage & tool artifacts (Test source code is tracked)
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
