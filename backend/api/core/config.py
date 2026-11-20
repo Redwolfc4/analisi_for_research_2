@@ -24,10 +24,37 @@ for path_to_add in (str(PROJECT_ROOT), str(BACKEND_DIR)):
 
 def _resolve_asset_path(*relative_parts: str) -> Path:
     """Helper to resolve asset from backend/ first, then PROJECT_ROOT."""
+    joined = Path(*relative_parts)
+    if joined.is_absolute() or joined.exists():
+        return joined
     candidate = BACKEND_DIR.joinpath(*relative_parts)
     if candidate.exists():
         return candidate
     return PROJECT_ROOT.joinpath(*relative_parts)
+
+
+def _load_env_file(env_path: Path) -> None:
+    """Load key-value pairs from a .env file into os.environ if not already set."""
+    if not env_path.is_file():
+        return
+    try:
+        with open(env_path, "r", encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                k, v = line.split("=", 1)
+                k = k.strip()
+                v = v.strip().strip("\"'")
+                if k:
+                    os.environ.setdefault(k, v)
+    except Exception:
+        pass
+
+
+# Load backend/.env first, then fallback to PROJECT_ROOT/.env
+_load_env_file(BACKEND_DIR / ".env")
+_load_env_file(PROJECT_ROOT / ".env")
 
 
 class Settings:
@@ -72,14 +99,43 @@ class Settings:
     ALLOWED_IMAGE_EXTENSIONS: List[str] = [".jpg", ".jpeg", ".png", ".webp"]
 
     # Model & Schema Paths (Dynamically relative to BACKEND_DIR or PROJECT_ROOT)
-    MODEL_PATH: Path = Path(os.getenv(
-        "SUSHI_MODEL_PATH",
-        str(_resolve_asset_path("runs", "sushi", "E2_stage2_private11", "weights", "best.pt")),
-    ))
-    SCHEMA_PATH: Path = Path(os.getenv(
-        "SUSHI_SCHEMA_PATH",
-        str(_resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference.csv")),
-    ))
+    _raw_model_path = os.getenv("SUSHI_MODEL_PATH")
+    if _raw_model_path:
+        _p = Path(_raw_model_path)
+        if not _p.is_absolute():
+            if (BACKEND_DIR / _p).exists():
+                _p = BACKEND_DIR / _p
+            elif (PROJECT_ROOT / _p).exists():
+                _p = PROJECT_ROOT / _p
+        MODEL_PATH: Path = _p
+    else:
+        MODEL_PATH: Path = _resolve_asset_path("runs", "sushi", "E2_stage2_private11", "weights", "best.pt")
+
+    _raw_schema_path = os.getenv("SUSHI_SCHEMA_PATH")
+    if _raw_schema_path:
+        _sp = Path(_raw_schema_path)
+        if not _sp.is_absolute():
+            if (BACKEND_DIR / _sp).exists():
+                _sp = BACKEND_DIR / _sp
+            elif (PROJECT_ROOT / _sp).exists():
+                _sp = PROJECT_ROOT / _sp
+        SCHEMA_PATH: Path = _sp
+    else:
+        SCHEMA_PATH: Path = _resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference.csv")
+
+    # Model Metadata & Specification (Configurable via .env)
+    MODEL_NAME: str = os.getenv("SUSHI_MODEL_NAME", "YOLOv8n E2 Stage 2 (Fine-Tuned)")
+    MODEL_ARCHITECTURE: str = os.getenv("SUSHI_MODEL_ARCHITECTURE", "YOLOv8n")
+    MODEL_TASK: str = os.getenv("SUSHI_MODEL_TASK", "Hierarchical Sushi Object Detection")
+    MODEL_EPOCHS: int = int(os.getenv("SUSHI_MODEL_EPOCHS", "58"))
+
+    @property
+    def CHECKPOINT_RELATIVE_PATH(self) -> str:
+        """Returns relative path from PROJECT_ROOT or fallback to string."""
+        try:
+            return str(self.MODEL_PATH.relative_to(self.PROJECT_ROOT))
+        except ValueError:
+            return str(self.MODEL_PATH)
 
     # Inference Default Parameters
     DEFAULT_CONF_THRESH: float = 0.25

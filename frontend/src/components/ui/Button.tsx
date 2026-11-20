@@ -18,7 +18,7 @@ export const Button: React.FC<ButtonProps> = ({
   ...props
 }) => {
   const baseStyles =
-    "inline-flex items-center justify-center font-medium transition-colors rounded-md focus:outline-none focus:ring-2 focus:ring-sky-500 focus:ring-offset-2 focus:ring-offset-slate-900 disabled:opacity-50 disabled:cursor-not-allowed";
+    "inline-flex items-center justify-center font-medium transition-all rounded-xl focus:outline-none focus:ring-2 focus:ring-[#E15B46]/40 focus:ring-offset-2 focus:ring-offset-white dark:focus:ring-offset-slate-950 disabled:opacity-50 disabled:cursor-not-allowed active:scale-[0.98]";
 
   const sizeStyles = {
     sm: "px-3 py-1.5 text-xs",
@@ -27,11 +27,16 @@ export const Button: React.FC<ButtonProps> = ({
   };
 
   const variantStyles = {
-    primary: "bg-sky-600 hover:bg-sky-500 text-white shadow-sm",
-    secondary: "bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700",
-    outline: "border border-slate-700 hover:bg-slate-800/60 text-slate-300",
-    danger: "bg-rose-600 hover:bg-rose-500 text-white",
-    ghost: "text-slate-400 hover:text-slate-200 hover:bg-slate-800/40",
+    primary:
+      "bg-[#E15B46] hover:bg-[#C74431] text-white shadow-subtle shadow-orange-500/10",
+    secondary:
+      "bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700",
+    outline:
+      "border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800/60 text-slate-700 dark:text-slate-300 bg-white/50 dark:bg-transparent",
+    danger:
+      "bg-rose-600 hover:bg-rose-500 text-white shadow-subtle shadow-rose-500/10",
+    ghost:
+      "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/40",
   };
 
   return (
@@ -72,4 +77,3 @@ export const Button: React.FC<ButtonProps> = ({
     </button>
   );
 };
-

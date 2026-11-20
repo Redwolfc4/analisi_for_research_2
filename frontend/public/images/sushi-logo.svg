@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <defs>
+    <!-- Background Circle Gradient -->
+    <linearGradient id="bgGrad" x1="10" y1="10" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF1EE"/>
+      <stop offset="100%" stop-color="#FFE0D9"/>
+    </linearGradient>
+    <linearGradient id="bgGradDark" x1="10" y1="10" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D1512"/>
+      <stop offset="100%" stop-color="#1A0D0B"/>
+    </linearGradient>
+    <!-- Salmon Gradient -->
+    <linearGradient id="salmonGrad" x1="25" y1="35" x2="95" y2="65" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF7A66"/>
+      <stop offset="50%" stop-color="#E15B46"/>
+      <stop offset="100%" stop-color="#C5432F"/>
+    </linearGradient>
+    <!-- Rice Shari Gradient -->
+    <linearGradient id="riceGrad" x1="30" y1="60" x2="90" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EBECEF"/>
+    </linearGradient>
+    <!-- Nori Seaweed Gradient -->
+    <linearGradient id="noriGrad" x1="52" y1="35" x2="68" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <!-- Gold Trim Accent -->
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Rounded Crest -->
+  <rect x="6" y="6" width="108" height="108" rx="28" fill="url(#bgGrad)" stroke="#FDBA74" stroke-width="2" stroke-opacity="0.6"/>
+  
+  <!-- Wooden Plate / Geta Base -->
+  <path d="M22 84 C22 82 24 80 28 80 L92 80 C96 80 98 82 98 84 L96 90 C96 92 94 93 90 93 L30 93 C26 93 24 92 24 90 Z" fill="#78350F" opacity="0.85"/>
+  <rect x="36" y="93" width="8" height="6" rx="2" fill="#59250B"/>
+  <rect x="76" y="93" width="8" height="6" rx="2" fill="#59250B"/>
+
+  <!-- Shari (Sushi Rice Base) -->
+  <path d="M30 62 C30 52 40 48 60 48 C80 48 90 52 90 62 C90 74 80 78 60 78 C40 78 30 74 30 62 Z" fill="url(#riceGrad)" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Salmon Sashimi Topping -->
+  <path d="M26 50 C26 38 42 34 62 34 C82 34 94 38 94 50 C94 57 82 63 60 63 C38 63 26 57 26 50 Z" fill="url(#salmonGrad)" stroke="#B93826" stroke-width="1.5"/>
+  
+  <!-- Salmon Fat Marbling Lines -->
+  <path d="M40 38 Q48 48 52 61" stroke="#FFF5F2" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <path d="M56 36 Q64 48 68 62" stroke="#FFF5F2" stroke-width="2.2" stroke-linecap="round" opacity="0.85"/>
+  <path d="M72 38 Q80 48 84 60" stroke="#FFF5F2" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Nori Seaweed Ribbon (Wrapped Center) -->
+  <rect x="54" y="34" width="12" height="44" rx="3" fill="url(#noriGrad)" stroke="#090D16" stroke-width="1.2"/>
+  <line x1="57" y1="36" x2="57" y2="76" stroke="#334155" stroke-width="0.8" opacity="0.6"/>
+
+  <!-- Delicate Garnish / Wasabi Leaf -->
+  <circle cx="86" cy="40" r="3.5" fill="#10B981" stroke="#059669" stroke-width="1"/>
+  <path d="M86 37 Q89 34 92 36 Q90 39 86 40 Z" fill="#34D399"/>
+</svg>
+

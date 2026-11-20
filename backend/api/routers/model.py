@@ -23,11 +23,11 @@ async def get_model_info():
     canonical_classes = get_canonical_private11_classes()
 
     return ModelInfoResponse(
-        model_name="YOLOv8n E2 Stage 2 (Fine-Tuned)",
-        architecture="YOLOv8n",
-        checkpoint_path=str(settings.MODEL_PATH.relative_to(settings.PROJECT_ROOT)),
-        task="Hierarchical Sushi Object Detection",
-        trained_epochs=58,
+        model_name=settings.MODEL_NAME,
+        architecture=settings.MODEL_ARCHITECTURE,
+        checkpoint_path=settings.CHECKPOINT_RELATIVE_PATH,
+        task=settings.MODEL_TASK,
+        trained_epochs=settings.MODEL_EPOCHS,
         target_classes_count=len(canonical_classes),
         canonical_classes=canonical_classes,
         performance_metrics={
