@@ -91,7 +91,7 @@ def calculate_stats(data: list[float]) -> dict:
 
 def main():
     parser = argparse.ArgumentParser(description="Sushi AI Performance Benchmark")
-    parser.add_argument("--api-url", default="http://127.0.0.1:8000", help="FastAPI backend URL")
+    parser.add_argument("--api-url", default="http://127.0.0.1:8008", help="FastAPI backend URL")
     parser.add_argument("--image", default=str(DEFAULT_IMAGE), help="Path to test image fixture")
     parser.add_argument("--warmup", type=int, default=5, help="Number of warm-up iterations")
     parser.add_argument("--iterations", type=int, default=30, help="Number of measured warm iterations")

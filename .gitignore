@@ -17,7 +17,11 @@ backend/.venv/
 **/.venv/
 **/venv/
 
-# Test caches, coverage & tool artifacts
+# Test directories, caches, coverage & tool artifacts
+tests/
+backend/tests/
+frontend/tests/
+**/tests/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
@@ -77,3 +81,5 @@ bun.report*
 # Playwright MCP artifacts
 .playwright-mcp/
 
+
+*.zip

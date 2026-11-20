@@ -50,7 +50,7 @@ class Settings:
     ENV: str = os.getenv("SUSHI_ENV", "development")
     DEBUG: bool = os.getenv("SUSHI_DEBUG", "false").lower() in ("true", "1", "t")
     HOST: str = os.getenv("SUSHI_HOST", "0.0.0.0")
-    PORT: int = int(os.getenv("SUSHI_PORT", "8000"))
+    PORT: int = int(os.getenv("SUSHI_PORT", "8008"))
 
     # CORS
     CORS_ORIGINS: List[str] = [
@@ -58,8 +58,12 @@ class Settings:
         "http://127.0.0.1:3000",
         "http://localhost:3001",
         "http://127.0.0.1:3001",
+        "http://localhost:3333",
+        "http://127.0.0.1:3333",
         "http://localhost:8000",
         "http://127.0.0.1:8000",
+        "http://localhost:8008",
+        "http://127.0.0.1:8008",
     ]
 
     # File Upload Limits
