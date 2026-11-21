@@ -16,6 +16,33 @@ from sushi_ai.core.config import load_config
 logger = logging.getLogger("Sushi_AI.Runtime")
 
 
+def resolve_project_path(*relative_parts: Union[str, Path]) -> Path:
+    """
+    Standardized, authoritative asset and config path resolution helper.
+    Resolves relative path across:
+      1. Direct / absolute path
+      2. backend / relative_parts
+      3. project_root / relative_parts
+    """
+    joined = Path(*relative_parts)
+    if joined.is_absolute() and joined.exists():
+        return joined
+    if joined.exists():
+        return joined.resolve()
+
+    backend_dir = Path(__file__).resolve().parents[2]
+    candidate_backend = backend_dir.joinpath(*relative_parts)
+    if candidate_backend.exists():
+        return candidate_backend
+
+    project_root = backend_dir.parent
+    candidate_root = project_root.joinpath(*relative_parts)
+    if candidate_root.exists():
+        return candidate_root
+
+    return candidate_backend
+
+
 def get_system_memory_info() -> Dict[str, float]:
     """
     Measure current system RAM (MB) and GPU VRAM allocated and reserved (MB).

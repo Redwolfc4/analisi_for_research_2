@@ -1,20 +1,12 @@
 import React, { useState } from "react";
-import { DishDetectionItem } from "@/types/api";
+import type {
+  IngredientDeconstructionSummaryProps,
+  ToppingAttributionItem,
+} from "@/types";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/Card";
 import { Layers, Info, ChevronDown, ChevronUp, Database } from "lucide-react";
 
-interface IngredientDeconstructionSummaryProps {
-  detections: DishDetectionItem[];
-}
-
-interface ToppingAttributionItem {
-  name: string;
-  weightG: number;
-  energyKcal: number;
-  refId: string;
-  energyDensityKcal100g: number;
-  piecesCount: number;
-}
+export type { IngredientDeconstructionSummaryProps, ToppingAttributionItem };
 
 export const IngredientDeconstructionSummary: React.FC<
   IngredientDeconstructionSummaryProps

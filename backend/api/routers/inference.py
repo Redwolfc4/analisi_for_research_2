@@ -126,7 +126,7 @@ async def analyze_sushi_image(
             inference_time_ms=inference_duration_ms,
         ),
         parameters=InferenceParametersResponse(
-            model_checkpoint=str(settings.MODEL_PATH.relative_to(settings.PROJECT_ROOT)),
+            model_checkpoint=settings.CHECKPOINT_RELATIVE_PATH,
             baseline_method=baseline_method,
             conf_thresh=round(conf_thresh, 4),
             iou_thresh=round(iou_thresh, 4),

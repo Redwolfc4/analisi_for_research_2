@@ -1,16 +1,15 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import { useSushiInference } from "@/hooks/useSushiInference";
-import { apiClient } from "@/lib/api-client";
-import { HealthResponse, ModelInfoResponse } from "@/types/api";
+import { useBackendMetadata } from "@/hooks/useBackendMetadata";
 import { Header } from "@/components/layout/Header";
 import { Sidebar } from "@/components/layout/Sidebar";
-import { useStudioStore } from "@/stores/useStudioStore";
 import { useStudioStore } from "@/stores/useStudioStore";
 import { DashboardView } from "@/views/DashboardView";
 import { AnalysisView } from "@/views/AnalysisView";
 import { TrainDataView } from "@/views/TrainDataView";
+import { SettingsView } from "@/views/SettingsView";
 import { PanelLeft } from "lucide-react";
 
 export default function DashboardStudioPage() {
@@ -21,16 +20,10 @@ export default function DashboardStudioPage() {
     parameters,
     result,
     error,
-    selectedDetectionId,
-    hoveredDetectionId,
-    selectedClassFilter,
     setFile,
     updateParameters,
     runAnalysis,
     reset,
-    setSelectedDetectionId,
-    setHoveredDetectionId,
-    setSelectedClassFilter,
   } = useSushiInference();
 
   // Global UI Store (Zustand)
@@ -40,44 +33,15 @@ export default function DashboardStudioPage() {
   const toggleSidebarCollapse = useStudioStore((s) => s.toggleSidebarCollapse);
   const isMobileSidebarOpen = useStudioStore((s) => s.isMobileSidebarOpen);
   const setMobileSidebarOpen = useStudioStore((s) => s.setMobileSidebarOpen);
-  const isExportDialogOpen = useStudioStore((s) => s.isExportDialogOpen);
   const setIsExportDialogOpen = useStudioStore((s) => s.setIsExportDialogOpen);
 
-  const [backendHealth, setBackendHealth] = useState<HealthResponse | null>(null);
-  const [modelInfo, setModelInfo] = useState<ModelInfoResponse | null>(null);
-  const [isHealthChecking, setIsHealthChecking] = useState(false);
+  const {
+    health: backendHealth,
+    modelInfo,
+    isLoading: isHealthChecking,
+  } = useBackendMetadata();
+
   const [isAnalyzingSample, setIsAnalyzingSample] = useState(false);
-
-  // Poll backend health & model info
-  useEffect(() => {
-    let isMounted = true;
-    const initBackend = async () => {
-      setIsHealthChecking(true);
-      try {
-        const [health, info] = await Promise.allSettled([
-          apiClient.checkHealth(),
-          apiClient.getModelInfo(),
-        ]);
-
-        if (isMounted) {
-          if (health.status === "fulfilled") setBackendHealth(health.value);
-          if (info.status === "fulfilled") setModelInfo(info.value);
-        }
-      } catch {
-        if (isMounted) {
-          setBackendHealth(null);
-          setModelInfo(null);
-        }
-      } finally {
-        if (isMounted) setIsHealthChecking(false);
-      }
-    };
-
-    initBackend();
-    return () => {
-      isMounted = false;
-    };
-  }, []);
 
   const handleSelectSample = async (sampleUrl: string, sampleFilename: string) => {
     setIsAnalyzingSample(true);
@@ -108,6 +72,8 @@ export default function DashboardStudioPage() {
             ? "Analisis Inferensi"
             : activeTab === "dashboard"
             ? "Ringkasan Eksekutif"
+            : activeTab === "settings"
+            ? "Pengaturan Parameter"
             : "Database Resep & Validasi"
         }
         onOpenExportDialog={() => setIsExportDialogOpen(true)}
@@ -164,24 +130,32 @@ export default function DashboardStudioPage() {
                 parameters={parameters}
                 result={result}
                 error={error}
-                selectedDetectionId={selectedDetectionId}
-                hoveredDetectionId={hoveredDetectionId}
-                selectedClassFilter={selectedClassFilter}
                 backendHealth={backendHealth}
                 modelInfo={modelInfo}
-                isExportDialogOpen={isExportDialogOpen}
-                setIsExportDialogOpen={setIsExportDialogOpen}
                 setFile={setFile}
                 updateParameters={updateParameters}
                 runAnalysis={runAnalysis}
                 reset={reset}
-                setSelectedDetectionId={setSelectedDetectionId}
-                setHoveredDetectionId={setHoveredDetectionId}
-                setSelectedClassFilter={setSelectedClassFilter}
               />
             )}
 
             {activeTab === "train-data" && <TrainDataView />}
+
+            {activeTab === "settings" && (
+              <SettingsView
+                parameters={parameters}
+                onChange={updateParameters}
+                disabled={isLoading}
+              />
+            )}
+
+            {activeTab === "settings" && (
+              <SettingsView
+                parameters={parameters}
+                onChange={updateParameters}
+                disabled={isLoading}
+              />
+            )}
           </div>
         </main>
       </div>

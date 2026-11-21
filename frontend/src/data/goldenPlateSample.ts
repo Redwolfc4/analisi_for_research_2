@@ -6,24 +6,9 @@
  * Metrics: 7 detected sushi pieces, 194.0g total reference weight, 274.89 kcal (Baseline B2).
  */
 
-export interface GoldenPlateDetection {
-  id: number;
-  class: string;
-  conf: number;
-  bbox: {
-    left: number; // percentage (0 - 100)
-    top: number;
-    width: number;
-    height: number;
-  };
-  weightG: number;
-  kcal: number;
-  shariG: number;
-  toppingG: number;
-  toppingName: string;
-  noriG: number;
-  fdcId: string;
-}
+import { GoldenPlateDetection, GoldenPlateMetadata } from "@/types";
+
+export type { GoldenPlateDetection, GoldenPlateMetadata };
 
 export const GOLDEN_PLATE_METADATA = {
   plateId: "#0344",

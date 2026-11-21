@@ -1,8 +1,6 @@
-export interface NavItem {
-  label: string;
-  href: string;
-  description?: string;
-}
+import { NavItem, FooterSection } from "@/types";
+
+export type { NavItem, FooterSection };
 
 export const MAIN_NAV_ITEMS: NavItem[] = [
   { label: "Beranda", href: "/" },

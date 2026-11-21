@@ -1,11 +1,9 @@
 import React from "react";
-import { BaselineComparisonResponse } from "@/types/api";
+import { BaselineComparisonCardProps } from "@/types";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/Card";
 import { BarChart3, Info } from "lucide-react";
 
-interface BaselineComparisonCardProps {
-  comparison: BaselineComparisonResponse;
-}
+export type { BaselineComparisonCardProps };
 
 export const BaselineComparisonCard: React.FC<BaselineComparisonCardProps> = ({
   comparison,

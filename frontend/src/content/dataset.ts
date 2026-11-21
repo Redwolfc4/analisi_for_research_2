@@ -1,20 +1,6 @@
-export interface SushiClassItem {
-  id: number;
-  name: string;
-  category: "Nigiri" | "Gunkan" | "Maki" | "Uramaki" | "Inari";
-  shariWeightG: number;
-  toppingName: string;
-  toppingWeightG: number;
-  noriWeightG: number;
-  sauceName?: string;
-  sauceWeightG?: number;
-  totalWeightG: number;
-  b2Kcal: number;
-  b1Density: number;
-  b0Kcal?: number;
-  fdcId: string;
-  imageSrc: string;
-}
+import { SushiClassItem } from "@/types";
+
+export type { SushiClassItem };
 
 export const PRIVATE11_CLASSES: SushiClassItem[] = [
   {

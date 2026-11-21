@@ -1,20 +1,10 @@
 import React from "react";
-import { DishDetectionItem } from "@/types/api";
+import type { EnergyDistributionBarProps, ClassEnergyAggregate } from "@/types";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/Card";
 import { getClassColor } from "@/lib/coordinate-math";
 import { PieChart } from "lucide-react";
 
-interface EnergyDistributionBarProps {
-  detections: DishDetectionItem[];
-  totalEstimatedKcal: number | null;
-}
-
-interface ClassEnergyAggregate {
-  className: string;
-  pieceCount: number;
-  totalKcal: number;
-  percentage: number;
-}
+export type { EnergyDistributionBarProps, ClassEnergyAggregate };
 
 export const EnergyDistributionBar: React.FC<EnergyDistributionBarProps> = ({
   detections,

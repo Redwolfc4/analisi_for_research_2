@@ -5,30 +5,21 @@
  * using `object-fit: contain` geometry with horizontal/vertical centering offsets.
  */
 
-export interface ContainerDimensions {
-  width: number;
-  height: number;
-}
+import {
+  ContainerDimensions,
+  OriginalDimensions,
+  RenderedGeometry,
+  ScreenBoundingBox,
+  BBoxInput,
+} from "@/types";
 
-export interface OriginalDimensions {
-  width: number;
-  height: number;
-}
-
-export interface RenderedGeometry {
-  scale: number;
-  offsetX: number;
-  offsetY: number;
-  renderedWidth: number;
-  renderedHeight: number;
-}
-
-export interface ScreenBoundingBox {
-  left: number;
-  top: number;
-  width: number;
-  height: number;
-}
+export type {
+  ContainerDimensions,
+  OriginalDimensions,
+  RenderedGeometry,
+  ScreenBoundingBox,
+  BBoxInput,
+};
 
 /**
  * Calculates the exact rendered geometry for an image displayed within a container
@@ -72,10 +63,6 @@ export function calculateContainGeometry(
     renderedHeight,
   };
 }
-
-export type BBoxInput =
-  | [number, number, number, number]
-  | { x1: number; y1: number; x2: number; y2: number };
 
 /**
  * Transforms an original image bounding box into screen pixel coordinates.

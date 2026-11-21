@@ -25,20 +25,10 @@ from sushi_ai.core.class_mapping import (
     get_canonical_private11_classes,
     validate_private11_class_name,
 )
+from sushi_ai.core.runtime import resolve_project_path
 from sushi_ai.portion.regression import compute_portion_metrics
 
-def _find_default_schema_path() -> Path:
-    candidates = [
-        Path(__file__).resolve().parents[2] / "data/schemas/usda_verified_nutrition_reference.csv",
-        Path("backend/data/schemas/usda_verified_nutrition_reference.csv"),
-        Path("data/schemas/usda_verified_nutrition_reference.csv"),
-    ]
-    for c in candidates:
-        if c.exists():
-            return c
-    return candidates[0]
-
-DEFAULT_SCHEMA_PATH = _find_default_schema_path()
+DEFAULT_SCHEMA_PATH = resolve_project_path("data/schemas/usda_verified_nutrition_reference.csv")
 
 # Standard composite densities (kcal / 100g) derived analytically from B2 component recipes
 # Strictly aligned with the 11 canonical classes of Private11

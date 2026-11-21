@@ -2,29 +2,19 @@
 
 import React, { useRef, useState, useEffect, useMemo } from "react";
 import {
-  DishDetectionItem,
-  ImageMetadataResponse,
-} from "@/types/api";
-import {
   calculateContainGeometry,
-  transformBoundingBox,
   getClassColor,
-  RenderedGeometry,
 } from "@/lib/coordinate-math";
 import { Badge } from "@/components/ui/Badge";
 import { Eye, EyeOff, Layers, Filter } from "lucide-react";
 
-interface SushiCanvasVisualizerProps {
-  imageUrl: string;
-  detections: DishDetectionItem[];
-  metadata?: ImageMetadataResponse;
-  selectedDetectionId: number | null;
-  hoveredDetectionId: number | null;
-  onSelectDetection: (id: number | null) => void;
-  onHoverDetection: (id: number | null) => void;
-  selectedClassFilter: string;
-  onClassFilterChange: (className: string) => void;
-}
+import {
+  DishDetectionItem,
+  RenderedGeometry,
+  SushiCanvasVisualizerProps,
+} from "@/types";
+
+export type { SushiCanvasVisualizerProps };
 
 export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
   imageUrl,
@@ -265,26 +255,23 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
                     width: `${widthPct}%`,
                     height: `${heightPct}%`,
                   }}
-                  className={`absolute cursor-pointer transition-all border-2 focus:outline-none ${
-                    suppressed
-                      ? "border-emerald-500/80 border-dashed bg-emerald-500/10 hover:bg-emerald-500/20"
-                      : `${color.border} ${color.bg} hover:border-white hover:bg-white/20`
-                  } ${
-                    isSelected
+                  className={`absolute cursor-pointer transition-all border-2 focus:outline-none ${suppressed
+                    ? "border-emerald-500/80 border-dashed bg-emerald-500/10 hover:bg-emerald-500/20"
+                    : `${color.border} ${color.bg} hover:border-white hover:bg-white/20`
+                    } ${isSelected
                       ? "ring-2 ring-white border-white scale-[1.01] z-30"
                       : isHovered
-                      ? "ring-2 ring-sky-300 border-sky-300 scale-[1.005] z-20"
-                      : "z-10"
-                  }`}
+                        ? "ring-2 ring-sky-300 border-sky-300 scale-[1.005] z-20"
+                        : "z-10"
+                    }`}
                 >
                   {/* Box Tag/Label */}
                   {showLabels && (
                     <div
-                      className={`absolute -top-6 left-0 px-1.5 py-0.5 text-[10px] font-mono font-medium rounded shadow flex items-center gap-1 whitespace-nowrap z-20 ${
-                        suppressed
-                          ? "bg-slate-900/95 text-emerald-300 border border-emerald-600/60"
-                          : "bg-slate-900/95 text-slate-100 border border-slate-700"
-                      }`}
+                      className={`absolute -top-6 left-0 px-1.5 py-0.5 text-[10px] font-mono font-medium rounded shadow flex items-center gap-1 whitespace-nowrap z-20 ${suppressed
+                        ? "bg-slate-900/95 text-emerald-300 border border-emerald-600/60"
+                        : "bg-slate-900/95 text-slate-100 border border-slate-700"
+                        }`}
                     >
                       <span className="font-semibold">{det.detected_class}</span>
                       <span className="opacity-80">

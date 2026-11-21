@@ -1,10 +1,13 @@
 "use client";
 
 import React from "react";
-import { HealthResponse, ModelInfoResponse } from "@/types/api";
+import type { DashboardViewProps } from "@/types";
 import { Card, CardContent } from "@/components/ui/Card";
+
+export type { DashboardViewProps };
 import { Button } from "@/components/ui/Button";
 import { Badge } from "@/components/ui/Badge";
+import { ViewHeader } from "@/components/layout/ViewHeader";
 import {
   Cpu,
   Zap,
@@ -15,16 +18,9 @@ import {
   CheckCircle2,
   Activity,
   Image as ImageIcon,
+  LayoutDashboard,
 } from "lucide-react";
 import Image from "next/image";
-
-interface DashboardViewProps {
-  onSelectSample: (sampleUrl: string, sampleFilename: string) => Promise<void>;
-  onNavigateToAnalysis: () => void;
-  isAnalyzingSample?: boolean;
-  backendHealth: HealthResponse | null;
-  modelInfo: ModelInfoResponse | null;
-}
 
 export const DashboardView: React.FC<DashboardViewProps> = ({
   onSelectSample,
@@ -35,6 +31,26 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
 }) => {
   return (
     <div className="w-full space-y-6 sm:space-y-8 animate-fadeIn">
+      {/* Studio View Header */}
+      <ViewHeader
+        title="Dashboard Studio"
+        subtitle="Ringkasan performa model inferensi, metrik benchmark & pemilihan sampel instan"
+        icon={LayoutDashboard}
+        badge={backendHealth?.model_loaded ? "Model Ready" : "Standby"}
+        actions={
+          <Button
+            type="button"
+            variant="primary"
+            size="sm"
+            onClick={onNavigateToAnalysis}
+            className="gap-2 text-xs"
+          >
+            Buka Studio Analisis
+            <ArrowRight className="w-3.5 h-3.5" />
+          </Button>
+        }
+      />
+
       {/* Hero / Executive Overview Banner */}
       <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-white via-[#FFF9F6] to-white dark:from-[#0f172a] dark:via-[#131b2e] dark:to-[#0f172a] border border-[#FDBA74]/30 dark:border-slate-800 p-6 sm:p-8 lg:p-10 shadow-subtle dark:shadow-none">
         <div className="relative z-10 max-w-3xl space-y-4">

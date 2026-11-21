@@ -5,16 +5,20 @@
  * all exported research artifacts (input image, JSON, CSV, annotated PNG).
  */
 
-import { InferenceResponse } from "@/types/api";
+
 import {
   ExportChecksums,
   ExportManifest,
   ExportBundleResult,
   ScientificProvenanceMetadata,
+  BuildManifestParams,
+  GenerateFullExportPackageParams,
 } from "@/types/export";
 import { serializeInferenceToJson } from "./export-json-serializer";
 import { formatDetectionsToCsv } from "./export-csv-formatter";
 import { renderAnnotatedSushiImage } from "./export-canvas-annotator";
+
+export type { BuildManifestParams, GenerateFullExportPackageParams };
 
 /**
  * Computes a SHA-256 hex digest for a string, Blob, or ArrayBuffer using the standard Web Crypto API.
@@ -49,15 +53,6 @@ export function generateExportId(): string {
   const dateStr = now.toISOString().replace(/[-:T]/g, "").slice(0, 14);
   const randSuffix = Math.random().toString(36).substring(2, 6).toUpperCase();
   return `EXP-${dateStr}-${randSuffix}`;
-}
-
-export interface BuildManifestParams {
-  exportId: string;
-  timestamp: string;
-  inference: InferenceResponse;
-  inputImageFilename: string;
-  checksums: ExportChecksums;
-  clientUserAgent?: string;
 }
 
 /**
@@ -118,13 +113,6 @@ export function buildExperimentManifest(params: BuildManifestParams): ExportMani
     reproducibility_boundary_statement:
       "This manifest guarantees cryptographic artifact integrity. Full experiment replication requires access to original high-res input images, model weights best.pt, and canonical USDA reference schema.",
   };
-}
-
-export interface GenerateFullExportPackageParams {
-  inference: InferenceResponse;
-  inputImageBlob: Blob;
-  inputImageFilename: string;
-  imageElement?: HTMLImageElement | null;
 }
 
 /**

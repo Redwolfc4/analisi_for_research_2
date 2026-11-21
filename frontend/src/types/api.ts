@@ -159,3 +159,9 @@ export interface AnalysisParameters {
   containmentThresh: number;
   baselineMethod: BaselineMethod;
 }
+
+export interface ApiClientOptions {
+  baseUrl?: string;
+  timeoutMs?: number;
+}
+

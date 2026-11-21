@@ -4,37 +4,14 @@ import { useState, useCallback, useEffect, useRef } from "react";
 import {
   AnalysisParameters,
   InferenceAnalyzeResponse,
-} from "@/types/api";
+  InferenceStateStatus,
+  UseSushiInferenceReturn,
+} from "@/types";
 import { apiClient, ApiError } from "@/lib/api-client";
 import { DEFAULT_ANALYSIS_PARAMETERS } from "@/constants/parameters";
 import { useStudioStore } from "@/stores/useStudioStore";
 
-export type InferenceStateStatus =
-  | "idle"
-  | "uploading"
-  | "analyzing"
-  | "success"
-  | "error";
-
-export interface UseSushiInferenceReturn {
-  status: InferenceStateStatus;
-  isLoading: boolean;
-  selectedFile: File | null;
-  previewUrl: string | null;
-  parameters: AnalysisParameters;
-  result: InferenceAnalyzeResponse | null;
-  error: string | null;
-  selectedDetectionId: number | null;
-  hoveredDetectionId: number | null;
-  selectedClassFilter: string;
-  setFile: (file: File | null) => void;
-  updateParameters: (params: Partial<AnalysisParameters>) => void;
-  runAnalysis: () => Promise<void>;
-  reset: () => void;
-  setSelectedDetectionId: (id: number | null) => void;
-  setHoveredDetectionId: (id: number | null) => void;
-  setSelectedClassFilter: (cls: string) => void;
-}
+export type { InferenceStateStatus, UseSushiInferenceReturn };
 
 const DEFAULT_PARAMS = DEFAULT_ANALYSIS_PARAMETERS;
 
@@ -75,13 +52,60 @@ export function useSushiInference(): UseSushiInferenceReturn {
     };
   }, [selectedFile]);
 
-  const setFile = useCallback((file: File | null) => {
-    setSelectedFile(file);
-    setResult(null);
-    setError(null);
-    resetSelection();
-    setStatus(file ? "idle" : "idle");
-  }, [resetSelection]);
+  const analyzeFile = useCallback(
+    async (file: File, params: AnalysisParameters) => {
+      if (abortControllerRef.current) {
+        abortControllerRef.current.abort();
+      }
+
+      const controller = new AbortController();
+      abortControllerRef.current = controller;
+
+      setStatus("analyzing");
+      setError(null);
+
+      try {
+        const response = await apiClient.analyzeImage(
+          file,
+          params,
+          controller.signal
+        );
+        setResult(response);
+        setStatus("success");
+      } catch (err: unknown) {
+        if ((err as Error)?.name === "AbortError") {
+          setStatus("idle");
+          return;
+        }
+        const msg =
+          err instanceof ApiError
+            ? err.message
+            : "Terjadi kesalahan tidak terduga saat melakukan inferensi.";
+        setError(msg);
+        setStatus("error");
+      } finally {
+        if (abortControllerRef.current === controller) {
+          abortControllerRef.current = null;
+        }
+      }
+    },
+    []
+  );
+
+  const setFile = useCallback(
+    (file: File | null) => {
+      setSelectedFile(file);
+      setResult(null);
+      setError(null);
+      resetSelection();
+      if (file) {
+        analyzeFile(file, parameters);
+      } else {
+        setStatus("idle");
+      }
+    },
+    [resetSelection, parameters, analyzeFile]
+  );
 
   const updateParameters = useCallback(
     (newParams: Partial<AnalysisParameters>) => {
@@ -106,43 +130,8 @@ export function useSushiInference(): UseSushiInferenceReturn {
       setError("Silakan pilih atau unggah gambar sushi terlebih dahulu.");
       return;
     }
-
-    // Abort any ongoing request to prevent duplication
-    if (abortControllerRef.current) {
-      abortControllerRef.current.abort();
-    }
-
-    const controller = new AbortController();
-    abortControllerRef.current = controller;
-
-    setStatus("analyzing");
-    setError(null);
-
-    try {
-      const response = await apiClient.analyzeImage(
-        selectedFile,
-        parameters,
-        controller.signal
-      );
-      setResult(response);
-      setStatus("success");
-    } catch (err: unknown) {
-      if ((err as Error)?.name === "AbortError") {
-        setStatus("idle");
-        return;
-      }
-      const msg =
-        err instanceof ApiError
-          ? err.message
-          : "Terjadi kesalahan tidak terduga saat melakukan inferensi.";
-      setError(msg);
-      setStatus("error");
-    } finally {
-      if (abortControllerRef.current === controller) {
-        abortControllerRef.current = null;
-      }
-    }
-  }, [selectedFile, parameters]);
+    await analyzeFile(selectedFile, parameters);
+  }, [selectedFile, parameters, analyzeFile]);
 
   return {
     status,

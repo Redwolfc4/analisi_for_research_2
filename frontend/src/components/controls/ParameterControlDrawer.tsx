@@ -2,14 +2,10 @@
 
 import React from "react";
 import { Sliders } from "lucide-react";
-import { AnalysisParameters, BaselineMethod } from "@/types/api";
+import { BaselineMethod, type ParameterControlDrawerProps } from "@/types";
 import { PARAMETER_BOUNDS } from "@/constants/parameters";
 
-interface ParameterControlDrawerProps {
-  parameters: AnalysisParameters;
-  onChange: (params: Partial<AnalysisParameters>) => void;
-  disabled?: boolean;
-}
+export type { ParameterControlDrawerProps };
 
 export const ParameterControlDrawer: React.FC<ParameterControlDrawerProps> = ({
   parameters,

@@ -10,12 +10,9 @@ import {
   ALLOWED_IMAGE_MIME_TYPES,
 } from "@/constants/limits";
 
-interface ImageDropzoneProps {
-  selectedFile: File | null;
-  previewUrl: string | null;
-  onFileSelect: (file: File | null) => void;
-  disabled?: boolean;
-}
+import { ImageDropzoneProps } from "@/types";
+
+export type { ImageDropzoneProps };
 
 export const ImageDropzone: React.FC<ImageDropzoneProps> = ({
   selectedFile,

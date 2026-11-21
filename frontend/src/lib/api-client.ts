@@ -10,7 +10,10 @@ import {
   HealthResponse,
   InferenceAnalyzeResponse,
   ModelInfoResponse,
+  ApiClientOptions,
 } from "@/types/api";
+
+export type { ApiClientOptions };
 import {
   MAX_FILE_SIZE_BYTES,
   MAX_FILE_SIZE_MB,
@@ -35,11 +38,6 @@ export class ApiError extends Error {
     this.isNetworkError = options?.isNetworkError ?? false;
     this.details = options?.details;
   }
-}
-
-export interface ApiClientOptions {
-  baseUrl?: string;
-  timeoutMs?: number;
 }
 
 export class SushiApiClient {

@@ -12,8 +12,9 @@ import {
   GOLDEN_PLATE_METADATA,
 } from "@/data/goldenPlateSample";
 import { getClassVisualConfig } from "@/constants/classes";
+import { PreviewMode } from "@/types";
 
-type PreviewMode = "detected" | "val_batch" | "raw";
+export type { PreviewMode };
 
 export const InteractiveDetectionPreview: React.FC = () => {
   const [mode, setMode] = useState<PreviewMode>("detected");

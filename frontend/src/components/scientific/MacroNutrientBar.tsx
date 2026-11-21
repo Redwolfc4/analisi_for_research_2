@@ -1,9 +1,7 @@
 import React from "react";
-import { MacroNutrients } from "@/types/api";
+import type { MacroNutrientBarProps } from "@/types";
 
-interface MacroNutrientBarProps {
-  macros: MacroNutrients;
-}
+export type { MacroNutrientBarProps };
 
 export const MacroNutrientBar: React.FC<MacroNutrientBarProps> = ({ macros }) => {
   const p = macros.protein_g ?? 0;

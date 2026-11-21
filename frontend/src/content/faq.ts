@@ -1,8 +1,6 @@
-export interface FAQItem {
-  question: string;
-  answer: string;
-  category: "Umum" | "Kalkulasi Gizi" | "AI & Model" | "Teknis";
-}
+import { FAQItem, FAQCategory } from "@/types";
+
+export type { FAQItem, FAQCategory };
 
 export const FAQ_LIST: FAQItem[] = [
   {

@@ -1,14 +1,11 @@
 "use client";
 
 import React from "react";
-import {
-  AnalysisParameters,
-  InferenceAnalyzeResponse,
-  HealthResponse,
-  ModelInfoResponse,
-} from "@/types/api";
+import type { AnalysisViewProps } from "@/types";
+
+export type { AnalysisViewProps };
 import { ImageDropzone } from "@/components/controls/ImageDropzone";
-import { ParameterControlDrawer } from "@/components/controls/ParameterControlDrawer";
+import { ViewHeader } from "@/components/layout/ViewHeader";
 import { SushiCanvasVisualizer } from "@/components/visualizer/SushiCanvasVisualizer";
 import { PlateSummaryCard } from "@/components/plate/PlateSummaryCard";
 import { PlateBreakdownTable } from "@/components/plate/PlateBreakdownTable";
@@ -18,37 +15,16 @@ import { IngredientDeconstructionSummary } from "@/components/plate/IngredientDe
 
 import { ScientificDiagnosticsPanel } from "@/components/scientific/ScientificDiagnosticsPanel";
 import { ExportExperimentDialog } from "@/components/export/ExportExperimentDialog";
+import { useStudioStore } from "@/stores/useStudioStore";
 import { Button } from "@/components/ui/Button";
+import { Alert, AlertTitle, AlertDescription } from "@/components/ui/Alert";
+import { EmptyState } from "@/components/ui/EmptyState";
 import {
   Activity,
-  Play,
   RotateCcw,
-  AlertTriangle,
   Download,
+  Microscope,
 } from "lucide-react";
-
-interface AnalysisViewProps {
-  isLoading: boolean;
-  selectedFile: File | null;
-  previewUrl: string | null;
-  parameters: AnalysisParameters;
-  result: InferenceAnalyzeResponse | null;
-  error: string | null;
-  selectedDetectionId: number | null;
-  hoveredDetectionId: number | null;
-  selectedClassFilter: string;
-  backendHealth: HealthResponse | null;
-  modelInfo: ModelInfoResponse | null;
-  isExportDialogOpen: boolean;
-  setIsExportDialogOpen: (open: boolean) => void;
-  setFile: (file: File | null) => void;
-  updateParameters: (params: Partial<AnalysisParameters>) => void;
-  runAnalysis: () => Promise<void>;
-  reset: () => void;
-  setSelectedDetectionId: (id: number | null) => void;
-  setHoveredDetectionId: (id: number | null) => void;
-  setSelectedClassFilter: (cls: string) => void;
-}
 
 export const AnalysisView: React.FC<AnalysisViewProps> = ({
   isLoading,
@@ -57,23 +33,80 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
   parameters,
   result,
   error,
+  backendHealth,
+  modelInfo,
+  setFile,
+  updateParameters: _updateParameters,
+  runAnalysis,
+  reset,
   selectedDetectionId,
   hoveredDetectionId,
   selectedClassFilter,
-  backendHealth,
-  modelInfo,
-  isExportDialogOpen,
-  setIsExportDialogOpen,
-  setFile,
-  updateParameters,
-  runAnalysis,
-  reset,
   setSelectedDetectionId,
   setHoveredDetectionId,
   setSelectedClassFilter,
+  isExportDialogOpen,
+  setIsExportDialogOpen,
 }) => {
+  // Zustand fallback for UI selection and export dialog
+  const storeSelectedId = useStudioStore((s) => s.selectedDetectionId);
+  const storeHoveredId = useStudioStore((s) => s.hoveredDetectionId);
+  const storeClassFilter = useStudioStore((s) => s.selectedClassFilter);
+  const storeSetSelectedId = useStudioStore((s) => s.setSelectedDetectionId);
+  const storeSetHoveredId = useStudioStore((s) => s.setHoveredDetectionId);
+  const storeSetClassFilter = useStudioStore((s) => s.setSelectedClassFilter);
+  const storeIsExportOpen = useStudioStore((s) => s.isExportDialogOpen);
+  const storeSetIsExportOpen = useStudioStore((s) => s.setIsExportDialogOpen);
+
+  const activeSelectedId =
+    selectedDetectionId !== undefined ? selectedDetectionId : storeSelectedId;
+  const activeHoveredId =
+    hoveredDetectionId !== undefined ? hoveredDetectionId : storeHoveredId;
+  const activeClassFilter =
+    selectedClassFilter !== undefined ? selectedClassFilter : storeClassFilter;
+  const activeSetSelectedId = setSelectedDetectionId || storeSetSelectedId;
+  const activeSetHoveredId = setHoveredDetectionId || storeSetHoveredId;
+  const activeSetClassFilter = setSelectedClassFilter || storeSetClassFilter;
+  const activeIsExportOpen =
+    isExportDialogOpen !== undefined ? isExportDialogOpen : storeIsExportOpen;
+  const activeSetIsExportOpen = setIsExportDialogOpen || storeSetIsExportOpen;
   return (
     <div className="w-full space-y-6 animate-fadeIn">
+      {/* Studio View Header with Actions at Top-Right */}
+      <ViewHeader
+        title="Analysis Studio"
+        subtitle="Visualizer deteksi sushi real-time & estimasi kalori otomatis"
+        icon={Microscope}
+        badge="YOLOv8n E2"
+        actions={
+          <div className="flex items-center gap-2">
+            <Button
+              type="button"
+              variant="outline"
+              size="sm"
+              onClick={reset}
+              disabled={!selectedFile && !result}
+              className="text-slate-600 dark:text-slate-400"
+            >
+              <RotateCcw className="w-4 h-4 mr-1.5" />
+              Reset
+            </Button>
+
+            {result && selectedFile && (
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                onClick={() => activeSetIsExportOpen(true)}
+                className="border-[#E15B46]/40 text-[#E15B46] hover:bg-[#FFF1EE] dark:hover:bg-rose-950/40"
+              >
+                <Download className="w-4 h-4 mr-1.5" />
+                Ekspor Hasil Deteksi
+              </Button>
+            )}
+          </div>
+        }
+      />
 
       {/* Scientific Diagnostics & Audit Panel */}
       <ScientificDiagnosticsPanel
@@ -92,25 +125,20 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
               imageUrl={previewUrl}
               detections={result?.detections || []}
               metadata={result?.image_metadata}
-              selectedDetectionId={selectedDetectionId}
-              hoveredDetectionId={hoveredDetectionId}
-              onSelectDetection={setSelectedDetectionId}
-              onHoverDetection={setHoveredDetectionId}
-              selectedClassFilter={selectedClassFilter}
-              onClassFilterChange={setSelectedClassFilter}
+              selectedDetectionId={activeSelectedId}
+              hoveredDetectionId={activeHoveredId}
+              onSelectDetection={activeSetSelectedId}
+              onHoverDetection={activeSetHoveredId}
+              selectedClassFilter={activeClassFilter}
+              onClassFilterChange={activeSetClassFilter}
             />
           ) : (
-            <div className="h-[360px] sm:h-[440px] rounded-2xl border-2 border-dashed border-slate-200 dark:border-slate-800 bg-white dark:bg-[#0f172a]/60 flex flex-col items-center justify-center p-6 text-center text-slate-500 shadow-subtle dark:shadow-none transition-colors">
-              <div className="w-16 h-16 rounded-2xl bg-orange-50 dark:bg-slate-800 flex items-center justify-center text-[#E15B46] mb-3">
-                <Activity className="w-8 h-8 opacity-75 animate-pulse" />
-              </div>
-              <p className="text-base font-semibold text-slate-800 dark:text-slate-200">
-                Belum ada gambar sushi yang dimuat
-              </p>
-              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 max-w-sm">
-                Unggah berkas foto piring sushi di bawah atau pilih sampel di tab Dashboard untuk memulai inferensi YOLOv8n dan estimasi kalori B0/B1/B2.
-              </p>
-            </div>
+            <EmptyState
+              icon={Activity}
+              title="Belum ada gambar sushi yang dimuat"
+              description="Unggah berkas foto piring sushi di bawah atau pilih sampel di tab Dashboard untuk memulai inferensi YOLOv8n dan estimasi kalori B0/B1/B2."
+              className="h-[360px] sm:h-[440px] rounded-2xl border-2 border-dashed border-slate-200 dark:border-slate-800 bg-white dark:bg-[#0f172a]/60 shadow-subtle dark:shadow-none"
+            />
           )}
 
           {/* Dropzone & File Input */}
@@ -121,82 +149,42 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
             disabled={isLoading}
           />
 
-          {/* Parameter Drawer */}
-          <ParameterControlDrawer
-            parameters={parameters}
-            onChange={updateParameters}
-            disabled={isLoading}
-          />
-
-          {/* Action Toolbar */}
-          <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-            <div className="flex items-center gap-2">
-              <Button
-                type="button"
-                variant="outline"
-                size="sm"
-                onClick={reset}
-                disabled={!selectedFile && !result}
-                className="text-slate-600 dark:text-slate-400"
-              >
-                <RotateCcw className="w-4 h-4 mr-1.5" />
-                Reset
-              </Button>
-
-              {result && selectedFile && (
+          {/* Error Notice */}
+          {error && (
+            <Alert variant="destructive" className="rounded-2xl p-4 shadow-subtle flex-row justify-between items-center">
+              <div>
+                <AlertTitle className="font-semibold text-xs text-rose-800 dark:text-rose-200">
+                  Gagal Menjalankan Inferensi
+                </AlertTitle>
+                <AlertDescription className="mt-1">{error}</AlertDescription>
+              </div>
+              {selectedFile && (
                 <Button
                   type="button"
                   variant="outline"
                   size="sm"
-                  onClick={() => setIsExportDialogOpen(true)}
-                  className="border-[#E15B46]/40 text-[#E15B46] hover:bg-[#FFF1EE] dark:hover:bg-rose-950/40"
+                  onClick={runAnalysis}
+                  isLoading={isLoading}
+                  className="shrink-0 text-xs text-rose-700 border-rose-300 dark:border-rose-800 hover:bg-rose-100 dark:hover:bg-rose-900/40"
                 >
-                  <Download className="w-4 h-4 mr-1.5" />
-                  Ekspor Hasil Deteksi
+                  Coba Lagi
                 </Button>
               )}
-            </div>
-
-            <Button
-              type="button"
-              variant="primary"
-              size="md"
-              onClick={runAnalysis}
-              isLoading={isLoading}
-              disabled={!selectedFile}
-              className="min-w-[160px] shadow-subtle"
-            >
-              <Play className="w-4 h-4 mr-1.5 fill-current" />
-              Analisis Gambar
-            </Button>
-          </div>
-
-          {/* Error Notice */}
-          {error && (
-            <div className="p-4 bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800/80 rounded-2xl text-xs text-rose-700 dark:text-rose-300 flex items-start gap-3 shadow-subtle">
-              <AlertTriangle className="w-5 h-5 text-rose-500 shrink-0 mt-0.5" />
-              <div className="space-y-1">
-                <div className="font-semibold text-rose-800 dark:text-rose-200">
-                  Gagal Menjalankan Inferensi
-                </div>
-                <p>{error}</p>
-              </div>
-            </div>
+            </Alert>
           )}
 
           {/* Execution Warnings */}
           {result?.warnings && result.warnings.length > 0 && (
-            <div className="p-3.5 bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/60 rounded-2xl text-xs text-amber-800 dark:text-amber-300 space-y-1 shadow-subtle">
-              <div className="font-semibold flex items-center gap-1.5">
-                <AlertTriangle className="w-4 h-4 text-amber-600 dark:text-amber-400" />
-                <span>Catatan Diagnostik Inferensi:</span>
-              </div>
-              <ul className="list-disc pl-5 space-y-0.5 text-amber-900/90 dark:text-amber-200/90 text-[11px]">
-                {result.warnings.map((w, idx) => (
-                  <li key={idx}>{w}</li>
-                ))}
-              </ul>
-            </div>
+            <Alert variant="warning" className="rounded-2xl p-3.5 shadow-subtle">
+              <AlertTitle className="font-semibold text-xs">Catatan Diagnostik Inferensi:</AlertTitle>
+              <AlertDescription>
+                <ul className="list-disc pl-5 space-y-0.5 text-amber-900/90 dark:text-amber-200/90 text-[11px] mt-1">
+                  {result.warnings.map((w, idx) => (
+                    <li key={idx}>{w}</li>
+                  ))}
+                </ul>
+              </AlertDescription>
+            </Alert>
           )}
         </section>
 
@@ -230,11 +218,11 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
               {/* Breakdown List with Bidirectional Sync */}
               <PlateBreakdownTable
                 detections={result.detections}
-                selectedDetectionId={selectedDetectionId}
-                hoveredDetectionId={hoveredDetectionId}
-                onSelectDetection={setSelectedDetectionId}
-                onHoverDetection={setHoveredDetectionId}
-                selectedClassFilter={selectedClassFilter}
+                selectedDetectionId={activeSelectedId}
+                hoveredDetectionId={activeHoveredId}
+                onSelectDetection={activeSetSelectedId}
+                onHoverDetection={activeSetHoveredId}
+                selectedClassFilter={activeClassFilter}
               />
             </>
           ) : (
@@ -258,8 +246,8 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
       {/* Scientific Export Dialog */}
       {result && selectedFile && (
         <ExportExperimentDialog
-          isOpen={isExportDialogOpen}
-          onClose={() => setIsExportDialogOpen(false)}
+          isOpen={activeIsExportOpen}
+          onClose={() => activeSetIsExportOpen(false)}
           inferenceResponse={result}
           inputImageBlob={selectedFile}
           inputImageFilename={selectedFile.name}

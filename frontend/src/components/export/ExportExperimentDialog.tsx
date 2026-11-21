@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState } from "react";
-import { InferenceResponse } from "@/types/api";
 import { ExportBundleResult } from "@/types/export";
 import {
   bundleExperimentExport,
@@ -19,14 +18,9 @@ import {
   Info,
 } from "lucide-react";
 
-interface ExportExperimentDialogProps {
-  isOpen: boolean;
-  onClose: () => void;
-  inferenceResponse: InferenceResponse;
-  inputImageBlob: Blob;
-  inputImageFilename: string;
-  imageElement?: HTMLImageElement | null;
-}
+import { ExportExperimentDialogProps } from "@/types";
+
+export type { ExportExperimentDialogProps };
 
 export const ExportExperimentDialog: React.FC<ExportExperimentDialogProps> = ({
   isOpen,

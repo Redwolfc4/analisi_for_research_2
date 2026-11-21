@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React from "react";
 import Link from "next/link";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
@@ -12,8 +12,7 @@ import { DatasetGallery } from "@/components/editorial/DatasetGallery";
 import { AiTechnologySection } from "@/components/editorial/AiTechnologySection";
 import { SectionHeading } from "@/components/editorial/SectionHeading";
 import { FAQAccordion } from "@/components/editorial/FAQAccordion";
-import { apiClient } from "@/lib/api-client";
-import { HealthResponse } from "@/types/api";
+import { useBackendMetadata } from "@/hooks/useBackendMetadata";
 import { EVALUATION_METRICS } from "@/content/evaluation";
 import {
   ArrowRight,
@@ -26,28 +25,7 @@ import {
 } from "lucide-react";
 
 export default function HomePage() {
-  const [backendHealth, setBackendHealth] = useState<HealthResponse | null>(null);
-  const [isHealthChecking, setIsHealthChecking] = useState(false);
-
-  useEffect(() => {
-    let isMounted = true;
-    const initBackend = async () => {
-      setIsHealthChecking(true);
-      try {
-        const health = await apiClient.checkHealth();
-        if (isMounted) setBackendHealth(health);
-      } catch {
-        if (isMounted) setBackendHealth(null);
-      } finally {
-        if (isMounted) setIsHealthChecking(false);
-      }
-    };
-
-    initBackend();
-    return () => {
-      isMounted = false;
-    };
-  }, []);
+  const { health: backendHealth, isLoading: isHealthChecking } = useBackendMetadata();
 
   return (
     <div className="min-h-screen bg-slate-50 dark:bg-[#060913] text-slate-800 dark:text-slate-100 transition-colors font-sans antialiased">
@@ -57,12 +35,16 @@ export default function HomePage() {
         isHealthChecking={isHealthChecking}
       />
 
-      <PageContainer>
-        {/* SECTION 1: HERO */}
-        <HeroSection />
+      <main>
+        {/* SECTION 1: HERO (Seamless borderless hero banner) */}
+        <div className="max-w-7xl xl:max-w-screen-2xl 2xl:max-w-[1700px] w-full mx-auto px-4 sm:px-6 lg:px-8">
+          <HeroSection />
+        </div>
 
-        {/* SECTION 2: WHY SUSHI AI / VALUE PROPOSITION */}
-        <section id="why-sushi-ai" className="space-y-8 scroll-mt-28 pt-8">
+        {/* Subsequent Editorial Content */}
+        <PageContainer className="pt-2 sm:pt-6">
+          {/* SECTION 2: WHY SUSHI AI / VALUE PROPOSITION */}
+          <section id="why-sushi-ai" className="space-y-8 scroll-mt-28">
           <SectionHeading
             badge="Mengapa Sushi AI"
             title="Solusi Cerdas Pelacakan Nutrisi & Analisis Porsi Kuliner"
@@ -323,6 +305,7 @@ export default function HomePage() {
           </div>
         </section>
       </PageContainer>
+      </main>
 
       {/* Shared Site Footer */}
       <SiteFooter />

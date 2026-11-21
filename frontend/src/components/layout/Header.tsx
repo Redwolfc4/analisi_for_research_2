@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { Logo } from "@/components/layout/Logo";
 import { useTheme } from "@/context/ThemeContext";
-import { HealthResponse } from "@/types/api";
+import type { HeaderProps } from "@/types";
 import { Button } from "@/components/ui/Button";
 import {
   Sun,
@@ -15,15 +15,7 @@ import {
   X,
 } from "lucide-react";
 
-interface HeaderProps {
-  backendHealth: HealthResponse | null;
-  isHealthChecking: boolean;
-  onOpenExportDialog?: () => void;
-  canExport?: boolean;
-  activeTabTitle: string;
-  onToggleSidebar?: () => void;
-  isSidebarOpen?: boolean;
-}
+export type { HeaderProps };
 
 export const Header: React.FC<HeaderProps> = ({
   backendHealth,
@@ -38,7 +30,7 @@ export const Header: React.FC<HeaderProps> = ({
 
   return (
     <header className="sticky top-0 z-50 w-full h-20 bg-white/90 dark:bg-[#060913]/90 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 transition-colors">
-      <div className="max-w-7xl xl:max-w-screen-2xl 2xl:max-w-[1700px] w-full mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <div className="w-full px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
         {/* Left: Mobile Toggle & Brand Logo & Breadcrumb */}
         <div className="flex items-center gap-3">
           {onToggleSidebar && (

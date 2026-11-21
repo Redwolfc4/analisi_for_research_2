@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/Card";
 import { Badge } from "@/components/ui/Badge";
+import { ViewHeader } from "@/components/layout/ViewHeader";
 import {
   Database,
   Search,
@@ -39,25 +40,12 @@ export const TrainDataView: React.FC = () => {
   return (
     <div className="w-full space-y-6 sm:space-y-8 animate-fadeIn">
       {/* View Header */}
-      <div className="space-y-2">
-        <div className="flex flex-wrap items-center gap-2">
-          <Badge variant="outline" size="sm">
-            Research Dataset Reference
-          </Badge>
-          <Badge variant="success" size="sm">
-            Ground Truth Verified
-          </Badge>
-        </div>
-        <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-          Dataset & Resep Kanonis Gizi
-        </h1>
-        <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 max-w-3xl leading-relaxed">
-          Eksplorasi hierarki dataset latih (Private11 & Public10) serta tabel spesifikasi resep 
-          dekonstruksi gizi berbasis basis data terverifikasi{" "}
-          <strong className="text-slate-900 dark:text-white">MEXT Japan 2020</strong> dan{" "}
-          <strong className="text-slate-900 dark:text-white">USDA FoodData Central</strong>.
-        </p>
-      </div>
+      <ViewHeader
+        title="Dataset & Resep Kanonis Gizi"
+        subtitle="Eksplorasi hierarki dataset latih (Private11 & Public10) serta spesifikasi tabel resep dekonstruksi gizi terverifikasi."
+        icon={Database}
+        badge="Ground Truth Verified"
+      />
 
       {/* Training Progression (E1 vs E2 Stage 2) */}
       <section className="space-y-4">

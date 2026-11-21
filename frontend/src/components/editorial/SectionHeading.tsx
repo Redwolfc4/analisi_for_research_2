@@ -1,13 +1,9 @@
 "use client";
 
 import React from "react";
+import { SectionHeadingProps } from "@/types";
 
-interface SectionHeadingProps {
-  badge?: string;
-  title: string;
-  description?: string;
-  align?: "left" | "center";
-}
+export type { SectionHeadingProps };
 
 export const SectionHeading: React.FC<SectionHeadingProps> = ({
   badge,

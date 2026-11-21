@@ -1,10 +1,9 @@
 import React from "react";
 import { clsx } from "clsx";
 import { twMerge } from "tailwind-merge";
+import { CardProps } from "@/types";
 
-interface CardProps extends React.HTMLAttributes<HTMLDivElement> {
-  children: React.ReactNode;
-}
+export type { CardProps };
 
 export const Card: React.FC<CardProps> = ({ children, className, ...props }) => {
   return (

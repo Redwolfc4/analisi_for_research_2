@@ -10,11 +10,14 @@
  * 4. High-contrast labels with confidence and estimated kcal.
  */
 
-import { DishDetectionItem } from "@/types/api";
+
+import type { RenderAnnotationOptions } from "@/types/export";
 import {
   getClassHexColor as getCanonicalClassHexColor,
   CANONICAL_CLASSES,
 } from "@/constants/classes";
+
+export type { RenderAnnotationOptions };
 
 /**
  * Hex color mapping palette for canvas annotation exports.
@@ -80,13 +83,6 @@ export async function exportCanvasToPngBlob(
   }
 
   throw new Error("Canvas does not support blob export");
-}
-
-export interface RenderAnnotationOptions {
-  imageSource: CanvasImageSource;
-  width: number;
-  height: number;
-  detections: DishDetectionItem[];
 }
 
 /**

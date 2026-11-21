@@ -65,11 +65,11 @@ class Settings:
     BACKEND_DIR: Path = BACKEND_DIR
 
     # API Metadata
-    API_TITLE: str = "Sushi AI Scientific Inference API"
-    API_VERSION: str = "0.1.0"
+    API_TITLE: str = "Sushi AI Vision Platform API"
+    API_VERSION: str = "1.0.0"
     API_DESCRIPTION: str = (
-        "REST API for multi-stage sushi object detection (YOLOv8n E2 Stage 2) "
-        "and recipe-derived baseline calorie estimation (B0/B1/B2) using verified USDA FDC & MEXT references."
+        "Enterprise REST API for multi-stage sushi object detection (YOLOv8n) "
+        "and recipe-derived nutritional intelligence using verified USDA FDC & MEXT Japan references."
     )
     API_PREFIX: str = "/api/v1"
 

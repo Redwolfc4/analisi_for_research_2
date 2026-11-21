@@ -7,6 +7,20 @@ Modular entrypoint with lifespan singleton model initialization,
 CORS security middleware, and standardized error handling.
 """
 
+import os
+import sys
+from pathlib import Path
+
+# Bootstrap project root to sys.path and PYTHONPATH so uvicorn reloader subprocesses inherit it
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+str_root = str(PROJECT_ROOT)
+if str_root not in sys.path:
+    sys.path.insert(0, str_root)
+
+cur_pp = os.environ.get("PYTHONPATH", "")
+if str_root not in cur_pp.split(os.pathsep):
+    os.environ["PYTHONPATH"] = f"{str_root}{os.pathsep}{cur_pp}" if cur_pp else str_root
+
 from contextlib import asynccontextmanager
 import logging
 from fastapi import FastAPI
@@ -66,6 +80,18 @@ def create_app() -> FastAPI:
         allow_methods=["GET", "POST", "OPTIONS"],
         allow_headers=["*"],
     )
+
+    # SaaS Timing and Platform Headers Middleware
+    @app.middleware("http")
+    async def add_process_time_and_saas_headers(request, call_next):
+        import time
+        start_time = time.perf_counter()
+        response = await call_next(request)
+        process_time_ms = (time.perf_counter() - start_time) * 1000.0
+        response.headers["X-Process-Time"] = f"{process_time_ms:.2f}ms"
+        response.headers["X-Platform"] = "SushiAI-SaaS-Vision"
+        response.headers["X-API-Version"] = settings.API_VERSION
+        return response
 
     # Setup custom exception handlers
     setup_exception_handlers(app)

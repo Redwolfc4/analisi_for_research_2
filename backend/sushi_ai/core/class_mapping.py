@@ -17,22 +17,12 @@ from typing import Dict, List, Optional, Set
 import logging
 
 from sushi_ai.core.config import load_config
+from sushi_ai.core.runtime import resolve_project_path
 
 logger = logging.getLogger("Sushi_AI.ClassMapping")
 
-def _find_dataset_yaml(rel_path: str) -> Path:
-    candidates = [
-        Path(__file__).resolve().parents[2] / rel_path,
-        Path("backend") / rel_path,
-        Path(rel_path),
-    ]
-    for c in candidates:
-        if c.exists():
-            return c
-    return candidates[0]
-
-DEFAULT_PRIVATE11_YAML = _find_dataset_yaml("extracted/sushi_dua_tahap/private11/data.yaml")
-DEFAULT_PUBLIC10_YAML = _find_dataset_yaml("extracted/sushi_dua_tahap/public10/data.yaml")
+DEFAULT_PRIVATE11_YAML = resolve_project_path("extracted/sushi_dua_tahap/private11/data.yaml")
+DEFAULT_PUBLIC10_YAML = resolve_project_path("extracted/sushi_dua_tahap/public10/data.yaml")
 
 # Authoritative hardcoded fallback matching extracted dataset YAML exactly
 CANONICAL_PRIVATE11_NAMES: List[str] = [

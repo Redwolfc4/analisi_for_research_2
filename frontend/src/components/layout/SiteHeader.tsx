@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Logo } from "@/components/layout/Logo";
 import { useTheme } from "@/context/ThemeContext";
-import { HealthResponse } from "@/types/api";
+import type { SiteHeaderProps } from "@/types";
 import { MAIN_NAV_ITEMS } from "@/content/navigation";
 import {
   Sun,
@@ -15,10 +15,7 @@ import {
   X,
 } from "lucide-react";
 
-interface SiteHeaderProps {
-  backendHealth?: HealthResponse | null;
-  isHealthChecking?: boolean;
-}
+export type { SiteHeaderProps };
 
 export const SiteHeader: React.FC<SiteHeaderProps> = () => {
   const pathname = usePathname();
@@ -40,7 +37,7 @@ export const SiteHeader: React.FC<SiteHeaderProps> = () => {
       className={`sticky top-0 z-50 w-full transition-all duration-300 ${
         isScrolled
           ? "bg-white/90 dark:bg-[#060913]/90 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 shadow-sm"
-          : "bg-transparent border-b border-transparent"
+          : "bg-transparent border-none shadow-none"
       }`}
     >
       <div className="max-w-7xl xl:max-w-screen-2xl 2xl:max-w-[1700px] mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">

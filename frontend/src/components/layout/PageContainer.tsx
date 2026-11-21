@@ -1,11 +1,9 @@
 "use client";
 
 import React from "react";
+import { PageContainerProps } from "@/types";
 
-interface PageContainerProps {
-  children: React.ReactNode;
-  className?: string;
-}
+export type { PageContainerProps };
 
 export const PageContainer: React.FC<PageContainerProps> = ({
   children,

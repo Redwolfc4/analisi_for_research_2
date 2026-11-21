@@ -7,24 +7,9 @@
  * Source of Truth: backend/data/schemas/usda_verified_nutrition_reference.csv
  */
 
-export interface RecipeRow {
-  classId: number;
-  canonicalClass: string;
-  category: "Nigiri" | "Gunkan" | "Maki" | "Uramaki" | "Inari" | "Component";
-  shariWeightG: number;
-  toppingName: string;
-  toppingWeightG: number;
-  noriWeightG: number;
-  sauceName?: string;
-  sauceWeightG?: number;
-  totalWeightG: number;
-  b2Kcal: number;
-  b1DensityKcal100g: number;
-  b0Kcal?: number;
-  fdcIdShari: string;
-  fdcIdTopping: string;
-  validityStatus: string;
-}
+import { RecipeRow, Public10Component } from "@/types";
+
+export type { RecipeRow, Public10Component };
 
 export const SUSHI_RECIPES: RecipeRow[] = [
   {
@@ -203,13 +188,6 @@ export const SUSHI_RECIPES: RecipeRow[] = [
     validityStatus: "RECIPE_DERIVED_PROXY",
   },
 ];
-
-export interface Public10Component {
-  name: string;
-  role: string;
-  refKcal100g: number;
-  source: string;
-}
 
 export const PUBLIC10_CLASSES: Public10Component[] = [
   { name: "salmon", role: "Topping Utama", refKcal100g: 208, source: "USDA FDC 175167" },

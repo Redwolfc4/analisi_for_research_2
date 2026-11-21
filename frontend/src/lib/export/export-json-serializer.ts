@@ -6,13 +6,9 @@
  */
 
 import { InferenceResponse } from "@/types/api";
+import { SerializedResearchJson } from "@/types/export";
 
-export interface SerializedResearchJson {
-  schema_version: string;
-  exported_at: string;
-  source_pipeline: string;
-  inference: InferenceResponse;
-}
+export type { SerializedResearchJson };
 
 /**
  * Serializes the complete inference response into an indented scientific JSON string.

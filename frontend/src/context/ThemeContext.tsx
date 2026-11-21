@@ -1,14 +1,9 @@
 "use client";
 
 import React, { createContext, useContext, useEffect, useState } from "react";
+import { Theme, ThemeContextType } from "@/types";
 
-type Theme = "light" | "dark";
-
-interface ThemeContextType {
-  theme: Theme;
-  toggleTheme: () => void;
-  setTheme: (theme: Theme) => void;
-}
+export type { Theme, ThemeContextType };
 
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 

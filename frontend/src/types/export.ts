@@ -75,3 +75,34 @@ export interface ExportOptions {
   imageElement?: HTMLImageElement | null;
 }
 
+export interface SerializedResearchJson {
+  schema_version: string;
+  exported_at: string;
+  source_pipeline: string;
+  inference: InferenceResponse;
+}
+
+export interface BuildManifestParams {
+  exportId: string;
+  timestamp: string;
+  inference: InferenceResponse;
+  inputImageFilename: string;
+  checksums: ExportChecksums;
+  clientUserAgent?: string;
+}
+
+export interface GenerateFullExportPackageParams {
+  inference: InferenceResponse;
+  inputImageBlob: Blob;
+  inputImageFilename: string;
+  imageElement?: HTMLImageElement | null;
+}
+
+export interface RenderAnnotationOptions {
+  imageSource: CanvasImageSource;
+  width: number;
+  height: number;
+  detections: import("./api").DishDetectionItem[];
+}
+
+

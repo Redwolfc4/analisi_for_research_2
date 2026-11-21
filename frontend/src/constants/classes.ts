@@ -6,29 +6,9 @@
  * and Tailwind CSS badge/border styles.
  */
 
-export type SushiCategory =
-  | "Nigiri"
-  | "Gunkan"
-  | "Maki"
-  | "Uramaki"
-  | "Inari"
-  | "Component";
+import { SushiCategory, ClassColorStyle, ClassVisualConfig } from "@/types";
 
-export interface ClassColorStyle {
-  border: string;
-  bg: string;
-  text: string;
-  badgeBorder: string;
-}
-
-export interface ClassVisualConfig {
-  id: number;
-  canonicalName: string;
-  displayName: string;
-  category: SushiCategory;
-  hexColor: string;
-  tailwind: ClassColorStyle;
-}
+export type { SushiCategory, ClassColorStyle, ClassVisualConfig };
 
 export const CANONICAL_CLASSES: Record<string, ClassVisualConfig> = {
   aburi_salmon_nigiri: {

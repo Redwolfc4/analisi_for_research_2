@@ -9,34 +9,9 @@
  */
 
 import { create } from "zustand";
+import { StudioTab, StudioStoreState } from "@/types";
 
-export type StudioTab = "dashboard" | "analysis" | "train-data";
-
-export interface StudioStoreState {
-  // Navigation & Layout
-  activeTab: StudioTab;
-  isSidebarCollapsed: boolean;
-  isMobileSidebarOpen: boolean;
-  isExportDialogOpen: boolean;
-
-  // Visualizer & Detection Selection
-  selectedDetectionId: number | null;
-  hoveredDetectionId: number | null;
-  selectedClassFilter: string;
-
-  // Actions
-  setActiveTab: (tab: StudioTab) => void;
-  toggleSidebarCollapse: () => void;
-  setSidebarCollapsed: (collapsed: boolean) => void;
-  setMobileSidebarOpen: (open: boolean) => void;
-  setIsExportDialogOpen: (open: boolean) => void;
-
-  setSelectedDetectionId: (id: number | null) => void;
-  setHoveredDetectionId: (id: number | null) => void;
-  setSelectedClassFilter: (cls: string) => void;
-  resetSelection: () => void;
-  resetAll: () => void;
-}
+export type { StudioTab, StudioStoreState };
 
 export const useStudioStore = create<StudioStoreState>((set) => ({
   activeTab: "analysis",

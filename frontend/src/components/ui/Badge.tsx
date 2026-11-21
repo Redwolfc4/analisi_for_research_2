@@ -1,11 +1,9 @@
 import React from "react";
 import { clsx } from "clsx";
 import { twMerge } from "tailwind-merge";
+import { BadgeProps } from "@/types";
 
-interface BadgeProps extends React.HTMLAttributes<HTMLSpanElement> {
-  variant?: "default" | "success" | "warning" | "danger" | "info" | "outline";
-  size?: "sm" | "md";
-}
+export type { BadgeProps };
 
 export const Badge: React.FC<BadgeProps> = ({
   children,

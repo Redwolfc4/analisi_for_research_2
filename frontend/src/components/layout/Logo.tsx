@@ -2,11 +2,9 @@
 
 import React from "react";
 import Image from "next/image";
+import { LogoProps } from "@/types";
 
-interface LogoProps {
-  className?: string;
-  showSubtitle?: boolean;
-}
+export type { LogoProps };
 
 export const Logo: React.FC<LogoProps> = ({
   className = "",
