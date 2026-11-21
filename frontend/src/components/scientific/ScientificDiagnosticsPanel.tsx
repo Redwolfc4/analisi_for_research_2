@@ -144,7 +144,7 @@ export const ScientificDiagnosticsPanel: React.FC<
                 <div className="bg-slate-900/80 p-2.5 rounded-lg border border-slate-800 space-y-1">
                   <span className="text-xs sm:text-sm text-slate-400 block font-sans font-medium">Conf Thresh:</span>
                   <span className="text-base sm:text-lg font-bold text-slate-200 block">
-                    {inferenceResult?.parameters.conf_thresh ?? "0.25"}
+                    {inferenceResult?.parameters.conf_thresh ?? "0.15"}
                   </span>
                 </div>
                 <div className="bg-slate-900/80 p-2.5 rounded-lg border border-slate-800 space-y-1">

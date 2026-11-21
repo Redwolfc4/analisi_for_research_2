@@ -47,7 +47,7 @@ class YoloInferenceService:
     def predict(
         self,
         image_bgr: np.ndarray,
-        conf_thresh: float = 0.25,
+        conf_thresh: float = 0.15,
     ) -> Tuple[List[Dict[str, Any]], float]:
         """
         Runs object detection on a BGR image array.

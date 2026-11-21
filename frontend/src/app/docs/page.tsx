@@ -29,7 +29,7 @@ export default function DocsFaqPage() {
     {
       icon: Sliders,
       title: "2. Konfigurasi Parameter Ambang Batas",
-      desc: "Gunakan drawer kontrol parameter untuk menyesuaikan Confidence Threshold (default 0.25), IoU NMS Threshold (default 0.45), dan Rasio Penyerapan Gunkan Containment (default 0.40). Pilih metode kalkulasi kalori (B0, B1, atau B2).",
+      desc: "Gunakan menu Pengaturan untuk menyesuaikan Confidence Threshold (default 0.15), IoU NMS Threshold (default 0.45), dan Rasio Penyerapan Gunkan Containment (default 0.40). Pilih metode kalkulasi kalori (B0, B1, atau B2).",
     },
     {
       icon: Layers,

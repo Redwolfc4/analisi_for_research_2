@@ -138,8 +138,8 @@ class Settings:
             return str(self.MODEL_PATH)
 
     # Inference Default Parameters
-    DEFAULT_CONF_THRESH: float = 0.25
-    DEFAULT_IOU_THRESH: float = 0.50
+    DEFAULT_CONF_THRESH: float = 0.15
+    DEFAULT_IOU_THRESH: float = 0.45
     DEFAULT_CONTAINMENT_THRESH: float = 0.40
     DEFAULT_BASELINE_METHOD: str = "B2"
 
