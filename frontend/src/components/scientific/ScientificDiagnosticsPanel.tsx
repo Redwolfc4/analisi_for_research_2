@@ -21,8 +21,8 @@ export const ScientificDiagnosticsPanel: React.FC<
   const safeCheckpointId = inferenceResult?.parameters.model_checkpoint
     ? inferenceResult.parameters.model_checkpoint.split("/").slice(-2).join("/")
     : modelInfo?.checkpoint_path
-    ? modelInfo.checkpoint_path.split("/").slice(-2).join("/")
-    : "E2_stage2_private11/best.pt";
+      ? modelInfo.checkpoint_path.split("/").slice(-2).join("/")
+      : "E2_stage2_private11/best.pt";
 
   const rawCount = inferenceResult?.detections.length ?? 0;
   const activeCount = inferenceResult?.summary.total_pieces_detected ?? 0;

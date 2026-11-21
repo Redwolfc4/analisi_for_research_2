@@ -1,0 +1,245 @@
+{
+  "E1_test_private11": {
+    "status": "SUCCESS",
+    "mAP50": 0.8889987266204628,
+    "mAP50_95": 0.6599415417112912,
+    "Precision": 0.9637049730262173,
+    "Recall": 0.8885633148394304,
+    "per_class": {
+      "aburi_salmon_nigiri": {
+        "AP50": 0.9895044542022251,
+        "AP50-95": 0.7603835086846018,
+        "Precision": 0.9597024578969785,
+        "Recall": 0.976
+      },
+      "aburi_salmon_nigiri_mayo": {
+        "AP50": 0.9863735015636425,
+        "AP50-95": 0.6952633599436802,
+        "Precision": 0.9324005523189605,
+        "Recall": 0.9710144927536232
+      },
+      "corn_mayo_gunkan": {
+        "AP50": 0.995,
+        "AP50-95": 0.754300757847436,
+        "Precision": 1.0,
+        "Recall": 0.9907936666204978
+      },
+      "gunkan_nori": {
+        "AP50": 0.0,
+        "AP50-95": 0.0,
+        "Precision": 1.0,
+        "Recall": 0.0
+      },
+      "kani_nigiri": {
+        "AP50": 0.9726470588235292,
+        "AP50-95": 0.6308065602876831,
+        "Precision": 0.9680770831571983,
+        "Recall": 0.9803921568627451
+      },
+      "kani_salad_inari": {
+        "AP50": 0.995,
+        "AP50-95": 0.7895561874431658,
+        "Precision": 0.9894639856589689,
+        "Recall": 1.0
+      },
+      "kappa_maki": {
+        "AP50": 0.9853291333219921,
+        "AP50-95": 0.7104052562762141,
+        "Precision": 0.9610145605737755,
+        "Recall": 0.9796610169491525
+      },
+      "tamago_kani_uramaki": {
+        "AP50": 0.9786240308723004,
+        "AP50-95": 0.6989827721523936,
+        "Precision": 0.962631325402271,
+        "Recall": 0.9694830075593246
+      },
+      "tamago_maki": {
+        "AP50": 0.9863326437212592,
+        "AP50-95": 0.6810302101703901,
+        "Precision": 0.9888693867230879,
+        "Recall": 0.9608695652173913
+      },
+      "tamago_nigiri": {
+        "AP50": 0.9798372775637498,
+        "AP50-95": 0.8346676458076775,
+        "Precision": 0.9465297061529133,
+        "Recall": 1.0
+      },
+      "tobiko_gunkan": {
+        "AP50": 0.9103378927563915,
+        "AP50-95": 0.7039607002109612,
+        "Precision": 0.8920656454042352,
+        "Recall": 0.9459825572709991
+      }
+    },
+    "artifacts": {
+      "confusion_matrix": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E1_test_private11/confusion_matrix.png",
+      "PR_curve": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E1_test_private11/BoxPR_curve.png",
+      "F1_curve": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E1_test_private11/BoxF1_curve.png",
+      "results_csv": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E1_test_private11/results.csv"
+    },
+    "save_dir": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E1_test_private11",
+    "description": "E1 Baseline on Private11 test set"
+  },
+  "E2_stage2_test_private11": {
+    "status": "SUCCESS",
+    "mAP50": 0.8867737301694949,
+    "mAP50_95": 0.6486317297451505,
+    "Precision": 0.9520874355128374,
+    "Recall": 0.8766822767308544,
+    "per_class": {
+      "aburi_salmon_nigiri": {
+        "AP50": 0.9777130550400305,
+        "AP50-95": 0.7108418791996373,
+        "Precision": 0.9672348212645935,
+        "Recall": 0.9446514557929802
+      },
+      "aburi_salmon_nigiri_mayo": {
+        "AP50": 0.9746861908455159,
+        "AP50-95": 0.6685618072709556,
+        "Precision": 0.8462909483034108,
+        "Recall": 0.9710144927536232
+      },
+      "corn_mayo_gunkan": {
+        "AP50": 0.995,
+        "AP50-95": 0.7475151287031804,
+        "Precision": 1.0,
+        "Recall": 0.987722962979011
+      },
+      "gunkan_nori": {
+        "AP50": 0.00078125,
+        "AP50-95": 0.000625,
+        "Precision": 1.0,
+        "Recall": 0.0
+      },
+      "kani_nigiri": {
+        "AP50": 0.9728307692307689,
+        "AP50-95": 0.643247247225678,
+        "Precision": 0.9587974733009428,
+        "Recall": 0.9803921568627451
+      },
+      "kani_salad_inari": {
+        "AP50": 0.995,
+        "AP50-95": 0.7936839374470278,
+        "Precision": 0.9936641083965131,
+        "Recall": 1.0
+      },
+      "kappa_maki": {
+        "AP50": 0.9872210209151933,
+        "AP50-95": 0.6999575366998821,
+        "Precision": 0.956817750957678,
+        "Recall": 0.9932203389830508
+      },
+      "tamago_kani_uramaki": {
+        "AP50": 0.9763773059089207,
+        "AP50-95": 0.7228339812536066,
+        "Precision": 0.9530101886772625,
+        "Recall": 0.956989247311828
+      },
+      "tamago_maki": {
+        "AP50": 0.9755633464467385,
+        "AP50-95": 0.6990656849204955,
+        "Precision": 0.968018845466725,
+        "Recall": 0.9212147330884395
+      },
+      "tamago_nigiri": {
+        "AP50": 0.971386613852261,
+        "AP50-95": 0.7965421181088554,
+        "Precision": 0.9140167838711851,
+        "Recall": 0.9791343580308497
+      },
+      "tobiko_gunkan": {
+        "AP50": 0.9279514796250148,
+        "AP50-95": 0.6520747063673383,
+        "Precision": 0.9151108704029006,
+        "Recall": 0.9091652982368714
+      }
+    },
+    "artifacts": {
+      "confusion_matrix": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E2_stage2_test_private11/confusion_matrix.png",
+      "PR_curve": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E2_stage2_test_private11/BoxPR_curve.png",
+      "F1_curve": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E2_stage2_test_private11/BoxF1_curve.png",
+      "results_csv": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E2_stage2_test_private11/results.csv"
+    },
+    "save_dir": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E2_stage2_test_private11",
+    "description": "E2 Stage2 Transfer Learning on Private11 test set"
+  },
+  "E2_stage1_test_public10": {
+    "status": "SUCCESS",
+    "mAP50": 0.9580226044623835,
+    "mAP50_95": 0.8346370254718078,
+    "Precision": 0.950339649072725,
+    "Recall": 0.9515246990408011,
+    "per_class": {
+      "arctic_surf_clam": {
+        "AP50": 0.995,
+        "AP50-95": 0.8613833462033462,
+        "Precision": 0.993651989162946,
+        "Recall": 1.0
+      },
+      "capelin_roe": {
+        "AP50": 0.8946840629016736,
+        "AP50-95": 0.7716663077190707,
+        "Precision": 1.0,
+        "Recall": 0.8085095003947758
+      },
+      "crab_meat": {
+        "AP50": 0.995,
+        "AP50-95": 0.91425,
+        "Precision": 0.9660753844970276,
+        "Recall": 1.0
+      },
+      "fried_tofu_pouch": {
+        "AP50": 0.8694187255420402,
+        "AP50-95": 0.6588315645400747,
+        "Precision": 0.809974097333573,
+        "Recall": 0.92
+      },
+      "octopus": {
+        "AP50": 0.9668292682926829,
+        "AP50-95": 0.836347546715503,
+        "Precision": 0.9067654602947931,
+        "Recall": 0.9090909090909091
+      },
+      "salmon": {
+        "AP50": 0.9848954616964842,
+        "AP50-95": 0.8389207012081975,
+        "Precision": 0.9761491088006651,
+        "Recall": 0.9667938677440318
+      },
+      "shrimp": {
+        "AP50": 0.9719517176803165,
+        "AP50-95": 0.8538023513221953,
+        "Precision": 0.9810062310893164,
+        "Recall": 0.9108527131782945
+      },
+      "tamagoyaki": {
+        "AP50": 0.995,
+        "AP50-95": 0.9095625,
+        "Precision": 0.9820280294333645,
+        "Recall": 1.0
+      },
+      "tilapia": {
+        "AP50": 0.995,
+        "AP50-95": 0.9329494047619047,
+        "Precision": 0.9835646604368918,
+        "Recall": 1.0
+      },
+      "tuna": {
+        "AP50": 0.9124468085106381,
+        "AP50-95": 0.7686565322477873,
+        "Precision": 0.9041815296786724,
+        "Recall": 1.0
+      }
+    },
+    "artifacts": {
+      "confusion_matrix": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E2_stage1_test_public10/confusion_matrix.png",
+      "PR_curve": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E2_stage1_test_public10/BoxPR_curve.png",
+      "F1_curve": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E2_stage1_test_public10/BoxF1_curve.png",
+      "results_csv": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E2_stage1_test_public10/results.csv"
+    },
+    "save_dir": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E2_stage1_test_public10",
+    "description": "E2 Stage1 on Public10 test set"
+  }
+}

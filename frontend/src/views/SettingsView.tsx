@@ -133,8 +133,8 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                     onClick={() => onChange({ baselineMethod: opt.id })}
                     disabled={disabled}
                     className={`w-full p-4 rounded-xl text-left border transition-all flex items-start justify-between gap-3 ${isActive
-                        ? "bg-[#FFF1EE] dark:bg-rose-950/40 border-[#E15B46] dark:border-rose-800 shadow-sm"
-                        : "bg-slate-50 dark:bg-slate-900/50 border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700"
+                      ? "bg-[#FFF1EE] dark:bg-rose-950/40 border-[#E15B46] dark:border-rose-800 shadow-sm"
+                      : "bg-slate-50 dark:bg-slate-900/50 border-slate-200 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700"
                       }`}
                   >
                     <div className="space-y-1">
@@ -152,8 +152,8 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                     </div>
 
                     <div className={`w-5 h-5 rounded-full flex items-center justify-center shrink-0 mt-0.5 border ${isActive
-                        ? "bg-[#E15B46] border-[#E15B46] text-white"
-                        : "border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800"
+                      ? "bg-[#E15B46] border-[#E15B46] text-white"
+                      : "border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800"
                       }`}>
                       {isActive && <Check className="w-3 h-3 stroke-[3]" />}
                     </div>
@@ -282,8 +282,8 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 <span>Konfigurasi Standar Pabrik</span>
               </div>
               <span className={`px-2 py-0.5 rounded text-[10px] font-mono font-semibold ${isDefault
-                  ? "bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400 border border-emerald-300 dark:border-emerald-800"
-                  : "bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-400 border border-amber-300 dark:border-amber-800"
+                ? "bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400 border border-emerald-300 dark:border-emerald-800"
+                : "bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-400 border border-amber-300 dark:border-amber-800"
                 }`}>
                 {isDefault ? "Aktif Sesuai Default" : "Telah Dimodifikasi"}
               </span>
