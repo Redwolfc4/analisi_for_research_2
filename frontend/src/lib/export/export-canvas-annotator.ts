@@ -11,23 +11,21 @@
  */
 
 import { DishDetectionItem } from "@/types/api";
+import {
+  getClassHexColor as getCanonicalClassHexColor,
+  CANONICAL_CLASSES,
+} from "@/constants/classes";
 
-export const CANVAS_CLASS_HEX_COLORS: Record<string, string> = {
-  aburi_salmon_nigiri: "#f59e0b", // Amber
-  aburi_salmon_nigiri_mayo: "#fbbf24", // Warm Yellow
-  corn_mayo_gunkan: "#eab308", // Golden Yellow
-  gunkan_nori: "#94a3b8", // Slate (Subsumed component)
-  kani_nigiri: "#ef4444", // Red / Crab
-  kani_salad_inari: "#d97706", // Brownish Amber
-  kappa_maki: "#22c55e", // Emerald / Cucumber Green
-  tamago_kani_uramaki: "#f97316", // Orange
-  tamago_maki: "#a855f7", // Purple
-  tamago_nigiri: "#eab308", // Egg Yellow
-  tobiko_gunkan: "#f43f5e", // Rose / Roe Red
-};
+/**
+ * Hex color mapping palette for canvas annotation exports.
+ * Unified with the single authoritative source of truth in `@/constants/classes`.
+ */
+export const CANVAS_CLASS_HEX_COLORS: Record<string, string> = Object.fromEntries(
+  Object.entries(CANONICAL_CLASSES).map(([key, val]) => [key, val.hexColor])
+);
 
 export function getClassHexColor(className: string): string {
-  return CANVAS_CLASS_HEX_COLORS[className] || "#38bdf8"; // Sky Blue default
+  return getCanonicalClassHexColor(className);
 }
 
 /**

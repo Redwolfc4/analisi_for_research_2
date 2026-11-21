@@ -12,7 +12,7 @@ import {
   Server,
   Download,
   Menu,
-  Globe,
+  X,
 } from "lucide-react";
 
 interface HeaderProps {
@@ -22,6 +22,7 @@ interface HeaderProps {
   canExport?: boolean;
   activeTabTitle: string;
   onToggleSidebar?: () => void;
+  isSidebarOpen?: boolean;
 }
 
 export const Header: React.FC<HeaderProps> = ({
@@ -31,21 +32,26 @@ export const Header: React.FC<HeaderProps> = ({
   canExport = false,
   activeTabTitle,
   onToggleSidebar,
+  isSidebarOpen = false,
 }) => {
   const { theme, toggleTheme } = useTheme();
 
   return (
-    <header className="sticky top-0 z-30 w-full h-16 bg-white/90 dark:bg-[#060913]/90 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 transition-colors">
-      <div className="max-w-7xl xl:max-w-screen-2xl 2xl:max-w-[1700px] w-full mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center justify-between gap-4">
+    <header className="sticky top-0 z-50 w-full h-20 bg-white/90 dark:bg-[#060913]/90 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 transition-colors">
+      <div className="max-w-7xl xl:max-w-screen-2xl 2xl:max-w-[1700px] w-full mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
         {/* Left: Mobile Toggle & Brand Logo & Breadcrumb */}
         <div className="flex items-center gap-3">
           {onToggleSidebar && (
             <button
               onClick={onToggleSidebar}
               className="lg:hidden p-2 rounded-xl text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
-              aria-label="Toggle navigation menu"
+              aria-label={isSidebarOpen ? "Tutup menu navigasi" : "Buka menu navigasi"}
             >
-              <Menu className="w-5 h-5" />
+              {isSidebarOpen ? (
+                <X className="w-5 h-5 text-[#E15B46]" />
+              ) : (
+                <Menu className="w-5 h-5" />
+              )}
             </button>
           )}
 
@@ -60,17 +66,6 @@ export const Header: React.FC<HeaderProps> = ({
               {activeTabTitle}
             </span>
           </div>
-        </div>
-
-        {/* Center / Portal Link */}
-        <div className="hidden lg:flex items-center gap-2">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors"
-          >
-            <Globe className="w-3.5 h-3.5 text-[#E15B46]" />
-            <span>Kembali ke Beranda</span>
-          </Link>
         </div>
 
         {/* Right: Actions, Backend Health & Theme Toggle */}

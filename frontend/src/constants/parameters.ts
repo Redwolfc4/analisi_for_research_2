@@ -1,0 +1,20 @@
+/**
+ * Analysis Hyperparameters & Bounds Constants
+ * ===========================================
+ */
+
+import { AnalysisParameters } from "@/types/api";
+
+export const DEFAULT_ANALYSIS_PARAMETERS: AnalysisParameters = {
+  confThresh: 0.25,
+  iouThresh: 0.45,
+  containmentThresh: 0.4,
+  baselineMethod: "B2",
+};
+
+export const PARAMETER_BOUNDS = {
+  confThresh: { min: 0.05, max: 0.95, step: 0.05, label: "Detection Confidence Threshold" },
+  iouThresh: { min: 0.1, max: 0.9, step: 0.05, label: "NMS IoU Threshold" },
+  containmentThresh: { min: 0.1, max: 0.9, step: 0.05, label: "Gunkan Nori Containment Ratio" },
+} as const;
+

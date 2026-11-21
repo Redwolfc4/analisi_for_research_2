@@ -10,6 +10,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 from fastapi import APIRouter, File, Form, HTTPException, UploadFile, status
+from fastapi.concurrency import run_in_threadpool
 
 from backend.api.core.config import settings
 from backend.api.schemas.common import BaselineMethodEnum, ExecutionStatusEnum
@@ -90,16 +91,18 @@ async def analyze_sushi_image(
 
     height, width, channels = img_bgr.shape
 
-    # 4. Run YOLO object detection via singleton service
+    # 4. Run YOLO object detection via singleton service in worker threadpool (non-blocking)
     yolo_service = YoloInferenceService.get_instance()
-    raw_detections, inference_duration_ms = yolo_service.predict(
+    raw_detections, inference_duration_ms = await run_in_threadpool(
+        yolo_service.predict,
         image_bgr=img_bgr,
         conf_thresh=conf_thresh,
     )
 
-    # 5. Process plate through Calorie Engine
+    # 5. Process plate through Calorie Engine in worker threadpool (non-blocking)
     calorie_service = CalorieEstimationService.get_instance()
-    plate_results = calorie_service.process_plate(
+    plate_results = await run_in_threadpool(
+        calorie_service.process_plate,
         raw_detections=raw_detections,
         method=baseline_method.value,
         iou_thresh=iou_thresh,

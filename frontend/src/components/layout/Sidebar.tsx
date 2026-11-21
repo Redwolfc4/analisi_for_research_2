@@ -1,12 +1,14 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import {
   LayoutDashboard,
   Microscope,
   Database,
   Cpu,
   ChevronLeft,
+  Globe,
 } from "lucide-react";
 
 export type StudioTab = "dashboard" | "analysis" | "train-data";
@@ -67,7 +69,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
     <>
       {/* Mobile Backdrop with Smooth Fade */}
       <div
-        className={`fixed inset-0 z-40 bg-slate-900/60 backdrop-blur-sm lg:hidden transition-opacity duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${
+        className={`fixed top-20 bottom-0 inset-x-0 z-40 bg-slate-900/60 backdrop-blur-sm lg:hidden transition-opacity duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${
           isOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}
         onClick={onCloseMobile}
@@ -145,7 +147,42 @@ export const Sidebar: React.FC<SidebarProps> = ({
             })}
           </div>
 
+          {/* Return to Public Portal */}
+          <div className="pt-2 border-t border-slate-100 dark:border-slate-800/80">
+            <div
+              className={`px-3 text-[10px] font-semibold tracking-wider text-slate-400 dark:text-slate-500 uppercase whitespace-nowrap overflow-hidden transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${
+                isCollapsed
+                  ? "opacity-0 -translate-x-6 max-h-0 py-0 pointer-events-none"
+                  : "opacity-100 translate-x-0 max-h-8 py-1.5"
+              }`}
+            >
+              Navigasi Portal
+            </div>
 
+            <Link
+              href="/"
+              onClick={onCloseMobile}
+              title={isCollapsed ? "Kembali ke Beranda" : undefined}
+              className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-left transition-all duration-200 group relative overflow-hidden text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60"
+            >
+              <div className="p-1.5 rounded-lg shrink-0 transition-all duration-200 bg-slate-100 dark:bg-slate-800 text-[#E15B46] dark:text-[#FF7A66] group-hover:scale-105">
+                <Globe className="w-4 h-4" />
+              </div>
+
+              <div
+                className={`flex-1 min-w-0 transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${
+                  isCollapsed
+                    ? "opacity-0 -translate-x-6 max-w-0 pointer-events-none"
+                    : "opacity-100 translate-x-0 max-w-[200px]"
+                }`}
+              >
+                <div className="text-sm truncate font-medium">Kembali ke Beranda</div>
+                <p className="text-[11px] font-normal text-slate-400 dark:text-slate-500 truncate">
+                  Portal utama & dokumentasi
+                </p>
+              </div>
+            </Link>
+          </div>
         </div>
 
         {/* Footer / Model Identifier & Collapse Button */}

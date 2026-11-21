@@ -11,6 +11,11 @@ import {
   Scale,
   Flame,
 } from "lucide-react";
+import {
+  GOLDEN_PLATE_DETECTIONS,
+  GOLDEN_PLATE_METADATA,
+} from "@/data/goldenPlateSample";
+import { getClassVisualConfig } from "@/constants/classes";
 
 export const HeroSection: React.FC = () => {
   return (
@@ -98,63 +103,35 @@ export const HeroSection: React.FC = () => {
             {/* Subtle Gradient Vignette */}
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-black/10 pointer-events-none" />
 
-            {/* Realistic Bounding Box Overlays (Exact Ground Truth Coordinates) */}
-            {/* Box 1: Aburi Salmon Nigiri */}
-            <div
-              style={{ left: "48.8%", top: "65.9%", width: "7.6%", height: "20.5%" }}
-              className="absolute border-2 border-orange-500 bg-orange-500/15 rounded-sm pointer-events-none"
-            >
-              <div className="absolute -top-5 left-0 px-1 py-0.2 text-[8px] font-mono font-bold rounded bg-slate-950/90 text-orange-300 border border-orange-500/60 whitespace-nowrap">
-                aburi_salmon 94%
-              </div>
-            </div>
-
-            {/* Box 2: Kani Nigiri */}
-            <div
-              style={{ left: "53.0%", top: "15.3%", width: "7.8%", height: "24.1%" }}
-              className="absolute border-2 border-amber-400 bg-amber-400/15 rounded-sm pointer-events-none"
-            >
-              <div className="absolute -top-5 left-0 px-1 py-0.2 text-[8px] font-mono font-bold rounded bg-slate-950/90 text-amber-300 border border-amber-400/60 whitespace-nowrap">
-                kani_nigiri 93%
-              </div>
-            </div>
-
-            {/* Box 3: Corn Mayo Gunkan */}
-            <div
-              style={{ left: "20.4%", top: "62.3%", width: "11.4%", height: "18.3%" }}
-              className="absolute border-2 border-yellow-400 bg-yellow-400/15 rounded-sm pointer-events-none"
-            >
-              <div className="absolute -top-5 left-0 px-1 py-0.2 text-[8px] font-mono font-bold rounded bg-slate-950/90 text-yellow-300 border border-yellow-400/60 whitespace-nowrap">
-                corn_mayo 91%
-              </div>
-            </div>
-
-            {/* Box 4: Tobiko Gunkan */}
-            <div
-              style={{ left: "24.7%", top: "15.7%", width: "11.2%", height: "12.2%" }}
-              className="absolute border-2 border-rose-500 bg-rose-500/15 rounded-sm pointer-events-none"
-            >
-              <div className="absolute -top-5 left-0 px-1 py-0.2 text-[8px] font-mono font-bold rounded bg-slate-950/90 text-rose-300 border border-rose-500/60 whitespace-nowrap">
-                tobiko_gunkan 83%
-              </div>
-            </div>
-
-            {/* Box 5: Kappa Maki */}
-            <div
-              style={{ left: "75.9%", top: "46.7%", width: "7.5%", height: "10.1%" }}
-              className="absolute border-2 border-emerald-400 bg-emerald-400/15 rounded-sm pointer-events-none"
-            >
-              <div className="absolute -top-5 left-0 px-1 py-0.2 text-[8px] font-mono font-bold rounded bg-slate-950/90 text-emerald-300 border border-emerald-400/60 whitespace-nowrap">
-                kappa_maki 89%
-              </div>
-            </div>
+            {/* Realistic Bounding Box Overlays (Exact Ground Truth Coordinates from Sample Data) */}
+            {GOLDEN_PLATE_DETECTIONS.slice(0, 5).map((det) => {
+              const visual = getClassVisualConfig(det.class);
+              return (
+                <div
+                  key={det.id}
+                  style={{
+                    left: `${det.bbox.left}%`,
+                    top: `${det.bbox.top}%`,
+                    width: `${det.bbox.width}%`,
+                    height: `${det.bbox.height}%`,
+                  }}
+                  className={`absolute border-2 ${visual.tailwind.border} ${visual.tailwind.bg} rounded-sm pointer-events-none`}
+                >
+                  <div
+                    className={`absolute -top-5 left-0 px-1 py-0.2 text-[8px] font-mono font-bold rounded bg-slate-950/90 ${visual.tailwind.text} border ${visual.tailwind.badgeBorder} whitespace-nowrap`}
+                  >
+                    {det.class.replace("_nigiri", "")} {Math.round(det.conf * 100)}%
+                  </div>
+                </div>
+              );
+            })}
 
             {/* Floating Live Inspection Card */}
             <div className="absolute bottom-3 left-3 right-3 p-3 rounded-2xl bg-white/95 dark:bg-[#0f172a]/95 backdrop-blur-md border border-slate-200/80 dark:border-slate-800 shadow-lg text-xs space-y-2">
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-1.5 font-semibold text-slate-800 dark:text-slate-100">
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500" />
-                  <span>Demo Deteksi Piring Komersial #0344</span>
+                  <span>Demo Deteksi Piring Komersial {GOLDEN_PLATE_METADATA.plateId}</span>
                 </div>
                 <span className="font-mono text-[10px] text-slate-400">
                   YOLOv8n Active
@@ -164,11 +141,11 @@ export const HeroSection: React.FC = () => {
               <div className="grid grid-cols-2 gap-2 pt-1 border-t border-slate-100 dark:border-slate-800/80 font-mono text-[11px]">
                 <div className="flex items-center gap-1 text-slate-600 dark:text-slate-300">
                   <Scale className="w-3 h-3 text-amber-500" />
-                  <span>Ref: 194.0 g (7 pcs)</span>
+                  <span>Ref: {GOLDEN_PLATE_METADATA.referenceWeightG.toFixed(1)} g ({GOLDEN_PLATE_METADATA.totalPieces} pcs)</span>
                 </div>
                 <div className="flex items-center gap-1 text-[#E15B46] font-bold text-right justify-end">
                   <Flame className="w-3 h-3" />
-                  <span>Est: 274.89 kcal (B2)</span>
+                  <span>Est: {GOLDEN_PLATE_METADATA.estimatedKcalB2.toFixed(2)} kcal (B2)</span>
                 </div>
               </div>
             </div>

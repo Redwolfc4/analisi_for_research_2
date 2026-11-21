@@ -11,6 +11,11 @@ import {
   InferenceAnalyzeResponse,
   ModelInfoResponse,
 } from "@/types/api";
+import {
+  MAX_FILE_SIZE_BYTES,
+  MAX_FILE_SIZE_MB,
+  isAllowedImageExtension,
+} from "@/constants/limits";
 
 const DEFAULT_API_BASE_URL =
   process.env.NEXT_PUBLIC_API_URL || "http://localhost:8008/api/v1";
@@ -71,20 +76,18 @@ export class SushiApiClient {
     signal?: AbortSignal
   ): Promise<InferenceAnalyzeResponse> {
     // Validate file type
-    const validExtensions = ["jpg", "jpeg", "png", "webp"];
-    const ext = file.name.split(".").pop()?.toLowerCase();
-    if (!ext || !validExtensions.includes(ext)) {
+    if (!isAllowedImageExtension(file.name)) {
+      const ext = file.name.split(".").pop()?.toLowerCase();
       throw new ApiError(
         `Format file tidak didukung: .${ext || "unknown"}. Gunakan JPG, PNG, atau WebP.`,
         { status: 400 }
       );
     }
 
-    // Validate size (max 15MB)
-    const maxBytes = 15 * 1024 * 1024;
-    if (file.size > maxBytes) {
+    // Validate size (max limit from constants)
+    if (file.size > MAX_FILE_SIZE_BYTES) {
       throw new ApiError(
-        `Ukuran file terlalu besar (${(file.size / (1024 * 1024)).toFixed(1)} MB). Batas maksimum adalah 15 MB.`,
+        `Ukuran file terlalu besar (${(file.size / (1024 * 1024)).toFixed(1)} MB). Batas maksimum adalah ${MAX_FILE_SIZE_MB} MB.`,
         { status: 413 }
       );
     }

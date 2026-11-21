@@ -7,153 +7,13 @@ import { ArrowRight, Layers, Cpu } from "lucide-react";
 import { SectionHeading } from "@/components/editorial/SectionHeading";
 import { Badge } from "@/components/ui/Badge";
 import { Button } from "@/components/ui/Button";
+import {
+  GOLDEN_PLATE_DETECTIONS,
+  GOLDEN_PLATE_METADATA,
+} from "@/data/goldenPlateSample";
+import { getClassVisualConfig } from "@/constants/classes";
 
 type PreviewMode = "detected" | "val_batch" | "raw";
-
-interface DetectionItem {
-  id: number;
-  class: string;
-  conf: number;
-  bbox: {
-    left: number;
-    top: number;
-    width: number;
-    height: number;
-  };
-  weightG: number;
-  kcal: number;
-  shariG: number;
-  toppingG: number;
-  toppingName: string;
-  noriG: number;
-  fdcId: string;
-  borderColor: string;
-  bgColor: string;
-  textColor: string;
-  badgeBorder: string;
-}
-
-const GOLDEN_PLATE_DETECTIONS: DetectionItem[] = [
-  {
-    id: 1,
-    class: "aburi_salmon_nigiri",
-    conf: 0.94,
-    bbox: { left: 48.8, top: 65.9, width: 7.6, height: 20.5 },
-    weightG: 34.0,
-    kcal: 55.12,
-    shariG: 20.0,
-    toppingG: 14.0,
-    toppingName: "Atlantic Salmon Seared",
-    noriG: 0.0,
-    fdcId: "FDC:175167",
-    borderColor: "border-orange-500",
-    bgColor: "bg-orange-500/15",
-    textColor: "text-orange-400",
-    badgeBorder: "border-orange-500/70",
-  },
-  {
-    id: 2,
-    class: "kani_nigiri",
-    conf: 0.93,
-    bbox: { left: 53.0, top: 15.3, width: 7.8, height: 24.1 },
-    weightG: 34.0,
-    kcal: 41.32,
-    shariG: 20.0,
-    toppingG: 13.0,
-    toppingName: "Surimi Imitation Crab",
-    noriG: 1.0,
-    fdcId: "FDC:174203",
-    borderColor: "border-amber-400",
-    bgColor: "bg-amber-400/15",
-    textColor: "text-amber-300",
-    badgeBorder: "border-amber-400/70",
-  },
-  {
-    id: 3,
-    class: "corn_mayo_gunkan",
-    conf: 0.91,
-    bbox: { left: 20.4, top: 62.3, width: 11.4, height: 18.3 },
-    weightG: 36.0,
-    kcal: 68.40,
-    shariG: 19.0,
-    toppingG: 15.0,
-    toppingName: "Sweet Corn & Mayo",
-    noriG: 2.0,
-    fdcId: "FDC:169999",
-    borderColor: "border-yellow-400",
-    bgColor: "bg-yellow-400/15",
-    textColor: "text-yellow-300",
-    badgeBorder: "border-yellow-400/70",
-  },
-  {
-    id: 4,
-    class: "tobiko_gunkan",
-    conf: 0.83,
-    bbox: { left: 24.7, top: 15.7, width: 11.2, height: 12.2 },
-    weightG: 36.0,
-    kcal: 52.09,
-    shariG: 19.0,
-    toppingG: 15.0,
-    toppingName: "Fish Roe (Tobiko)",
-    noriG: 2.0,
-    fdcId: "FDC:175132",
-    borderColor: "border-rose-500",
-    bgColor: "bg-rose-500/15",
-    textColor: "text-rose-400",
-    badgeBorder: "border-rose-500/70",
-  },
-  {
-    id: 5,
-    class: "kappa_maki",
-    conf: 0.89,
-    bbox: { left: 75.9, top: 46.7, width: 7.5, height: 10.1 },
-    weightG: 18.0,
-    kcal: 19.32,
-    shariG: 12.0,
-    toppingG: 5.0,
-    toppingName: "Cucumber with Peel",
-    noriG: 1.0,
-    fdcId: "FDC:168409",
-    borderColor: "border-emerald-400",
-    bgColor: "bg-emerald-400/15",
-    textColor: "text-emerald-300",
-    badgeBorder: "border-emerald-400/70",
-  },
-  {
-    id: 6,
-    class: "kappa_maki",
-    conf: 0.88,
-    bbox: { left: 81.0, top: 52.1, width: 7.0, height: 11.0 },
-    weightG: 18.0,
-    kcal: 19.32,
-    shariG: 12.0,
-    toppingG: 5.0,
-    toppingName: "Cucumber with Peel",
-    noriG: 1.0,
-    fdcId: "FDC:168409",
-    borderColor: "border-emerald-400",
-    bgColor: "bg-emerald-400/15",
-    textColor: "text-emerald-300",
-    badgeBorder: "border-emerald-400/70",
-  },
-  {
-    id: 7,
-    class: "kappa_maki",
-    conf: 0.88,
-    bbox: { left: 81.4, top: 41.1, width: 7.1, height: 11.3 },
-    weightG: 18.0,
-    kcal: 19.32,
-    shariG: 12.0,
-    toppingG: 5.0,
-    toppingName: "Cucumber with Peel",
-    noriG: 1.0,
-    fdcId: "FDC:168409",
-    borderColor: "border-emerald-400",
-    bgColor: "bg-emerald-400/15",
-    textColor: "text-emerald-300",
-    badgeBorder: "border-emerald-400/70",
-  },
-];
 
 export const InteractiveDetectionPreview: React.FC = () => {
   const [mode, setMode] = useState<PreviewMode>("detected");
@@ -228,6 +88,7 @@ export const InteractiveDetectionPreview: React.FC = () => {
                 {/* 7 Exact Bounding Boxes matching YOLOv8n E2 Ground Truth */}
                 {GOLDEN_PLATE_DETECTIONS.map((det) => {
                   const isHovered = hoveredId === det.id;
+                  const visual = getClassVisualConfig(det.class);
                   return (
                     <div
                       key={det.id}
@@ -240,8 +101,8 @@ export const InteractiveDetectionPreview: React.FC = () => {
                         height: `${det.bbox.height}%`,
                       }}
                       className={`absolute border-2 rounded transition-all cursor-pointer ${
-                        det.borderColor
-                      } ${det.bgColor} ${
+                        visual.tailwind.border
+                      } ${visual.tailwind.bg} ${
                         isHovered
                           ? "ring-2 ring-white scale-[1.03] z-30"
                           : "hover:ring-1 hover:ring-white z-10"
@@ -249,8 +110,8 @@ export const InteractiveDetectionPreview: React.FC = () => {
                     >
                       <div
                         className={`absolute -top-5 left-0 px-1.5 py-0.2 text-[9px] font-mono font-bold rounded bg-slate-950/95 shadow-md flex items-center gap-1 whitespace-nowrap border ${
-                          det.badgeBorder
-                        } ${det.textColor}`}
+                          visual.tailwind.badgeBorder
+                        } ${visual.tailwind.text}`}
                       >
                         <span>{det.class}</span>
                         <span className="font-extrabold">{det.conf.toFixed(2)}</span>
@@ -328,15 +189,21 @@ export const InteractiveDetectionPreview: React.FC = () => {
           <div className="grid grid-cols-3 gap-2.5">
             <div className="p-3 rounded-2xl bg-white dark:bg-[#0f172a] border border-slate-200/90 dark:border-slate-800 text-center space-y-1">
               <div className="text-[10px] uppercase font-semibold text-slate-500">Objek</div>
-              <div className="text-lg font-bold font-mono text-slate-900 dark:text-white">7 Pcs</div>
+              <div className="text-lg font-bold font-mono text-slate-900 dark:text-white">
+                {GOLDEN_PLATE_METADATA.totalPieces} Pcs
+              </div>
             </div>
             <div className="p-3 rounded-2xl bg-white dark:bg-[#0f172a] border border-slate-200/90 dark:border-slate-800 text-center space-y-1">
               <div className="text-[10px] uppercase font-semibold text-slate-500">Total Berat</div>
-              <div className="text-lg font-bold font-mono text-slate-900 dark:text-white">194.0 g</div>
+              <div className="text-lg font-bold font-mono text-slate-900 dark:text-white">
+                {GOLDEN_PLATE_METADATA.referenceWeightG.toFixed(1)} g
+              </div>
             </div>
             <div className="p-3 rounded-2xl bg-[#FFF1EE] dark:bg-rose-950/40 border border-[#FDBA74]/50 dark:border-rose-900/50 text-center space-y-1">
               <div className="text-[10px] uppercase font-semibold text-[#E15B46] dark:text-[#FF7A66]">Formula B2</div>
-              <div className="text-lg font-bold font-mono text-[#E15B46] dark:text-[#FF7A66]">274.89 kcal</div>
+              <div className="text-lg font-bold font-mono text-[#E15B46] dark:text-[#FF7A66]">
+                {GOLDEN_PLATE_METADATA.estimatedKcalB2.toFixed(2)} kcal
+              </div>
             </div>
           </div>
 
@@ -344,6 +211,7 @@ export const InteractiveDetectionPreview: React.FC = () => {
           <div className="space-y-2 font-mono text-xs max-h-[300px] overflow-y-auto pr-1">
             {GOLDEN_PLATE_DETECTIONS.map((det) => {
               const isHovered = hoveredId === det.id;
+              const visual = getClassVisualConfig(det.class);
               return (
                 <div
                   key={det.id}
@@ -357,7 +225,7 @@ export const InteractiveDetectionPreview: React.FC = () => {
                 >
                   <div className="flex items-center justify-between">
                     <span className="font-sans font-semibold text-slate-900 dark:text-white flex items-center gap-1.5">
-                      <span className={`w-2 h-2 rounded-full ${det.bgColor} ${det.borderColor} border`} />
+                      <span className={`w-2 h-2 rounded-full ${visual.tailwind.bg} ${visual.tailwind.border} border`} />
                       #{det.id} {det.class}
                     </span>
                     <span className="text-emerald-600 dark:text-emerald-400 font-bold">

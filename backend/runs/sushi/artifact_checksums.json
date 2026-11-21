@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "description": "Cryptographic integrity manifest for Sushi AI research artifacts",
+  "artifacts": {
+    "yolov8n_e2_stage2_weights": {
+      "relative_path": "runs/sushi/E2_stage2_private11/weights/best.pt",
+      "sha256": "43194cb25873d281f523b58ebb3d9c9d419f9d706e81d3dc9938f2f1124ef694",
+      "size_bytes": 6513130,
+      "exists": true
+    },
+    "yolov8n_e1_baseline_weights": {
+      "relative_path": "runs/sushi/E1_baseline_private11/weights/best.pt",
+      "sha256": "bd69c52e2973c5fe7f92bc5676e9c592cc46c703c803214a5d0bd29ecab5d51b",
+      "size_bytes": 6506154,
+      "exists": true
+    },
+    "yolov8n_e2_stage1_weights": {
+      "relative_path": "runs/sushi/E2_stage1_public10/weights/best.pt",
+      "sha256": "9d8588b470c591f38f410aeab6014e68d2559b0d577c138ead6275fbc72ed646",
+      "size_bytes": 6512554,
+      "exists": true
+    },
+    "nutrition_reference_schema": {
+      "relative_path": "data/schemas/nutrition_dataset_schema.csv",
+      "sha256": "807af67617feb62b2abc741a8bfc9d9579ba8361616497605c32a3ed46082b78",
+      "size_bytes": 7600,
+      "exists": true
+    },
+    "experiment_configuration": {
+      "relative_path": "configs/experiment_config.yaml",
+      "sha256": "82279a51c0ba94538a49a2f4fcc781e3022ce20845f2dedf157abc885cd88b59",
+      "size_bytes": 6779,
+      "exists": true
+    }
+  }
+}

@@ -3,6 +3,7 @@
 import React from "react";
 import { Sliders } from "lucide-react";
 import { AnalysisParameters, BaselineMethod } from "@/types/api";
+import { PARAMETER_BOUNDS } from "@/constants/parameters";
 
 interface ParameterControlDrawerProps {
   parameters: AnalysisParameters;
@@ -70,9 +71,9 @@ export const ParameterControlDrawer: React.FC<ParameterControlDrawerProps> = ({
           </div>
           <input
             type="range"
-            min={0.05}
-            max={0.95}
-            step={0.05}
+            min={PARAMETER_BOUNDS.confThresh.min}
+            max={PARAMETER_BOUNDS.confThresh.max}
+            step={PARAMETER_BOUNDS.confThresh.step}
             value={parameters.confThresh}
             onChange={(e) =>
               onChange({ confThresh: parseFloat(e.target.value) })
@@ -92,9 +93,9 @@ export const ParameterControlDrawer: React.FC<ParameterControlDrawerProps> = ({
           </div>
           <input
             type="range"
-            min={0.1}
-            max={0.9}
-            step={0.05}
+            min={PARAMETER_BOUNDS.iouThresh.min}
+            max={PARAMETER_BOUNDS.iouThresh.max}
+            step={PARAMETER_BOUNDS.iouThresh.step}
             value={parameters.iouThresh}
             onChange={(e) =>
               onChange({ iouThresh: parseFloat(e.target.value) })
@@ -114,9 +115,9 @@ export const ParameterControlDrawer: React.FC<ParameterControlDrawerProps> = ({
           </div>
           <input
             type="range"
-            min={0.1}
-            max={0.8}
-            step={0.05}
+            min={PARAMETER_BOUNDS.containmentThresh.min}
+            max={PARAMETER_BOUNDS.containmentThresh.max}
+            step={PARAMETER_BOUNDS.containmentThresh.step}
             value={parameters.containmentThresh}
             onChange={(e) =>
               onChange({ containmentThresh: parseFloat(e.target.value) })

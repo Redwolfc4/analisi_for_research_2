@@ -102,74 +102,32 @@ export function transformBoundingBox(
   };
 }
 
+import {
+  getClassColor as getCanonicalClassColor,
+  CANONICAL_CLASSES,
+} from "@/constants/classes";
+
 /**
  * Color mapping palette for canonical Private11 sushi classes.
- * Consistent, distinct, and high-contrast on dark backgrounds.
+ * Unified with the single authoritative source of truth in `@/constants/classes`.
  */
-export const CLASS_COLOR_MAP: Record<string, { border: string; bg: string; text: string }> = {
-  salmon_nigiri: {
-    border: "border-orange-500",
-    bg: "bg-orange-500/20",
-    text: "text-orange-400",
-  },
-  aburi_salmon_nigiri: {
-    border: "border-amber-500",
-    bg: "bg-amber-500/20",
-    text: "text-amber-400",
-  },
-  tamago_nigiri: {
-    border: "border-yellow-400",
-    bg: "bg-yellow-400/20",
-    text: "text-yellow-300",
-  },
-  tuna_maki: {
-    border: "border-red-500",
-    bg: "bg-red-500/20",
-    text: "text-red-400",
-  },
-  tobiko_gunkan: {
-    border: "border-rose-500",
-    bg: "bg-rose-500/20",
-    text: "text-rose-400",
-  },
-  inari_sushi: {
-    border: "border-yellow-600",
-    bg: "bg-yellow-600/20",
-    text: "text-yellow-500",
-  },
-  kani_nigiri: {
-    border: "border-pink-500",
-    bg: "bg-pink-500/20",
-    text: "text-pink-400",
-  },
-  saba_nigiri: {
-    border: "border-blue-400",
-    bg: "bg-blue-400/20",
-    text: "text-blue-300",
-  },
-  ebi_nigiri: {
-    border: "border-cyan-400",
-    bg: "bg-cyan-400/20",
-    text: "text-cyan-300",
-  },
-  unagi_nigiri: {
-    border: "border-amber-700",
-    bg: "bg-amber-700/20",
-    text: "text-amber-600",
-  },
-  gunkan_nori: {
-    border: "border-emerald-500 border-dashed",
-    bg: "bg-emerald-500/10",
-    text: "text-emerald-400",
-  },
-};
-
-export function getClassColor(className: string) {
-  return (
-    CLASS_COLOR_MAP[className] || {
-      border: "border-sky-400",
-      bg: "bg-sky-400/20",
-      text: "text-sky-300",
-    }
+export const CLASS_COLOR_MAP: Record<string, { border: string; bg: string; text: string }> =
+  Object.fromEntries(
+    Object.entries(CANONICAL_CLASSES).map(([key, val]) => [
+      key,
+      {
+        border: val.tailwind.border,
+        bg: val.tailwind.bg,
+        text: val.tailwind.text,
+      },
+    ])
   );
+
+export function getClassColor(className: string): {
+  border: string;
+  bg: string;
+  text: string;
+} {
+  return getCanonicalClassColor(className);
 }
+

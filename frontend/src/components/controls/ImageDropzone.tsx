@@ -3,6 +3,12 @@
 import React, { useState, useRef, DragEvent, ChangeEvent } from "react";
 import { Upload, Image as ImageIcon, X, AlertTriangle } from "lucide-react";
 import { Button } from "@/components/ui/Button";
+import {
+  MAX_FILE_SIZE_BYTES,
+  MAX_FILE_SIZE_MB,
+  isAllowedImageExtension,
+  ALLOWED_IMAGE_MIME_TYPES,
+} from "@/constants/limits";
 
 interface ImageDropzoneProps {
   selectedFile: File | null;
@@ -23,18 +29,18 @@ export const ImageDropzone: React.FC<ImageDropzoneProps> = ({
 
   const validateAndSetFile = (file: File) => {
     setValidationError(null);
-    const validTypes = ["image/jpeg", "image/png", "image/webp"];
-    const ext = file.name.split(".").pop()?.toLowerCase();
 
-    if (!validTypes.includes(file.type) && !["jpg", "jpeg", "png", "webp"].includes(ext || "")) {
+    const isMimeValid = (ALLOWED_IMAGE_MIME_TYPES as readonly string[]).includes(file.type);
+    const isExtValid = isAllowedImageExtension(file.name);
+
+    if (!isMimeValid && !isExtValid) {
       setValidationError("Format file tidak didukung. Harap unggah berkas format JPG, PNG, atau WebP.");
       return;
     }
 
-    const maxBytes = 15 * 1024 * 1024; // 15 MB
-    if (file.size > maxBytes) {
+    if (file.size > MAX_FILE_SIZE_BYTES) {
       setValidationError(
-        `Ukuran file (${(file.size / (1024 * 1024)).toFixed(1)} MB) melebihi batas 15 MB.`
+        `Ukuran file (${(file.size / (1024 * 1024)).toFixed(1)} MB) melebihi batas ${MAX_FILE_SIZE_MB} MB.`
       );
       return;
     }

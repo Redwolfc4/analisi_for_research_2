@@ -5,7 +5,9 @@ import { useSushiInference } from "@/hooks/useSushiInference";
 import { apiClient } from "@/lib/api-client";
 import { HealthResponse, ModelInfoResponse } from "@/types/api";
 import { Header } from "@/components/layout/Header";
-import { Sidebar, StudioTab } from "@/components/layout/Sidebar";
+import { Sidebar } from "@/components/layout/Sidebar";
+import { useStudioStore } from "@/stores/useStudioStore";
+import { useStudioStore } from "@/stores/useStudioStore";
 import { DashboardView } from "@/views/DashboardView";
 import { AnalysisView } from "@/views/AnalysisView";
 import { TrainDataView } from "@/views/TrainDataView";
@@ -31,14 +33,19 @@ export default function DashboardStudioPage() {
     setSelectedClassFilter,
   } = useSushiInference();
 
-  const [activeTab, setActiveTab] = useState<StudioTab>("analysis");
-  const [isSidebarCollapsed, setIsSidebarCollapsed] = useState(false);
-  const [isMobileSidebarOpen, setIsMobileSidebarOpen] = useState(false);
+  // Global UI Store (Zustand)
+  const activeTab = useStudioStore((s) => s.activeTab);
+  const setActiveTab = useStudioStore((s) => s.setActiveTab);
+  const isSidebarCollapsed = useStudioStore((s) => s.isSidebarCollapsed);
+  const toggleSidebarCollapse = useStudioStore((s) => s.toggleSidebarCollapse);
+  const isMobileSidebarOpen = useStudioStore((s) => s.isMobileSidebarOpen);
+  const setMobileSidebarOpen = useStudioStore((s) => s.setMobileSidebarOpen);
+  const isExportDialogOpen = useStudioStore((s) => s.isExportDialogOpen);
+  const setIsExportDialogOpen = useStudioStore((s) => s.setIsExportDialogOpen);
 
   const [backendHealth, setBackendHealth] = useState<HealthResponse | null>(null);
   const [modelInfo, setModelInfo] = useState<ModelInfoResponse | null>(null);
   const [isHealthChecking, setIsHealthChecking] = useState(false);
-  const [isExportDialogOpen, setIsExportDialogOpen] = useState(false);
   const [isAnalyzingSample, setIsAnalyzingSample] = useState(false);
 
   // Poll backend health & model info
@@ -105,7 +112,8 @@ export default function DashboardStudioPage() {
         }
         onOpenExportDialog={() => setIsExportDialogOpen(true)}
         canExport={Boolean(result)}
-        onToggleSidebar={() => setIsMobileSidebarOpen((prev) => !prev)}
+        onToggleSidebar={() => setMobileSidebarOpen(!isMobileSidebarOpen)}
+        isSidebarOpen={isMobileSidebarOpen}
       />
 
       {/* Internal Studio Workspace with Collapsible Sidebar */}
@@ -114,24 +122,26 @@ export default function DashboardStudioPage() {
           activeTab={activeTab}
           onSelectTab={setActiveTab}
           isOpen={isMobileSidebarOpen}
-          onCloseMobile={() => setIsMobileSidebarOpen(false)}
+          onCloseMobile={() => setMobileSidebarOpen(false)}
           isCollapsed={isSidebarCollapsed}
-          onToggleCollapse={() => setIsSidebarCollapsed((prev) => !prev)}
+          onToggleCollapse={toggleSidebarCollapse}
           hasActiveInference={Boolean(result)}
         />
 
         {/* Mobile Floating Studio Navigation Trigger */}
-        <button
-          onClick={() => setIsMobileSidebarOpen(true)}
-          className="lg:hidden fixed bottom-6 left-4 z-30 flex items-center gap-2 px-3.5 py-2.5 rounded-full bg-[#E15B46] text-white shadow-lg shadow-orange-500/25 active:scale-95 transition-all text-xs font-semibold"
-          aria-label="Buka navigasi studio"
-        >
-          <PanelLeft className="w-4 h-4" />
-          <span>Menu Studio</span>
-        </button>
+        {!isMobileSidebarOpen && (
+          <button
+            onClick={() => setMobileSidebarOpen(true)}
+            className="lg:hidden fixed bottom-6 left-4 z-30 flex items-center gap-2 px-3.5 py-2.5 rounded-full bg-[#E15B46] text-white shadow-lg shadow-orange-500/25 active:scale-95 transition-all text-xs font-semibold"
+            aria-label="Buka navigasi studio"
+          >
+            <PanelLeft className="w-4 h-4" />
+            <span>Menu Studio</span>
+          </button>
+        )}
 
         <main
-          className={`min-h-[calc(100vh-4rem)] transition-[padding] duration-300 ease-[cubic-bezier(0.2,0,0,1)] w-full min-w-0 ${
+          className={`min-h-[calc(100vh-5rem)] transition-[padding] duration-300 ease-[cubic-bezier(0.2,0,0,1)] w-full min-w-0 ${
             isSidebarCollapsed ? "lg:pl-20" : "lg:pl-64"
           }`}
         >

@@ -6,6 +6,8 @@ import {
   InferenceAnalyzeResponse,
 } from "@/types/api";
 import { apiClient, ApiError } from "@/lib/api-client";
+import { DEFAULT_ANALYSIS_PARAMETERS } from "@/constants/parameters";
+import { useStudioStore } from "@/stores/useStudioStore";
 
 export type InferenceStateStatus =
   | "idle"
@@ -34,12 +36,7 @@ export interface UseSushiInferenceReturn {
   setSelectedClassFilter: (cls: string) => void;
 }
 
-const DEFAULT_PARAMS: AnalysisParameters = {
-  confThresh: 0.25,
-  iouThresh: 0.45,
-  containmentThresh: 0.4,
-  baselineMethod: "B2",
-};
+const DEFAULT_PARAMS = DEFAULT_ANALYSIS_PARAMETERS;
 
 export function useSushiInference(): UseSushiInferenceReturn {
   const [status, setStatus] = useState<InferenceStateStatus>("idle");
@@ -48,9 +45,15 @@ export function useSushiInference(): UseSushiInferenceReturn {
   const [parameters, setParameters] = useState<AnalysisParameters>(DEFAULT_PARAMS);
   const [result, setResult] = useState<InferenceAnalyzeResponse | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [selectedDetectionId, setSelectedDetectionId] = useState<number | null>(null);
-  const [hoveredDetectionId, setHoveredDetectionId] = useState<number | null>(null);
-  const [selectedClassFilter, setSelectedClassFilter] = useState<string>("ALL");
+
+  // Global UI selection synchronized via Zustand
+  const selectedDetectionId = useStudioStore((s) => s.selectedDetectionId);
+  const hoveredDetectionId = useStudioStore((s) => s.hoveredDetectionId);
+  const selectedClassFilter = useStudioStore((s) => s.selectedClassFilter);
+  const setSelectedDetectionId = useStudioStore((s) => s.setSelectedDetectionId);
+  const setHoveredDetectionId = useStudioStore((s) => s.setHoveredDetectionId);
+  const setSelectedClassFilter = useStudioStore((s) => s.setSelectedClassFilter);
+  const resetSelection = useStudioStore((s) => s.resetSelection);
 
   const abortControllerRef = useRef<AbortController | null>(null);
 
@@ -76,11 +79,9 @@ export function useSushiInference(): UseSushiInferenceReturn {
     setSelectedFile(file);
     setResult(null);
     setError(null);
-    setSelectedDetectionId(null);
-    setHoveredDetectionId(null);
-    setSelectedClassFilter("ALL");
+    resetSelection();
     setStatus(file ? "idle" : "idle");
-  }, []);
+  }, [resetSelection]);
 
   const updateParameters = useCallback(
     (newParams: Partial<AnalysisParameters>) => {
@@ -96,11 +97,9 @@ export function useSushiInference(): UseSushiInferenceReturn {
     setSelectedFile(null);
     setResult(null);
     setError(null);
-    setSelectedDetectionId(null);
-    setHoveredDetectionId(null);
-    setSelectedClassFilter("ALL");
+    resetSelection();
     setStatus("idle");
-  }, []);
+  }, [resetSelection]);
 
   const runAnalysis = useCallback(async () => {
     if (!selectedFile) {
