@@ -9,7 +9,7 @@ test.describe("Sushi AI Studio - Responsive & Accessibility (Section F)", () => 
     page,
   }) => {
     await page.setViewportSize({ width: 375, height: 812 });
-    await page.goto("/");
+    await page.goto("/dashboard");
     await page.waitForLoadState("domcontentloaded");
 
     // 1. Verify zero horizontal overflow
@@ -45,7 +45,7 @@ test.describe("Sushi AI Studio - Responsive & Accessibility (Section F)", () => 
     page,
   }) => {
     await page.setViewportSize({ width: 768, height: 1024 });
-    await page.goto("/");
+    await page.goto("/dashboard");
     await page.waitForLoadState("domcontentloaded");
 
     // Check no horizontal overflow
@@ -74,7 +74,7 @@ test.describe("Sushi AI Studio - Responsive & Accessibility (Section F)", () => 
     page,
   }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
-    await page.goto("/");
+    await page.goto("/dashboard");
     await page.waitForLoadState("domcontentloaded");
 
     // 1. Two-column split layout check

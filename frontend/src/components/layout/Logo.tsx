@@ -38,7 +38,7 @@ export const Logo: React.FC<LogoProps> = ({
         </div>
         {showSubtitle && (
           <span className="text-[11px] font-medium text-slate-500 dark:text-slate-400 tracking-normal -mt-0.5">
-            Research & Vision Studio
+            Vision Studio
           </span>
         )}
       </div>

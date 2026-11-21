@@ -17,7 +17,7 @@ export const BaselineComparisonCard: React.FC<BaselineComparisonCardProps> = ({
           <BarChart3 className="w-4 h-4 text-sky-400" />
           <CardTitle>Perbandingan Antar-Metode Baseline (B0 / B1 / B2)</CardTitle>
         </div>
-        <span className="text-xs font-mono text-slate-500">Kajian Metodologis</span>
+        <span className="text-xs font-mono text-slate-500">Formula Komparasi Gizi</span>
       </CardHeader>
 
       <CardContent className="space-y-3">

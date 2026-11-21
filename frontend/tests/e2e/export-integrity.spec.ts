@@ -5,7 +5,7 @@ import path from "path";
 
 test.describe("Sushi AI Studio - Scientific Export Integrity & Golden Plate 0344 (Scenarios 19 - 20)", () => {
   test.beforeEach(async ({ page }) => {
-    await page.goto("/");
+    await page.goto("/dashboard");
     await page.waitForLoadState("domcontentloaded");
   });
 

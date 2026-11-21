@@ -11,7 +11,6 @@ import {
   Layers,
   Sparkles,
   ArrowRight,
-  FileCheck2,
   BookOpen,
   CheckCircle2,
   Activity,
@@ -35,7 +34,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   modelInfo,
 }) => {
   return (
-    <div className="space-y-8 animate-fadeIn">
+    <div className="w-full space-y-6 sm:space-y-8 animate-fadeIn">
       {/* Hero / Executive Overview Banner */}
       <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-white via-[#FFF9F6] to-white dark:from-[#0f172a] dark:via-[#131b2e] dark:to-[#0f172a] border border-[#FDBA74]/30 dark:border-slate-800 p-6 sm:p-8 lg:p-10 shadow-subtle dark:shadow-none">
         <div className="relative z-10 max-w-3xl space-y-4">
@@ -44,9 +43,6 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               <Sparkles className="w-3.5 h-3.5" />
               Sistem Deteksi & Estimasi Gizi Cerdas
             </span>
-            <Badge variant="outline" size="sm">
-              JOUTICA 2026 Publication
-            </Badge>
             <Badge
               variant={backendHealth?.model_loaded ? "success" : "danger"}
               size="sm"
@@ -79,10 +75,6 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               Buka Studio Analisis
               <ArrowRight className="w-4 h-4" />
             </Button>
-            <div className="text-xs text-slate-500 dark:text-slate-400 flex items-center gap-1.5 px-3 py-2">
-              <FileCheck2 className="w-4 h-4 text-[#E15B46]" />
-              <span>Status Metodologi: RECIPE_DERIVED_PROXY</span>
-            </div>
           </div>
         </div>
 
@@ -171,13 +163,13 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           <div>
             <h2 className="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
               <ImageIcon className="w-5 h-5 text-[#E15B46]" />
-              Uji Coba Cepat Sampel Penelitian
+              Uji Coba Cepat Sampel Piring Sushi
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Pilih foto piring sushi uji tervalidasi di bawah untuk langsung menguji visualizer & estimasi nutrisi B0/B1/B2.
+              Pilih foto piring sushi komersial di bawah untuk langsung menguji visualizer & kalkulasi nutrisi bahan.
             </p>
           </div>
-          <span className="text-xs font-mono text-slate-400">Dataset Ground Truth Evaluasi</span>
+          <span className="text-xs font-mono text-slate-400">Sampel Piring Demo</span>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -295,11 +287,11 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         </div>
       </section>
 
-      {/* Research Methodology Framework Card */}
+      {/* Nutrition Calculation Framework Card */}
       <section className="space-y-4">
         <h2 className="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
           <BookOpen className="w-5 h-5 text-[#E15B46]" />
-          Kerangka Metodologi & Dekonstruksi Gizi
+          Formula Kalkulasi & Dekonstruksi Gizi
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">

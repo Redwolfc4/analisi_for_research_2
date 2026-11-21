@@ -15,7 +15,7 @@ import { PlateBreakdownTable } from "@/components/plate/PlateBreakdownTable";
 import { BaselineComparisonCard } from "@/components/plate/BaselineComparisonCard";
 import { EnergyDistributionBar } from "@/components/plate/EnergyDistributionBar";
 import { IngredientDeconstructionSummary } from "@/components/plate/IngredientDeconstructionSummary";
-import { ScientificBanner } from "@/components/scientific/ScientificBanner";
+
 import { ScientificDiagnosticsPanel } from "@/components/scientific/ScientificDiagnosticsPanel";
 import { ExportExperimentDialog } from "@/components/export/ExportExperimentDialog";
 import { Button } from "@/components/ui/Button";
@@ -73,9 +73,7 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
   setSelectedClassFilter,
 }) => {
   return (
-    <div className="space-y-6 animate-fadeIn">
-      {/* Scientific Methodology Notice Banner */}
-      <ScientificBanner />
+    <div className="w-full space-y-6 animate-fadeIn">
 
       {/* Scientific Diagnostics & Audit Panel */}
       <ScientificDiagnosticsPanel
@@ -85,9 +83,9 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
       />
 
       {/* Main Workspace Layout */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start w-full">
         {/* Left Column: Visualizer & Controls (7 Cols on LG) */}
-        <section className="lg:col-span-7 space-y-4">
+        <section className="lg:col-span-7 space-y-6 w-full min-w-0">
           {/* Visualizer Canvas Area */}
           {previewUrl ? (
             <SushiCanvasVisualizer
@@ -154,7 +152,7 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
                   className="border-[#E15B46]/40 text-[#E15B46] hover:bg-[#FFF1EE] dark:hover:bg-rose-950/40"
                 >
                   <Download className="w-4 h-4 mr-1.5" />
-                  Ekspor Riset (JOUTICA)
+                  Ekspor Hasil Deteksi
                 </Button>
               )}
             </div>
@@ -203,7 +201,7 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
         </section>
 
         {/* Right Column: Calorie Dashboard & Breakdown (5 Cols on LG) */}
-        <section className="lg:col-span-5 space-y-4">
+        <section className="lg:col-span-5 space-y-6 w-full min-w-0">
           {result ? (
             <>
               {/* Plate Summary */}

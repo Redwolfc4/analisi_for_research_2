@@ -3,8 +3,8 @@ import { TEST_IMAGES } from "./fixtures";
 
 test.describe("Sushi AI Studio - Functional E2E Scenarios (Scenarios 1 - 18)", () => {
   test.beforeEach(async ({ page }) => {
-    // Navigate to studio home
-    await page.goto("/");
+    // Navigate to studio workspace
+    await page.goto("/dashboard");
     await page.waitForLoadState("domcontentloaded");
   });
 

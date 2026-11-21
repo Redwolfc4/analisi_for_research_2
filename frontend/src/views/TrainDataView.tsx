@@ -238,7 +238,7 @@ export const TrainDataView: React.FC = () => {
   });
 
   return (
-    <div className="space-y-8 animate-fadeIn">
+    <div className="w-full space-y-6 sm:space-y-8 animate-fadeIn">
       {/* View Header */}
       <div className="space-y-2">
         <div className="flex flex-wrap items-center gap-2">

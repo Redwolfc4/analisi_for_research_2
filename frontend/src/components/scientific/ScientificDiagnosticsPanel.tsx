@@ -5,14 +5,12 @@ import {
   ModelInfoResponse,
 } from "@/types/api";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/Card";
-import { Badge } from "@/components/ui/Badge";
 import {
   Cpu,
   ChevronDown,
   ChevronUp,
   Clock,
   Sliders,
-  Database,
   Eye,
 } from "lucide-react";
 
@@ -45,10 +43,7 @@ export const ScientificDiagnosticsPanel: React.FC<
       <CardHeader className="py-3 flex flex-row items-center justify-between cursor-pointer" onClick={() => setIsOpen(!isOpen)}>
         <div className="flex items-center gap-2">
           <Cpu className="w-4 h-4 text-sky-400" />
-          <CardTitle>Scientific Diagnostics & Inference Provenance</CardTitle>
-          <Badge variant="outline" size="sm">
-            JOUTICA Audit
-          </Badge>
+          <CardTitle>Diagnostik Model & Performa Inferensi</CardTitle>
         </div>
         <button
           type="button"
@@ -224,13 +219,7 @@ export const ScientificDiagnosticsPanel: React.FC<
             </p>
           </div>
 
-          {/* Scientific Provenance Notice */}
-          <div className="flex items-start gap-2.5 p-2.5 rounded bg-amber-950/20 border border-amber-900/40 text-[11px] text-amber-200/90 leading-relaxed">
-            <Database className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
-            <div>
-              <strong>Provenans Nutrisi & Bobot:</strong> Nilai kalori diturunkan secara deterministik dari tabel gizi resmi USDA FoodData Central & MEXT Japan Standard Tables of Food Composition. Estimasi gramasi berstatus proksi asumsi resep (<code className="text-amber-300 font-mono">UNVERIFIED_PORTION_ASSUMPTION</code>).
-            </div>
-          </div>
+
         </CardContent>
       )}
     </Card>

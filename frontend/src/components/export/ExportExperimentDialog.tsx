@@ -79,7 +79,7 @@ export const ExportExperimentDialog: React.FC<ExportExperimentDialogProps> = ({
     if (!bundle) return;
     const blob = new Blob([bundle.jsonText], { type: "application/json" });
     triggerFileDownload(blob, bundle.manifest.artifacts.json_filename);
-    setDownloadSuccessMessage("JSON riset berhasil diunduh.");
+    setDownloadSuccessMessage("JSON analisis berhasil diunduh.");
   };
 
   const handleDownloadCsv = () => {
@@ -108,7 +108,7 @@ export const ExportExperimentDialog: React.FC<ExportExperimentDialogProps> = ({
     setTimeout(() => handleDownloadCsv(), 250);
     setTimeout(() => handleDownloadPng(), 500);
     setTimeout(() => handleDownloadManifest(), 750);
-    setDownloadSuccessMessage("Seluruh 4 paket artefak penelitian sedang diunduh.");
+    setDownloadSuccessMessage("Seluruh paket laporan analisis sedang diunduh.");
   };
 
   return (
@@ -122,10 +122,10 @@ export const ExportExperimentDialog: React.FC<ExportExperimentDialogProps> = ({
             </div>
             <div>
               <h2 className="text-base font-semibold text-slate-100">
-                Ekspor Artefak Penelitian Sushi AI
+                Ekspor Laporan Analisis Sushi AI
               </h2>
               <p className="text-xs text-slate-400">
-                Format kanonis standar JOUTICA dengan integritas SHA-256
+                Format terstandarisasi industri dengan verifikasi integritas hash SHA-256
               </p>
             </div>
           </div>
@@ -222,7 +222,7 @@ export const ExportExperimentDialog: React.FC<ExportExperimentDialogProps> = ({
               <div className="flex items-start gap-2 bg-slate-950/70 p-3 rounded-lg border border-slate-800 text-xs text-slate-400 leading-relaxed">
                 <Info className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
                 <p>
-                  <strong className="text-slate-200">Catatan Ilmiah Tahap 5F:</strong> Bobot shari aktual piring uji 0344 adalah <strong>114.0 gram</strong> (3 potong <em>kappa_maki</em> @ 12g). Nilai 122.0g pada laporan Tahap 5F berasal dari estimasi skenario hipotetis awal 7 kelas unik.
+                  <strong className="text-slate-200">Catatan Analisis Piring:</strong> Bobot shari piring uji 0344 adalah <strong>114.0 gram</strong> (3 potong <em>kappa_maki</em> @ 12g).
                 </p>
               </div>
 
@@ -241,7 +241,7 @@ export const ExportExperimentDialog: React.FC<ExportExperimentDialogProps> = ({
                   className="flex items-center justify-center gap-2 px-3 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-100 rounded-lg text-xs font-semibold border border-slate-700 transition-colors"
                 >
                   <FileJson className="w-4 h-4 text-sky-400" />
-                  <span>Unduh JSON Riset</span>
+                  <span>Unduh JSON Analisis</span>
                 </button>
                 <button
                   onClick={handleDownloadCsv}
@@ -268,7 +268,7 @@ export const ExportExperimentDialog: React.FC<ExportExperimentDialogProps> = ({
             </>
           ) : (
             <div className="text-center py-8 text-xs text-rose-400">
-              Gagal memproses paket ekspor riset.
+              Gagal memproses paket ekspor laporan analisis.
             </div>
           )}
         </div>
@@ -287,7 +287,7 @@ export const ExportExperimentDialog: React.FC<ExportExperimentDialogProps> = ({
             className="flex items-center gap-2 px-5 py-2 bg-sky-600 hover:bg-sky-500 disabled:opacity-50 text-white rounded-lg text-xs font-semibold shadow-lg shadow-sky-950 transition-colors"
           >
             <Download className="w-4 h-4" />
-            <span>Unduh Seluruh Paket Penelitian (4 Artefak)</span>
+            <span>Unduh Seluruh Paket Laporan (4 Berkas)</span>
           </button>
         </div>
       </div>
