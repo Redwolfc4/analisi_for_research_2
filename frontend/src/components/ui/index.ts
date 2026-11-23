@@ -5,4 +5,5 @@ export * from "./Table";
 export * from "./Alert";
 export * from "./EmptyState";
 export * from "./Progress";
+export * from "./Modal";
 

@@ -4,6 +4,14 @@ import { Table, TableHeader, TableBody, TableRow, TableHead, TableCell } from "@
 import { Alert, AlertTitle, AlertDescription } from "@/components/ui/Alert";
 import { EmptyState } from "@/components/ui/EmptyState";
 import { Progress } from "@/components/ui/Progress";
+import {
+  Modal,
+  ModalHeader,
+  ModalTitle,
+  ModalDescription,
+  ModalBody,
+  ModalFooter,
+} from "@/components/ui/Modal";
 import { IngredientBreakdownGrid } from "@/components/plate/IngredientBreakdownGrid";
 import { PlateDetectionRow } from "@/components/plate/PlateDetectionRow";
 import { PlateBreakdownTable } from "@/components/plate/PlateBreakdownTable";
@@ -138,5 +146,50 @@ describe("Decomposed Plate Components Suite", () => {
     });
 
     expect(React.isValidElement(tableElement)).toBe(true);
+  });
+
+  it("should construct and render Modal with Header, Body, and Footer", () => {
+    const modalElement = React.createElement(
+      Modal,
+      {
+        isOpen: true,
+        onClose: () => {},
+        size: "3xl",
+      },
+      React.createElement(
+        ModalHeader,
+        { onClose: () => {} },
+        React.createElement(ModalTitle, null, "Detail Resep Kanonis"),
+        React.createElement(ModalDescription, null, "Subtitel spesifikasi bahan")
+      ),
+      React.createElement(
+        ModalBody,
+        null,
+        React.createElement("p", null, "Konten spesifikasi dekonstruksi")
+      ),
+      React.createElement(
+        ModalFooter,
+        null,
+        React.createElement("button", null, "Tutup")
+      )
+    );
+
+    expect(React.isValidElement(modalElement)).toBe(true);
+    expect(Modal.Header).toBeDefined();
+    expect(Modal.Title).toBeDefined();
+    expect(Modal.Description).toBeDefined();
+    expect(Modal.Body).toBeDefined();
+    expect(Modal.Footer).toBeDefined();
+  });
+
+  it("should construct Modal element with closed state", () => {
+    const closedModalElement = React.createElement(Modal, {
+      isOpen: false,
+      onClose: () => {},
+      children: React.createElement("div", null, "Hidden"),
+    });
+
+    expect(React.isValidElement(closedModalElement)).toBe(true);
+    expect(closedModalElement.props.isOpen).toBe(false);
   });
 });

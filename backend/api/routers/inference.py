@@ -50,11 +50,15 @@ async def analyze_sushi_image(
         default=BaselineMethodEnum.B2,
         description="Baseline calorie estimation formulation (B0, B1, or B2)",
     ),
+    auto_mode: bool = Form(
+        default=True,
+        description="Whether Autonomous Adaptive AI Mode is enabled for zero-effort calibration",
+    ),
 ):
     """
     Executes end-to-end sushi analysis:
     1. Validates and decodes uploaded image.
-    2. Runs YOLOv8n E2 Stage 2 object detection.
+    2. Runs Autonomous Adaptive YOLOv8 object detection.
     3. Executes hierarchical suppression and anti-double counting.
     4. Calculates recipe-derived baseline calories (B0, B1, B2).
     5. Returns structured detections, component deconstruction, and provenance metadata.
@@ -91,12 +95,14 @@ async def analyze_sushi_image(
 
     height, width, channels = img_bgr.shape
 
-    # 4. Run YOLO object detection via singleton service in worker threadpool (non-blocking)
+    # 4. Run Autonomous YOLO object detection via singleton service in worker threadpool (non-blocking)
     yolo_service = YoloInferenceService.get_instance()
-    raw_detections, inference_duration_ms = await run_in_threadpool(
+    raw_detections, inference_duration_ms, diagnostics = await run_in_threadpool(
         yolo_service.predict,
         image_bgr=img_bgr,
         conf_thresh=conf_thresh,
+        auto_mode=auto_mode,
+        return_diagnostics=True,
     )
 
     # 5. Process plate through Calorie Engine in worker threadpool (non-blocking)
@@ -124,6 +130,8 @@ async def analyze_sushi_image(
             height=height,
             channels=channels,
             inference_time_ms=inference_duration_ms,
+            scale_factor=diagnostics.get("scale_factor", 1.0),
+            is_auto_adapted=diagnostics.get("is_auto_adapted", False),
         ),
         parameters=InferenceParametersResponse(
             model_checkpoint=settings.CHECKPOINT_RELATIVE_PATH,
@@ -131,6 +139,9 @@ async def analyze_sushi_image(
             conf_thresh=round(conf_thresh, 4),
             iou_thresh=round(iou_thresh, 4),
             containment_thresh=round(containment_thresh, 4),
+            auto_mode=auto_mode,
+            adaptation_strategy=diagnostics.get("strategy", "direct"),
+            effective_conf_thresh=diagnostics.get("effective_conf_thresh", conf_thresh),
         ),
         summary=plate_results["summary"],
         baseline_comparison=plate_results["baseline_comparison"],

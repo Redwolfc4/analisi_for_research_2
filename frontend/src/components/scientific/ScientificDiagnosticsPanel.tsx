@@ -54,6 +54,29 @@ export const ScientificDiagnosticsPanel: React.FC<
 
       {isOpen && (
         <CardContent className="space-y-5 p-5 pt-2">
+          {/* Autonomous AI Adaptation Banner */}
+          {inferenceResult?.image_metadata?.is_auto_adapted && (
+            <div className="bg-emerald-500/10 border border-emerald-500/30 p-3.5 rounded-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs sm:text-sm">
+              <div className="flex items-center gap-2.5">
+                <span className="flex h-2.5 w-2.5 rounded-full bg-emerald-500 animate-ping shrink-0" />
+                <div>
+                  <span className="font-bold text-emerald-800 dark:text-emerald-300 mr-1.5">
+                    Mode Otonom AI Aktif (Auto-Adaptive Engine):
+                  </span>
+                  <span className="text-emerald-700 dark:text-emerald-400">
+                    Citra beresolusi mini terdeteksi ({inferenceResult.image_metadata.width}×{inferenceResult.image_metadata.height} px). Rekonstruksi skala {inferenceResult.image_metadata.scale_factor ?? 1}× diterapkan secara transparan via strategi:{" "}
+                    <code className="bg-emerald-500/20 px-1.5 py-0.5 rounded font-mono font-bold">
+                      {inferenceResult.parameters?.adaptation_strategy || "auto_scale_lanczos"}
+                    </code>.
+                  </span>
+                </div>
+              </div>
+              <span className="px-2.5 py-1 bg-emerald-600 text-white rounded-lg font-bold text-xs shrink-0 shadow-sm">
+                Auto-Calibrated ⚡
+              </span>
+            </div>
+          )}
+
           {/* Metadata Grid */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3.5 text-xs font-mono">
             {/* Architecture */}

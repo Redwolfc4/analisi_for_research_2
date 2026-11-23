@@ -54,6 +54,35 @@ export interface ProgressProps extends React.HTMLAttributes<HTMLDivElement> {
   indicatorClassName?: string;
 }
 
+// --- Modal Primitives ---
+
+export type ModalSize = "sm" | "md" | "lg" | "xl" | "2xl" | "3xl" | "4xl" | "5xl" | "full";
+
+export interface ModalProps extends React.HTMLAttributes<HTMLDivElement> {
+  isOpen: boolean;
+  onClose: () => void;
+  children?: React.ReactNode;
+  size?: ModalSize;
+  closeOnOverlayClick?: boolean;
+  closeOnEsc?: boolean;
+  overlayClassName?: string;
+}
+
+export interface ModalHeaderProps extends React.HTMLAttributes<HTMLDivElement> {
+  onClose?: () => void;
+  showCloseButton?: boolean;
+}
+
+export interface ModalTitleProps extends React.HTMLAttributes<HTMLHeadingElement> {
+  as?: "h1" | "h2" | "h3" | "h4" | "h5" | "h6";
+}
+
+export interface ModalDescriptionProps extends React.HTMLAttributes<HTMLParagraphElement> {}
+
+export interface ModalBodyProps extends React.HTMLAttributes<HTMLDivElement> {}
+
+export interface ModalFooterProps extends React.HTMLAttributes<HTMLDivElement> {}
+
 // --- Common & Composite Primitives ---
 
 export type MetricVariant = "default" | "primary" | "warning" | "success" | "accent";

@@ -11,12 +11,16 @@ import {
   Award,
   Layers,
   TrendingUp,
+  Info,
+  MousePointerClick,
 } from "lucide-react";
+import { RecipeDetailModal } from "@/components/recipe/RecipeDetailModal";
 
 import {
   SUSHI_RECIPES,
   PUBLIC10_CLASSES,
   RecipeRow,
+  Public10Component,
 } from "@/data/sushiRecipes";
 
 const RECIPE_DATA: RecipeRow[] = SUSHI_RECIPES;
@@ -27,6 +31,23 @@ export const TrainDataView: React.FC = () => {
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState<string>("ALL");
   const [activeDatasetTab, setActiveDatasetTab] = useState<"private11" | "public10">("private11");
+
+  // Modal inspection state
+  const [selectedRecipeForModal, setSelectedRecipeForModal] = useState<RecipeRow | null>(null);
+  const [selectedPublic10ForModal, setSelectedPublic10ForModal] = useState<Public10Component | null>(null);
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
+  const handleOpenRecipeDetail = (r: RecipeRow) => {
+    setSelectedRecipeForModal(r);
+    setSelectedPublic10ForModal(null);
+    setIsModalOpen(true);
+  };
+
+  const handleOpenPublic10Detail = (c: Public10Component) => {
+    setSelectedRecipeForModal(null);
+    setSelectedPublic10ForModal(c);
+    setIsModalOpen(true);
+  };
 
   const filteredRecipes = RECIPE_DATA.filter((item) => {
     const matchesSearch =
@@ -158,10 +179,16 @@ export const TrainDataView: React.FC = () => {
 
         {activeDatasetTab === "private11" ? (
           <Card>
-            <CardHeader className="py-3 flex flex-row items-center justify-between">
-              <div className="flex items-center gap-2">
-                <Layers className="w-4 h-4 text-[#E15B46]" />
-                <CardTitle>Spesifikasi Resep & Dekonstruksi Porsi Kanonis (Private11)</CardTitle>
+            <CardHeader className="py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div className="flex flex-col sm:flex-row sm:items-center gap-2">
+                <div className="flex items-center gap-2">
+                  <Layers className="w-4 h-4 text-[#E15B46]" />
+                  <CardTitle>Spesifikasi Resep &amp; Dekonstruksi Porsi Kanonis (Private11)</CardTitle>
+                </div>
+                <span className="text-[11px] text-slate-500 dark:text-slate-400 font-normal hidden xl:inline-flex items-center gap-1 bg-slate-100 dark:bg-slate-800/80 px-2 py-0.5 rounded-full border border-slate-200/60 dark:border-slate-700/60">
+                  <MousePointerClick className="w-3 h-3 text-[#E15B46]" />
+                  Klik 2x baris / tombol Detail
+                </span>
               </div>
               <div className="flex items-center gap-2">
                 {/* Search Input */}
@@ -206,16 +233,19 @@ export const TrainDataView: React.FC = () => {
                     <th className="py-2.5 px-4 font-medium text-right">B2 Energi</th>
                     <th className="py-2.5 px-4 font-medium text-right">Densitas B1</th>
                     <th className="py-2.5 px-4 font-medium text-center">Ground Truth FDC</th>
+                    <th className="py-2.5 px-4 font-medium text-center">Aksi</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100 dark:divide-slate-800/80">
                   {filteredRecipes.map((r) => (
                     <tr
                       key={r.classId}
-                      className="hover:bg-slate-50/80 dark:hover:bg-slate-800/40 transition-colors"
+                      onDoubleClick={() => handleOpenRecipeDetail(r)}
+                      className="hover:bg-orange-50/50 dark:hover:bg-slate-800/50 transition-colors cursor-pointer group"
+                      title="Klik 2x untuk melihat rincian spesifikasi resep"
                     >
                       <td className="py-3 px-4 font-mono text-slate-400">{r.classId}</td>
-                      <td className="py-3 px-4 font-mono font-medium text-slate-900 dark:text-slate-100">
+                      <td className="py-3 px-4 font-mono font-medium text-slate-900 dark:text-slate-100 group-hover:text-[#E15B46] transition-colors">
                         {r.canonicalClass}
                       </td>
                       <td className="py-3 px-4">
@@ -252,6 +282,20 @@ export const TrainDataView: React.FC = () => {
                           {r.fdcIdTopping}
                         </span>
                       </td>
+                      <td className="py-3 px-4 text-center">
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            handleOpenRecipeDetail(r);
+                          }}
+                          className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-[#E15B46] dark:text-[#FF7A66] bg-[#FFF1EE] dark:bg-rose-950/40 hover:bg-[#E15B46] hover:text-white dark:hover:bg-[#E15B46] dark:hover:text-white transition-all shadow-xs border border-[#FDBA74]/40 dark:border-rose-900/40 active:scale-95"
+                          title="Lihat Detail Spesifikasi Resep"
+                        >
+                          <Info className="w-3.5 h-3.5" />
+                          <span>Detail</span>
+                        </button>
+                      </td>
                     </tr>
                   ))}
                 </tbody>
@@ -260,12 +304,18 @@ export const TrainDataView: React.FC = () => {
           </Card>
         ) : (
           <Card>
-            <CardHeader className="py-3 flex flex-row items-center justify-between">
+            <CardHeader className="py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <div className="flex items-center gap-2">
                 <Database className="w-4 h-4 text-[#E15B46]" />
-                <CardTitle>Daftar Komponen Dasar & Pre-training (Public10)</CardTitle>
+                <CardTitle>Daftar Komponen Dasar &amp; Pre-training (Public10)</CardTitle>
               </div>
-              <span className="text-xs font-mono text-slate-400">10 Kelas Anatomi</span>
+              <div className="flex items-center gap-2">
+                <span className="text-[11px] text-slate-500 dark:text-slate-400 font-normal hidden sm:inline-flex items-center gap-1 bg-slate-100 dark:bg-slate-800/80 px-2 py-0.5 rounded-full border border-slate-200/60 dark:border-slate-700/60">
+                  <MousePointerClick className="w-3 h-3 text-[#E15B46]" />
+                  Klik 2x baris / tombol Detail
+                </span>
+                <span className="text-xs font-mono text-slate-400">10 Kelas Anatomi</span>
+              </div>
             </CardHeader>
             <CardContent className="p-0 overflow-x-auto">
               <table className="w-full text-left text-xs">
@@ -275,15 +325,18 @@ export const TrainDataView: React.FC = () => {
                     <th className="py-2.5 px-4 font-medium">Peran Anatomi</th>
                     <th className="py-2.5 px-4 font-medium">Nilai Energi Referensi</th>
                     <th className="py-2.5 px-4 font-medium">Sumber Ground Truth</th>
+                    <th className="py-2.5 px-4 font-medium text-center">Aksi</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100 dark:divide-slate-800/80">
                   {PUBLIC10_CLASSES.map((c) => (
                     <tr
                       key={c.name}
-                      className="hover:bg-slate-50/80 dark:hover:bg-slate-800/40 transition-colors"
+                      onDoubleClick={() => handleOpenPublic10Detail(c)}
+                      className="hover:bg-orange-50/50 dark:hover:bg-slate-800/50 transition-colors cursor-pointer group"
+                      title="Klik 2x untuk melihat rincian komponen"
                     >
-                      <td className="py-3 px-4 font-mono font-medium text-slate-900 dark:text-slate-100">
+                      <td className="py-3 px-4 font-mono font-medium text-slate-900 dark:text-slate-100 group-hover:text-[#E15B46] transition-colors">
                         {c.name}
                       </td>
                       <td className="py-3 px-4 text-slate-700 dark:text-slate-300">
@@ -296,6 +349,20 @@ export const TrainDataView: React.FC = () => {
                         <span className="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[10px] font-mono text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
                           {c.source}
                         </span>
+                      </td>
+                      <td className="py-3 px-4 text-center">
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            handleOpenPublic10Detail(c);
+                          }}
+                          className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium text-[#E15B46] dark:text-[#FF7A66] bg-[#FFF1EE] dark:bg-rose-950/40 hover:bg-[#E15B46] hover:text-white dark:hover:bg-[#E15B46] dark:hover:text-white transition-all shadow-xs border border-[#FDBA74]/40 dark:border-rose-900/40 active:scale-95"
+                          title="Lihat Detail Komponen"
+                        >
+                          <Info className="w-3.5 h-3.5" />
+                          <span>Detail</span>
+                        </button>
                       </td>
                     </tr>
                   ))}
@@ -323,6 +390,14 @@ export const TrainDataView: React.FC = () => {
           </strong>. Gramasi porsi mencerminkan standar piring sushi komersial (proksi asumsi resep terverifikasi).
         </p>
       </section>
+
+      {/* Interactive Recipe / Component Detail Modal */}
+      <RecipeDetailModal
+        recipe={selectedRecipeForModal}
+        publicComponent={selectedPublic10ForModal}
+        isOpen={isModalOpen}
+        onClose={() => setIsModalOpen(false)}
+      />
     </div>
   );
 };

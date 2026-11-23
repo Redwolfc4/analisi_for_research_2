@@ -96,6 +96,9 @@ export class SushiApiClient {
     formData.append("iou_thresh", params.iouThresh.toString());
     formData.append("containment_thresh", params.containmentThresh.toString());
     formData.append("baseline_method", params.baselineMethod);
+    if (params.autoMode !== undefined) {
+      formData.append("auto_mode", params.autoMode.toString());
+    }
 
     const startTime = performance.now();
     const url = `${this.baseUrl}/inference/analyze`;

@@ -101,6 +101,8 @@ class ImageMetadataResponse(BaseModel):
     height: int
     channels: int
     inference_time_ms: float
+    scale_factor: float = Field(default=1.0, description="Autonomous scaling ratio applied during preprocessing")
+    is_auto_adapted: bool = Field(default=False, description="Whether autonomous adaptive processing was triggered")
 
 
 class InferenceParametersResponse(BaseModel):
@@ -111,6 +113,9 @@ class InferenceParametersResponse(BaseModel):
     conf_thresh: float
     iou_thresh: float
     containment_thresh: float
+    auto_mode: bool = Field(default=True, description="Whether Autonomous AI Mode is enabled")
+    adaptation_strategy: str = Field(default="direct", description="Autonomous calibration strategy applied")
+    effective_conf_thresh: Optional[float] = Field(default=None, description="Actual confidence threshold utilized")
 
 
 class InferenceAnalyzeResponse(BaseModel):

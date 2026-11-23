@@ -95,6 +95,8 @@ export interface ImageMetadataResponse {
   height: number;
   channels: number;
   inference_time_ms: number;
+  scale_factor?: number;
+  is_auto_adapted?: boolean;
 }
 
 export interface InferenceParametersResponse {
@@ -103,6 +105,9 @@ export interface InferenceParametersResponse {
   conf_thresh: number;
   iou_thresh: number;
   containment_thresh: number;
+  auto_mode?: boolean;
+  adaptation_strategy?: string;
+  effective_conf_thresh?: number | null;
 }
 
 export interface ClientPerformanceMetrics {
@@ -158,6 +163,7 @@ export interface AnalysisParameters {
   iouThresh: number;
   containmentThresh: number;
   baselineMethod: BaselineMethod;
+  autoMode?: boolean;
 }
 
 export interface ApiClientOptions {
