@@ -24,6 +24,7 @@ import {
   RotateCcw,
   Download,
   Microscope,
+  Loader2,
 } from "lucide-react";
 
 export const AnalysisView: React.FC<AnalysisViewProps> = ({
@@ -85,7 +86,7 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
               variant="outline"
               size="sm"
               onClick={reset}
-              disabled={!selectedFile && !result}
+              disabled={isLoading || (!selectedFile && !result)}
               className="text-slate-600 dark:text-slate-400"
             >
               <RotateCcw className="w-4 h-4 mr-1.5" />
@@ -131,6 +132,7 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
               onHoverDetection={activeSetHoveredId}
               selectedClassFilter={activeClassFilter}
               onClassFilterChange={activeSetClassFilter}
+              isLoading={isLoading}
             />
           ) : (
             <EmptyState
@@ -190,7 +192,22 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
 
         {/* Right Column: Calorie Dashboard & Breakdown (5 Cols on LG) */}
         <section className="lg:col-span-5 space-y-6 w-full min-w-0">
-          {result ? (
+          {isLoading ? (
+            <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#0f172a]/60 p-8 text-center space-y-4 shadow-subtle dark:shadow-none transition-colors">
+              <div className="w-14 h-14 rounded-2xl bg-[#FFF1EE] dark:bg-rose-950/40 flex items-center justify-center mx-auto text-[#E15B46]">
+                <Activity className="w-7 h-7 animate-pulse text-[#E15B46]" />
+              </div>
+              <div className="space-y-1.5">
+                <h3 className="text-sm font-semibold text-slate-800 dark:text-slate-200 flex items-center justify-center gap-2">
+                  <Loader2 className="w-4 h-4 text-[#E15B46] animate-spin" />
+                  <span>Memproses Dekonstruksi Nutrisi...</span>
+                </h3>
+                <p className="text-xs text-slate-500 dark:text-slate-400 max-w-xs mx-auto leading-relaxed">
+                  Menghitung estimasi kalori B0/B1/B2, asosiasi spasial anti-double counting, dan pembagian makronutrisi dari bounding box.
+                </p>
+              </div>
+            </div>
+          ) : result ? (
             <>
               {/* Plate Summary */}
               <PlateSummaryCard

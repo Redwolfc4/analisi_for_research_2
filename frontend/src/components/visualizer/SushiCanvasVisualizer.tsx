@@ -6,7 +6,7 @@ import {
   getClassColor,
 } from "@/lib/coordinate-math";
 import { Badge } from "@/components/ui/Badge";
-import { Eye, EyeOff, Layers, Filter } from "lucide-react";
+import { Eye, EyeOff, Layers, Filter, Loader2, Scan } from "lucide-react";
 
 import {
   DishDetectionItem,
@@ -26,6 +26,7 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
   onHoverDetection,
   selectedClassFilter,
   onClassFilterChange,
+  isLoading = false,
 }) => {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const imageRef = useRef<HTMLImageElement | null>(null);
@@ -131,17 +132,26 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
         <div className="flex items-center gap-2">
           <Layers className="w-4 h-4 text-[#E15B46] dark:text-sky-400" />
           <span className="font-semibold text-slate-800 dark:text-slate-200">YOLO Visualizer</span>
-          <Badge variant="info" size="sm">
-            {detections.filter((d) => !isSuppressed(d)).length} Aktif
-          </Badge>
-          {detections.some((d) => isSuppressed(d)) && (
-            <Badge variant="warning" size="sm">
-              {detections.filter((d) => isSuppressed(d)).length} Disupresi
+          {isLoading ? (
+            <Badge variant="warning" size="sm" className="animate-pulse flex items-center gap-1.5 bg-[#FFF1EE] dark:bg-rose-950/60 text-[#E15B46] dark:text-[#FF7A66] border-[#FDBA74]/50 dark:border-rose-900/50">
+              <Loader2 className="w-3 h-3 animate-spin" />
+              <span>Memproses Inferensi...</span>
             </Badge>
+          ) : (
+            <>
+              <Badge variant="info" size="sm">
+                {detections.filter((d) => !isSuppressed(d)).length} Aktif
+              </Badge>
+              {detections.some((d) => isSuppressed(d)) && (
+                <Badge variant="warning" size="sm">
+                  {detections.filter((d) => isSuppressed(d)).length} Disupresi
+                </Badge>
+              )}
+            </>
           )}
         </div>
 
-        <div className="flex items-center gap-3">
+        <div className={`flex items-center gap-3 transition-opacity ${isLoading ? "pointer-events-none opacity-40" : ""}`}>
           {/* Class Filter Dropdown */}
           {availableClasses.length > 0 && (
             <div className="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
@@ -195,7 +205,7 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
       >
         {/* Rendered Image Inner Frame precisely matching scaled geometry */}
         <div
-          className="relative max-h-full max-w-full flex items-center justify-center"
+          className="relative max-h-full max-w-full flex items-center justify-center overflow-hidden rounded-lg"
           style={{
             width: geometry.renderedWidth > 0 ? `${geometry.renderedWidth}px` : "auto",
             height: geometry.renderedHeight > 0 ? `${geometry.renderedHeight}px` : "auto",
@@ -209,8 +219,43 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
             className="w-full h-full block object-contain pointer-events-none"
           />
 
+          {/* AI Scanning Line & Processing Overlay */}
+          {isLoading && (
+            <div className="absolute inset-0 z-40 flex flex-col items-center justify-center bg-slate-950/65 backdrop-blur-[2px] transition-all duration-300">
+              {/* Laser Scanning Line sweeps across image */}
+              <div className="absolute inset-0 pointer-events-none overflow-hidden">
+                <div className="absolute left-0 right-0 h-[2.5px] bg-gradient-to-r from-transparent via-[#E15B46] to-transparent shadow-[0_0_18px_#E15B46] animate-laser-scan" />
+              </div>
+
+              {/* Central Processing Glass Card */}
+              <div className="relative z-50 flex flex-col items-center gap-3 p-5 rounded-2xl bg-slate-900/90 border border-slate-700/80 shadow-2xl max-w-xs mx-4 text-center">
+                <div className="relative flex items-center justify-center">
+                  <div className="w-12 h-12 rounded-xl bg-[#FFF1EE] dark:bg-rose-950/60 border border-[#FDBA74]/50 dark:border-rose-900/50 flex items-center justify-center text-[#E15B46] shadow-sm">
+                    <Scan className="w-6 h-6 animate-pulse" />
+                  </div>
+                  <div className="absolute -inset-1.5 rounded-xl border-2 border-dashed border-[#E15B46]/50 animate-spin" style={{ animationDuration: "6s" }} />
+                </div>
+
+                <div className="space-y-1">
+                  <h4 className="text-xs sm:text-sm font-semibold text-white tracking-wide flex items-center justify-center gap-1.5">
+                    <Loader2 className="w-3.5 h-3.5 text-[#E15B46] animate-spin" />
+                    <span>Menganalisis Citra Sushi</span>
+                  </h4>
+                  <p className="text-[11px] text-slate-300/80 leading-relaxed font-normal">
+                    Model YOLOv8n mendeteksi objek &amp; mengekstrak kontur porsi...
+                  </p>
+                </div>
+
+                <div className="px-2.5 py-1 rounded-full bg-slate-800/80 border border-slate-700 text-[10px] font-mono text-slate-400 flex items-center gap-2">
+                  <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-ping" />
+                  <span>Inferensi Sedang Berjalan</span>
+                </div>
+              </div>
+            </div>
+          )}
+
           {/* Empty state when no detections match */}
-          {visibleDetections.length === 0 && detections.length > 0 && (
+          {!isLoading && visibleDetections.length === 0 && detections.length > 0 && (
             <div className="absolute inset-0 flex items-center justify-center bg-slate-950/70 p-4 text-center">
               <p className="text-xs text-slate-400">
                 Tidak ada objek yang sesuai dengan filter kelas &quot;{selectedClassFilter}&quot;.
@@ -219,7 +264,7 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
           )}
 
           {/* Bounding Box Overlay Layer (Pixel-perfect locked to image frame) */}
-          {hasValidNaturalDimensions &&
+          {!isLoading && hasValidNaturalDimensions &&
             visibleDetections.map((det) => {
               const [x1, y1, x2, y2] = det.bbox;
               const leftPct = (x1 / imageNaturalSize.width) * 100;

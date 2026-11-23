@@ -226,6 +226,7 @@ export interface SushiCanvasVisualizerProps {
   onHoverDetection: (id: number | null) => void;
   selectedClassFilter: string;
   onClassFilterChange: (className: string) => void;
+  isLoading?: boolean;
 }
 
 // --- Studio Views ---

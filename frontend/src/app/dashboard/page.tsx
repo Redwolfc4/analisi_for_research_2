@@ -148,14 +148,6 @@ export default function DashboardStudioPage() {
                 disabled={isLoading}
               />
             )}
-
-            {activeTab === "settings" && (
-              <SettingsView
-                parameters={parameters}
-                onChange={updateParameters}
-                disabled={isLoading}
-              />
-            )}
           </div>
         </main>
       </div>

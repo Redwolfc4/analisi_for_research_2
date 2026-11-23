@@ -50,3 +50,21 @@ body {
 .dark ::-webkit-scrollbar-thumb:hover {
   background: #334155;
 }
+
+@keyframes laser-scan {
+  0% {
+    top: 0%;
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    top: 100%;
+    opacity: 0.2;
+  }
+}
+
+.animate-laser-scan {
+  animation: laser-scan 2.2s ease-in-out infinite alternate;
+}
