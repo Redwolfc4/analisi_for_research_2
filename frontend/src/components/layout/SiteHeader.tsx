@@ -34,11 +34,10 @@ export const SiteHeader: React.FC<SiteHeaderProps> = () => {
 
   return (
     <header
-      className={`sticky top-0 z-50 w-full transition-all duration-300 ${
-        isScrolled
-          ? "bg-white/90 dark:bg-[#060913]/90 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 shadow-sm"
-          : "bg-transparent border-none shadow-none"
-      }`}
+      className={`sticky top-0 z-50 w-full transition-all duration-300 ${isScrolled
+        ? "bg-white/90 dark:bg-[#060913]/90 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 shadow-sm"
+        : "bg-transparent border-none shadow-none"
+        }`}
     >
       <div className="max-w-7xl xl:max-w-screen-2xl 2xl:max-w-[1700px] mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
         {/* Left: Brand Logo & Tag */}
@@ -56,21 +55,19 @@ export const SiteHeader: React.FC<SiteHeaderProps> = () => {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`group relative py-2 px-2.5 xl:px-3 text-xs xl:text-sm font-medium transition-colors ${
-                  isActive
-                    ? "text-[#E15B46] dark:text-[#FF7A66] font-semibold"
-                    : "text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
-                }`}
+                className={`group relative py-2 px-2.5 xl:px-3 text-xs xl:text-sm font-medium transition-colors ${isActive
+                  ? "text-[#E15B46] dark:text-[#FF7A66] font-semibold"
+                  : "text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white"
+                  }`}
               >
                 <span>{item.label}</span>
 
                 {/* Animated Underline Indicator */}
                 <span
-                  className={`absolute bottom-0 left-0 h-[2.5px] w-full rounded-full bg-[#E15B46] dark:bg-[#FF7A66] transition-transform duration-300 ease-out origin-left ${
-                    isActive
-                      ? "scale-x-100"
-                      : "scale-x-0 group-hover:scale-x-100"
-                  }`}
+                  className={`absolute bottom-0 left-0 h-[2.5px] w-full rounded-full bg-[#E15B46] dark:bg-[#FF7A66] transition-transform duration-300 ease-out origin-left ${isActive
+                    ? "scale-x-100"
+                    : "scale-x-0 group-hover:scale-x-100"
+                    }`}
                   aria-hidden="true"
                 />
               </Link>
@@ -122,11 +119,10 @@ export const SiteHeader: React.FC<SiteHeaderProps> = () => {
                   key={item.href}
                   href={item.href}
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className={`flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium transition-all ${
-                    isActive
-                      ? "text-[#E15B46] dark:text-[#FF7A66] font-semibold bg-[#FFF1EE]/60 dark:bg-rose-950/30 border-l-2 border-[#E15B46] dark:border-[#FF7A66]"
-                      : "text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
-                  }`}
+                  className={`flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium transition-all ${isActive
+                    ? "text-[#E15B46] dark:text-[#FF7A66] font-semibold bg-[#FFF1EE]/60 dark:bg-rose-950/30 border-l-2 border-[#E15B46] dark:border-[#FF7A66]"
+                    : "text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+                    }`}
                 >
                   <span>{item.label}</span>
                 </Link>
