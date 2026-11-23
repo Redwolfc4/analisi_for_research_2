@@ -80,14 +80,14 @@ describe("Reusable Architecture & Centralized Constants Suite", () => {
 
     it("should enforce parameter default constraints and bounds", () => {
       expect(DEFAULT_ANALYSIS_PARAMETERS.confThresh).toBe(0.15);
-      expect(DEFAULT_ANALYSIS_PARAMETERS.iouThresh).toBe(0.45);
+      expect(DEFAULT_ANALYSIS_PARAMETERS.iouThresh).toBe(0.55);
       expect(DEFAULT_ANALYSIS_PARAMETERS.containmentThresh).toBe(0.4);
       expect(DEFAULT_ANALYSIS_PARAMETERS.baselineMethod).toBe("B2");
 
-      expect(PARAMETER_BOUNDS.confThresh.min).toBe(0.05);
+      expect(PARAMETER_BOUNDS.confThresh.min).toBe(0.01);
       expect(PARAMETER_BOUNDS.confThresh.max).toBe(0.95);
-      expect(PARAMETER_BOUNDS.iouThresh.min).toBe(0.1);
-      expect(PARAMETER_BOUNDS.iouThresh.max).toBe(0.9);
+      expect(PARAMETER_BOUNDS.iouThresh.min).toBe(0.05);
+      expect(PARAMETER_BOUNDS.iouThresh.max).toBe(0.95);
     });
   });
 

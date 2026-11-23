@@ -233,7 +233,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               />
               <div className="flex justify-between text-[10px] text-slate-400 font-mono">
                 <span>0.10 (Agresif Buang Duplikat)</span>
-                <span>Standar Default: 0.45</span>
+                <span>Standar Default: {DEFAULT_ANALYSIS_PARAMETERS.iouThresh.toFixed(2)}</span>
                 <span>0.90 (Toleransi Overlap Tinggi)</span>
               </div>
             </div>
@@ -265,7 +265,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               />
               <div className="flex justify-between text-[10px] text-slate-400 font-mono">
                 <span>0.10 (Mudah Diserap)</span>
-                <span>Standar Default: 0.40</span>
+                <span>Standar Default: {DEFAULT_ANALYSIS_PARAMETERS.containmentThresh.toFixed(2)}</span>
                 <span>0.90 (Ketat Irisan Penuh)</span>
               </div>
             </div>
@@ -306,11 +306,15 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               </div>
               <div className="flex justify-between p-2 rounded-lg bg-slate-50 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800">
                 <span className="text-slate-600 dark:text-slate-400">IoU NMS Threshold:</span>
-                <span className="font-bold text-sky-600 dark:text-sky-400">0.45 (45%)</span>
+                <span className="font-bold text-sky-600 dark:text-sky-400">
+                  {DEFAULT_ANALYSIS_PARAMETERS.iouThresh.toFixed(2)} ({(DEFAULT_ANALYSIS_PARAMETERS.iouThresh * 100).toFixed(0)}%)
+                </span>
               </div>
               <div className="flex justify-between p-2 rounded-lg bg-slate-50 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800">
                 <span className="text-slate-600 dark:text-slate-400">Gunkan Containment:</span>
-                <span className="font-bold text-emerald-600 dark:text-emerald-400">0.40 (40%)</span>
+                <span className="font-bold text-emerald-600 dark:text-emerald-400">
+                  {DEFAULT_ANALYSIS_PARAMETERS.containmentThresh.toFixed(2)} ({(DEFAULT_ANALYSIS_PARAMETERS.containmentThresh * 100).toFixed(0)}%)
+                </span>
               </div>
             </div>
 

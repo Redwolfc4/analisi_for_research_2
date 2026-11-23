@@ -7,6 +7,7 @@
 [![Tests: 49 Passing](https://img.shields.io/badge/Tests-49%20Passed%20(100%25)-brightgreen)]()
 [![SOTA mAP50: 96.28%](https://img.shields.io/badge/SOTA%20mAP50-96.28%25%20(E2%20Stage%202)-brightgreen)]()
 [![Portion Bench: Modular Ready](https://img.shields.io/badge/Portion%20Bench-Modular%20%26%20Clean-success)]()
+[![Antigravity Swarm](https://img.shields.io/badge/Multi--Agent%20Swarm-Active%20Plugin-FFD700?logo=buffer&logoColor=black)]()
 
 ---
 
@@ -194,3 +195,88 @@ Env/bin/python scripts/evaluation/estimate_calories_baseline.py --images-dir ext
 # Analisis Sensitivitas & Ketidakpastian Kalori Tahap 5F
 Env/bin/python scripts/evaluation/run_sensitivity_analysis.py --output-json runs/sensitivity_5f/sensitivity_analysis_results.json --output-csv runs/sensitivity_5f/sensitivity_analysis_results.csv
 ```
+
+### 6. Visualizer Studio & Quality Gates (Fullstack Web App)
+Proyek ini dilengkapi antarmuka web interaktif modern berbasis Next.js 15, Bun, Tailwind CSS, dan FastAPI backend dengan pemrosesan asynchronous:
+
+```bash
+# Menjalankan Backend API (FastAPI async dengan worker threadpool)
+cd backend && ../backend/Env/bin/uvicorn api.main:app --reload --port 8000
+
+# Menjalankan Frontend Visualizer Studio (Next.js 15 & Bun)
+cd frontend && bun install && bun run dev
+
+# Menjalankan 4 Quality Gates Regresi
+# 1. Frontend Unit Tests (36 tests via Vitest)
+cd frontend && bun run test
+
+# 2. Frontend Static Typecheck (tsc --noEmit)
+cd frontend && bun run typecheck
+
+# 3. Frontend Production Build (Turbopack static compilation)
+cd frontend && bun run build
+
+# 4. Backend Unit & Integration Tests (57 tests)
+PYTHONPATH=.:backend backend/Env/bin/python -m unittest discover -s backend/tests -v
+```
+
+---
+
+## 🐝 Integrasi Multi-Agent Swarm (Plugin: Swarm & Orkestrasi Kolaboratif)
+
+Proyek **Sushi AI** terintegrasi secara *native* dengan **Plugin Swarm Antigravity** (`builtin/plugins/swarm`). Integrasi ini memberdayakan kolaborasi multi-agen otonom untuk menyelesaikan siklus riset dan rekayasa secara paralel—mulai dari eksplorasi arsitektur, pelatihan model visi komputer, kalibrasi nutrisi USDA, hingga penulisan naskah publikasi ilmiah.
+
+### 1. Arsitektur Kolaborasi Tim Agen (Roster Peran Riset)
+
+```mermaid
+graph TD
+    COORD["Coordinator Agent<br/>(Master Planner & Lead)"] -->|Briefing & Slice Tasks| ML_ENG["Vision / ML Engineer<br/>(YOLOv8 Training & Audit Tensor)"]
+    COORD -->|Validasi Gizi & Skema| NUTR_ENG["Nutritional Benchmark Specialist<br/>(USDA FDC, Volume 3D & SOP Lab)"]
+    COORD -->|Review Kualitas & Naskah| ACAD_REV["Scientific Writer & Auditor<br/>(JOUTICA Compliance & IEEE Verifier)"]
+
+    ML_ENG <-->|Shared Message Board| NUTR_ENG
+    NUTR_ENG <-->|Shared Message Board| ACAD_REV
+    ACAD_REV <-->|Shared Message Board| ML_ENG
+
+    subgraph SWARM_BOARD["Swarm Message Board & Realtime Sidecar UI"]
+        FEED["Realtime Feed<br/>(board.jsonl & @mentions)"]
+        GRAPH["Interaction Graph<br/>(Timeline & Dynamic Replay)"]
+        ROSTER["Agent Roster<br/>(State: Working / Waiting)"]
+    end
+
+    ML_ENG -.-> SWARM_BOARD
+    NUTR_ENG -.-> SWARM_BOARD
+    ACAD_REV -.-> SWARM_BOARD
+```
+
+| Peran Agen | Tanggung Jawab Utama | Tooling & Cakupan Workspace |
+|---|---|---|
+| **`coordinator`** | Mengorkestrasi roadmap riset, membagi tugas mikro, memantau *workstreams*, dan menyajikan *overview timeline*. | Antigravity Swarm CLI, `/swarm`, `swarm_pane` |
+| **`vision-engineer`** | Pelatihan model YOLOv8 (E1–E4), tuning hyperparameter, evaluasi metrik $\text{mAP}_{50}$, dan analisis anomali *Zero Co-occurrence*. | PyTorch CUDA, Ultralytics, `sushi_ai train-*` |
+| **`nutrition-auditor`** | Menghitung regresi porsi kuasi-elipsoid 3D, validasi marker ArUco 50mm, dan verifikasi proksi energi USDA FoodData Central. | Python NumPy/SciPy, `validate-portion`, OpenCV |
+| **`academic-reviewer`** | Mengaudit integritas klaim ilmiah, memverifikasi 28 referensi IEEE, serta memastikan kepatuhan tata letak template jurnal JOUTICA 2026. | lxml, pandoc, weasyprint, IEEE & JOUTICA Linter |
+
+### 2. Antarmuka Swarm Board (Realtime UI Sidecar)
+
+Plugin Swarm menyediakan antarmuka terintegrasi yang berjalan langsung pada **Auxiliary Pane** IDE melalui sidecar `swarm_board`:
+* **Overview Tab:** Menampilkan matriks status komprehensif, narasi progres *milestones*, perhatian khusus (*attention items*), dan mitigasi risiko eksperimen.
+* **Feed Tab:** Papan obrolan tersinkronisasi (*append-only* `board.jsonl`) dengan dukungan filter @mention, penanda pesan belum dibaca (*unread divider*), dan *status chips*.
+* **Members Tab (Roster):** Memantau status setiap agen secara visual (`working` hijau, `waiting` kuning, `killed` merah), model yang ditugaskan (e.g. Gemini / Claude), dan aktivitas turn terkini.
+* **Graph Tab & Export GIF:** Visualisasi topologi interaksi agen berbasis grafik terarah dengan kemampuan memutar ulang (*replay*) riwayat komunikasi serta mengekspornya ke format GIF animasi (`gif.js`).
+* **Raw Tab:** Akses inspeksi transparan terhadap artefak *state machine* swarm (`members.json`, `board.jsonl`, `view.json`).
+
+### 3. Protokol Eksekusi & Perintah Swarm
+
+```bash
+# 1. Memulai sesi Swarm baru di antarmuka chat
+/swarm
+
+# 2. Mengaktifkan antarmuka visual Swarm Board
+# Buka menu header percakapan (+) -> pilih 'Swarm' untuk menampilkan sidecar pada Aux Pane.
+
+# 3. Operasi Swarm Multi-Agent:
+# - Briefing agen dilakukan secara publik di papan pesan dengan mention (@agent-name).
+# - Agen memasuki mode hemat token (swarm_wait) saat menunggu giliran dan terbangun reaktif saat di-mention.
+# - Pemisahan ruang kerja aman menggunakan Git Worktree ('share' workspace) untuk mencegah konflik file.
+```
+

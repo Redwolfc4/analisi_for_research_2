@@ -78,7 +78,7 @@ export function buildExperimentManifest(params: BuildManifestParams): ExportMani
     checkpoint_sha256: "43194cb25873d281f523b58ebb3d9c9d419f9d706e81d3dc9938f2f1124ef694",
     baseline_engine: inference.summary.baseline_method,
     conf_threshold: inference.parameters?.conf_thresh ?? 0.15,
-    iou_threshold: inference.parameters?.iou_thresh ?? 0.45,
+    iou_threshold: inference.parameters?.iou_thresh ?? 0.55,
     containment_threshold: inference.parameters?.containment_thresh ?? 0.40,
     empirical_validation_status: inference.summary.empirical_validation_status,
     estimate_type: inference.summary.estimate_type,

@@ -154,6 +154,124 @@ export const CANONICAL_CLASSES: Record<string, ClassVisualConfig> = {
       badgeBorder: "border-rose-500/70",
     },
   },
+  // Unified 20 Classes additions
+  hokkigai_surf_clam_nigiri: {
+    id: 0,
+    canonicalName: "hokkigai_surf_clam_nigiri",
+    displayName: "Hokkigai Surf Clam",
+    category: "Nigiri",
+    hexColor: "#fb7185", // Rose Coral
+    tailwind: {
+      border: "border-rose-400",
+      bg: "bg-rose-400/20",
+      text: "text-rose-300",
+      badgeBorder: "border-rose-400/70",
+    },
+  },
+  capelin_roe_gunkan: {
+    id: 1,
+    canonicalName: "capelin_roe_gunkan",
+    displayName: "Capelin Roe Gunkan",
+    category: "Gunkan",
+    hexColor: "#fb923c", // Orange
+    tailwind: {
+      border: "border-orange-400",
+      bg: "bg-orange-400/20",
+      text: "text-orange-300",
+      badgeBorder: "border-orange-400/70",
+    },
+  },
+  crab_meat_nigiri: {
+    id: 2,
+    canonicalName: "crab_meat_nigiri",
+    displayName: "Crab Meat Nigiri",
+    category: "Nigiri",
+    hexColor: "#f87171", // Coral Red
+    tailwind: {
+      border: "border-red-400",
+      bg: "bg-red-400/20",
+      text: "text-red-300",
+      badgeBorder: "border-red-400/70",
+    },
+  },
+  plain_inari: {
+    id: 3,
+    canonicalName: "plain_inari",
+    displayName: "Plain Inari",
+    category: "Inari",
+    hexColor: "#d97706", // Amber Brown
+    tailwind: {
+      border: "border-amber-600",
+      bg: "bg-amber-600/20",
+      text: "text-amber-400",
+      badgeBorder: "border-amber-600/70",
+    },
+  },
+  tako_octopus_nigiri: {
+    id: 4,
+    canonicalName: "tako_octopus_nigiri",
+    displayName: "Tako Octopus Nigiri",
+    category: "Nigiri",
+    hexColor: "#c084fc", // Purple/Violet
+    tailwind: {
+      border: "border-purple-400",
+      bg: "bg-purple-400/20",
+      text: "text-purple-300",
+      badgeBorder: "border-purple-400/70",
+    },
+  },
+  ebi_shrimp_nigiri: {
+    id: 6,
+    canonicalName: "ebi_shrimp_nigiri",
+    displayName: "Ebi Shrimp Nigiri",
+    category: "Nigiri",
+    hexColor: "#38bdf8", // Sky Blue
+    tailwind: {
+      border: "border-sky-400",
+      bg: "bg-sky-400/20",
+      text: "text-sky-300",
+      badgeBorder: "border-sky-400/70",
+    },
+  },
+  tamago_nigiri_classic: {
+    id: 7,
+    canonicalName: "tamago_nigiri_classic",
+    displayName: "Tamago Nigiri Classic",
+    category: "Nigiri",
+    hexColor: "#facc15", // Bright Yellow
+    tailwind: {
+      border: "border-yellow-400",
+      bg: "bg-yellow-400/20",
+      text: "text-yellow-300",
+      badgeBorder: "border-yellow-400/70",
+    },
+  },
+  tilapia_nigiri: {
+    id: 8,
+    canonicalName: "tilapia_nigiri",
+    displayName: "Tilapia Nigiri",
+    category: "Nigiri",
+    hexColor: "#93c5fd", // Light Blue
+    tailwind: {
+      border: "border-blue-300",
+      bg: "bg-blue-300/20",
+      text: "text-blue-200",
+      badgeBorder: "border-blue-300/70",
+    },
+  },
+  maguro_tuna_nigiri: {
+    id: 9,
+    canonicalName: "maguro_tuna_nigiri",
+    displayName: "Maguro Tuna Nigiri",
+    category: "Nigiri",
+    hexColor: "#dc2626", // Deep Crimson Red
+    tailwind: {
+      border: "border-red-600",
+      bg: "bg-red-600/20",
+      text: "text-red-400",
+      badgeBorder: "border-red-600/70",
+    },
+  },
   // Legacy & Compatibility Aliases
   salmon_nigiri: {
     id: 11,

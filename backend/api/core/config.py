@@ -109,7 +109,11 @@ class Settings:
                 _p = PROJECT_ROOT / _p
         MODEL_PATH: Path = _p
     else:
-        MODEL_PATH: Path = _resolve_asset_path("runs", "sushi", "E2_stage2_private11", "weights", "best.pt")
+        _e4_path = _resolve_asset_path("runs", "sushi", "E4_unified_20class_v3", "weights", "best.pt")
+        if _e4_path.exists():
+            MODEL_PATH: Path = _e4_path
+        else:
+            MODEL_PATH: Path = _resolve_asset_path("runs", "sushi", "E2_stage2_private11", "weights", "best.pt")
 
     _raw_schema_path = os.getenv("SUSHI_SCHEMA_PATH")
     if _raw_schema_path:
@@ -121,13 +125,17 @@ class Settings:
                 _sp = PROJECT_ROOT / _sp
         SCHEMA_PATH: Path = _sp
     else:
-        SCHEMA_PATH: Path = _resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference.csv")
+        _v3_schema = _resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference_v3.csv")
+        if _v3_schema.exists():
+            SCHEMA_PATH: Path = _v3_schema
+        else:
+            SCHEMA_PATH: Path = _resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference.csv")
 
     # Model Metadata & Specification (Configurable via .env)
-    MODEL_NAME: str = os.getenv("SUSHI_MODEL_NAME", "YOLOv8n E2 Stage 2 (Fine-Tuned)")
+    MODEL_NAME: str = os.getenv("SUSHI_MODEL_NAME", "YOLOv8n E4 Unified 20-Class")
     MODEL_ARCHITECTURE: str = os.getenv("SUSHI_MODEL_ARCHITECTURE", "YOLOv8n")
-    MODEL_TASK: str = os.getenv("SUSHI_MODEL_TASK", "Hierarchical Sushi Object Detection")
-    MODEL_EPOCHS: int = int(os.getenv("SUSHI_MODEL_EPOCHS", "58"))
+    MODEL_TASK: str = os.getenv("SUSHI_MODEL_TASK", "Unified 20-Class Sushi Object Detection")
+    MODEL_EPOCHS: int = int(os.getenv("SUSHI_MODEL_EPOCHS", "60"))
 
     @property
     def CHECKPOINT_RELATIVE_PATH(self) -> str:
@@ -139,7 +147,7 @@ class Settings:
 
     # Inference Default Parameters
     DEFAULT_CONF_THRESH: float = 0.15
-    DEFAULT_IOU_THRESH: float = 0.45
+    DEFAULT_IOU_THRESH: float = 0.55
     DEFAULT_CONTAINMENT_THRESH: float = 0.40
     DEFAULT_BASELINE_METHOD: str = "B2"
 

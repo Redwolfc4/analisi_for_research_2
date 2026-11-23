@@ -100,37 +100,37 @@ export const ImageDropzone: React.FC<ImageDropzoneProps> = ({
           onDragLeave={handleDragLeave}
           onDrop={handleDrop}
           onClick={() => !disabled && fileInputRef.current?.click()}
-          className={`border-2 border-dashed rounded-lg p-6 text-center cursor-pointer transition-colors ${
+          className={`border-2 border-dashed rounded-xl p-6 text-center cursor-pointer transition-colors ${
             isDragOver
-              ? "border-sky-500 bg-sky-950/20"
-              : "border-slate-800 hover:border-slate-700 bg-slate-900/50"
+              ? "border-[#E15B46] bg-orange-50/50 dark:bg-sky-950/20"
+              : "border-slate-300 dark:border-slate-800 hover:border-[#E15B46] dark:hover:border-slate-700 bg-slate-50/70 dark:bg-slate-900/50"
           } ${disabled ? "opacity-50 cursor-not-allowed" : ""}`}
         >
           <div className="flex flex-col items-center justify-center gap-2">
-            <div className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400">
-              <Upload className="w-5 h-5 text-sky-400" />
+            <div className="w-10 h-10 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-transparent flex items-center justify-center text-[#E15B46] dark:text-sky-400 shadow-xs">
+              <Upload className="w-5 h-5 text-[#E15B46] dark:text-sky-400" />
             </div>
             <div>
-              <p className="text-sm font-medium text-slate-200">
+              <p className="text-sm font-medium text-slate-700 dark:text-slate-200">
                 Pilih atau seret gambar sushi ke sini
               </p>
-              <p className="text-xs text-slate-500 mt-1">
+              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
                 JPG, PNG, atau WebP (Maksimum 15 MB)
               </p>
             </div>
           </div>
         </div>
       ) : (
-        <div className="flex items-center justify-between p-3 bg-slate-900 border border-slate-800 rounded-lg">
+        <div className="flex items-center justify-between p-3.5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl shadow-subtle dark:shadow-none">
           <div className="flex items-center gap-3 overflow-hidden">
-            <div className="w-8 h-8 rounded bg-slate-800 flex items-center justify-center shrink-0 text-sky-400">
+            <div className="w-8 h-8 rounded-lg bg-orange-50 dark:bg-slate-800 flex items-center justify-center shrink-0 text-[#E15B46] dark:text-sky-400">
               <ImageIcon className="w-4 h-4" />
             </div>
             <div className="min-w-0">
-              <p className="text-xs font-medium text-slate-200 truncate">
+              <p className="text-xs font-semibold text-slate-800 dark:text-slate-200 truncate">
                 {selectedFile.name}
               </p>
-              <p className="text-[11px] text-slate-500 font-mono">
+              <p className="text-[11px] text-slate-500 dark:text-slate-400 font-mono">
                 {(selectedFile.size / 1024).toFixed(1)} KB
               </p>
             </div>
@@ -141,7 +141,7 @@ export const ImageDropzone: React.FC<ImageDropzoneProps> = ({
             size="sm"
             onClick={handleClear}
             disabled={disabled}
-            className="text-slate-400 hover:text-rose-400"
+            className="text-slate-500 hover:text-rose-600 dark:text-slate-400 dark:hover:text-rose-400"
           >
             <X className="w-4 h-4 mr-1" />
             Hapus

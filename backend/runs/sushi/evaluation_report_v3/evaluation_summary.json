@@ -1,0 +1,499 @@
+{
+  "baseline_e2": {
+    "hard_negatives": {
+      "total_negative_images": 12,
+      "clean_images_count": 2,
+      "images_with_fp": 10,
+      "total_fp_boxes": 44,
+      "fp_rate": 0.8333333333333334,
+      "details": [
+        {
+          "image": "hard_neg_edamame_01.jpg",
+          "fp_count": 3,
+          "classes": [
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki"
+          ],
+          "confidences": [
+            0.35974714159965515,
+            0.3480149507522583,
+            0.26536470651626587
+          ]
+        },
+        {
+          "image": "hard_neg_salad_greens_04.jpg",
+          "fp_count": 2,
+          "classes": [
+            "corn_mayo_gunkan",
+            "tamago_nigiri"
+          ],
+          "confidences": [
+            0.2692888081073761,
+            0.26027852296829224
+          ]
+        },
+        {
+          "image": "hard_neg_sauce_dish_02.jpg",
+          "fp_count": 10,
+          "classes": [
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki"
+          ],
+          "confidences": [
+            0.6261940598487854,
+            0.5869582891464233,
+            0.5787683725357056,
+            0.5095539093017578,
+            0.3781181871891022,
+            0.3722442090511322,
+            0.3301849067211151,
+            0.28876063227653503,
+            0.2811758816242218,
+            0.27507027983665466
+          ]
+        },
+        {
+          "image": "hard_neg_edamame_02.jpg",
+          "fp_count": 4,
+          "classes": [
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki"
+          ],
+          "confidences": [
+            0.7772176265716553,
+            0.6794089078903198,
+            0.5215194225311279,
+            0.3233358561992645
+          ]
+        },
+        {
+          "image": "hard_neg_edamame_03.jpg",
+          "fp_count": 1,
+          "classes": [
+            "tamago_kani_uramaki"
+          ],
+          "confidences": [
+            0.43329918384552
+          ]
+        },
+        {
+          "image": "hard_neg_edamame_04.jpg",
+          "fp_count": 2,
+          "classes": [
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki"
+          ],
+          "confidences": [
+            0.41636115312576294,
+            0.32861328125
+          ]
+        },
+        {
+          "image": "hard_neg_empty_slate_01.jpg",
+          "fp_count": 13,
+          "classes": [
+            "aburi_salmon_nigiri_mayo",
+            "tamago_kani_uramaki",
+            "kani_salad_inari",
+            "aburi_salmon_nigiri",
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki",
+            "kani_salad_inari",
+            "kani_salad_inari",
+            "aburi_salmon_nigiri",
+            "tamago_kani_uramaki",
+            "aburi_salmon_nigiri",
+            "aburi_salmon_nigiri_mayo",
+            "aburi_salmon_nigiri"
+          ],
+          "confidences": [
+            0.6279860138893127,
+            0.5752289891242981,
+            0.4906945526599884,
+            0.48535263538360596,
+            0.45082804560661316,
+            0.44260352849960327,
+            0.42762497067451477,
+            0.4123886227607727,
+            0.39806830883026123,
+            0.3289131820201874,
+            0.3277668356895447,
+            0.317216157913208,
+            0.26606908440589905
+          ]
+        },
+        {
+          "image": "hard_neg_sauce_wasabi_01.jpg",
+          "fp_count": 2,
+          "classes": [
+            "kani_salad_inari",
+            "aburi_salmon_nigiri_mayo"
+          ],
+          "confidences": [
+            0.3158802092075348,
+            0.25803592801094055
+          ]
+        },
+        {
+          "image": "hard_neg_tableware_03.jpg",
+          "fp_count": 6,
+          "classes": [
+            "tamago_kani_uramaki",
+            "kani_salad_inari",
+            "tamago_kani_uramaki",
+            "kani_salad_inari",
+            "tamago_kani_uramaki",
+            "tamago_kani_uramaki"
+          ],
+          "confidences": [
+            0.6504336595535278,
+            0.48517850041389465,
+            0.38444170355796814,
+            0.32716163992881775,
+            0.3092131018638611,
+            0.26278382539749146
+          ]
+        },
+        {
+          "image": "hard_neg_wood_table_02.jpg",
+          "fp_count": 1,
+          "classes": [
+            "kani_salad_inari"
+          ],
+          "confidences": [
+            0.27901729941368103
+          ]
+        }
+      ]
+    },
+    "google_moriawase": {
+      "image": "google_sushi_moriawase.jpg",
+      "detections_count": 10,
+      "detections": [
+        {
+          "class_id": 7,
+          "class_name": "tamago_kani_uramaki",
+          "confidence": 0.49304938316345215,
+          "bbox": [
+            560.7747802734375,
+            201.73814392089844,
+            694.4953002929688,
+            346.8948059082031
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "tamago_kani_uramaki",
+          "confidence": 0.49027252197265625,
+          "bbox": [
+            205.21340942382812,
+            184.5402069091797,
+            352.3647155761719,
+            274.5270690917969
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "tamago_kani_uramaki",
+          "confidence": 0.4645407497882843,
+          "bbox": [
+            452.587890625,
+            187.1785430908203,
+            542.184326171875,
+            275.9415588378906
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "tamago_kani_uramaki",
+          "confidence": 0.31541433930397034,
+          "bbox": [
+            573.8023681640625,
+            104.38622283935547,
+            617.58544921875,
+            159.515380859375
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "tamago_kani_uramaki",
+          "confidence": 0.2821083068847656,
+          "bbox": [
+            413.4430847167969,
+            145.42137145996094,
+            502.2596435546875,
+            233.3612823486328
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "tamago_kani_uramaki",
+          "confidence": 0.25980839133262634,
+          "bbox": [
+            537.92724609375,
+            108.51238250732422,
+            582.6489868164062,
+            200.2305908203125
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "tamago_kani_uramaki",
+          "confidence": 0.2291976660490036,
+          "bbox": [
+            252.0044403076172,
+            146.36441040039062,
+            362.1482849121094,
+            218.03890991210938
+          ]
+        },
+        {
+          "class_id": 2,
+          "class_name": "corn_mayo_gunkan",
+          "confidence": 0.2147761583328247,
+          "bbox": [
+            0.0,
+            0.0,
+            133.72653198242188,
+            167.1460723876953
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "tamago_kani_uramaki",
+          "confidence": 0.20643240213394165,
+          "bbox": [
+            429.4209899902344,
+            352.2981262207031,
+            535.824951171875,
+            424.33294677734375
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "tamago_kani_uramaki",
+          "confidence": 0.20452336966991425,
+          "bbox": [
+            585.0272827148438,
+            200.69187927246094,
+            678.8450317382812,
+            280.3999328613281
+          ]
+        }
+      ],
+      "visualization_path": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/evaluation_report_v3/E2_stage2_private11_google_sushi_moriawase_pred.jpg"
+    },
+    "user_moriawase": {
+      "image": "user_sushi_moriawase_plate.jpg",
+      "detections_count": 10,
+      "detections": [
+        {
+          "class_id": 7,
+          "class_name": "tamago_kani_uramaki",
+          "confidence": 0.7877123355865479,
+          "bbox": [
+            371.46978759765625,
+            238.55038452148438,
+            477.6112976074219,
+            345.69305419921875
+          ]
+        },
+        {
+          "class_id": 5,
+          "class_name": "kani_salad_inari",
+          "confidence": 0.6112299561500549,
+          "bbox": [
+            659.9381103515625,
+            421.4119873046875,
+            830.3430786132812,
+            623.9669189453125
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "tamago_kani_uramaki",
+          "confidence": 0.5232019424438477,
+          "bbox": [
+            440.0413513183594,
+            229.11680603027344,
+            545.4705810546875,
+            300.5952453613281
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "tamago_kani_uramaki",
+          "confidence": 0.4019094705581665,
+          "bbox": [
+            510.5083923339844,
+            209.04400634765625,
+            640.0326538085938,
+            285.60406494140625
+          ]
+        },
+        {
+          "class_id": 10,
+          "class_name": "tobiko_gunkan",
+          "confidence": 0.3391833007335663,
+          "bbox": [
+            579.5458984375,
+            300.3235778808594,
+            713.85009765625,
+            393.0563049316406
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "gunkan_nori",
+          "confidence": 0.268989235162735,
+          "bbox": [
+            951.4948120117188,
+            489.5295715332031,
+            1024.0,
+            577.1829833984375
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "tamago_kani_uramaki",
+          "confidence": 0.26708051562309265,
+          "bbox": [
+            315.8231506347656,
+            340.2967834472656,
+            435.18536376953125,
+            520.1400756835938
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "tamago_kani_uramaki",
+          "confidence": 0.2522983253002167,
+          "bbox": [
+            189.30503845214844,
+            300.23883056640625,
+            317.2433776855469,
+            488.34698486328125
+          ]
+        },
+        {
+          "class_id": 7,
+          "class_name": "tamago_kani_uramaki",
+          "confidence": 0.24840055406093597,
+          "bbox": [
+            587.5856323242188,
+            174.44346618652344,
+            694.4801635742188,
+            237.98934936523438
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_name": "aburi_salmon_nigiri_mayo",
+          "confidence": 0.21106496453285217,
+          "bbox": [
+            190.484619140625,
+            299.1383972167969,
+            324.5199279785156,
+            480.597412109375
+          ]
+        }
+      ],
+      "visualization_path": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/evaluation_report_v3/E2_stage2_private11_user_sushi_moriawase_plate_pred.jpg"
+    }
+  },
+  "unified_e4": {
+    "test_metrics": {
+      "precision": 0.9613241011194082,
+      "recall": 0.9586826063014234,
+      "map50": 0.9570506656421098,
+      "map50_95": 0.7732267541678381,
+      "class_names": {
+        "0": "hokkigai_surf_clam_nigiri",
+        "1": "capelin_roe_gunkan",
+        "2": "crab_meat_nigiri",
+        "3": "plain_inari",
+        "4": "tako_octopus_nigiri",
+        "5": "salmon_nigiri",
+        "6": "ebi_shrimp_nigiri",
+        "7": "tamago_nigiri_classic",
+        "8": "tilapia_nigiri",
+        "9": "maguro_tuna_nigiri",
+        "10": "aburi_salmon_nigiri",
+        "11": "aburi_salmon_nigiri_mayo",
+        "12": "corn_mayo_gunkan",
+        "13": "kani_nigiri",
+        "14": "kani_salad_inari",
+        "15": "kappa_maki",
+        "16": "tamago_kani_uramaki",
+        "17": "tamago_maki",
+        "18": "tamago_nigiri",
+        "19": "tobiko_gunkan"
+      },
+      "class_ap50": {
+        "hokkigai_surf_clam_nigiri": 0.995,
+        "capelin_roe_gunkan": 0.8638911290322581,
+        "crab_meat_nigiri": 0.995,
+        "plain_inari": 0.9195019547653457,
+        "tako_octopus_nigiri": 0.905,
+        "salmon_nigiri": 0.914712157569207,
+        "ebi_shrimp_nigiri": 0.9432106549435266,
+        "tamago_nigiri_classic": 0.995,
+        "tilapia_nigiri": 0.995,
+        "maguro_tuna_nigiri": 0.9799294184076796,
+        "aburi_salmon_nigiri": 0.9867037302621297,
+        "aburi_salmon_nigiri_mayo": 0.9799375708415814,
+        "corn_mayo_gunkan": 0.994779940524466,
+        "kani_nigiri": 0.9585999999999998,
+        "kani_salad_inari": 0.995,
+        "kappa_maki": 0.980582759650089,
+        "tamago_kani_uramaki": 0.9501060032704045,
+        "tamago_maki": 0.9688338637161398,
+        "tamago_nigiri": 0.9525925509120045,
+        "tobiko_gunkan": 0.8676315789473685
+      }
+    },
+    "hard_negatives": {
+      "total_negative_images": 12,
+      "clean_images_count": 11,
+      "images_with_fp": 1,
+      "total_fp_boxes": 1,
+      "fp_rate": 0.08333333333333333,
+      "details": [
+        {
+          "image": "hard_neg_sauce_dish_02.jpg",
+          "fp_count": 1,
+          "classes": [
+            "tamago_kani_uramaki"
+          ],
+          "confidences": [
+            0.2500787675380707
+          ]
+        }
+      ]
+    },
+    "google_moriawase": {
+      "image": "google_sushi_moriawase.jpg",
+      "detections_count": 0,
+      "detections": [],
+      "visualization_path": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/evaluation_report_v3/E4_unified_20class_v3_google_sushi_moriawase_pred.jpg"
+    },
+    "user_moriawase": {
+      "image": "user_sushi_moriawase_plate.jpg",
+      "detections_count": 0,
+      "detections": [],
+      "visualization_path": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/evaluation_report_v3/E4_unified_20class_v3_user_sushi_moriawase_plate_pred.jpg"
+    }
+  },
+  "comparison": {}
+}

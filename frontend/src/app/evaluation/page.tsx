@@ -143,7 +143,7 @@ export default function EvaluationPage() {
                 </span>
               </div>
 
-              <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-slate-950">
+              <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800">
                 <Image
                   src={activePlot.src}
                   alt={activePlot.alt}

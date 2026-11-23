@@ -48,10 +48,10 @@ export const EnergyDistributionBar: React.FC<EnergyDistributionBarProps> = ({
   const hasEnergy = totalEstimatedKcal !== null && totalEstimatedKcal > 0 && classAggregates.length > 0;
 
   return (
-    <Card className="border-slate-800">
+    <Card className="border-slate-200 dark:border-slate-800">
       <CardHeader className="py-3 flex flex-row items-center justify-between">
         <div className="flex items-center gap-2">
-          <PieChart className="w-4 h-4 text-sky-400" />
+          <PieChart className="w-4 h-4 text-[#E15B46] dark:text-sky-400" />
           <CardTitle>Distribusi Kontribusi Energi per Kelas</CardTitle>
         </div>
         <span className="text-xs font-mono text-slate-500">
@@ -68,7 +68,7 @@ export const EnergyDistributionBar: React.FC<EnergyDistributionBarProps> = ({
           <>
             {/* Multi-segment stacked progress bar */}
             <div
-              className="h-3 w-full bg-slate-950 rounded-full overflow-hidden flex border border-slate-800"
+              className="h-3 w-full bg-slate-100 dark:bg-slate-950 rounded-full overflow-hidden flex border border-slate-200 dark:border-slate-800"
               role="progressbar"
               aria-label="Distribusi energi per kelas sushi"
             >
@@ -92,25 +92,25 @@ export const EnergyDistributionBar: React.FC<EnergyDistributionBarProps> = ({
                 return (
                   <div
                     key={item.className}
-                    className="flex items-center justify-between p-2 rounded bg-slate-950 border border-slate-800/80 font-mono"
+                    className="flex items-center justify-between p-2 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800/80 font-mono"
                   >
                     <div className="flex items-center gap-2 overflow-hidden">
                       <span
                         className={`w-2.5 h-2.5 rounded-full shrink-0 ${color.border} ${color.bg}`}
                       />
-                      <span className="text-slate-200 font-sans truncate font-medium">
+                      <span className="text-slate-700 dark:text-slate-200 font-sans truncate font-medium">
                         {item.className}
                       </span>
-                      <span className="text-slate-500 text-[10px]">
+                      <span className="text-slate-500 dark:text-slate-400 text-[10px]">
                         ({item.pieceCount} pcs)
                       </span>
                     </div>
 
                     <div className="text-right shrink-0 pl-2">
-                      <span className="text-sky-300 font-bold">
+                      <span className="text-sky-700 dark:text-sky-300 font-bold">
                         {item.totalKcal.toFixed(1)} kcal
                       </span>
-                      <span className="text-slate-500 ml-1.5 text-[11px]">
+                      <span className="text-slate-500 dark:text-slate-400 ml-1.5 text-[11px]">
                         {item.percentage.toFixed(1)}%
                       </span>
                     </div>

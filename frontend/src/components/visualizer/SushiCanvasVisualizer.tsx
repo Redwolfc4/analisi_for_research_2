@@ -125,12 +125,12 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
   const hasValidNaturalDimensions = imageNaturalSize.width > 0 && imageNaturalSize.height > 0;
 
   return (
-    <div className="flex flex-col h-full bg-slate-950 border border-slate-800 rounded-lg overflow-hidden">
+    <div className="flex flex-col h-full bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-subtle dark:shadow-none overflow-hidden">
       {/* Visualizer Toolbar */}
-      <div className="flex flex-wrap items-center justify-between px-4 py-2.5 bg-slate-900 border-b border-slate-800 text-xs gap-2">
+      <div className="flex flex-wrap items-center justify-between px-4 py-3 bg-slate-50/80 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 text-xs gap-2">
         <div className="flex items-center gap-2">
-          <Layers className="w-4 h-4 text-sky-400" />
-          <span className="font-semibold text-slate-200">YOLO Visualizer</span>
+          <Layers className="w-4 h-4 text-[#E15B46] dark:text-sky-400" />
+          <span className="font-semibold text-slate-800 dark:text-slate-200">YOLO Visualizer</span>
           <Badge variant="info" size="sm">
             {detections.filter((d) => !isSuppressed(d)).length} Aktif
           </Badge>
@@ -144,13 +144,13 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
         <div className="flex items-center gap-3">
           {/* Class Filter Dropdown */}
           {availableClasses.length > 0 && (
-            <div className="flex items-center gap-1.5 text-slate-300">
+            <div className="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
               <Filter className="w-3.5 h-3.5 text-slate-400" />
               <select
                 value={selectedClassFilter}
                 onChange={(e) => onClassFilterChange(e.target.value)}
                 aria-label="Filter berdasarkan kelas sushi"
-                className="bg-slate-950 border border-slate-800 rounded px-2 py-1 text-xs text-slate-200 focus:outline-none focus:border-sky-500 font-mono"
+                className="bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-lg px-2.5 py-1 text-xs text-slate-800 dark:text-slate-200 focus:outline-none focus:border-[#E15B46] dark:focus:border-sky-500 font-mono shadow-xs"
               >
                 <option value="ALL">Semua Kelas ({detections.length})</option>
                 {availableClasses.map((cls) => (
@@ -165,7 +165,7 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
           <button
             type="button"
             onClick={() => setShowLabels(!showLabels)}
-            className="flex items-center gap-1 text-slate-400 hover:text-slate-200 transition-colors"
+            className="flex items-center gap-1 text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-200 transition-colors"
             title="Sembunyikan/Tampilkan Label Kelas"
           >
             {showLabels ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5" />}
@@ -175,11 +175,11 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
           <button
             type="button"
             onClick={() => setShowSuppressed(!showSuppressed)}
-            className="flex items-center gap-1 text-slate-400 hover:text-slate-200 transition-colors"
+            className="flex items-center gap-1 text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-200 transition-colors"
             title="Tampilkan Komponen Tertutup (gunkan_nori)"
           >
             {showSuppressed ? (
-              <Eye className="w-3.5 h-3.5 text-amber-400" />
+              <Eye className="w-3.5 h-3.5 text-amber-500 dark:text-amber-400" />
             ) : (
               <EyeOff className="w-3.5 h-3.5" />
             )}
@@ -191,7 +191,7 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
       {/* Main Canvas Viewport */}
       <div
         ref={containerRef}
-        className="relative flex-1 min-h-[380px] sm:min-h-[460px] flex items-center justify-center bg-black/60 overflow-hidden select-none p-2"
+        className="relative flex-1 min-h-[380px] sm:min-h-[460px] flex items-center justify-center bg-slate-900 dark:bg-black/80 overflow-hidden select-none p-2"
       >
         {/* Rendered Image Inner Frame precisely matching scaled geometry */}
         <div
@@ -291,7 +291,7 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
       </div>
 
       {/* Canvas Footer Status */}
-      <div className="px-4 py-2 bg-slate-950 border-t border-slate-900 text-[11px] text-slate-500 flex justify-between items-center font-mono">
+      <div className="px-4 py-2.5 bg-slate-50/80 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-900 text-[11px] text-slate-600 dark:text-slate-400 flex justify-between items-center font-mono">
         <div>
           Resolusi Asli: {imageNaturalSize.width} × {imageNaturalSize.height} px
         </div>

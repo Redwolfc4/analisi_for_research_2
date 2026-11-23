@@ -4,7 +4,6 @@ import React from "react";
 import Link from "next/link";
 import { Logo } from "@/components/layout/Logo";
 import { FOOTER_SECTIONS } from "@/content/navigation";
-import { Heart } from "lucide-react";
 
 export const SiteFooter: React.FC = () => {
   return (
@@ -49,11 +48,6 @@ export const SiteFooter: React.FC = () => {
         <div className="pt-8 border-t border-slate-100 dark:border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 dark:text-slate-400">
           <div>
             © 2026 SushiAI Vision Studio. All rights reserved.
-          </div>
-          <div className="flex items-center gap-1 text-[11px]">
-            <span>Dikembangkan dengan</span>
-            <Heart className="w-3.5 h-3.5 text-[#E15B46] fill-[#E15B46]" />
-            <span>menggunakan Next.js & YOLOv8n</span>
           </div>
         </div>
       </div>

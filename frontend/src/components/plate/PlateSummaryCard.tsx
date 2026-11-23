@@ -13,10 +13,10 @@ export const PlateSummaryCard: React.FC<PlateSummaryCardProps> = ({
   latencyMs,
 }) => {
   return (
-    <Card className="border-sky-900/40">
+    <Card className="border-slate-200 dark:border-sky-900/40">
       <CardHeader className="flex flex-row items-center justify-between py-3">
         <div className="flex items-center gap-2">
-          <Utensils className="w-4 h-4 text-sky-400" />
+          <Utensils className="w-4 h-4 text-[#E15B46] dark:text-sky-400" />
           <CardTitle>Ringkasan Estimasi Piring (Plate Summary)</CardTitle>
         </div>
         <ProvenanceBadge status={summary.empirical_validation_status} />
@@ -56,15 +56,15 @@ export const PlateSummaryCard: React.FC<PlateSummaryCardProps> = ({
 
         {/* Assumptions & Integrity Notice */}
         {summary.has_unverified_assumptions && (
-          <div className="flex items-center gap-2 p-2 rounded bg-amber-950/30 border border-amber-900/50 text-xs text-amber-300">
-            <AlertCircle className="w-4 h-4 text-amber-400 shrink-0" />
+          <div className="flex items-center gap-2 p-2.5 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-900/50 text-xs text-amber-800 dark:text-amber-300">
+            <AlertCircle className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0" />
             <span>Memiliki asumsi resep belum tervalidasi fisik (porsi proksi resep).</span>
           </div>
         )}
 
         {/* Execution Latency Notice */}
         {latencyMs !== undefined && (
-          <div className="flex items-center justify-between text-[11px] text-slate-500 font-mono pt-1 border-t border-slate-800/80">
+          <div className="flex items-center justify-between text-[11px] text-slate-500 font-mono pt-1 border-t border-slate-100 dark:border-slate-800/80">
             <span>Inferensi YOLOv8n + Calorie Latency:</span>
             <span>{latencyMs.toFixed(1)} ms</span>
           </div>

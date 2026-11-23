@@ -87,10 +87,10 @@ export const IngredientDeconstructionSummary: React.FC<
   const hasData = summary.activePiecesWithBreakdown > 0;
 
   return (
-    <Card className="border-slate-800">
+    <Card className="border-slate-200 dark:border-slate-800">
       <CardHeader className="py-3 flex flex-row items-center justify-between">
         <div className="flex items-center gap-2">
-          <Layers className="w-4 h-4 text-sky-400" />
+          <Layers className="w-4 h-4 text-[#E15B46] dark:text-sky-400" />
           <CardTitle>Ringkasan Dekonstruksi Bahan Piring (Formula B2)</CardTitle>
         </div>
         <span className="text-xs font-mono text-slate-500">
@@ -107,35 +107,35 @@ export const IngredientDeconstructionSummary: React.FC<
           <>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-xs font-mono">
               {/* Shari */}
-              <div className="bg-slate-950 p-3 rounded border border-slate-800 space-y-1">
-                <span className="text-[11px] font-sans text-slate-400 block font-semibold">
+              <div className="bg-slate-50 dark:bg-slate-950 p-3 rounded-xl border border-slate-200 dark:border-slate-800 space-y-1">
+                <span className="text-[11px] font-sans text-slate-600 dark:text-slate-400 block font-semibold">
                   Shari (Nasi Sushi)
                 </span>
-                <div className="text-sm font-bold text-slate-100">
+                <div className="text-sm font-bold text-slate-900 dark:text-slate-100">
                   {summary.shariWeight.toFixed(1)}g
                 </div>
-                <div className="text-sky-300 font-bold text-xs">
+                <div className="text-sky-700 dark:text-sky-300 font-bold text-xs">
                   {summary.shariKcal.toFixed(1)} kcal
                 </div>
-                <div className="pt-1 border-t border-slate-800/60 text-[10px] text-slate-400 font-sans">
-                  <span className="text-slate-200 font-mono block">USDA FDC 168930</span>
+                <div className="pt-1 border-t border-slate-200 dark:border-slate-800/60 text-[10px] text-slate-500 dark:text-slate-400 font-sans">
+                  <span className="text-slate-800 dark:text-slate-200 font-mono block">USDA FDC 168930</span>
                   <span className="text-slate-500 text-[9px] block">130 kcal/100g</span>
                 </div>
               </div>
 
               {/* Topping */}
-              <div className="bg-slate-950 p-3 rounded border border-slate-800 space-y-1">
-                <span className="text-[11px] font-sans text-slate-400 block font-semibold">
+              <div className="bg-slate-50 dark:bg-slate-950 p-3 rounded-xl border border-slate-200 dark:border-slate-800 space-y-1">
+                <span className="text-[11px] font-sans text-slate-600 dark:text-slate-400 block font-semibold">
                   Topping (Ikan/Lauk)
                 </span>
-                <div className="text-sm font-bold text-slate-100">
+                <div className="text-sm font-bold text-slate-900 dark:text-slate-100">
                   {summary.toppingWeight.toFixed(1)}g
                 </div>
-                <div className="text-sky-300 font-bold text-xs">
+                <div className="text-sky-700 dark:text-sky-300 font-bold text-xs">
                   {summary.toppingKcal.toFixed(1)} kcal
                 </div>
-                <div className="pt-1 border-t border-slate-800/60 text-[10px] text-slate-400 font-sans">
-                  <span className="text-amber-300 font-mono block">Multi-Source FDC</span>
+                <div className="pt-1 border-t border-slate-200 dark:border-slate-800/60 text-[10px] text-slate-500 dark:text-slate-400 font-sans">
+                  <span className="text-amber-700 dark:text-amber-300 font-mono block">Multi-Source FDC</span>
                   <span className="text-slate-500 text-[9px] block">
                     {toppingsList.length} Bahan Spesifik
                   </span>
@@ -143,35 +143,35 @@ export const IngredientDeconstructionSummary: React.FC<
               </div>
 
               {/* Nori */}
-              <div className="bg-slate-950 p-3 rounded border border-slate-800 space-y-1">
-                <span className="text-[11px] font-sans text-slate-400 block font-semibold">
+              <div className="bg-slate-50 dark:bg-slate-950 p-3 rounded-xl border border-slate-200 dark:border-slate-800 space-y-1">
+                <span className="text-[11px] font-sans text-slate-600 dark:text-slate-400 block font-semibold">
                   Nori (Rumput Laut)
                 </span>
-                <div className="text-sm font-bold text-slate-100">
+                <div className="text-sm font-bold text-slate-900 dark:text-slate-100">
                   {summary.noriWeight.toFixed(1)}g
                 </div>
-                <div className="text-sky-300 font-bold text-xs">
+                <div className="text-sky-700 dark:text-sky-300 font-bold text-xs">
                   {summary.noriKcal.toFixed(1)} kcal
                 </div>
-                <div className="pt-1 border-t border-slate-800/60 text-[10px] text-slate-400 font-sans">
-                  <span className="text-slate-200 font-mono block">MEXT Item 09004</span>
+                <div className="pt-1 border-t border-slate-200 dark:border-slate-800/60 text-[10px] text-slate-500 dark:text-slate-400 font-sans">
+                  <span className="text-slate-800 dark:text-slate-200 font-mono block">MEXT Item 09004</span>
                   <span className="text-slate-500 text-[9px] block">297 kcal/100g</span>
                 </div>
               </div>
 
               {/* Sauce / Mayo */}
-              <div className="bg-slate-950 p-3 rounded border border-slate-800 space-y-1">
-                <span className="text-[11px] font-sans text-slate-400 block font-semibold">
+              <div className="bg-slate-50 dark:bg-slate-950 p-3 rounded-xl border border-slate-200 dark:border-slate-800 space-y-1">
+                <span className="text-[11px] font-sans text-slate-600 dark:text-slate-400 block font-semibold">
                   Saus / Mayones
                 </span>
-                <div className="text-sm font-bold text-slate-100">
+                <div className="text-sm font-bold text-slate-900 dark:text-slate-100">
                   {summary.sauceWeight.toFixed(1)}g
                 </div>
-                <div className="text-sky-300 font-bold text-xs">
+                <div className="text-sky-700 dark:text-sky-300 font-bold text-xs">
                   {summary.sauceKcal.toFixed(1)} kcal
                 </div>
-                <div className="pt-1 border-t border-slate-800/60 text-[10px] text-slate-400 font-sans">
-                  <span className="text-slate-200 font-mono block">USDA FDC 171009</span>
+                <div className="pt-1 border-t border-slate-200 dark:border-slate-800/60 text-[10px] text-slate-500 dark:text-slate-400 font-sans">
+                  <span className="text-slate-800 dark:text-slate-200 font-mono block">USDA FDC 171009</span>
                   <span className="text-slate-500 text-[9px] block">680 kcal/100g</span>
                 </div>
               </div>
@@ -179,18 +179,18 @@ export const IngredientDeconstructionSummary: React.FC<
 
             {/* Granular Toppings Breakdown Drawer */}
             {toppingsList.length > 0 && (
-              <div className="bg-slate-950/80 rounded-lg border border-slate-800 p-3 space-y-2">
+              <div className="bg-slate-50 dark:bg-slate-950/80 rounded-xl border border-slate-200 dark:border-slate-800 p-3 space-y-2">
                 <div
                   className="flex items-center justify-between cursor-pointer select-none"
                   onClick={() => setShowGranularToppings(!showGranularToppings)}
                 >
-                  <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-300">
-                    <Database className="w-3.5 h-3.5 text-amber-400" />
+                  <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-800 dark:text-slate-300">
+                    <Database className="w-3.5 h-3.5 text-amber-500 dark:text-amber-400" />
                     <span>Atribusi Provenans Kanonis Tiap Topping ({toppingsList.length} Bahan)</span>
                   </div>
                   <button
                     type="button"
-                    className="text-slate-400 hover:text-slate-200 transition-colors p-0.5"
+                    className="text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 transition-colors p-0.5"
                   >
                     {showGranularToppings ? (
                       <ChevronUp className="w-4 h-4" />
@@ -201,26 +201,26 @@ export const IngredientDeconstructionSummary: React.FC<
                 </div>
 
                 {showGranularToppings && (
-                  <div className="space-y-1.5 pt-2 border-t border-slate-800/80 text-[11px] font-mono">
+                  <div className="space-y-1.5 pt-2 border-t border-slate-200 dark:border-slate-800/80 text-[11px] font-mono">
                     {toppingsList.map((top, idx) => (
                       <div
                         key={idx}
-                        className="flex flex-col sm:flex-row sm:items-center justify-between p-2 rounded bg-slate-900/60 border border-slate-800 gap-1"
+                        className="flex flex-col sm:flex-row sm:items-center justify-between p-2.5 rounded-lg bg-white dark:bg-slate-900/60 border border-slate-200 dark:border-slate-800 gap-1 shadow-xs dark:shadow-none"
                       >
                         <div className="space-y-0.5">
-                          <span className="font-semibold text-slate-200 block font-sans">
+                          <span className="font-semibold text-slate-800 dark:text-slate-200 block font-sans">
                             {top.name}{" "}
-                            <span className="text-slate-400 text-[10px]">
+                            <span className="text-slate-500 dark:text-slate-400 text-[10px]">
                               ({top.piecesCount} potong)
                             </span>
                           </span>
-                          <span className="text-amber-400/90 text-[10px] block">
+                          <span className="text-amber-700 dark:text-amber-400/90 text-[10px] block">
                             Ref: {top.refId} • {top.energyDensityKcal100g.toFixed(0)} kcal/100g
                           </span>
                         </div>
                         <div className="text-right sm:text-right font-mono">
-                          <span className="text-slate-100 font-bold block">{top.weightG.toFixed(1)}g</span>
-                          <span className="text-sky-300 text-[10px] block">
+                          <span className="text-slate-900 dark:text-slate-100 font-bold block">{top.weightG.toFixed(1)}g</span>
+                          <span className="text-sky-700 dark:text-sky-300 text-[10px] block font-semibold">
                             {top.energyKcal.toFixed(2)} kcal
                           </span>
                         </div>
@@ -231,15 +231,15 @@ export const IngredientDeconstructionSummary: React.FC<
               </div>
             )}
 
-            <div className="space-y-1.5">
-              <div className="flex items-start gap-2 bg-slate-950/60 p-2 rounded border border-slate-800 text-[11px] text-slate-400 leading-relaxed font-sans">
-                <Info className="w-3.5 h-3.5 text-sky-400 shrink-0 mt-0.5" />
+            <div className="space-y-2">
+              <div className="flex items-start gap-2 bg-sky-50 dark:bg-slate-950/60 p-2.5 rounded-xl border border-sky-100 dark:border-slate-800 text-[11px] text-sky-900 dark:text-slate-400 leading-relaxed font-sans">
+                <Info className="w-3.5 h-3.5 text-sky-600 dark:text-sky-400 shrink-0 mt-0.5" />
                 <p>
-                  Agregasi ini dihitung secara eksklusif dari hidangan berstatus aktif. Komponen <code className="text-emerald-300 font-mono">gunkan_nori</code> yang terserap (*subsumed*) tidak dijumlahkan dua kali untuk mencegah fenomena *double-counting*.
+                  Agregasi ini dihitung secara eksklusif dari hidangan berstatus aktif. Komponen <code className="text-emerald-700 dark:text-emerald-300 font-mono font-semibold">gunkan_nori</code> yang terserap (*subsumed*) tidak dijumlahkan dua kali untuk mencegah fenomena *double-counting*.
                 </p>
               </div>
-              <div className="flex items-start gap-2 bg-slate-950/40 p-2 rounded border border-slate-800/80 text-[10px] text-slate-500 leading-relaxed font-sans">
-                <span className="text-amber-400 font-bold shrink-0">Erratum 5F:</span>
+              <div className="flex items-start gap-2 bg-amber-50/60 dark:bg-slate-950/40 p-2.5 rounded-xl border border-amber-200/60 dark:border-slate-800/80 text-[10px] text-amber-900/80 dark:text-slate-500 leading-relaxed font-sans">
+                <span className="text-amber-700 dark:text-amber-400 font-bold shrink-0">Erratum 5F:</span>
                 <p>
                   Bobot shari piring uji 0344 adalah 114.0g (3 potong <em>kappa_maki</em> @ 12g). Nilai 122.0g pada laporan Tahap 5F berasal dari estimasi skenario hipotetis awal 7 varian unik.
                 </p>

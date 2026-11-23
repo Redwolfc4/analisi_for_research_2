@@ -29,23 +29,34 @@ from sushi_ai.core.runtime import resolve_project_path
 from sushi_ai.portion.regression import compute_portion_metrics
 
 DEFAULT_SCHEMA_PATH = resolve_project_path("data/schemas/usda_verified_nutrition_reference.csv")
+DEFAULT_V3_SCHEMA_PATH = resolve_project_path("data/schemas/usda_verified_nutrition_reference_v3.csv")
 
 # Standard composite densities (kcal / 100g) derived analytically from B2 component recipes
-# Strictly aligned with the 11 canonical classes of Private11
+# Strictly aligned with the 20 canonical classes of Unified v3 and 11 classes of Private11
 USDA_KCAL_PER_100G: Dict[str, float] = {
-    "aburi_salmon_nigiri": 162.12,       # ID 0 (Nasi 20g@130kcal + Salmon 14g@208kcal)
-    "aburi_salmon_nigiri_mayo": 216.63,  # ID 1 (Nasi 20g + Salmon 14g + Mayo 4g@680kcal)
-    "corn_mayo_gunkan": 190.00,          # ID 2 (Nasi 19g + Jagung 11g + Nori 2g + Mayo 4g)
-    "gunkan_nori": 152.77,               # ID 3 (Component/Ambiguous nori cup base)
-    "kani_nigiri": 121.53,               # ID 4 (Nasi 20g + Surimi 13g@95kcal + Nori 1g)
-    "kani_salad_inari": 210.13,          # ID 5 (Nasi 24g + Inari 16g@270kcal + Kani 8g + Mayo 4g)
-    "kappa_maki": 107.33,                # ID 6 (Nasi 12g + Timun 5g@15kcal + Nori 1g@297kcal)
-    "tamago_kani_uramaki": 134.53,       # ID 7 (Nasi 18g + Tamago 6g@154kcal + Kani 5g + Nori 1g)
-    "tamago_maki": 146.37,               # ID 8 (Nasi 12g + Tamago 6g + Nori 1g)
-    "tamago_nigiri": 145.13,             # ID 9 (Nasi 20g + Tamago 17g + Nori 1g)
-    "tobiko_gunkan": 144.69,             # ID 10 (Nasi 19g + Tobiko 15g@143kcal + Nori 2g)
-    # Legacy aliases retained for backward-compatibility with regression test fixtures
+    # Unified 20 Classes
+    "hokkigai_surf_clam_nigiri": 106.94, # ID 0
+    "capelin_roe_gunkan": 144.69,        # ID 1
+    "crab_meat_nigiri": 118.47,          # ID 2
+    "plain_inari": 190.00,               # ID 3
+    "tako_octopus_nigiri": 115.57,       # ID 4
+    "ebi_shrimp_nigiri": 117.79,         # ID 6
+    "tamago_nigiri_classic": 145.13,     # ID 7
+    "tilapia_nigiri": 116.00,            # ID 8
+    "maguro_tuna_nigiri": 121.35,        # ID 9
+    "aburi_salmon_nigiri": 162.12,       # ID 10
+    "aburi_salmon_nigiri_mayo": 216.63,  # ID 11
+    "corn_mayo_gunkan": 190.00,          # ID 12
+    "kani_nigiri": 121.53,               # ID 13
+    "kani_salad_inari": 210.13,          # ID 14
+    "kappa_maki": 107.33,                # ID 15
+    "tamago_kani_uramaki": 134.53,       # ID 16
+    "tamago_maki": 146.37,               # ID 17
+    "tamago_nigiri": 145.13,             # ID 18
+    "tobiko_gunkan": 144.69,             # ID 19
+    # Subsumed / Component / Legacy Aliases
     "salmon_nigiri": 142.0,
+    "gunkan_nori": 152.77,
     "tuna_nigiri": 109.0,
     "ebi_nigiri": 99.0,
     "tako_nigiri": 82.0,
