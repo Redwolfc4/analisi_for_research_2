@@ -79,7 +79,7 @@ describe("Reusable Architecture & Centralized Constants Suite", () => {
     });
 
     it("should enforce parameter default constraints and bounds", () => {
-      expect(DEFAULT_ANALYSIS_PARAMETERS.confThresh).toBe(0.15);
+      expect(DEFAULT_ANALYSIS_PARAMETERS.confThresh).toBe(0.30);
       expect(DEFAULT_ANALYSIS_PARAMETERS.iouThresh).toBe(0.55);
       expect(DEFAULT_ANALYSIS_PARAMETERS.containmentThresh).toBe(0.4);
       expect(DEFAULT_ANALYSIS_PARAMETERS.baselineMethod).toBe("B2");

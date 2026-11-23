@@ -30,6 +30,7 @@ from sushi_ai.portion.regression import compute_portion_metrics
 
 DEFAULT_SCHEMA_PATH = resolve_project_path("data/schemas/usda_verified_nutrition_reference.csv")
 DEFAULT_V3_SCHEMA_PATH = resolve_project_path("data/schemas/usda_verified_nutrition_reference_v3.csv")
+DEFAULT_V4_SCHEMA_PATH = resolve_project_path("data/schemas/usda_verified_nutrition_reference_v4.csv")
 
 # Standard composite densities (kcal / 100g) derived analytically from B2 component recipes
 # Strictly aligned with the 20 canonical classes of Unified v3 and 11 classes of Private11

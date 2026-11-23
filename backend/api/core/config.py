@@ -109,8 +109,20 @@ class Settings:
                 _p = PROJECT_ROOT / _p
         MODEL_PATH: Path = _p
     else:
+        _e8_path = _resolve_asset_path("runs", "sushi", "E8_unified_21class_v7", "weights", "best.pt")
+        _e7_path = _resolve_asset_path("runs", "sushi", "E7_unified_21class_v6", "weights", "best.pt")
+        _e6_path = _resolve_asset_path("runs", "sushi", "E6_unified_21class_v5", "weights", "best.pt")
+        _e5_path = _resolve_asset_path("runs", "sushi", "E5_unified_21class_v4", "weights", "best.pt")
         _e4_path = _resolve_asset_path("runs", "sushi", "E4_unified_20class_v3", "weights", "best.pt")
-        if _e4_path.exists():
+        if _e8_path.exists():
+            MODEL_PATH: Path = _e8_path
+        elif _e7_path.exists():
+            MODEL_PATH: Path = _e7_path
+        elif _e6_path.exists():
+            MODEL_PATH: Path = _e6_path
+        elif _e5_path.exists():
+            MODEL_PATH: Path = _e5_path
+        elif _e4_path.exists():
             MODEL_PATH: Path = _e4_path
         else:
             MODEL_PATH: Path = _resolve_asset_path("runs", "sushi", "E2_stage2_private11", "weights", "best.pt")
@@ -125,16 +137,19 @@ class Settings:
                 _sp = PROJECT_ROOT / _sp
         SCHEMA_PATH: Path = _sp
     else:
+        _v4_schema = _resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference_v4.csv")
         _v3_schema = _resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference_v3.csv")
-        if _v3_schema.exists():
+        if _v4_schema.exists():
+            SCHEMA_PATH: Path = _v4_schema
+        elif _v3_schema.exists():
             SCHEMA_PATH: Path = _v3_schema
         else:
             SCHEMA_PATH: Path = _resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference.csv")
 
     # Model Metadata & Specification (Configurable via .env)
-    MODEL_NAME: str = os.getenv("SUSHI_MODEL_NAME", "YOLOv8n E4 Unified 20-Class")
+    MODEL_NAME: str = os.getenv("SUSHI_MODEL_NAME", "YOLOv8n E5 Unified 21-Class")
     MODEL_ARCHITECTURE: str = os.getenv("SUSHI_MODEL_ARCHITECTURE", "YOLOv8n")
-    MODEL_TASK: str = os.getenv("SUSHI_MODEL_TASK", "Unified 20-Class Sushi Object Detection")
+    MODEL_TASK: str = os.getenv("SUSHI_MODEL_TASK", "Unified 21-Class Sushi Object Detection")
     MODEL_EPOCHS: int = int(os.getenv("SUSHI_MODEL_EPOCHS", "60"))
 
     @property
@@ -146,7 +161,7 @@ class Settings:
             return str(self.MODEL_PATH)
 
     # Inference Default Parameters
-    DEFAULT_CONF_THRESH: float = 0.15
+    DEFAULT_CONF_THRESH: float = 0.30
     DEFAULT_IOU_THRESH: float = 0.55
     DEFAULT_CONTAINMENT_THRESH: float = 0.40
     DEFAULT_BASELINE_METHOD: str = "B2"

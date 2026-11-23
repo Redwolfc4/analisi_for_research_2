@@ -1,0 +1,230 @@
+{
+  "model": "YOLOv8n E7 Unified 21-Class Anti-Bias (V6)",
+  "weights": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E7_unified_21class_v6/weights/best.pt",
+  "overall_metrics": {
+    "precision": 0.9068994771980546,
+    "recall": 0.9165106654328348,
+    "map50": 0.9070981137811314,
+    "map50_95": 0.7289212554866239,
+    "class_names": {
+      "0": "hokkigai_surf_clam_nigiri",
+      "1": "capelin_roe_gunkan",
+      "2": "crab_meat_nigiri",
+      "3": "plain_inari",
+      "4": "tako_octopus_nigiri",
+      "5": "salmon_nigiri",
+      "6": "ebi_shrimp_nigiri",
+      "7": "tamago_nigiri_classic",
+      "8": "tilapia_nigiri",
+      "9": "maguro_tuna_nigiri",
+      "10": "aburi_salmon_nigiri",
+      "11": "aburi_salmon_nigiri_mayo",
+      "12": "corn_mayo_gunkan",
+      "13": "gunkan_nori",
+      "14": "kani_nigiri",
+      "15": "kani_salad_inari",
+      "16": "kappa_maki",
+      "17": "tamago_kani_uramaki",
+      "18": "tamago_maki",
+      "19": "tamago_nigiri",
+      "20": "tobiko_gunkan"
+    },
+    "class_ap50": {
+      "hokkigai_surf_clam_nigiri": 0.995,
+      "capelin_roe_gunkan": 0.865,
+      "crab_meat_nigiri": 0.995,
+      "plain_inari": 0.7949978479196557,
+      "tako_octopus_nigiri": 0.9632352941176471,
+      "salmon_nigiri": 0.946593178494388,
+      "ebi_shrimp_nigiri": 0.9527746518358785,
+      "tamago_nigiri_classic": 0.995,
+      "tilapia_nigiri": 0.995,
+      "maguro_tuna_nigiri": 0.9223722202657212,
+      "aburi_salmon_nigiri": 0.9868529607068491,
+      "aburi_salmon_nigiri_mayo": 0.9738232749296993,
+      "corn_mayo_gunkan": 0.995,
+      "gunkan_nori": 0.0,
+      "kani_nigiri": 0.9199999999999999,
+      "kani_salad_inari": 0.995,
+      "kappa_maki": 0.9823077329190951,
+      "tamago_kani_uramaki": 0.9769317560286788,
+      "tamago_maki": 0.9374273529554108,
+      "tamago_nigiri": 0.9484672830725464,
+      "tobiko_gunkan": 0.908276836158192
+    }
+  },
+  "specific_cases": {
+    "ichiban_kani": {
+      "detected_count": 2,
+      "detections": [
+        {
+          "class_id": 14,
+          "name": "kani_nigiri",
+          "confidence": 0.989791750907898,
+          "bbox": [
+            234.5863494873047,
+            90.38488006591797,
+            594.256591796875,
+            373.0672302246094
+          ]
+        },
+        {
+          "class_id": 14,
+          "name": "kani_nigiri",
+          "confidence": 0.9886536002159119,
+          "bbox": [
+            134.5882568359375,
+            183.71151733398438,
+            482.1228332519531,
+            497.17529296875
+          ]
+        }
+      ],
+      "has_kani_nigiri": true,
+      "box_tightness_pass": true,
+      "overlay": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/evaluation_report_v6/eval_ichiban_kani_v6_tight.jpg"
+    },
+    "user_platter_9piece": {
+      "detected_count": 12,
+      "detections": [
+        {
+          "class_id": 8,
+          "name": "tilapia_nigiri",
+          "confidence": 0.9635483026504517,
+          "bbox": [
+            268.005126953125,
+            142.12425231933594,
+            507.269287109375,
+            324.6813049316406
+          ]
+        },
+        {
+          "class_id": 9,
+          "name": "maguro_tuna_nigiri",
+          "confidence": 0.9047565460205078,
+          "bbox": [
+            40.16411209106445,
+            359.32421875,
+            287.6280822753906,
+            534.1950073242188
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "capelin_roe_gunkan",
+          "confidence": 0.8803892731666565,
+          "bbox": [
+            481.2694396972656,
+            119.1510238647461,
+            674.1917114257812,
+            306.4535217285156
+          ]
+        },
+        {
+          "class_id": 20,
+          "name": "tobiko_gunkan",
+          "confidence": 0.8768759965896606,
+          "bbox": [
+            647.6181640625,
+            117.33939361572266,
+            828.7396850585938,
+            275.0686950683594
+          ]
+        },
+        {
+          "class_id": 0,
+          "name": "hokkigai_surf_clam_nigiri",
+          "confidence": 0.8734075427055359,
+          "bbox": [
+            214.17271423339844,
+            318.9588928222656,
+            444.6894226074219,
+            483.4214782714844
+          ]
+        },
+        {
+          "class_id": 6,
+          "name": "ebi_shrimp_nigiri",
+          "confidence": 0.8521743416786194,
+          "bbox": [
+            693.5101928710938,
+            251.896240234375,
+            975.3570556640625,
+            541.5894165039062
+          ]
+        },
+        {
+          "class_id": 8,
+          "name": "tilapia_nigiri",
+          "confidence": 0.8194402456283569,
+          "bbox": [
+            532.9112548828125,
+            303.0758361816406,
+            782.3140869140625,
+            484.7086486816406
+          ]
+        },
+        {
+          "class_id": 10,
+          "name": "aburi_salmon_nigiri",
+          "confidence": 0.6551106572151184,
+          "bbox": [
+            85.761474609375,
+            135.9898681640625,
+            310.330078125,
+            334.2050476074219
+          ]
+        },
+        {
+          "class_id": 5,
+          "name": "salmon_nigiri",
+          "confidence": 0.5901381373405457,
+          "bbox": [
+            376.2799987792969,
+            302.3092956542969,
+            603.4607543945312,
+            504.96368408203125
+          ]
+        },
+        {
+          "class_id": 1,
+          "name": "capelin_roe_gunkan",
+          "confidence": 0.38950639963150024,
+          "bbox": [
+            79.6301040649414,
+            130.71929931640625,
+            315.41571044921875,
+            331.1687927246094
+          ]
+        },
+        {
+          "class_id": 8,
+          "name": "tilapia_nigiri",
+          "confidence": 0.3659535348415375,
+          "bbox": [
+            378.4957275390625,
+            287.9086608886719,
+            616.7820434570312,
+            497.5323181152344
+          ]
+        },
+        {
+          "class_id": 8,
+          "name": "tilapia_nigiri",
+          "confidence": 0.32221680879592896,
+          "bbox": [
+            81.5992660522461,
+            127.4561996459961,
+            308.29296875,
+            330.79327392578125
+          ]
+        }
+      ],
+      "squid_tight": true,
+      "salmon_tight": true,
+      "false_positives_count": 0,
+      "false_positives": [],
+      "overlay": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/evaluation_report_v6/eval_user_platter_9piece_v6.jpg"
+    }
+  }
+}

@@ -6,7 +6,7 @@
 import { AnalysisParameters } from "@/types/api";
 
 export const DEFAULT_ANALYSIS_PARAMETERS: AnalysisParameters = {
-  confThresh: 0.15,
+  confThresh: 0.30,
   iouThresh: 0.55,
   containmentThresh: 0.4,
   baselineMethod: "B2",
