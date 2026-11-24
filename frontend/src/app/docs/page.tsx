@@ -16,7 +16,6 @@ import {
   Terminal,
   HelpCircle,
   ArrowRight,
-  Server,
 } from "lucide-react";
 
 export default function DocsFaqPage() {
@@ -131,20 +130,6 @@ export default function DocsFaqPage() {
                 Menerima citra multipart/form-data beserta parameter threshold, mengembalikan koordinat bounding box dan kalkulasi porsi B0/B1/B2.
               </p>
             </div>
-          </div>
-        </section>
-
-        {/* Troubleshooting & Connection Notice */}
-        <section className="p-6 rounded-3xl bg-slate-100 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800 space-y-3 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-          <div className="flex items-center gap-2 font-bold text-slate-900 dark:text-white text-sm">
-            <Server className="w-4 h-4 text-[#E15B46]" />
-            <span>Panduan Menjalankan Backend Lokal</span>
-          </div>
-          <p>
-            Secara default, service backend berjalan pada host kustom <code className="font-mono text-slate-800 dark:text-slate-200">127.0.0.1:8008</code>. Jika indikator status di header menunjukkan <strong>STANDBY</strong>, jalankan backend menggunakan perintah:
-          </p>
-          <div className="p-3 rounded-xl bg-slate-900 text-slate-100 font-mono text-[11px] overflow-x-auto">
-            <code>./backend/Env/bin/python -m uvicorn backend.api.main:app --host 127.0.0.1 --port 8008</code>
           </div>
         </section>
 
