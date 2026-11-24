@@ -37,7 +37,7 @@ export default function HomePage() {
 
       <main>
         {/* SECTION 1: HERO (Seamless borderless hero banner) */}
-        <div className="max-w-7xl xl:max-w-screen-2xl 2xl:max-w-[1700px] w-full mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full mx-auto px-4 sm:px-6 lg:px-8 xl:px-12">
           <HeroSection />
         </div>
 

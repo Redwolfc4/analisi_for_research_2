@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ title }} - Enterprise Developer Portal</title>
   <meta name="description" content="{{ description }}">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍣</text></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 120%22><rect x=%226%22 y=%226%22 width=%22108%22 height=%22108%22 rx=%2228%22 fill=%22%23FF654F%22/><path d=%22M30 65 C30 55 40 50 60 50 C80 50 90 55 90 65 C90 77 80 81 60 81 C40 81 30 77 30 65 Z%22 fill=%22white%22/><path d=%22M26 53 C26 41 42 37 62 37 C82 37 94 41 94 53 C94 60 82 66 60 66 C38 66 26 60 26 53 Z%22 fill=%22%23FFE0D9%22/></svg>">
+  <!-- Lucide Icons Library -->
+  <script src="https://unpkg.com/lucide@latest"></script>
   <style>
     /* CSS Variables & Enterprise Color Palette */
     :root {
@@ -43,6 +45,10 @@
       padding: 0;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       font-family: var(--font-sans);
       background-color: var(--bg-light);
@@ -59,9 +65,20 @@
 
     .container {
       width: 100%;
-      max-width: 1240px;
       margin: 0 auto;
       padding: 0 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding: 0 2.5rem;
+      }
+    }
+
+    @media (min-width: 1280px) {
+      .container {
+        padding: 0 3.5rem;
+      }
     }
 
     /* Navigation Header */
@@ -140,11 +157,35 @@
       color: var(--text-light-muted);
       font-size: 0.875rem;
       font-weight: 500;
-      transition: color 0.15s ease;
+      transition: all 0.2s ease;
+      position: relative;
+      padding: 0.35rem 0;
     }
 
     .nav-link:hover {
       color: var(--text-light);
+    }
+
+    .nav-link.active {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--accent);
+      border-radius: 2px;
+      transition: width 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      width: 100%;
     }
 
     .nav-actions {
@@ -205,7 +246,23 @@
 
     .btn-outline-light:hover {
       background: var(--bg-secondary);
+      color: #FFFFFF;
       border-color: var(--text-light-muted);
+    }
+
+    .btn-outline-dark {
+      background: #FFFFFF;
+      color: var(--text-dark);
+      border: 1.5px solid var(--border-light);
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .btn-outline-dark:hover {
+      background: var(--bg-primary);
+      color: #FFFFFF !important;
+      border-color: var(--bg-primary);
+      box-shadow: 0 4px 14px rgba(15, 28, 43, 0.18);
     }
 
     /* Mobile Hamburger */
@@ -463,10 +520,10 @@
     /* Section Global Headers */
     .section-pad {
       padding: 5rem 0;
+      scroll-margin-top: 75px;
     }
 
     .section-header {
-      max-width: 680px;
       margin-bottom: 3.5rem;
     }
 
@@ -504,17 +561,65 @@
     .feature-card {
       background: var(--bg-surface);
       border: 1px solid var(--border-light);
-      border-radius: 10px;
-      padding: 1.75rem;
+      border-radius: 12px;
+      overflow: hidden;
       display: flex;
       flex-direction: column;
-      gap: 0.75rem;
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      transition: all 0.25s ease;
+      box-shadow: 0 2px 8px -2px rgba(0, 0, 0, 0.04);
     }
 
     .feature-card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+      transform: translateY(-5px);
+      box-shadow: 0 18px 36px -10px rgba(0, 0, 0, 0.1);
+      border-color: rgba(255, 101, 79, 0.4);
+    }
+
+    .feature-card-media {
+      width: 100%;
+      height: 200px;
+      position: relative;
+      overflow: hidden;
+      background: #0B132B;
+    }
+
+    .feature-card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .feature-card:hover .feature-card-media img {
+      transform: scale(1.05);
+    }
+
+    .feature-card-media-badge {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      background: rgba(15, 28, 43, 0.85);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 8px;
+      padding: 0.35rem 0.65rem;
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      color: #FFFFFF;
+      font-size: 0.75rem;
+      font-weight: 600;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    }
+
+    .feature-card-body {
+      padding: 1.5rem 1.65rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      flex: 1;
     }
 
     .feature-icon-box {
@@ -864,11 +969,40 @@
     .docs-card-header {
       display: flex;
       align-items: center;
-      gap: 0.75rem;
+      gap: 0.85rem;
     }
 
     .docs-card-icon {
-      font-size: 1.4rem;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: all 0.2s ease;
+    }
+
+    .docs-card-icon.icon-swagger {
+      background: rgba(255, 101, 79, 0.12);
+      color: #FF654F;
+      border: 1px solid rgba(255, 101, 79, 0.25);
+    }
+
+    .docs-card-icon.icon-redoc {
+      background: rgba(59, 130, 246, 0.12);
+      color: #3B82F6;
+      border: 1px solid rgba(59, 130, 246, 0.25);
+    }
+
+    .docs-card-icon.icon-openapi {
+      background: rgba(16, 185, 129, 0.12);
+      color: #10B981;
+      border: 1px solid rgba(16, 185, 129, 0.25);
+    }
+
+    .docs-card:hover .docs-card-icon {
+      transform: scale(1.08);
     }
 
     .docs-card-title {
@@ -929,7 +1063,6 @@
     }
 
     .cta-inner {
-      max-width: 640px;
       margin: 0 auto;
       display: flex;
       flex-direction: column;
@@ -969,7 +1102,7 @@
 
     .footer-grid {
       display: grid;
-      grid-template-columns: 2fr 1fr 1fr 1fr;
+      grid-template-columns: 2fr 1fr 1fr;
       gap: 3rem;
       margin-bottom: 3rem;
     }
@@ -1053,6 +1186,74 @@
         align-items: flex-start;
       }
     }
+    /* Floating Scroll To Top Button */
+    .scroll-top-btn {
+      position: fixed;
+      bottom: 2.25rem;
+      right: 2.25rem;
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: rgba(15, 28, 43, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: #FFFFFF;
+      border: 1px solid var(--border-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 99;
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.35), 0 0 12px rgba(255, 101, 79, 0.15);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(20px) scale(0.9);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .scroll-top-btn.visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0) scale(1);
+    }
+
+    .scroll-top-btn:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+      transform: translateY(-4px) scale(1.08);
+      box-shadow: 0 14px 30px -4px rgba(255, 101, 79, 0.45);
+    }
+
+    .scroll-top-btn:active {
+      transform: translateY(-1px) scale(0.98);
+    }
+
+    .scroll-top-tooltip {
+      position: absolute;
+      right: calc(100% + 12px);
+      top: 50%;
+      transform: translateY(-50%) translateX(6px);
+      background: #0F172A;
+      color: #F8FAFC;
+      border: 1px solid var(--border-dark);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .scroll-top-btn:hover .scroll-top-tooltip {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(-50%) translateX(0);
+    }
   </style>
 </head>
 <body>
@@ -1061,7 +1262,15 @@
   <header class="header">
     <div class="container header-inner">
       <div class="brand">
-        <div class="brand-icon">🍣</div>
+        <div class="brand-icon">
+          <svg width="24" height="24" viewBox="0 0 120 120" fill="none">
+            <rect x="6" y="6" width="108" height="108" rx="28" fill="#FF654F" fill-opacity="0.15" stroke="#FF654F" stroke-width="5"/>
+            <path d="M30 65 C30 55 40 50 60 50 C80 50 90 55 90 65 C90 77 80 81 60 81 C40 81 30 77 30 65 Z" fill="#FFFFFF"/>
+            <path d="M26 53 C26 41 42 37 62 37 C82 37 94 41 94 53 C94 60 82 66 60 66 C38 66 26 60 26 53 Z" fill="#FF654F"/>
+            <path d="M42 42 Q50 51 54 64" stroke="#FFF5F2" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+            <path d="M58 41 Q66 50 70 63" stroke="#FFF5F2" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+          </svg>
+        </div>
         <div class="brand-text">
           <span class="brand-title">Sushi AI Vision Platform</span>
           <span class="brand-subtitle">REST API <span class="version-tag">v{{ api_version }}</span></span>
@@ -1164,39 +1373,87 @@
       <div class="overview-grid">
         <!-- Card 1 -->
         <div class="feature-card">
-          <div class="feature-icon-box">⚡</div>
-          <h3 class="feature-title">RESTful Architecture</h3>
-          <p class="feature-desc">Stateless JSON communication with semantic HTTP status codes, structured response schemas, and strict request validation.</p>
+          <div class="feature-card-media">
+            <img src="/static/images/cards/card_rest_api.jpg" alt="RESTful Architecture" loading="lazy">
+            <div class="feature-card-media-badge">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-server"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"></rect><rect width="20" height="8" x="2" y="14" rx="2" ry="2"></rect><line x1="6" x2="6.01" y1="6" y2="6"></line><line x1="6" x2="6.01" y1="18" y2="18"></line></svg>
+              <span>REST HTTP/1.1</span>
+            </div>
+          </div>
+          <div class="feature-card-body">
+            <h3 class="feature-title">RESTful Architecture</h3>
+            <p class="feature-desc">Stateless JSON communication with semantic HTTP status codes, structured response schemas, and strict request validation.</p>
+          </div>
         </div>
         <!-- Card 2 -->
         <div class="feature-card">
-          <div class="feature-icon-box">🎯</div>
-          <h3 class="feature-title">YOLOv8n Vision Engine</h3>
-          <p class="feature-desc">Unified 11-class detector with hierarchical non-maximum suppression (NMS) and Gunkan nori containment filtering.</p>
+          <div class="feature-card-media">
+            <img src="/static/images/cards/card_yolo_vision.jpg" alt="YOLOv8n Vision Engine" loading="lazy">
+            <div class="feature-card-media-badge">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-crosshair"><circle cx="12" cy="12" r="10"></circle><line x1="22" x2="18" y1="12" y2="12"></line><line x1="6" x2="2" y1="12" y2="12"></line><line x1="12" x2="12" y1="6" y2="2"></line><line x1="12" x2="12" y1="22" y2="18"></line></svg>
+              <span>YOLOv8n Neural Net</span>
+            </div>
+          </div>
+          <div class="feature-card-body">
+            <h3 class="feature-title">YOLOv8n Vision Engine</h3>
+            <p class="feature-desc">Unified 11-class detector with hierarchical non-maximum suppression (NMS) and Gunkan nori containment filtering.</p>
+          </div>
         </div>
         <!-- Card 3 -->
         <div class="feature-card">
-          <div class="feature-icon-box">🥗</div>
-          <h3 class="feature-title">Formulaic Nutrition</h3>
-          <p class="feature-desc">Deterministic portion-weight baselines (B0/B1/B2) verified against official USDA FDC and MEXT Japan compositional databases.</p>
+          <div class="feature-card-media">
+            <img src="/static/images/cards/card_nutrition.jpg" alt="Formulaic Nutrition" loading="lazy">
+            <div class="feature-card-media-badge">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scale"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="M7 21h10"></path><path d="M12 3v18"></path><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"></path></svg>
+              <span>USDA FDC / MEXT</span>
+            </div>
+          </div>
+          <div class="feature-card-body">
+            <h3 class="feature-title">Formulaic Nutrition</h3>
+            <p class="feature-desc">Deterministic portion-weight baselines (B0/B1/B2) verified against official USDA FDC and MEXT Japan compositional databases.</p>
+          </div>
         </div>
         <!-- Card 4 -->
         <div class="feature-card">
-          <div class="feature-icon-box">🛡️</div>
-          <h3 class="feature-title">Standardized Error Envelope</h3>
-          <p class="feature-desc">Predictable JSON error structures with machine-readable error codes (e.g. BAD_REQUEST, PAYLOAD_TOO_LARGE) for client handling.</p>
+          <div class="feature-card-media">
+            <img src="/static/images/cards/card_error_envelope.jpg" alt="Standardized Error Envelope" loading="lazy">
+            <div class="feature-card-media-badge">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-check"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>
+              <span>RFC-7807 Standard</span>
+            </div>
+          </div>
+          <div class="feature-card-body">
+            <h3 class="feature-title">Standardized Error Envelope</h3>
+            <p class="feature-desc">Predictable JSON error structures with machine-readable error codes (e.g. BAD_REQUEST, PAYLOAD_TOO_LARGE) for client handling.</p>
+          </div>
         </div>
         <!-- Card 5 -->
         <div class="feature-card">
-          <div class="feature-icon-box">⏱️</div>
-          <h3 class="feature-title">SaaS Observability Headers</h3>
-          <p class="feature-desc">Every response carries high-resolution execution telemetry headers including X-Process-Time and platform versioning.</p>
+          <div class="feature-card-media">
+            <img src="/static/images/cards/card_observability.jpg" alt="SaaS Observability Headers" loading="lazy">
+            <div class="feature-card-media-badge">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-activity"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.48 12H2"></path></svg>
+              <span>Telemetry SLAs</span>
+            </div>
+          </div>
+          <div class="feature-card-body">
+            <h3 class="feature-title">SaaS Observability Headers</h3>
+            <p class="feature-desc">Every response carries high-resolution execution telemetry headers including X-Process-Time and platform versioning.</p>
+          </div>
         </div>
         <!-- Card 6 -->
         <div class="feature-card">
-          <div class="feature-icon-box">📖</div>
-          <h3 class="feature-title">Dual Documentation</h3>
-          <p class="feature-desc">Fully interactive OpenAPI 3.1.0 specification rendered seamlessly through Swagger UI and ReDoc portals.</p>
+          <div class="feature-card-media">
+            <img src="/static/images/cards/card_documentation.jpg" alt="Dual Documentation" loading="lazy">
+            <div class="feature-card-media-badge">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+              <span>Swagger & ReDoc</span>
+            </div>
+          </div>
+          <div class="feature-card-body">
+            <h3 class="feature-title">Dual Documentation</h3>
+            <p class="feature-desc">Fully interactive OpenAPI 3.1.0 specification rendered seamlessly through Swagger UI and ReDoc portals.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -1214,7 +1471,7 @@
       <div class="endpoint-explorer-wrapper">
         <div class="explorer-toolbar">
           <div class="search-box">
-            <span>🔍</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="search-icon lucide lucide-search" style="color: var(--text-muted); flex-shrink: 0;"><circle cx="11" cy="11" r="8"></circle><line x1="21" x2="16.65" y1="21" y2="16.65"></line></svg>
             <input type="text" id="endpointSearch" class="search-input" placeholder="Filter endpoints by path or description..." oninput="filterEndpoints()">
           </div>
 
@@ -1442,7 +1699,9 @@
       <div class="docs-cards-grid">
         <div class="docs-card">
           <div class="docs-card-header">
-            <span class="docs-card-icon">⚡</span>
+            <span class="docs-card-icon icon-swagger">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+            </span>
             <h3 class="docs-card-title">Swagger UI</h3>
           </div>
           <p class="docs-card-desc">Interactive sandbox allowing live API requests directly from your browser with schema inspection and parameter tweaking.</p>
@@ -1451,20 +1710,24 @@
 
         <div class="docs-card">
           <div class="docs-card-header">
-            <span class="docs-card-icon">📑</span>
+            <span class="docs-card-icon icon-redoc">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+            </span>
             <h3 class="docs-card-title">ReDoc Portal</h3>
           </div>
           <p class="docs-card-desc">Clean, responsive, and publication-ready technical API reference with three-panel layout and comprehensive type definitions.</p>
-          <a href="/redoc" target="_blank" class="btn btn-outline-light" style="color: var(--text-dark); border-color: var(--border-light); width: fit-content;">Open ReDoc ↗</a>
+          <a href="/redoc" target="_blank" class="btn btn-outline-dark" style="width: fit-content;">Open ReDoc ↗</a>
         </div>
 
         <div class="docs-card">
           <div class="docs-card-header">
-            <span class="docs-card-icon">⚙️</span>
+            <span class="docs-card-icon icon-openapi">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-code-2"><path d="M4 22h14a2 2 0 0 0 2-2V7.5L14.5 2H6a2 2 0 0 0-2 2v4"></path><polyline points="14 2 14 8 20 8"></polyline><path d="m3 15 2 2-2 2"></path><path d="m8 19-2-2 2-2"></path></svg>
+            </span>
             <h3 class="docs-card-title">OpenAPI JSON</h3>
           </div>
           <p class="docs-card-desc">Machine-readable OpenAPI 3.1.0 JSON specification for generating client SDKs, Postman collections, and automated testing suites.</p>
-          <a href="/openapi.json" target="_blank" class="btn btn-outline-light" style="color: var(--text-dark); border-color: var(--border-light); width: fit-content;">View OpenAPI 3.1 ↗</a>
+          <a href="/openapi.json" target="_blank" class="btn btn-outline-dark" style="width: fit-content;">View OpenAPI 3.1 ↗</a>
         </div>
       </div>
     </div>
@@ -1532,10 +1795,18 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="brand">
-            <div class="brand-icon">🍣</div>
+            <div class="brand-icon">
+              <svg width="24" height="24" viewBox="0 0 120 120" fill="none">
+                <rect x="6" y="6" width="108" height="108" rx="28" fill="#FF654F" fill-opacity="0.15" stroke="#FF654F" stroke-width="5"/>
+                <path d="M30 65 C30 55 40 50 60 50 C80 50 90 55 90 65 C90 77 80 81 60 81 C40 81 30 77 30 65 Z" fill="#FFFFFF"/>
+                <path d="M26 53 C26 41 42 37 62 37 C82 37 94 41 94 53 C94 60 82 66 60 66 C38 66 26 60 26 53 Z" fill="#FF654F"/>
+                <path d="M42 42 Q50 51 54 64" stroke="#FFF5F2" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+                <path d="M58 41 Q66 50 70 63" stroke="#FFF5F2" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+              </svg>
+            </div>
             <span class="brand-title">Sushi AI Vision Platform</span>
           </div>
-          <p style="font-size: 0.8rem; line-height: 1.6; color: var(--text-light-muted); max-width: 320px;">
+          <p style="font-size: 0.8rem; line-height: 1.6; color: var(--text-light-muted);">
             Deterministic multi-stage Japanese cuisine recognition and caloric calculation platform. Benchmarked against USDA FoodData Central and MEXT Japan standards.
           </p>
         </div>
@@ -1549,14 +1820,7 @@
           </ul>
         </div>
 
-        <div>
-          <h4 class="footer-col-title">Core Endpoints</h4>
-          <ul class="footer-links">
-            <li><a href="{{ api_prefix }}/health" target="_blank">{{ api_prefix }}/health</a></li>
-            <li><a href="{{ api_prefix }}/model/info" target="_blank">{{ api_prefix }}/model/info</a></li>
-            <li><a href="{{ api_prefix }}/inference/analyze">{{ api_prefix }}/inference/analyze</a></li>
-          </ul>
-        </div>
+
 
         <div>
           <h4 class="footer-col-title">Platform</h4>
@@ -1795,12 +2059,97 @@ print("Calorie Summary:", result["calorie_summary"])`
       });
     }
 
+    // Smooth scrolling for navigation and anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const href = this.getAttribute('href');
+        if (href === '#' || !href) return;
+        const targetElement = document.querySelector(href);
+        if (targetElement) {
+          e.preventDefault();
+          const headerHeight = 75;
+          const elementPosition = targetElement.getBoundingClientRect().top;
+          const offsetPosition = elementPosition + window.pageYOffset - headerHeight;
+
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
+          });
+
+          document.querySelectorAll('.nav-link').forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === href);
+          });
+        }
+      });
+    });
+
+    // Scrollspy navigation indicator
+    const navSections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-menu .nav-link');
+
+    function updateScrollspy() {
+      const scrollPos = window.pageYOffset;
+      const headerOffset = 100;
+
+      navSections.forEach(section => {
+        const top = section.offsetTop - headerOffset;
+        const bottom = top + section.offsetHeight;
+        const id = section.getAttribute('id');
+
+        if (scrollPos >= top && scrollPos < bottom) {
+          navLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+
+      if (scrollPos < 200) {
+        navLinks.forEach(link => link.classList.remove('active'));
+      }
+    }
+
+    // Scroll-to-Top Button logic
+    const scrollTopBtn = document.getElementById('scrollTopBtn');
+    function handleScrollTop() {
+      if (window.pageYOffset > 350) {
+        scrollTopBtn.classList.add('visible');
+      } else {
+        scrollTopBtn.classList.remove('visible');
+      }
+    }
+
+    window.addEventListener('scroll', () => {
+      updateScrollspy();
+      handleScrollTop();
+    }, { passive: true });
+
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+
     // Initialize
     window.addEventListener('DOMContentLoaded', () => {
       switchConsoleTab('analyze');
       switchCodeSnippet('curl');
+      updateScrollspy();
+      handleScrollTop();
+      if (window.lucide) {
+        lucide.createIcons();
+      }
     });
   </script>
+
+  <!-- Floating Scroll To Top Button -->
+  <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Kembali ke atas" title="Kembali ke atas">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up">
+      <path d="m5 12 7-7 7 7"></path>
+      <path d="M12 19V5"></path>
+    </svg>
+    <span class="scroll-top-tooltip">Ke Atas</span>
+  </button>
 </body>
 </html>
 

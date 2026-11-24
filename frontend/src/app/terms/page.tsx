@@ -30,7 +30,7 @@ export default function TermsOfServicePage() {
         </div>
 
         {/* Content Section */}
-        <div className="space-y-8 pt-6 max-w-4xl">
+        <div className="space-y-8 pt-6 w-full">
           {/* Section 1: SaaS Terms */}
           <div className="p-6 sm:p-8 rounded-2xl bg-white dark:bg-[#0f172a] border border-slate-200/90 dark:border-slate-800 shadow-subtle dark:shadow-none space-y-6">
             <div className="flex items-center gap-3">

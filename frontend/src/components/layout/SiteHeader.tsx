@@ -39,7 +39,7 @@ export const SiteHeader: React.FC<SiteHeaderProps> = () => {
         : "bg-transparent border-none shadow-none"
         }`}
     >
-      <div className="max-w-7xl xl:max-w-screen-2xl 2xl:max-w-[1700px] mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <div className="w-full mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 h-20 flex items-center justify-between gap-4">
         {/* Left: Brand Logo & Tag */}
         <div className="flex items-center gap-3">
           <Link href="/" className="flex items-center gap-2 group">

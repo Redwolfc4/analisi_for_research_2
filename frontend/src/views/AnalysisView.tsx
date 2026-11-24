@@ -78,7 +78,7 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
         title="Analysis Studio"
         subtitle="Visualizer deteksi sushi real-time & estimasi kalori otomatis"
         icon={Microscope}
-        badge="Unified 20-Class · Auto-AI ⚡"
+        badge="Unified 20-Class · Auto-AI"
         actions={
           <div className="flex items-center gap-2">
             <Button

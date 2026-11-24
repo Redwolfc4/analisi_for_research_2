@@ -54,6 +54,18 @@ export interface ProgressProps extends React.HTMLAttributes<HTMLDivElement> {
   indicatorClassName?: string;
 }
 
+export interface TooltipProps {
+  content: React.ReactNode;
+  description?: string;
+  badge?: string;
+  children: React.ReactNode;
+  side?: "right" | "left" | "top" | "bottom";
+  align?: "start" | "center" | "end";
+  enabled?: boolean;
+  delayMs?: number;
+  className?: string;
+}
+
 // --- Modal Primitives ---
 
 export type ModalSize = "sm" | "md" | "lg" | "xl" | "2xl" | "3xl" | "4xl" | "5xl" | "full";

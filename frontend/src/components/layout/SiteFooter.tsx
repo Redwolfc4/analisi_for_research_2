@@ -8,7 +8,7 @@ import { FOOTER_SECTIONS } from "@/content/navigation";
 export const SiteFooter: React.FC = () => {
   return (
     <footer className="w-full border-t border-slate-200/80 dark:border-slate-800/80 bg-white dark:bg-[#060913] transition-colors mt-20">
-      <div className="max-w-7xl xl:max-w-screen-2xl 2xl:max-w-[1700px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16 space-y-12">
+      <div className="w-full mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 py-14 sm:py-16 space-y-12">
         {/* Top Editorial Row */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8 lg:gap-12">
           {/* Brand Info & Mission (2 Cols on LG) */}

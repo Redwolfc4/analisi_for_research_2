@@ -10,6 +10,7 @@ import {
   Clock,
   Sliders,
   Eye,
+  Zap,
 } from "lucide-react";
 
 export const ScientificDiagnosticsPanel: React.FC<
@@ -71,8 +72,9 @@ export const ScientificDiagnosticsPanel: React.FC<
                   </span>
                 </div>
               </div>
-              <span className="px-2.5 py-1 bg-emerald-600 text-white rounded-lg font-bold text-xs shrink-0 shadow-sm">
-                Auto-Calibrated ⚡
+              <span className="px-2.5 py-1 bg-emerald-600 text-white rounded-lg font-bold text-xs shrink-0 shadow-sm inline-flex items-center gap-1.5">
+                <Zap className="w-3.5 h-3.5" />
+                Auto-Calibrated
               </span>
             </div>
           )}
