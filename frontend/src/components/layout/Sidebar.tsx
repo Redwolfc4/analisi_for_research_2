@@ -86,8 +86,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
             {/* Studio Navigation Label - Smooth Slide */}
             <div
               className={`px-3 text-[10px] font-semibold tracking-wider text-slate-400 dark:text-slate-500 uppercase whitespace-nowrap overflow-hidden transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${isCollapsed
-                  ? "opacity-0 -translate-x-6 max-h-0 py-0 pointer-events-none"
-                  : "opacity-100 translate-x-0 max-h-8 py-1.5"
+                ? "opacity-0 -translate-x-6 max-h-0 py-0 pointer-events-none"
+                : "opacity-100 translate-x-0 max-h-8 py-1.5"
                 }`}
             >
               Studio Navigation
@@ -108,15 +108,15 @@ export const Sidebar: React.FC<SidebarProps> = ({
                   <button
                     onClick={() => handleTabClick(item.id)}
                     className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-left transition-all duration-200 group relative overflow-hidden ${isActive
-                        ? "bg-[#FFF1EE] dark:bg-rose-950/40 text-[#E15B46] dark:text-[#FF7A66] font-semibold shadow-subtle border border-[#FDBA74]/40 dark:border-rose-900/50"
-                        : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/60"
+                      ? "bg-[#FFF1EE] dark:bg-rose-950/40 text-[#E15B46] dark:text-[#FF7A66] font-semibold shadow-subtle border border-[#FDBA74]/40 dark:border-rose-900/50"
+                      : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/60"
                       }`}
                   >
                     {/* Icon Box */}
                     <div
                       className={`p-1.5 rounded-lg shrink-0 transition-all duration-200 ${isActive
-                          ? "bg-[#E15B46] text-white shadow-sm shadow-orange-500/20"
-                          : "bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 group-hover:text-slate-700 dark:group-hover:text-slate-200 group-hover:scale-105"
+                        ? "bg-[#E15B46] text-white shadow-sm shadow-orange-500/20"
+                        : "bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 group-hover:text-slate-700 dark:group-hover:text-slate-200 group-hover:scale-105"
                         }`}
                     >
                       <Icon className="w-4 h-4" />
@@ -125,8 +125,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
                     {/* Menu Label & Description with Smooth Left-Right Translation */}
                     <div
                       className={`flex-1 min-w-0 transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${isCollapsed
-                          ? "opacity-0 -translate-x-6 max-w-0 pointer-events-none"
-                          : "opacity-100 translate-x-0 max-w-[200px]"
+                        ? "opacity-0 -translate-x-6 max-w-0 pointer-events-none"
+                        : "opacity-100 translate-x-0 max-w-[200px]"
                         }`}
                     >
                       <div className="flex items-center justify-between gap-1">
@@ -151,8 +151,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
           <div className="pt-2 border-t border-slate-100 dark:border-slate-800/80">
             <div
               className={`px-3 text-[10px] font-semibold tracking-wider text-slate-400 dark:text-slate-500 uppercase whitespace-nowrap overflow-hidden transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${isCollapsed
-                  ? "opacity-0 -translate-x-6 max-h-0 py-0 pointer-events-none"
-                  : "opacity-100 translate-x-0 max-h-8 py-1.5"
+                ? "opacity-0 -translate-x-6 max-h-0 py-0 pointer-events-none"
+                : "opacity-100 translate-x-0 max-h-8 py-1.5"
                 }`}
             >
               Navigasi Portal
@@ -175,8 +175,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
 
                 <div
                   className={`flex-1 min-w-0 transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${isCollapsed
-                      ? "opacity-0 -translate-x-6 max-w-0 pointer-events-none"
-                      : "opacity-100 translate-x-0 max-w-[200px]"
+                    ? "opacity-0 -translate-x-6 max-w-0 pointer-events-none"
+                    : "opacity-100 translate-x-0 max-w-[200px]"
                     }`}
                 >
                   <div className="text-sm truncate font-medium">Kembali ke Beranda</div>
@@ -194,8 +194,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
           {/* Active Weights Identifier Card - Smooth Slide */}
           <div
             className={`transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] overflow-hidden ${isCollapsed
-                ? "opacity-0 -translate-x-6 max-h-0 p-0 border-0 pointer-events-none"
-                : "opacity-100 translate-x-0 max-h-24 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800 text-xs"
+              ? "opacity-0 -translate-x-6 max-h-0 p-0 border-0 pointer-events-none"
+              : "opacity-100 translate-x-0 max-h-24 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800 text-xs"
               }`}
           >
             <div className="flex items-center gap-1.5 text-[11px] font-medium text-slate-500 dark:text-slate-400">
@@ -223,16 +223,16 @@ export const Sidebar: React.FC<SidebarProps> = ({
               >
                 <span
                   className={`whitespace-nowrap transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] overflow-hidden ${isCollapsed
-                      ? "opacity-0 -translate-x-4 max-w-0 pointer-events-none"
-                      : "opacity-100 translate-x-0 max-w-[160px]"
+                    ? "opacity-0 -translate-x-4 max-w-0 pointer-events-none"
+                    : "opacity-100 translate-x-0 max-w-[160px]"
                     }`}
                 >
                   Sembunyikan Sidebar
                 </span>
                 <div
                   className={`p-1 rounded-lg transition-transform duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${isCollapsed
-                      ? "rotate-180 bg-slate-100 dark:bg-slate-800 text-[#E15B46]"
-                      : "rotate-0 text-slate-500 group-hover:text-slate-700 dark:group-hover:text-slate-200"
+                    ? "rotate-180 bg-slate-100 dark:bg-slate-800 text-[#E15B46]"
+                    : "rotate-0 text-slate-500 group-hover:text-slate-700 dark:group-hover:text-slate-200"
                     }`}
                 >
                   <ChevronLeft className="w-4 h-4" />
