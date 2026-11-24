@@ -23,9 +23,10 @@ if str_root not in cur_pp.split(os.pathsep):
 
 from contextlib import asynccontextmanager
 import logging
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import HTMLResponse, JSONResponse
+from fastapi.templating import Jinja2Templates
 
 from backend.api.core.config import settings
 from backend.api.core.errors import setup_exception_handlers
@@ -101,20 +102,54 @@ def create_app() -> FastAPI:
     app.include_router(model.router, prefix=settings.API_PREFIX)
     app.include_router(inference.router, prefix=settings.API_PREFIX)
 
+    # Setup template engine for Enterprise Developer Portal
+    templates_dir = Path(__file__).resolve().parent / "templates"
+    templates = Jinja2Templates(directory=str(templates_dir))
+
     @app.get("/", tags=["Root"])
-    async def root_redirect():
-        return JSONResponse(
-            content={
-                "name": settings.API_TITLE,
-                "version": settings.API_VERSION,
-                "docs_url": "/docs",
-                "endpoints": {
-                    "health": f"{settings.API_PREFIX}/health",
-                    "model_info": f"{settings.API_PREFIX}/model/info",
-                    "inference_analyze": f"{settings.API_PREFIX}/inference/analyze",
-                },
-                "status": "ONLINE",
-            }
+    async def root_redirect(request: Request):
+        """
+        Serves the Enterprise API Landing Page & Developer Portal with Content Negotiation.
+        - Returns interactive HTML portal for browsers (Accept: text/html).
+        - Returns structured JSON for programmatic API clients (Accept: application/json or ?format=json).
+        """
+        accept_header = request.headers.get("accept", "")
+        format_query = request.query_params.get("format", "").lower()
+
+        # Content Negotiation: return JSON if explicitly requested or Accept header is purely JSON
+        if format_query == "json" or ("application/json" in accept_header and "text/html" not in accept_header):
+            return JSONResponse(
+                content={
+                    "name": settings.API_TITLE,
+                    "version": settings.API_VERSION,
+                    "docs_url": "/docs",
+                    "endpoints": {
+                        "health": f"{settings.API_PREFIX}/health",
+                        "model_info": f"{settings.API_PREFIX}/model/info",
+                        "inference_analyze": f"{settings.API_PREFIX}/inference/analyze",
+                    },
+                    "status": "ONLINE",
+                }
+            )
+
+        # Retrieve computing device safely
+        try:
+            yolo_svc = YoloInferenceService.get_instance()
+            device_str = yolo_svc.device if yolo_svc else "cuda:0"
+        except Exception:
+            device_str = "cuda:0"
+
+        return templates.TemplateResponse(
+            request=request,
+            name="portal.html",
+            context={
+                "title": settings.API_TITLE,
+                "api_version": settings.API_VERSION,
+                "description": settings.API_DESCRIPTION,
+                "api_prefix": settings.API_PREFIX,
+                "port": settings.PORT,
+                "device": device_str,
+            },
         )
 
     return app

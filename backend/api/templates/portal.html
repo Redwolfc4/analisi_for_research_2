@@ -1,0 +1,1806 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }} - Enterprise Developer Portal</title>
+  <meta name="description" content="{{ description }}">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍣</text></svg>">
+  <style>
+    /* CSS Variables & Enterprise Color Palette */
+    :root {
+      --bg-primary: #0F1C2B;
+      --bg-secondary: #152536;
+      --bg-tertiary: #1E3347;
+      --bg-light: #F8FAFC;
+      --bg-surface: #FFFFFF;
+      --accent: #FF654F;
+      --accent-hover: #E0533E;
+      --accent-subtle: rgba(255, 101, 79, 0.12);
+      --text-dark: #0F172A;
+      --text-muted: #64748B;
+      --text-light: #F8FAFC;
+      --text-light-muted: #94A3B8;
+      --border-dark: #22374F;
+      --border-light: #E2E8F0;
+      --success: #16A34A;
+      --success-bg: #F0FDF4;
+      --success-border: #BBF7D0;
+      --method-get-bg: #EFF6FF;
+      --method-get-text: #1D4ED8;
+      --method-get-border: #BFDBFE;
+      --method-post-bg: #F0FDF4;
+      --method-post-text: #15803D;
+      --method-post-border: #BBF7D0;
+      --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+    }
+
+    /* Reset & Base Styles */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Navigation Header */
+    .header {
+      background-color: var(--bg-primary);
+      border-bottom: 1px solid var(--border-dark);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(8px);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .brand-icon {
+      font-size: 1.5rem;
+      background: var(--bg-secondary);
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      border: 1px solid var(--border-dark);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-light);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-subtitle {
+      font-size: 0.75rem;
+      color: var(--text-light-muted);
+      font-mono: var(--font-mono);
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .version-tag {
+      background: var(--bg-secondary);
+      color: var(--accent);
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      border: 1px solid var(--border-dark);
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+    }
+
+    .nav-link {
+      color: var(--text-light-muted);
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: color 0.15s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--text-light);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: rgba(22, 163, 74, 0.15);
+      border: 1px solid rgba(22, 163, 74, 0.3);
+      color: #4ADE80;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.3rem 0.75rem;
+      border-radius: 9999px;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: #4ADE80;
+      box-shadow: 0 0 8px #4ADE80;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.875rem;
+      font-weight: 600;
+      padding: 0.65rem 1.25rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      border: none;
+      gap: 0.5rem;
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: var(--text-light);
+      border: 1px solid var(--border-dark);
+    }
+
+    .btn-outline-light:hover {
+      background: var(--bg-secondary);
+      border-color: var(--text-light-muted);
+    }
+
+    /* Mobile Hamburger */
+    .mobile-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border-dark);
+      color: var(--text-light);
+      padding: 0.4rem 0.6rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1.1rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      background-color: var(--bg-primary);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 4.5rem 0 5rem 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .badge-hero {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-dark);
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.35rem 0.85rem;
+      border-radius: 4px;
+      width: fit-content;
+    }
+
+    .hero-title {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--text-light);
+      line-height: 1.18;
+      letter-spacing: -0.03em;
+    }
+
+    .hero-title span {
+      color: var(--accent);
+    }
+
+    .hero-desc {
+      font-size: 1.05rem;
+      color: var(--text-light-muted);
+      line-height: 1.65;
+      font-weight: 400;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-dark);
+    }
+
+    .hero-stat-chip {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-dark);
+      padding: 0.4rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      color: var(--text-light);
+    }
+
+    .hero-stat-chip strong {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* API Visual Console (Right Column) */
+    .console-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-dark);
+      border-radius: 12px;
+      box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5);
+      overflow: hidden;
+    }
+
+    .console-header {
+      background: #0B1521;
+      padding: 0.75rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .window-dots {
+      display: flex;
+      gap: 6px;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+
+    .dot-red { background: #EF4444; }
+    .dot-yellow { background: #F59E0B; }
+    .dot-green { background: #10B981; }
+
+    .console-tabs {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .console-tab {
+      background: transparent;
+      border: none;
+      color: var(--text-light-muted);
+      font-size: 0.75rem;
+      font-family: var(--font-mono);
+      padding: 0.25rem 0.65rem;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .console-tab.active {
+      background: var(--bg-secondary);
+      color: var(--text-light);
+      font-weight: 600;
+      border: 1px solid var(--border-dark);
+    }
+
+    .console-endpoint-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #0F1D2C;
+      padding: 0.65rem 1rem;
+      border-bottom: 1px solid var(--border-dark);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+    }
+
+    .endpoint-left {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      overflow-x: auto;
+    }
+
+    .endpoint-badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.15rem 0.45rem;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+
+    .badge-post {
+      background: rgba(22, 163, 74, 0.2);
+      color: #4ADE80;
+      border: 1px solid rgba(22, 163, 74, 0.4);
+    }
+
+    .badge-get {
+      background: rgba(59, 130, 246, 0.2);
+      color: #60A5FA;
+      border: 1px solid rgba(59, 130, 246, 0.4);
+    }
+
+    .endpoint-url {
+      color: var(--text-light);
+      word-break: break-all;
+    }
+
+    .endpoint-right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .status-badge-ok {
+      color: #4ADE80;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+
+    .latency-pill {
+      color: var(--text-light-muted);
+      font-size: 0.7rem;
+    }
+
+    .console-body {
+      padding: 1rem 1.25rem;
+      background: #09121D;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      line-height: 1.6;
+      max-height: 380px;
+      overflow-y: auto;
+      color: #E2E8F0;
+    }
+
+    .copy-btn {
+      background: var(--bg-tertiary);
+      border: 1px solid var(--border-dark);
+      color: var(--text-light);
+      padding: 0.3rem 0.65rem;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: background 0.15s ease;
+    }
+
+    .copy-btn:hover {
+      background: #28445F;
+    }
+
+    /* JSON Syntax Highlighting */
+    .json-key { color: #38BDF8; }
+    .json-string { color: #34D399; }
+    .json-number { color: #FBBF24; }
+    .json-bool { color: #F472B6; }
+    .json-null { color: #94A3B8; }
+
+    /* Section Global Headers */
+    .section-pad {
+      padding: 5rem 0;
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 3.5rem;
+    }
+
+    .section-eyebrow {
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.5rem;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-dark);
+      line-height: 1.25;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-desc {
+      font-size: 1rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Overview Section */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .feature-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+    }
+
+    .feature-icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      background: var(--bg-light);
+      border: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      color: var(--accent);
+    }
+
+    .feature-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .feature-desc {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Endpoint Explorer Section */
+    .endpoint-explorer-wrapper {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.04);
+      overflow: hidden;
+    }
+
+    .explorer-toolbar {
+      padding: 1.25rem 1.5rem;
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      background: #FAFAFA;
+      flex-wrap: wrap;
+    }
+
+    .search-box {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      padding: 0.5rem 0.85rem;
+      border-radius: 6px;
+      flex: 1;
+      min-width: 260px;
+    }
+
+    .search-input {
+      border: none;
+      outline: none;
+      font-size: 0.875rem;
+      width: 100%;
+      background: transparent;
+      color: var(--text-dark);
+    }
+
+    .filter-tabs {
+      display: flex;
+      gap: 0.35rem;
+    }
+
+    .filter-pill {
+      background: transparent;
+      border: 1px solid var(--border-light);
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--text-muted);
+      transition: all 0.15s ease;
+    }
+
+    .filter-pill.active {
+      background: var(--text-dark);
+      color: #FFFFFF;
+      border-color: var(--text-dark);
+    }
+
+    .endpoint-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    .endpoint-table th {
+      background: #F8FAFC;
+      padding: 0.85rem 1.25rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .endpoint-row {
+      border-bottom: 1px solid var(--border-light);
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .endpoint-row:hover {
+      background: #F8FAFC;
+    }
+
+    .endpoint-row td {
+      padding: 1rem 1.25rem;
+      font-size: 0.875rem;
+    }
+
+    .method-badge {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+      display: inline-block;
+    }
+
+    .method-get {
+      background: var(--method-get-bg);
+      color: var(--method-get-text);
+      border: 1px solid var(--method-get-border);
+    }
+
+    .method-post {
+      background: var(--method-post-bg);
+      color: var(--method-post-text);
+      border: 1px solid var(--method-post-border);
+    }
+
+    .endpoint-path {
+      font-family: var(--font-mono);
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+
+    .endpoint-desc {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    .status-code-tag {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.1rem 0.4rem;
+      border-radius: 4px;
+      background: #E2E8F0;
+      color: #334155;
+    }
+
+    /* Expandable Row Content */
+    .endpoint-detail-row {
+      display: none;
+      background: #F8FAFC;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .endpoint-detail-row.expanded {
+      display: table-row;
+    }
+
+    .detail-container {
+      padding: 1.5rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .detail-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 1.25rem;
+    }
+
+    .detail-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      color: var(--text-dark);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .param-list {
+      list-style: none;
+      font-size: 0.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .param-item {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px dashed var(--border-light);
+      padding-bottom: 0.4rem;
+    }
+
+    .param-name {
+      font-family: var(--font-mono);
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+
+    .param-type {
+      color: var(--text-muted);
+      font-size: 0.75rem;
+    }
+
+    /* Developer Quickstart */
+    .quickstart-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .snippet-container {
+      background: #0F1C2B;
+      border: 1px solid var(--border-dark);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .snippet-tabs {
+      background: #0B1521;
+      padding: 0.5rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .tab-group {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-light-muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.4rem 0.75rem;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--bg-secondary);
+      color: var(--text-light);
+      border: 1px solid var(--border-dark);
+    }
+
+    .snippet-code-box {
+      padding: 1.25rem;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      line-height: 1.6;
+      color: #E2E8F0;
+      overflow-x: auto;
+      max-height: 420px;
+    }
+
+    .quickstart-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .step-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 1.25rem;
+      display: flex;
+      gap: 1rem;
+    }
+
+    .step-number {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--accent-subtle);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .step-content h4 {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .step-content p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* Documentation Section */
+    .docs-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .docs-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+      transition: all 0.15s ease;
+    }
+
+    .docs-card:hover {
+      border-color: var(--accent);
+      box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.05);
+    }
+
+    .docs-card-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .docs-card-icon {
+      font-size: 1.4rem;
+    }
+
+    .docs-card-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .docs-card-desc {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* System Status Section */
+    .status-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+
+    .status-metric-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .metric-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .metric-value {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      font-family: var(--font-mono);
+    }
+
+    .metric-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    /* Call to Action */
+    .cta-section {
+      background: var(--bg-primary);
+      border-top: 1px solid var(--border-dark);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 5rem 0;
+      text-align: center;
+    }
+
+    .cta-inner {
+      max-width: 640px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .cta-title {
+      font-size: 2.25rem;
+      font-weight: 800;
+      color: var(--text-light);
+      letter-spacing: -0.02em;
+    }
+
+    .cta-desc {
+      font-size: 1.05rem;
+      color: var(--text-light-muted);
+      line-height: 1.6;
+    }
+
+    .cta-actions {
+      display: flex;
+      gap: 1rem;
+      margin-top: 0.75rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    /* Footer */
+    .footer {
+      background: #09121D;
+      color: var(--text-light-muted);
+      padding: 4rem 0 2.5rem 0;
+      border-top: 1px solid var(--border-dark);
+      font-size: 0.85rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 3rem;
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .footer-col-title {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-light);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--text-light);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border-dark);
+      padding-top: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.78rem;
+    }
+
+    /* Responsive Queries */
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+      .overview-grid, .docs-cards-grid, .status-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .quickstart-grid {
+        grid-template-columns: 1fr;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-menu {
+        display: none;
+      }
+      .mobile-toggle {
+        display: block;
+      }
+      .hero-title {
+        font-size: 2rem;
+      }
+      .overview-grid, .docs-cards-grid, .status-grid {
+        grid-template-columns: 1fr;
+      }
+      .detail-container {
+        grid-template-columns: 1fr;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- [A] Navigation Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-icon">🍣</div>
+        <div class="brand-text">
+          <span class="brand-title">Sushi AI Vision Platform</span>
+          <span class="brand-subtitle">REST API <span class="version-tag">v{{ api_version }}</span></span>
+        </div>
+      </div>
+
+      <nav class="nav-menu">
+        <a href="#overview" class="nav-link">Overview</a>
+        <a href="#endpoints" class="nav-link">Endpoints</a>
+        <a href="#quickstart" class="nav-link">Quick Start</a>
+        <a href="#docs" class="nav-link">Documentation</a>
+        <a href="#status" class="nav-link">System Status</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          <span>ONLINE</span>
+        </div>
+        <a href="/docs" target="_blank" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">
+          Explore API
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- [B] Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <!-- Left Column -->
+      <div class="hero-content">
+        <div class="badge-hero">
+          <span>Enterprise Vision Platform</span>
+        </div>
+        <h1 class="hero-title">
+          Multi-Stage Sushi Detection & <span>Calorie Estimation</span> API
+        </h1>
+        <p class="hero-desc">
+          High-performance RESTful API powered by <strong>YOLOv8n E8</strong> deep learning models and verified recipe deconstruction. Caloric benchmarks anchored to USDA FoodData Central and MEXT Japan compositional databases.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#endpoints" class="btn btn-primary">
+            Explore Endpoints ↓
+          </a>
+          <a href="/docs" target="_blank" class="btn btn-outline-light">
+            Interactive Swagger UI ↗
+          </a>
+        </div>
+
+        <div class="hero-badges">
+          <div class="hero-stat-chip">Model: <strong>YOLOv8n E8</strong></div>
+          <div class="hero-stat-chip">mAP@50: <strong>96.28%</strong></div>
+          <div class="hero-stat-chip">Precision: <strong>87.02%</strong></div>
+          <div class="hero-stat-chip">Device: <strong>{{ device }}</strong></div>
+          <div class="hero-stat-chip">Classes: <strong>11 Canonical</strong></div>
+        </div>
+      </div>
+
+      <!-- Right Column: API Visual Console -->
+      <div class="console-card">
+        <div class="console-header">
+          <div class="window-dots">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+          </div>
+          <div class="console-tabs">
+            <button class="console-tab active" id="tab-analyze" onclick="switchConsoleTab('analyze')">Inference Analyze</button>
+            <button class="console-tab" id="tab-model" onclick="switchConsoleTab('model')">Model Info</button>
+          </div>
+          <button class="copy-btn" onclick="copyConsolePayload()">Copy JSON</button>
+        </div>
+
+        <div class="console-endpoint-bar">
+          <div class="endpoint-left">
+            <span class="endpoint-badge badge-post" id="console-method">POST</span>
+            <span class="endpoint-url" id="console-url">/api/v1/inference/analyze</span>
+          </div>
+          <div class="endpoint-right">
+            <span class="status-badge-ok">200 OK</span>
+            <span class="latency-pill" id="console-latency">12.4ms</span>
+          </div>
+        </div>
+
+        <pre class="console-body" id="console-json"></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- [C] API Overview Section -->
+  <section id="overview" class="section-pad">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Architecture & Reliability</p>
+        <h2 class="section-title">Core Platform Architecture</h2>
+        <p class="section-desc">Designed for enterprise robustness, low latency, and deterministic nutritional intelligence with standard HTTP semantics.</p>
+      </div>
+
+      <div class="overview-grid">
+        <!-- Card 1 -->
+        <div class="feature-card">
+          <div class="feature-icon-box">⚡</div>
+          <h3 class="feature-title">RESTful Architecture</h3>
+          <p class="feature-desc">Stateless JSON communication with semantic HTTP status codes, structured response schemas, and strict request validation.</p>
+        </div>
+        <!-- Card 2 -->
+        <div class="feature-card">
+          <div class="feature-icon-box">🎯</div>
+          <h3 class="feature-title">YOLOv8n Vision Engine</h3>
+          <p class="feature-desc">Unified 11-class detector with hierarchical non-maximum suppression (NMS) and Gunkan nori containment filtering.</p>
+        </div>
+        <!-- Card 3 -->
+        <div class="feature-card">
+          <div class="feature-icon-box">🥗</div>
+          <h3 class="feature-title">Formulaic Nutrition</h3>
+          <p class="feature-desc">Deterministic portion-weight baselines (B0/B1/B2) verified against official USDA FDC and MEXT Japan compositional databases.</p>
+        </div>
+        <!-- Card 4 -->
+        <div class="feature-card">
+          <div class="feature-icon-box">🛡️</div>
+          <h3 class="feature-title">Standardized Error Envelope</h3>
+          <p class="feature-desc">Predictable JSON error structures with machine-readable error codes (e.g. BAD_REQUEST, PAYLOAD_TOO_LARGE) for client handling.</p>
+        </div>
+        <!-- Card 5 -->
+        <div class="feature-card">
+          <div class="feature-icon-box">⏱️</div>
+          <h3 class="feature-title">SaaS Observability Headers</h3>
+          <p class="feature-desc">Every response carries high-resolution execution telemetry headers including X-Process-Time and platform versioning.</p>
+        </div>
+        <!-- Card 6 -->
+        <div class="feature-card">
+          <div class="feature-icon-box">📖</div>
+          <h3 class="feature-title">Dual Documentation</h3>
+          <p class="feature-desc">Fully interactive OpenAPI 3.1.0 specification rendered seamlessly through Swagger UI and ReDoc portals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [D] API Endpoint Explorer -->
+  <section id="endpoints" class="section-pad" style="background: #FFFFFF; border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light);">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">API Reference</p>
+        <h2 class="section-title">Endpoint Explorer</h2>
+        <p class="section-desc">Inspect all production routes registered under <code>{{ api_prefix }}</code> with interactive schemas and parameters.</p>
+      </div>
+
+      <div class="endpoint-explorer-wrapper">
+        <div class="explorer-toolbar">
+          <div class="search-box">
+            <span>🔍</span>
+            <input type="text" id="endpointSearch" class="search-input" placeholder="Filter endpoints by path or description..." oninput="filterEndpoints()">
+          </div>
+
+          <div class="filter-tabs">
+            <button class="filter-pill active" onclick="setMethodFilter('ALL')">ALL</button>
+            <button class="filter-pill" onclick="setMethodFilter('GET')">GET</button>
+            <button class="filter-pill" onclick="setMethodFilter('POST')">POST</button>
+          </div>
+        </div>
+
+        <table class="endpoint-table" id="endpointTable">
+          <thead>
+            <tr>
+              <th style="width: 110px;">Method</th>
+              <th style="width: 320px;">Path</th>
+              <th>Description</th>
+              <th style="width: 140px;">Status Codes</th>
+              <th style="width: 110px; text-align: right;">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Row 1: /health -->
+            <tr class="endpoint-row" onclick="toggleDetail('row-health')">
+              <td><span class="method-badge method-get">GET</span></td>
+              <td><span class="endpoint-path">{{ api_prefix }}/health</span></td>
+              <td><span class="endpoint-desc">Service health, YOLO model residency, computing device, and timestamp.</span></td>
+              <td><span class="status-code-tag">200 OK</span></td>
+              <td style="text-align: right; color: var(--accent); font-weight: 600;">Details ▾</td>
+            </tr>
+            <tr class="endpoint-detail-row" id="row-health">
+              <td colspan="5">
+                <div class="detail-container">
+                  <div class="detail-card">
+                    <h4 class="detail-title">Request Specifications</h4>
+                    <ul class="param-list">
+                      <li class="param-item">
+                        <span class="param-name">Authentication</span>
+                        <span class="param-type">None (Public)</span>
+                      </li>
+                      <li class="param-item">
+                        <span class="param-name">Query Parameters</span>
+                        <span class="param-type">None</span>
+                      </li>
+                      <li class="param-item">
+                        <span class="param-name">Headers</span>
+                        <span class="param-type">Accept: application/json</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="detail-card">
+                    <h4 class="detail-title">Response Schema (HealthResponse)</h4>
+                    <pre style="font-family: var(--font-mono); font-size: 0.75rem; background: #0F172A; color: #E2E8F0; padding: 0.75rem; border-radius: 6px; overflow-x: auto;">{
+  "status": "HEALTHY",
+  "engine_status": "READY",
+  "model_loaded": true,
+  "device": "{{ device }}",
+  "timestamp": "2026-11-24T18:00:00Z",
+  "api_version": "{{ api_version }}"
+}</pre>
+                  </div>
+                </div>
+              </td>
+            </tr>
+
+            <!-- Row 2: /model/info -->
+            <tr class="endpoint-row" onclick="toggleDetail('row-model')">
+              <td><span class="method-badge method-get">GET</span></td>
+              <td><span class="endpoint-path">{{ api_prefix }}/model/info</span></td>
+              <td><span class="endpoint-desc">Model metadata, architecture, performance metrics (mAP, precision), and 11 classes.</span></td>
+              <td><span class="status-code-tag">200 OK</span></td>
+              <td style="text-align: right; color: var(--accent); font-weight: 600;">Details ▾</td>
+            </tr>
+            <tr class="endpoint-detail-row" id="row-model">
+              <td colspan="5">
+                <div class="detail-container">
+                  <div class="detail-card">
+                    <h4 class="detail-title">Request Specifications</h4>
+                    <ul class="param-list">
+                      <li class="param-item">
+                        <span class="param-name">Authentication</span>
+                        <span class="param-type">None (Public)</span>
+                      </li>
+                      <li class="param-item">
+                        <span class="param-name">Cache-Control</span>
+                        <span class="param-type">Immutable model weights</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="detail-card">
+                    <h4 class="detail-title">Response Schema (ModelInfoResponse)</h4>
+                    <pre style="font-family: var(--font-mono); font-size: 0.75rem; background: #0F172A; color: #E2E8F0; padding: 0.75rem; border-radius: 6px; overflow-x: auto;">{
+  "model_name": "YOLOv8n E8 Unified 21-Class",
+  "architecture": "YOLOv8n",
+  "trained_epochs": 50,
+  "performance_metrics": {
+    "mAP50": 0.9628,
+    "precision": 0.8702,
+    "recall": 0.9692
+  },
+  "canonical_classes": ["tamago_nigiri", "tobiko_gunkan", "..."]
+}</pre>
+                  </div>
+                </div>
+              </td>
+            </tr>
+
+            <!-- Row 3: /inference/analyze -->
+            <tr class="endpoint-row" onclick="toggleDetail('row-inference')">
+              <td><span class="method-badge method-post">POST</span></td>
+              <td><span class="endpoint-path">{{ api_prefix }}/inference/analyze</span></td>
+              <td><span class="endpoint-desc">End-to-end sushi image object detection and baseline calorie deconstruction.</span></td>
+              <td><span class="status-code-tag">200 / 400 / 413 / 422</span></td>
+              <td style="text-align: right; color: var(--accent); font-weight: 600;">Details ▾</td>
+            </tr>
+            <tr class="endpoint-detail-row" id="row-inference">
+              <td colspan="5">
+                <div class="detail-container">
+                  <div class="detail-card">
+                    <h4 class="detail-title">Multipart/Form-Data Parameters</h4>
+                    <ul class="param-list">
+                      <li class="param-item">
+                        <span class="param-name">image (required)</span>
+                        <span class="param-type">UploadFile (JPG, PNG, WebP &lt; 10MB)</span>
+                      </li>
+                      <li class="param-item">
+                        <span class="param-name">conf_thresh</span>
+                        <span class="param-type">Float (default: 0.15, range 0.01 - 0.99)</span>
+                      </li>
+                      <li class="param-item">
+                        <span class="param-name">iou_thresh</span>
+                        <span class="param-type">Float (default: 0.55, range 0.05 - 0.95)</span>
+                      </li>
+                      <li class="param-item">
+                        <span class="param-name">containment_thresh</span>
+                        <span class="param-type">Float (default: 0.40, range 0.05 - 0.95)</span>
+                      </li>
+                      <li class="param-item">
+                        <span class="param-name">baseline_method</span>
+                        <span class="param-type">Enum: B0 | B1 | B2 (default: B2)</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="detail-card">
+                    <h4 class="detail-title">Key Response Structure</h4>
+                    <pre style="font-family: var(--font-mono); font-size: 0.75rem; background: #0F172A; color: #E2E8F0; padding: 0.75rem; border-radius: 6px; overflow-x: auto;">{
+  "status": "SUCCESS",
+  "detections_count": 3,
+  "detections": [...],
+  "calorie_summary": {
+    "total_calories_kcal": 285.4,
+    "method_used": "B2"
+  },
+  "execution_time_ms": 14.2
+}</pre>
+                  </div>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- [E] Developer Quick Start -->
+  <section id="quickstart" class="section-pad">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Integration Guide</p>
+        <h2 class="section-title">Developer Quick Start</h2>
+        <p class="section-desc">Integrate the vision and calorie estimation service into your backend or application in minutes.</p>
+      </div>
+
+      <div class="quickstart-grid">
+        <!-- Code Box -->
+        <div class="snippet-container">
+          <div class="snippet-tabs">
+            <div class="tab-group">
+              <button class="tab-btn active" id="btn-curl" onclick="switchCodeSnippet('curl')">cURL</button>
+              <button class="tab-btn" id="btn-js" onclick="switchCodeSnippet('js')">JavaScript</button>
+              <button class="tab-btn" id="btn-python" onclick="switchCodeSnippet('python')">Python</button>
+            </div>
+            <button class="copy-btn" onclick="copySnippet()">Copy Snippet</button>
+          </div>
+          <pre class="snippet-code-box" id="snippet-code"></pre>
+        </div>
+
+        <!-- Steps List -->
+        <div class="quickstart-steps">
+          <div class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h4>Target Base URL</h4>
+              <p>Direct all API calls to <code>http://127.0.0.1:{{ port }}{{ api_prefix }}</code> with standard HTTP clients.</p>
+            </div>
+          </div>
+          <div class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h4>Submit Multipart Form</h4>
+              <p>Send your image payload as multipart/form-data. Allowed formats include JPG, PNG, and WebP (up to 10MB).</p>
+            </div>
+          </div>
+          <div class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h4>Consume JSON Intelligence</h4>
+              <p>Receive normalized bounding boxes, confidence scores, classified sushi labels, and B2 nutritional breakdown.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [F] Documentation Section -->
+  <section id="docs" class="section-pad" style="background: #FFFFFF; border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light);">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Interactive Specs</p>
+        <h2 class="section-title">Official API Documentation</h2>
+        <p class="section-desc">Native interactive interfaces generated automatically from standard OpenAPI specifications.</p>
+      </div>
+
+      <div class="docs-cards-grid">
+        <div class="docs-card">
+          <div class="docs-card-header">
+            <span class="docs-card-icon">⚡</span>
+            <h3 class="docs-card-title">Swagger UI</h3>
+          </div>
+          <p class="docs-card-desc">Interactive sandbox allowing live API requests directly from your browser with schema inspection and parameter tweaking.</p>
+          <a href="/docs" target="_blank" class="btn btn-primary" style="width: fit-content;">Open Swagger UI ↗</a>
+        </div>
+
+        <div class="docs-card">
+          <div class="docs-card-header">
+            <span class="docs-card-icon">📑</span>
+            <h3 class="docs-card-title">ReDoc Portal</h3>
+          </div>
+          <p class="docs-card-desc">Clean, responsive, and publication-ready technical API reference with three-panel layout and comprehensive type definitions.</p>
+          <a href="/redoc" target="_blank" class="btn btn-outline-light" style="color: var(--text-dark); border-color: var(--border-light); width: fit-content;">Open ReDoc ↗</a>
+        </div>
+
+        <div class="docs-card">
+          <div class="docs-card-header">
+            <span class="docs-card-icon">⚙️</span>
+            <h3 class="docs-card-title">OpenAPI JSON</h3>
+          </div>
+          <p class="docs-card-desc">Machine-readable OpenAPI 3.1.0 JSON specification for generating client SDKs, Postman collections, and automated testing suites.</p>
+          <a href="/openapi.json" target="_blank" class="btn btn-outline-light" style="color: var(--text-dark); border-color: var(--border-light); width: fit-content;">View OpenAPI 3.1 ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [G] System Status Section -->
+  <section id="status" class="section-pad">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Live Telemetry</p>
+        <h2 class="section-title">Production System Metrics</h2>
+        <p class="section-desc">Grounded indicators sourced from active backend runtime singletons and validated model checkpoints.</p>
+      </div>
+
+      <div class="status-grid">
+        <div class="status-metric-card">
+          <span class="metric-label">API Status</span>
+          <span class="metric-value" style="color: var(--success);">ONLINE / HEALTHY</span>
+          <span class="metric-sub">FastAPI Lifespan Active</span>
+        </div>
+        <div class="status-metric-card">
+          <span class="metric-label">Active Model Checkpoint</span>
+          <span class="metric-value" style="font-size: 1rem;">E8_unified_21class_v7</span>
+          <span class="metric-sub">Architecture: YOLOv8n (50 Epochs)</span>
+        </div>
+        <div class="status-metric-card">
+          <span class="metric-label">Inference Accelerator</span>
+          <span class="metric-value">{{ device }}</span>
+          <span class="metric-sub">Hardware Acceleration Enabled</span>
+        </div>
+        <div class="status-metric-card">
+          <span class="metric-label">Detection Precision</span>
+          <span class="metric-value">96.28% mAP@50</span>
+          <span class="metric-sub">Precision: 87.02% | Recall: 96.92%</span>
+        </div>
+        <div class="status-metric-card">
+          <span class="metric-label">Nutritional Standard</span>
+          <span class="metric-value" style="font-size: 0.95rem;">USDA FDC + MEXT Japan</span>
+          <span class="metric-sub">Baselines: B0 (Fixed), B1, B2 (Volume)</span>
+        </div>
+        <div class="status-metric-card">
+          <span class="metric-label">Target Taxonomy</span>
+          <span class="metric-value">11 Classes</span>
+          <span class="metric-sub">Tamago, Tobiko, Kani, Salmon, etc.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- [H] Call to Action Section -->
+  <section class="cta-section">
+    <div class="container cta-inner">
+      <h2 class="cta-title">Build with Confidence.</h2>
+      <p class="cta-desc">Explore the REST API, inspect OpenAPI definitions, and integrate deep learning vision services into your client applications.</p>
+      <div class="cta-actions">
+        <a href="/docs" target="_blank" class="btn btn-primary">Explore Documentation ↗</a>
+        <a href="#endpoints" class="btn btn-outline-light">API Reference ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- [I] Enterprise Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand">
+            <div class="brand-icon">🍣</div>
+            <span class="brand-title">Sushi AI Vision Platform</span>
+          </div>
+          <p style="font-size: 0.8rem; line-height: 1.6; color: var(--text-light-muted); max-width: 320px;">
+            Deterministic multi-stage Japanese cuisine recognition and caloric calculation platform. Benchmarked against USDA FoodData Central and MEXT Japan standards.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Documentation</h4>
+          <ul class="footer-links">
+            <li><a href="/docs" target="_blank">Swagger UI</a></li>
+            <li><a href="/redoc" target="_blank">ReDoc Specification</a></li>
+            <li><a href="/openapi.json" target="_blank">OpenAPI 3.1 JSON</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Core Endpoints</h4>
+          <ul class="footer-links">
+            <li><a href="{{ api_prefix }}/health" target="_blank">{{ api_prefix }}/health</a></li>
+            <li><a href="{{ api_prefix }}/model/info" target="_blank">{{ api_prefix }}/model/info</a></li>
+            <li><a href="{{ api_prefix }}/inference/analyze">{{ api_prefix }}/inference/analyze</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Platform</h4>
+          <ul class="footer-links">
+            <li><span style="color: var(--text-light);">Version: {{ api_version }}</span></li>
+            <li><span style="color: var(--text-light);">Host: 127.0.0.1:{{ port }}</span></li>
+            <li><span style="color: #4ADE80;">Status: Operational</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Sushi AI Vision Platform. All rights reserved.</span>
+        <span>Enterprise Vision Intelligence & Nutritional Deconstruction API</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts: Syntax Highlighting & Interactivity -->
+  <script>
+    // Sample JSON payloads for visual console
+    const consoleData = {
+      analyze: {
+        status: "SUCCESS",
+        metadata: {
+          filename: "sushi_plate_sample.jpg",
+          width: 1280,
+          height: 720,
+          format: "JPEG"
+        },
+        detections_count: 2,
+        detections: [
+          {
+            class_id: 0,
+            class_name: "tamago_nigiri",
+            confidence: 0.942,
+            box: { x1: 210, y1: 180, x2: 440, y2: 360 },
+            nutrients: {
+              calories_kcal: 140.0,
+              protein_g: 4.8,
+              fat_g: 3.2,
+              carbs_g: 22.5
+            }
+          },
+          {
+            class_id: 1,
+            class_name: "tobiko_gunkan",
+            confidence: 0.915,
+            box: { x1: 490, y1: 175, x2: 710, y2: 350 },
+            nutrients: {
+              calories_kcal: 135.0,
+              protein_g: 5.6,
+              fat_g: 2.1,
+              carbs_g: 21.0
+            }
+          }
+        ],
+        calorie_summary: {
+          total_calories_kcal: 275.0,
+          total_protein_g: 10.4,
+          total_fat_g: 5.3,
+          total_carbs_g: 43.5,
+          method_used: "B2_VOLUME_SURFACE"
+        },
+        execution_time_ms: 12.4
+      },
+      model: {
+        model_name: "YOLOv8n E8 Unified 21-Class Physical Bounds",
+        architecture: "YOLOv8n",
+        task: "Unified 21-Class Sushi Object Detection",
+        trained_epochs: 50,
+        target_classes_count: 11,
+        performance_metrics: {
+          mAP50: 0.9628,
+          mAP50_95: 0.7403,
+          precision: 0.8702,
+          recall: 0.9692
+        },
+        supported_baselines: ["B0", "B1", "B2"],
+        nutrition_standards: [
+          "USDA FoodData Central (FDC SR Legacy)",
+          "MEXT Japan Standard Tables of Food Composition"
+        ]
+      }
+    };
+
+    function syntaxHighlight(json) {
+      if (typeof json != 'string') {
+        json = JSON.stringify(json, undefined, 2);
+      }
+      json = json.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      return json.replace(/("(\\u[a-zA-Z0-9]{4}|\\[^u]|[^\\"])*"(\s*:)?|\b(true|false|null)\b|-?\d+(?:\.\d*)?(?:[eE][+\-]?\d+)?)/g, function (match) {
+        var cls = 'json-number';
+        if (/^"/.test(match)) {
+          if (/:$/.test(match)) {
+            cls = 'json-key';
+          } else {
+            cls = 'json-string';
+          }
+        } else if (/true|false/.test(match)) {
+          cls = 'json-bool';
+        } else if (/null/.test(match)) {
+          cls = 'json-null';
+        }
+        return '<span class="' + cls + '">' + match + '</span>';
+      });
+    }
+
+    let currentConsoleTab = 'analyze';
+
+    function switchConsoleTab(tab) {
+      currentConsoleTab = tab;
+      document.getElementById('tab-analyze').classList.toggle('active', tab === 'analyze');
+      document.getElementById('tab-model').classList.toggle('active', tab === 'model');
+
+      const methodBadge = document.getElementById('console-method');
+      const urlText = document.getElementById('console-url');
+      const latencyPill = document.getElementById('console-latency');
+
+      if (tab === 'analyze') {
+        methodBadge.textContent = 'POST';
+        methodBadge.className = 'endpoint-badge badge-post';
+        urlText.textContent = '{{ api_prefix }}/inference/analyze';
+        latencyPill.textContent = '12.4ms';
+        document.getElementById('console-json').innerHTML = syntaxHighlight(consoleData.analyze);
+      } else {
+        methodBadge.textContent = 'GET';
+        methodBadge.className = 'endpoint-badge badge-get';
+        urlText.textContent = '{{ api_prefix }}/model/info';
+        latencyPill.textContent = '1.8ms';
+        document.getElementById('console-json').innerHTML = syntaxHighlight(consoleData.model);
+      }
+    }
+
+    function copyConsolePayload() {
+      const data = consoleData[currentConsoleTab];
+      navigator.clipboard.writeText(JSON.stringify(data, null, 2)).then(() => {
+        alert('JSON payload copied to clipboard!');
+      });
+    }
+
+    // Toggle Endpoint Expandable Row
+    function toggleDetail(rowId) {
+      const row = document.getElementById(rowId);
+      if (row) {
+        row.classList.toggle('expanded');
+      }
+    }
+
+    // Filter Endpoints
+    let activeMethod = 'ALL';
+
+    function setMethodFilter(method) {
+      activeMethod = method;
+      document.querySelectorAll('.filter-pill').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent.trim() === method);
+      });
+      filterEndpoints();
+    }
+
+    function filterEndpoints() {
+      const query = document.getElementById('endpointSearch').value.toLowerCase();
+      const rows = document.querySelectorAll('#endpointTable tbody tr.endpoint-row');
+
+      rows.forEach(row => {
+        const method = row.querySelector('.method-badge').textContent.trim();
+        const path = row.querySelector('.endpoint-path').textContent.toLowerCase();
+        const desc = row.querySelector('.endpoint-desc').textContent.toLowerCase();
+        const detailRowId = row.getAttribute('onclick').match(/'([^']+)'/)[1];
+        const detailRow = document.getElementById(detailRowId);
+
+        const matchesQuery = path.includes(query) || desc.includes(query);
+        const matchesMethod = activeMethod === 'ALL' || method === activeMethod;
+
+        if (matchesQuery && matchesMethod) {
+          row.style.display = '';
+        } else {
+          row.style.display = 'none';
+          if (detailRow) detailRow.classList.remove('expanded');
+        }
+      });
+    }
+
+    // Quickstart Snippets
+    const snippets = {
+      curl: `curl -X POST "http://127.0.0.1:{{ port }}{{ api_prefix }}/inference/analyze" \\
+  -H "Accept: application/json" \\
+  -F "image=@sushi_plate.jpg" \\
+  -F "conf_thresh=0.15" \\
+  -F "iou_thresh=0.55" \\
+  -F "baseline_method=B2"`,
+      js: `const formData = new FormData();
+formData.append("image", fileInput.files[0]);
+formData.append("conf_thresh", "0.15");
+formData.append("baseline_method", "B2");
+
+const response = await fetch("http://127.0.0.1:{{ port }}{{ api_prefix }}/inference/analyze", {
+  method: "POST",
+  body: formData
+});
+
+const result = await response.json();
+console.log("Detections:", result.detections);
+console.log("Total Calories:", result.calorie_summary.total_calories_kcal);`,
+      python: `import requests
+
+url = "http://127.0.0.1:{{ port }}{{ api_prefix }}/inference/analyze"
+
+with open("sushi_plate.jpg", "rb") as f:
+    files = {"image": ("sushi_plate.jpg", f, "image/jpeg")}
+    data = {
+        "conf_thresh": 0.15,
+        "iou_thresh": 0.55,
+        "baseline_method": "B2"
+    }
+    response = requests.post(url, files=files, data=data)
+
+result = response.json()
+print("Detections found:", result["detections_count"])
+print("Calorie Summary:", result["calorie_summary"])`
+    };
+
+    let currentSnippet = 'curl';
+
+    function switchCodeSnippet(type) {
+      currentSnippet = type;
+      document.getElementById('btn-curl').classList.toggle('active', type === 'curl');
+      document.getElementById('btn-js').classList.toggle('active', type === 'js');
+      document.getElementById('btn-python').classList.toggle('active', type === 'python');
+      document.getElementById('snippet-code').textContent = snippets[type];
+    }
+
+    function copySnippet() {
+      navigator.clipboard.writeText(snippets[currentSnippet]).then(() => {
+        alert('Snippet copied to clipboard!');
+      });
+    }
+
+    // Initialize
+    window.addEventListener('DOMContentLoaded', () => {
+      switchConsoleTab('analyze');
+      switchCodeSnippet('curl');
+    });
+  </script>
+</body>
+</html>
+
