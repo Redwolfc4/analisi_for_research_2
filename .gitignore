@@ -79,3 +79,10 @@ bun.report*
 
 
 *.zip
+# Phase 1 large remediated/augmented image datasets (reproducible via scripts)
+backend/data/sushi_v7_remediated/
+backend/data/sushi_v7_aug/
+backend/data/sushi_v7_syn/
+backend/data/sushi_v7_bal/
+backend/datasets/expansion_phase01/
+runs/detect/
