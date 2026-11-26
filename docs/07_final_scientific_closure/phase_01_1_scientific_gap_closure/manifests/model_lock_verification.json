@@ -1,0 +1,10 @@
+{
+  "model_lock_mode": "strict",
+  "active_model_id": "E9_D_synthetic_expansion",
+  "configured_model_path": "backend/runs/sushi/E9_D_synthetic_expansion/weights/best.pt",
+  "checkpoint_exists": true,
+  "silent_fallback_disabled_in_strict_mode": true,
+  "health_status": "HEALTHY",
+  "health_model_loaded": true,
+  "verification_result": "PASS"
+}

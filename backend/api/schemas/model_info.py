@@ -36,26 +36,28 @@ class CanonicalClassItem(BaseModel):
 class ModelInfoResponse(BaseModel):
     """Schema for GET /api/v1/model/info."""
 
-    model_name: str = "YOLOv8n E2 Stage 2 (Fine-Tuned)"
+    active_model_id: str = "E9_D_synthetic_expansion"
+    model_name: str = "YOLOv8n E9-D Unified 21-Class (Phase 1 Locked)"
     architecture: str = "YOLOv8n"
     checkpoint_path: str
-    task: str = "Hierarchical Sushi Object Detection"
-    trained_epochs: int = 58
-    target_classes_count: int = 11
+    checkpoint_sha256: str = ""
+    task: str = "Unified 21-Class Sushi Object Detection"
+    trained_epochs: int = 20
+    target_classes_count: int = 21
+    model_output_classes: int = 21
+    evaluated_classes: int = 20
+    unsupported_evaluation_classes: List[str] = ["gunkan_nori"]
+    dataset_version: str = "sushi_v7_remediated"
+    evaluation_split: str = "test_internal"
+    evaluation_status: str = "VERIFIED"
     canonical_classes: List[str]
-    performance_metrics: Dict[str, float] = Field(
-        default={
-            "mAP50": 0.9628,
-            "mAP50_95": 0.7403,
-            "precision": 0.8702,
-            "recall": 0.9692,
-        }
-    )
+    performance_metrics: Dict[str, float] = Field(default_factory=dict)
     supported_baselines: List[str] = ["B0", "B1", "B2"]
     nutrition_standards: List[str] = [
         "USDA FoodData Central (FDC SR Legacy)",
         "MEXT Japan Standard Tables of Food Composition",
     ]
+    known_scientific_limitations: List[str] = Field(default_factory=list)
     scientific_notice: str = (
         "Nutritional values are calculated using verified recipe deconstruction models "
         "benchmarked against USDA FoodData Central and MEXT Japan standards."

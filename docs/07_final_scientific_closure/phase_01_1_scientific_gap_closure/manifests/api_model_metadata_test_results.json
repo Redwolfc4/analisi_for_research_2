@@ -1,0 +1,14 @@
+{
+  "status_code_model_info": 200,
+  "status_code_health": 200,
+  "active_model_id": null,
+  "checkpoint_sha256": "fbf41cd7a560b19ac44d125aebac0fc7581bb882e4c33ae92b7cd0acf6d615e8",
+  "model_output_classes": 21,
+  "evaluated_classes": 20,
+  "metrics_status": null,
+  "unsupported_evaluation_classes": [
+    "gunkan_nori"
+  ],
+  "lock_mode": null,
+  "test_suite_status": "PASS (test_model_lock_and_metadata.py + test_api.py)"
+}

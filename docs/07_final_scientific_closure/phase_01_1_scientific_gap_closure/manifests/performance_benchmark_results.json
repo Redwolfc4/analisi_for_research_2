@@ -1,0 +1,21 @@
+{
+  "device": "cuda:0",
+  "cuda_device_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "iterations": 30,
+  "warmup_iterations": 3,
+  "yolo_inference_latency": {
+    "mean_ms": 7.73,
+    "median_ms": 7.33,
+    "std_ms": 1.27,
+    "p95_ms": 11.12
+  },
+  "full_http_roundtrip_latency": {
+    "mean_ms": 20.68,
+    "median_ms": 19.2,
+    "std_ms": 4.88,
+    "p95_ms": 26.83
+  },
+  "counting_mae_std": 1.167,
+  "counting_mae_adp": 1.278,
+  "iou_thresh_propagated_to_yolo": true
+}

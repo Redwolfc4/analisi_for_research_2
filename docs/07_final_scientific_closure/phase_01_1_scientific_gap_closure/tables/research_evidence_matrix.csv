@@ -1,0 +1,10 @@
+claim_id,claim_statement,verification_status,evidence_artifact,notes
+CLM-01,E9_D_synthetic_expansion is locked as active model without silent fallback,VERIFIED,manifests/model_lock_verification.json,SHA-256 verified in strict mode
+CLM-02,/api/v1/model/info returns checkpoint-specific metadata by SHA-256,VERIFIED,manifests/api_model_metadata_test_results.json,Covered by test_model_lock_and_metadata.py
+CLM-03,test_internal evaluates 20 of 21 model classes (gunkan_nori=0 support),VERIFIED,tables/evaluation_class_support.csv,Marked NOT_EVALUABLE_NO_GROUND_TRUTH
+CLM-04,gunkan_nori achieves 99.16% AP50 on valid split (34 instances),VERIFIED,tables/evaluation_class_support.csv,External real test set remains BLOCKED
+CLM-05,iou_thresh API parameter propagates to YOLOv8n inference,VERIFIED,manifests/performance_benchmark_results.json,iou_thresh_propagated_to_yolo=true
+CLM-06,Warm sequential inference runs at 7.73 ms YOLO / 20.68 ms HTTP on RTX 3080,VERIFIED,manifests/performance_benchmark_results.json,30 measured iterations after 3 warmup
+CLM-07,All 62 backend tests and 48 frontend tests pass after final code edits,VERIFIED,execution_logs/backend_test_results.log,Plus frontend_test_results.log + next build
+CLM-08,19 gunkan_nori annotation corrections are human-approved,PENDING_HUMAN_REVIEW,tables/annotation_review_decisions.csv,Contact sheet generated; awaiting sign-off
+

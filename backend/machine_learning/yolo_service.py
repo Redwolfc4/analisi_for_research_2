@@ -9,7 +9,7 @@ Uses canonical Private11 class mapping from sushi_ai.core.class_mapping.
 
 import time
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Tuple, Union
+from typing import Any, Dict, List, Literal, Optional, Tuple, Union, overload
 import cv2
 import numpy as np
 import torch
@@ -51,10 +51,32 @@ class YoloInferenceService:
             return self.model.names[cls_idx]
         return self.canonical_mapping.get(cls_idx, f"unknown_{cls_idx}")
 
+    @overload
     def predict(
         self,
         image_bgr: np.ndarray,
         conf_thresh: float = 0.15,
+        iou_thresh: float = 0.55,
+        auto_mode: bool = True,
+        return_diagnostics: Literal[False] = False,
+    ) -> Tuple[List[Dict[str, Any]], float]: ...
+
+    @overload
+    def predict(
+        self,
+        image_bgr: np.ndarray,
+        conf_thresh: float = 0.15,
+        iou_thresh: float = 0.55,
+        auto_mode: bool = True,
+        *,
+        return_diagnostics: Literal[True],
+    ) -> Tuple[List[Dict[str, Any]], float, Dict[str, Any]]: ...
+
+    def predict(
+        self,
+        image_bgr: np.ndarray,
+        conf_thresh: float = 0.15,
+        iou_thresh: float = 0.55,
         auto_mode: bool = True,
         return_diagnostics: bool = False,
     ) -> Union[Tuple[List[Dict[str, Any]], float], Tuple[List[Dict[str, Any]], float, Dict[str, Any]]]:
@@ -94,6 +116,7 @@ class YoloInferenceService:
         results = self.model.predict(
             work_img,
             conf=conf_thresh,
+            iou=iou_thresh,
             imgsz=640,
             device=self.device,
             verbose=False,

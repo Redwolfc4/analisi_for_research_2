@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-11-26T15:51:49.481908+00:00",
+  "os": "Linux-7.2.9-1-cachyos-x86_64-with-glibc2.44",
+  "python": "3.14.7",
+  "torch": "2.15.0+cu132",
+  "cuda_available": true,
+  "cuda_version": "13.2",
+  "cuda_device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "ultralytics": "8.4.218",
+  "opencv": "5.1.0",
+  "pillow": "13.0.0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "fastapi": "0.165.0"
+}

@@ -1,0 +1,206 @@
+/run/media/salahudin/New Volume/github/analisi_for_research_2/backend/Env/lib/python3.14/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_01_root_endpoint (test_api.TestSushiAiApi.test_01_root_endpoint)
+Verify GET / supports both HTML Developer Portal and JSON content negotiation. ... [2026-11-26 23:05:32,643] [INFO] [httpx] HTTP Request: GET http://testserver/ "HTTP/1.1 200 OK"
+[2026-11-26 23:05:32,808] [INFO] [httpx] HTTP Request: GET http://testserver/ "HTTP/1.1 200 OK"
+ok
+test_02_health_endpoint (test_api.TestSushiAiApi.test_02_health_endpoint)
+Verify GET /api/v1/health returns healthy status and loaded engine. ... [2026-11-26 23:05:32,812] [INFO] [httpx] HTTP Request: GET http://testserver/api/v1/health "HTTP/1.1 200 OK"
+ok
+test_03_model_info_endpoint (test_api.TestSushiAiApi.test_03_model_info_endpoint)
+Verify GET /api/v1/model/info returns SOTA model metadata and canonical classes. ... [2026-11-26 23:05:32,821] [INFO] [httpx] HTTP Request: GET http://testserver/api/v1/model/info "HTTP/1.1 200 OK"
+ok
+test_04_inference_analyze_success (test_api.TestSushiAiApi.test_04_inference_analyze_success)
+Verify POST /api/v1/inference/analyze produces valid detections and calorie estimates. ... [2026-11-26 23:05:37,344] [INFO] [httpx] HTTP Request: POST http://testserver/api/v1/inference/analyze "HTTP/1.1 200 OK"
+ok
+test_05_inference_b0_method_handling (test_api.TestSushiAiApi.test_05_inference_b0_method_handling)
+Verify baseline B0 properly reports incomplete coverage on missing survey classes. ... [2026-11-26 23:05:37,368] [INFO] [httpx] HTTP Request: POST http://testserver/api/v1/inference/analyze "HTTP/1.1 200 OK"
+ok
+test_06_unsupported_file_extension_error (test_api.TestSushiAiApi.test_06_unsupported_file_extension_error)
+Verify uploading an unsupported file format returns 400 Bad Request. ... [2026-11-26 23:05:37,372] [INFO] [httpx] HTTP Request: POST http://testserver/api/v1/inference/analyze "HTTP/1.1 400 Bad Request"
+ok
+test_07_corrupted_image_error (test_api.TestSushiAiApi.test_07_corrupted_image_error)
+Verify uploading a corrupted image returns 422 Unprocessable Entity. ... /run/media/salahudin/New Volume/github/analisi_for_research_2/backend/Env/lib/python3.14/site-packages/fastapi/routing.py:381: StarletteDeprecationWarning: 'HTTP_422_UNPROCESSABLE_ENTITY' is deprecated. Use 'HTTP_422_UNPROCESSABLE_CONTENT' instead.
+  return await dependant.call(**values)
+/run/media/salahudin/New Volume/github/analisi_for_research_2/backend/Env/lib/python3.14/site-packages/starlette/_exception_handler.py:59: StarletteDeprecationWarning: 'HTTP_413_REQUEST_ENTITY_TOO_LARGE' is deprecated. Use 'HTTP_413_CONTENT_TOO_LARGE' instead.
+  response = await handler(conn, exc)  # type: ignore[arg-type]
+/run/media/salahudin/New Volume/github/analisi_for_research_2/backend/Env/lib/python3.14/site-packages/starlette/_exception_handler.py:59: StarletteDeprecationWarning: 'HTTP_422_UNPROCESSABLE_ENTITY' is deprecated. Use 'HTTP_422_UNPROCESSABLE_CONTENT' instead.
+  response = await handler(conn, exc)  # type: ignore[arg-type]
+[2026-11-26 23:05:37,379] [INFO] [httpx] HTTP Request: POST http://testserver/api/v1/inference/analyze "HTTP/1.1 422 Unprocessable Entity"
+ok
+test_08_parameter_validation_error (test_api.TestSushiAiApi.test_08_parameter_validation_error)
+Verify out-of-bounds parameters return 422 Validation Error. ... [2026-11-26 23:05:37,382] [INFO] [httpx] HTTP Request: POST http://testserver/api/v1/inference/analyze "HTTP/1.1 422 Unprocessable Entity"
+ok
+test_01_all_11_class_ids_recognized (test_baseline_calorie_5e.TestBaselineCalorie5E.test_01_all_11_class_ids_recognized)
+Condition 1: All 11 Private11 classes are present and mapped in reference schema. ... ok
+test_02_formulations_b0_b1_b2 (test_baseline_calorie_5e.TestBaselineCalorie5E.test_02_formulations_b0_b1_b2)
+Condition 2: Proper execution and output structure of B0, B1, and B2 formulas. ... ok
+test_03_multi_piece_sushi_counting (test_baseline_calorie_5e.TestBaselineCalorie5E.test_03_multi_piece_sushi_counting)
+Condition 3: Counting multiple separate pieces on a plate. ... ok
+test_04_prevention_of_double_counting_via_nms (test_baseline_calorie_5e.TestBaselineCalorie5E.test_04_prevention_of_double_counting_via_nms)
+Condition 4: Prevention of double-counting via IoU suppression. ... ok
+test_05_handling_gunkan_nori_subsumption_and_isolated (test_baseline_calorie_5e.TestBaselineCalorie5E.test_05_handling_gunkan_nori_subsumption_and_isolated)
+Condition 5: gunkan_nori is subsumed when overlapping, or flagged when isolated. ... ok
+test_06_missing_nutrition_references_handling (test_baseline_calorie_5e.TestBaselineCalorie5E.test_06_missing_nutrition_references_handling)
+Condition 6: Missing nutrition references return null, not zero. ... ok
+test_07_strict_distinction_between_null_and_zero (test_baseline_calorie_5e.TestBaselineCalorie5E.test_07_strict_distinction_between_null_and_zero)
+Condition 7: Strict distinction between null and zero in output schema. ... ok
+test_08_arithmetic_accuracy_against_manual_calculations (test_baseline_calorie_5e.TestBaselineCalorie5E.test_08_arithmetic_accuracy_against_manual_calculations)
+Condition 8: Arithmetic accuracy against manual component calculations. ... ok
+test_09_input_error_handling_and_corrupt_images (test_baseline_calorie_5e.TestBaselineCalorie5E.test_09_input_error_handling_and_corrupt_images)
+Condition 9: Error handling on non-existent or corrupted image paths. ... ok
+test_10_provenance_and_validity_status_tracking (test_baseline_calorie_5e.TestBaselineCalorie5E.test_10_provenance_and_validity_status_tracking)
+Condition 10: Complete metadata provenance and validity status in output. ... ok
+test_11_mathematical_equivalence_b1_and_b2 (test_baseline_calorie_5e.TestBaselineCalorie5E.test_11_mathematical_equivalence_b1_and_b2)
+Condition 11: Exact mathematical equivalence between B1 and B2 when B1 is derived from B2. ... ok
+test_12_aburi_salmon_mayo_distinction (test_baseline_calorie_5e.TestBaselineCalorie5E.test_12_aburi_salmon_mayo_distinction)
+Condition 12: Independent verification that aburi salmon plain has no mayo, while aburi mayo has 4g mayo. ... ok
+test_13_exact_csv_runtime_arithmetic (test_baseline_calorie_5e.TestBaselineCalorie5E.test_13_exact_csv_runtime_arithmetic)
+Condition 13: Exact mathematical verification of all CSV rows against independent calculation. ... ok
+test_14_subsumed_component_semantics (test_baseline_calorie_5e.TestBaselineCalorie5E.test_14_subsumed_component_semantics)
+Condition 14: Subsumed component has excluded_from_total=True, estimated_kcal=None, contribution=0.0. ... ok
+test_15_isolated_gunkan_nori_semantics (test_baseline_calorie_5e.TestBaselineCalorie5E.test_15_isolated_gunkan_nori_semantics)
+Condition 15: Isolated gunkan_nori has excluded_from_total=True, reason=ISOLATED_AMBIGUOUS_COMPONENT. ... ok
+test_16_adjacent_gunkan_no_false_subsumption (test_baseline_calorie_5e.TestBaselineCalorie5E.test_16_adjacent_gunkan_no_false_subsumption)
+Condition 16: Two adjacent distinct gunkan pieces are not falsely suppressed or subsumed. ... ok
+test_17_nori_mext_energy_density_lock (test_baseline_calorie_5e.TestBaselineCalorie5E.test_17_nori_mext_energy_density_lock)
+Condition 17: Roasted nori is locked to MEXT 09004 (297 kcal/100g) and tobiko to FDC 175132 (143 kcal). ... ok
+test_18_json_csv_serialization_consistency (test_baseline_calorie_5e.TestBaselineCalorie5E.test_18_json_csv_serialization_consistency)
+Condition 18: Exact field consistency between JSON plate estimation and exported CSV rows. ... ok
+test_load_real_config (test_config.TestConfigUtils.test_load_real_config) ... ok
+test_parse_simple_yaml (test_config.TestConfigUtils.test_parse_simple_yaml) ... ok
+test_parse_yaml_value (test_config.TestConfigUtils.test_parse_yaml_value) ... ok
+test_e4_dual_fusion_subsumption_and_anti_double_counting (test_fusion.TestFusion.test_e4_dual_fusion_subsumption_and_anti_double_counting) ... ok
+test_containment_ratio_disjoint (test_geometry.TestGeometry.test_containment_ratio_disjoint) ... ok
+test_containment_ratio_fully_contained (test_geometry.TestGeometry.test_containment_ratio_fully_contained) ... ok
+test_containment_ratio_half_contained (test_geometry.TestGeometry.test_containment_ratio_half_contained) ... ok
+test_standard_iou_disjoint (test_geometry.TestGeometry.test_standard_iou_disjoint) ... ok
+test_standard_iou_identical (test_geometry.TestGeometry.test_standard_iou_identical) ... ok
+test_01_registry_metrics_exact_for_all_models (test_model_lock_and_metadata.TestModelRegistryAndStrictLock.test_01_registry_metrics_exact_for_all_models) ... ok
+test_02_unknown_checkpoint_no_false_metrics (test_model_lock_and_metadata.TestModelRegistryAndStrictLock.test_02_unknown_checkpoint_no_false_metrics) ... ok
+test_03_checksum_mismatch_detected (test_model_lock_and_metadata.TestModelRegistryAndStrictLock.test_03_checksum_mismatch_detected) ... ok
+test_04_missing_or_corrupted_eval_file (test_model_lock_and_metadata.TestModelRegistryAndStrictLock.test_04_missing_or_corrupted_eval_file) ... ok
+test_05_strict_lock_valid_and_failures (test_model_lock_and_metadata.TestModelRegistryAndStrictLock.test_05_strict_lock_valid_and_failures) ... ok
+test_portion_and_calorie_estimation (test_nutrition.TestNutrition.test_portion_and_calorie_estimation) ... ok
+test_schema_loaded (test_nutrition.TestNutrition.test_schema_loaded) ... ok
+test_e1_dry_run (test_pipelines_dry_run.TestPipelinesDryRun.test_e1_dry_run) ... [2026-11-26 23:05:37,527] [INFO] [E1-Private11] ==================================================================
+[2026-11-26 23:05:37,527] [INFO] [E1-Private11]   EKSPERIMEN E1: BASELINE PRIVATE11 (11 KELAS HIDANGAN)
+[2026-11-26 23:05:37,527] [INFO] [E1-Private11] ==================================================================
+[2026-11-26 23:05:37,527] [INFO] [E1-Private11] Base Model Weights : weights/yolov8n.pt
+[2026-11-26 23:05:37,527] [INFO] [E1-Private11] Dataset YAML       : /run/media/salahudin/New Volume/github/analisi_for_research_2/backend/extracted/sushi_dua_tahap/private11/data.yaml (Exists: True)
+[2026-11-26 23:05:37,527] [INFO] [E1-Private11] Total Epochs       : 5
+[2026-11-26 23:05:37,527] [INFO] [E1-Private11] Batch Size         : 4
+[2026-11-26 23:05:37,527] [INFO] [E1-Private11] Image Resolution   : 640
+[2026-11-26 23:05:37,527] [INFO] [E1-Private11] Target Device      : 0
+[2026-11-26 23:05:37,527] [INFO] [E1-Private11] Dataloader Workers : 2 (RAM Safe)
+[2026-11-26 23:05:37,527] [INFO] [E1-Private11] Reproducibility    : seed=42, deterministic=True
+[2026-11-26 23:05:37,528] [INFO] [E1-Private11] Optimizer & LR     : AdamW (lr0=0.0010, lrf=0.0100)
+[2026-11-26 23:05:37,528] [INFO] [E1-Private11] Output Directory   : /run/media/salahudin/New Volume/github/analisi_for_research_2/runs/sushi/E1_pilot_private11
+[2026-11-26 23:05:37,528] [INFO] [E1-Private11] ==================================================================
+[2026-11-26 23:05:37,528] [INFO] [E1-Private11] [DRY-RUN] Pre-flight audit passed. Training was not executed.
+ok
+test_e2_dry_run_stage1 (test_pipelines_dry_run.TestPipelinesDryRun.test_e2_dry_run_stage1) ... [2026-11-26 23:05:37,539] [INFO] [E2-Transfer] ==================================================================
+[2026-11-26 23:05:37,539] [INFO] [E2-Transfer]   E2 TAHAP 1: PRE-TRAINING PUBLIC10 (FITUR BAHAN & SEAFOOD)
+[2026-11-26 23:05:37,539] [INFO] [E2-Transfer] ==================================================================
+[2026-11-26 23:05:37,539] [INFO] [E2-Transfer] Base Model Weights : weights/yolov8n.pt
+[2026-11-26 23:05:37,540] [INFO] [E2-Transfer] Dataset YAML       : /run/media/salahudin/New Volume/github/analisi_for_research_2/backend/extracted/sushi_dua_tahap/public10/data.yaml (Exists: True)
+[2026-11-26 23:05:37,540] [INFO] [E2-Transfer] Total Epochs       : 5
+[2026-11-26 23:05:37,540] [INFO] [E2-Transfer] Batch Size         : 4
+[2026-11-26 23:05:37,540] [INFO] [E2-Transfer] Image Resolution   : 640
+[2026-11-26 23:05:37,540] [INFO] [E2-Transfer] Target Device      : 0
+[2026-11-26 23:05:37,540] [INFO] [E2-Transfer] Dataloader Workers : 2 (RAM Safe)
+[2026-11-26 23:05:37,540] [INFO] [E2-Transfer] Reproducibility    : seed=42, deterministic=True
+[2026-11-26 23:05:37,540] [INFO] [E2-Transfer] Optimizer & LR     : AdamW (lr0=0.0010, lrf=0.0100)
+[2026-11-26 23:05:37,540] [INFO] [E2-Transfer] Output Directory   : /run/media/salahudin/New Volume/github/analisi_for_research_2/runs/sushi/E2_stage1_public10
+[2026-11-26 23:05:37,540] [INFO] [E2-Transfer] ==================================================================
+[2026-11-26 23:05:37,540] [INFO] [E2-Transfer] [DRY-RUN] Pre-flight audit passed. Training was not executed.
+ok
+test_e2_dry_run_stage2 (test_pipelines_dry_run.TestPipelinesDryRun.test_e2_dry_run_stage2) ... [2026-11-26 23:05:37,550] [INFO] [E2-Transfer] ==================================================================
+[2026-11-26 23:05:37,550] [INFO] [E2-Transfer]   E2 TAHAP 2: FINE-TUNING MENUJU PRIVATE11 (HIDANGAN SUSHI)
+[2026-11-26 23:05:37,550] [INFO] [E2-Transfer] ==================================================================
+[2026-11-26 23:05:37,550] [INFO] [E2-Transfer] Base Model Weights : /run/media/salahudin/New Volume/github/analisi_for_research_2/runs/sushi/E2_stage1_public10/weights/best.pt
+[2026-11-26 23:05:37,550] [INFO] [E2-Transfer] Dataset YAML       : /run/media/salahudin/New Volume/github/analisi_for_research_2/backend/extracted/sushi_dua_tahap/private11/data.yaml (Exists: True)
+[2026-11-26 23:05:37,550] [INFO] [E2-Transfer] Total Epochs       : 5
+[2026-11-26 23:05:37,550] [INFO] [E2-Transfer] Batch Size         : 4
+[2026-11-26 23:05:37,550] [INFO] [E2-Transfer] Image Resolution   : 640
+[2026-11-26 23:05:37,550] [INFO] [E2-Transfer] Target Device      : 0
+[2026-11-26 23:05:37,550] [INFO] [E2-Transfer] Dataloader Workers : 2 (RAM Safe)
+[2026-11-26 23:05:37,550] [INFO] [E2-Transfer] Reproducibility    : seed=42, deterministic=True
+[2026-11-26 23:05:37,550] [INFO] [E2-Transfer] Optimizer & LR     : AdamW (lr0=0.0010, lrf=0.0100)
+[2026-11-26 23:05:37,550] [INFO] [E2-Transfer] Backbone Freeze    : 0 layers
+[2026-11-26 23:05:37,550] [INFO] [E2-Transfer] Output Directory   : /run/media/salahudin/New Volume/github/analisi_for_research_2/runs/sushi/E2_stage2_private11
+[2026-11-26 23:05:37,550] [INFO] [E2-Transfer] ==================================================================
+[2026-11-26 23:05:37,550] [INFO] [E2-Transfer] [DRY-RUN] Pre-flight audit passed. Training was not executed.
+ok
+test_e3_dry_run (test_pipelines_dry_run.TestPipelinesDryRun.test_e3_dry_run) ... [2026-11-26 23:05:37,560] [INFO] [E3-Public10] ==================================================================
+[2026-11-26 23:05:37,560] [INFO] [E3-Public10]   EKSPERIMEN E3: STANDALONE PUBLIC10 (10 KELAS BAHAN / TOPPING)
+[2026-11-26 23:05:37,560] [INFO] [E3-Public10] ==================================================================
+[2026-11-26 23:05:37,560] [INFO] [E3-Public10] Base Model Weights : weights/yolov8n.pt
+[2026-11-26 23:05:37,560] [INFO] [E3-Public10] Dataset YAML       : /run/media/salahudin/New Volume/github/analisi_for_research_2/backend/extracted/sushi_dua_tahap/public10/data.yaml (Exists: True)
+[2026-11-26 23:05:37,560] [INFO] [E3-Public10] Total Epochs       : 5
+[2026-11-26 23:05:37,560] [INFO] [E3-Public10] Batch Size         : 4
+[2026-11-26 23:05:37,560] [INFO] [E3-Public10] Image Resolution   : 640
+[2026-11-26 23:05:37,560] [INFO] [E3-Public10] Target Device      : 0
+[2026-11-26 23:05:37,560] [INFO] [E3-Public10] Dataloader Workers : 2 (RAM Safe)
+[2026-11-26 23:05:37,560] [INFO] [E3-Public10] Reproducibility    : seed=42, deterministic=True
+[2026-11-26 23:05:37,560] [INFO] [E3-Public10] Optimizer & LR     : AdamW (lr0=0.0010, lrf=0.0100)
+[2026-11-26 23:05:37,560] [INFO] [E3-Public10] Output Directory   : /run/media/salahudin/New Volume/github/analisi_for_research_2/runs/sushi/E3_standalone_public10
+[2026-11-26 23:05:37,560] [INFO] [E3-Public10] ==================================================================
+[2026-11-26 23:05:37,560] [INFO] [E3-Public10] [DRY-RUN] Pre-flight audit passed. Training was not executed.
+ok
+test_evaluation_dry_run (test_pipelines_dry_run.TestPipelinesDryRun.test_evaluation_dry_run) ... [2026-11-26 23:05:37,561] [INFO] [Evaluator] Memuat konfigurasi eksperimen dari: /run/media/salahudin/New Volume/github/analisi_for_research_2/configs/experiment_config.yaml
+[2026-11-26 23:05:37,569] [INFO] [Evaluator] Memuat skema nutrisi USDA dari: /run/media/salahudin/New Volume/github/analisi_for_research_2/data/schemas/nutrition_dataset_schema.csv
+[2026-11-26 23:05:37,571] [INFO] [Evaluator] Skema nutrisi terisi: 21 entri kelas siap pakai.
+[2026-11-26 23:05:37,571] [INFO] [Evaluator] ==================================================================
+[2026-11-26 23:05:37,571] [INFO] [Evaluator]   AUDIT IMPLEMENTASI EVALUASI MULTI-EKSPERIMEN (E1–E4)
+[2026-11-26 23:05:37,571] [INFO] [Evaluator] ==================================================================
+[2026-11-26 23:05:37,571] [INFO] [Evaluator] Containment IoU Threshold (E4) : 0.65
+[2026-11-26 23:05:37,571] [INFO] [Evaluator] Anti-Double Counting Strategy   : Hierarchical Suppression Active
+[2026-11-26 23:05:37,571] [INFO] [Evaluator] Default Rasio Skala (mm/pixel)  : 0.35
+[2026-11-26 23:05:37,571] [INFO] [Evaluator] ==================================================================
+[2026-11-26 23:05:37,571] [INFO] [Evaluator] Hasil Uji Integrasi E4 Dual Model (Anti-Double Counting):
+[2026-11-26 23:05:37,571] [INFO] [Evaluator]   Jumlah Hidangan Terdeteksi    : 1
+[2026-11-26 23:05:37,571] [INFO] [Evaluator]   Topping Diserap (Subsumed)   : 1 (Kalori tidak digandakan)
+[2026-11-26 23:05:37,571] [INFO] [Evaluator]   Topping Mandiri (Standalone)  : 1 (Kalori dihitung terpisah)
+[2026-11-26 23:05:37,571] [INFO] [Evaluator]   Total Berat Piring            : 65.24 gram
+[2026-11-26 23:05:37,571] [INFO] [Evaluator]   Total Energi Piring           : 109.66 kcal
+[2026-11-26 23:05:37,571] [INFO] [Evaluator] ------------------------------------------------------------------
+[2026-11-26 23:05:37,571] [INFO] [Evaluator] Status Evaluator: DRY-RUN SUKSES.
+[2026-11-26 23:05:37,571] [INFO] [Evaluator] Logika anti-double counting dan skema nutrisi tervalidasi 100%.
+[2026-11-26 23:05:37,571] [INFO] [Evaluator] ------------------------------------------------------------------
+ok
+test_aruco_lightweight (test_portion.TestSushiPortionModule.test_aruco_lightweight)
+Verify ArUco detection on dummy image. ... ok
+test_calorie_computation (test_portion.TestSushiPortionModule.test_calorie_computation)
+Verify USDA calorie conversion logic. ... ok
+test_crop_descriptors_empty_and_valid (test_portion.TestSushiPortionModule.test_crop_descriptors_empty_and_valid)
+Verify crop descriptor extraction on valid and empty crops. ... ok
+test_ingestion_on_clean_template (test_portion.TestSushiPortionModule.test_ingestion_on_clean_template)
+Verify ingestion check recognizes clean empty template as ready. ... ok
+test_metrics_calculation (test_portion.TestSushiPortionModule.test_metrics_calculation)
+Verify MAE, RMSE, MAPE, and Bias calculation. ... ok
+test_parsers (test_portion.TestSushiPortionModule.test_parsers)
+Verify robust float parsing. ... ok
+test_schema_constants (test_portion.TestSushiPortionModule.test_schema_constants)
+Verify schema constants contain expected fields. ... ok
+test_synthetic_feature_generator (test_portion.TestSushiPortionModule.test_synthetic_feature_generator)
+Verify synthetic feature generator produces compliant schema. ... ok
+test_1_class_mapping_matches_private11_yaml_directly (test_quality_gate_5c1.TestQualityGate5C1.test_1_class_mapping_matches_private11_yaml_directly)
+Condition 1: Class mapping matches Private11 YAML directly. ... ok
+test_2_unknown_class_rejected_hard_failure (test_quality_gate_5c1.TestQualityGate5C1.test_2_unknown_class_rejected_hard_failure)
+Condition 2: Unknown class name rejected (Hard Failure). ... ok
+test_3_synthetic_data_rejected_in_production_mode (test_quality_gate_5c1.TestQualityGate5C1.test_3_synthetic_data_rejected_in_production_mode)
+Condition 3: Synthetic data rejected in production mode. ... ok
+test_4_yolo_detection_failure_treated_as_warning_not_discarded (test_quality_gate_5c1.TestQualityGate5C1.test_4_yolo_detection_failure_treated_as_warning_not_discarded)
+Condition 4: YOLO detection failure treated as WARNING/REVIEW, not discarded. ... ok
+test_5_corrupt_or_missing_image_triggers_hard_failure (test_quality_gate_5c1.TestQualityGate5C1.test_5_corrupt_or_missing_image_triggers_hard_failure)
+Condition 5: Corrupt/missing image triggers Hard Failure. ... ok
+test_6_missing_nutrition_does_not_block_physical_weight (test_quality_gate_5c1.TestQualityGate5C1.test_6_missing_nutrition_does_not_block_physical_weight)
+Condition 6: Missing nutrition (blank reference_kcal) does NOT block physical weight. ... ok
+test_7_model_and_dataset_provenance_metadata_tested_together (test_quality_gate_5c1.TestQualityGate5C1.test_7_model_and_dataset_provenance_metadata_tested_together)
+Condition 7: Model and dataset provenance metadata tested together. ... ok
+
+----------------------------------------------------------------------
+Ran 62 tests in 5.068s
+
+OK

@@ -7,10 +7,12 @@ Defines dynamic paths, model checkpoints, and runtime hyperparameters.
 No hardcoded absolute paths: everything resolves relative to project root.
 """
 
+import hashlib
+import json
 import os
 import sys
 from pathlib import Path
-from typing import List
+from typing import Any, Dict, List, Optional
 
 # Dynamic project root & backend dir resolution
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
@@ -98,6 +100,11 @@ class Settings:
     ALLOWED_IMAGE_TYPES: List[str] = ["image/jpeg", "image/png", "image/webp"]
     ALLOWED_IMAGE_EXTENSIONS: List[str] = [".jpg", ".jpeg", ".png", ".webp"]
 
+    # Scientific Model Lock Configuration (Phase 1.1)
+    MODEL_LOCK_MODE: str = os.getenv("SUSHI_MODEL_LOCK_MODE", "strict").strip().lower()
+    ACTIVE_MODEL_ID: str = os.getenv("SUSHI_ACTIVE_MODEL_ID", "E9_D_synthetic_expansion").strip()
+    MODEL_REGISTRY_PATH: Path = BACKEND_DIR / "api" / "core" / "model_registry.json"
+
     # Model & Schema Paths (Dynamically relative to BACKEND_DIR or PROJECT_ROOT)
     _raw_model_path = os.getenv("SUSHI_MODEL_PATH")
     if _raw_model_path:
@@ -109,23 +116,7 @@ class Settings:
                 _p = PROJECT_ROOT / _p
         MODEL_PATH: Path = _p
     else:
-        _e8_path = _resolve_asset_path("runs", "sushi", "E8_unified_21class_v7", "weights", "best.pt")
-        _e7_path = _resolve_asset_path("runs", "sushi", "E7_unified_21class_v6", "weights", "best.pt")
-        _e6_path = _resolve_asset_path("runs", "sushi", "E6_unified_21class_v5", "weights", "best.pt")
-        _e5_path = _resolve_asset_path("runs", "sushi", "E5_unified_21class_v4", "weights", "best.pt")
-        _e4_path = _resolve_asset_path("runs", "sushi", "E4_unified_20class_v3", "weights", "best.pt")
-        if _e8_path.exists():
-            MODEL_PATH: Path = _e8_path
-        elif _e7_path.exists():
-            MODEL_PATH: Path = _e7_path
-        elif _e6_path.exists():
-            MODEL_PATH: Path = _e6_path
-        elif _e5_path.exists():
-            MODEL_PATH: Path = _e5_path
-        elif _e4_path.exists():
-            MODEL_PATH: Path = _e4_path
-        else:
-            MODEL_PATH: Path = _resolve_asset_path("runs", "sushi", "E2_stage2_private11", "weights", "best.pt")
+        MODEL_PATH: Path = _resolve_asset_path("runs", "sushi", ACTIVE_MODEL_ID, "weights", "best.pt")
 
     _raw_schema_path = os.getenv("SUSHI_SCHEMA_PATH")
     if _raw_schema_path:
@@ -147,10 +138,10 @@ class Settings:
             SCHEMA_PATH: Path = _resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference.csv")
 
     # Model Metadata & Specification (Configurable via .env)
-    MODEL_NAME: str = os.getenv("SUSHI_MODEL_NAME", "YOLOv8n E8 Unified 21-Class Physical Bounds")
+    MODEL_NAME: str = os.getenv("SUSHI_MODEL_NAME", "YOLOv8n E9-D Unified 21-Class (Phase 1 Locked)")
     MODEL_ARCHITECTURE: str = os.getenv("SUSHI_MODEL_ARCHITECTURE", "YOLOv8n")
     MODEL_TASK: str = os.getenv("SUSHI_MODEL_TASK", "Unified 21-Class Sushi Object Detection")
-    MODEL_EPOCHS: int = int(os.getenv("SUSHI_MODEL_EPOCHS", "15"))
+    MODEL_EPOCHS: int = int(os.getenv("SUSHI_MODEL_EPOCHS", "20"))
 
     @property
     def CHECKPOINT_RELATIVE_PATH(self) -> str:
@@ -159,6 +150,53 @@ class Settings:
             return str(self.MODEL_PATH.relative_to(self.PROJECT_ROOT))
         except ValueError:
             return str(self.MODEL_PATH)
+
+    def load_model_registry(self) -> Dict[str, Any]:
+        """Loads the structured model registry JSON."""
+        if not self.MODEL_REGISTRY_PATH.exists():
+            return {"models": {}}
+        return json.loads(self.MODEL_REGISTRY_PATH.read_text(encoding="utf-8"))
+
+    @staticmethod
+    def compute_sha256(file_path: Path) -> str:
+        """Computes SHA-256 hex digest for a file."""
+        h = hashlib.sha256()
+        with open(file_path, "rb") as f:
+            for chunk in iter(lambda: f.read(1024 * 1024), b""):
+                h.update(chunk)
+        return h.hexdigest()
+
+    def validate_model_lock(self, model_path_override: Optional[Path] = None, active_id_override: Optional[str] = None) -> Dict[str, Any]:
+        """
+        Validates checkpoint existence, SHA-256 integrity, registry membership,
+        and nutrition schema availability when MODEL_LOCK_MODE == 'strict'.
+        Raises RuntimeError on any mismatch (no silent fallback).
+        """
+        target_path = model_path_override or self.MODEL_PATH
+        target_id = active_id_override or self.ACTIVE_MODEL_ID
+        registry = self.load_model_registry().get("models", {})
+
+        if self.MODEL_LOCK_MODE == "strict":
+            if target_id not in registry:
+                raise RuntimeError(f"STRICT_LOCK_ERROR: Unsupported SUSHI_ACTIVE_MODEL_ID '{target_id}'.")
+            if not target_path.exists():
+                raise RuntimeError(f"STRICT_LOCK_ERROR: Locked checkpoint missing at '{target_path}'.")
+            expected_sha = registry[target_id].get("checkpoint_sha256")
+            actual_sha = self.compute_sha256(target_path)
+            if expected_sha and actual_sha != expected_sha:
+                raise RuntimeError(
+                    f"STRICT_LOCK_ERROR: Checksum mismatch for '{target_id}'. "
+                    f"Expected {expected_sha[:12]}..., got {actual_sha[:12]}..."
+                )
+            if not self.SCHEMA_PATH.exists():
+                raise RuntimeError(f"STRICT_LOCK_ERROR: Nutrition schema missing at '{self.SCHEMA_PATH}'.")
+
+        return {
+            "lock_mode": self.MODEL_LOCK_MODE,
+            "active_model_id": target_id,
+            "checkpoint_path": str(target_path),
+            "verified": True,
+        }
 
     # Inference Default Parameters
     DEFAULT_CONF_THRESH: float = 0.30

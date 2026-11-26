@@ -48,9 +48,11 @@ logger = logging.getLogger("sushi_ai_api")
 async def lifespan(app: FastAPI):
     """
     FastAPI Lifespan Context Manager.
-    Pre-loads YOLOv8n E2 weights and nutritional references once at startup.
+    Enforces strict scientific model lock and pre-loads weights & nutrition schema.
     """
     logger.info("Initializing Sushi AI API services...")
+    lock_info = settings.validate_model_lock()
+    logger.info(f"Scientific Model Lock verified: {lock_info['active_model_id']} (mode={lock_info['lock_mode']})")
     logger.info(f"Loading YOLO Model from: {settings.MODEL_PATH}")
     yolo_svc = YoloInferenceService.get_instance(model_path=settings.MODEL_PATH)
     logger.info(f"YOLO Model loaded successfully on device: {yolo_svc.device}")

@@ -1,0 +1,9 @@
+risk_id,category,description,severity,mitigation_status,evidence_path
+RISK-01,Evaluation Coverage,gunkan_nori has 0 ground-truth instances in test_internal and no external real test set,HIGH,OPEN_BLOCKED,02_gunkan_nori_external_test_report.md
+RISK-02,Annotation Governance,14 test_internal + 5 train/valid gunkan_nori corrections await signed human review,MEDIUM,PENDING_HUMAN_REVIEW,tables/annotation_review_decisions.csv
+RISK-03,API Metadata Integrity,Checkpoint-specific metrics could mismatch loaded weights,HIGH,MITIGATED,manifests/api_model_metadata_test_results.json
+RISK-04,Model Locking,Silent fallback to E8-E2 could occur if active checkpoint missing,HIGH,MITIGATED,manifests/model_lock_verification.json
+RISK-05,Class Count Ambiguity,Reporting 21 classes without noting 20 evaluated on test_internal,MEDIUM,MITIGATED,manifests/scientific_lock_manifest_v2.json
+RISK-06,Statistical Variance,Single seed (42) training without multi-seed mean/std,LOW,DEFERRED_DISCLOSED,10_multi_seed_validation_report.md
+RISK-07,Calorie Ground Truth,Recipe-based calorie values are proxy estimates not physical weight measurements,MEDIUM,DISCLOSED_IN_SCHEMA,tables/calorie_relevant_detection_errors.csv
+

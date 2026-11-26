@@ -1,0 +1,6 @@
+weights: backend/runs/sushi/E9_D_synthetic_expansion/weights/best.pt
+data: backend/data/sushi_v7_remediated/data.yaml
+split: test
+imgsz: 640
+batch: 16
+workers: 2

@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-11-26T15:51:49.481908+00:00",
+  "gpu_raw": "NVIDIA GeForce RTX 3080 Laptop GPU, 8192 MiB, 7793 MiB, 580.178.04",
+  "cpu_cores": 16,
+  "disk_total_gb": 68.36,
+  "disk_free_gb": 38.29,
+  "ram_summary_mb": "total        used        free      shared  buff/cache   available\nMem:           15328       13948         359         115        1989        1379\nSwap:          31327       15849       15478",
+  "image_generation_tool": "Antigravity image-generator (HTTP 429 quota limited in Phase 1)"
+}

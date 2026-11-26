@@ -1,0 +1,29 @@
+{
+  "lock_version": "2.0.0-phase1.1",
+  "active_model_id": "E9_D_synthetic_expansion",
+  "checkpoint_path": "backend/runs/sushi/E9_D_synthetic_expansion/weights/best.pt",
+  "checkpoint_sha256": "fbf41cd7a560b19ac44d125aebac0fc7581bb882e4c33ae92b7cd0acf6d615e8",
+  "training_dataset": {
+    "name": "sushi_v7_syn",
+    "split": "train",
+    "image_count": 2801,
+    "manifest_sha256": "b3870508551700b369b7d7c28e981594a307d54d0b94305dbf195e7568c2e68b"
+  },
+  "validation_dataset": {
+    "name": "sushi_v7_remediated",
+    "split": "valid",
+    "image_count": 549,
+    "manifest_sha256": "830de99693be0939e3e08c449390e203235bf9a69721094fba4fed63ddee6435"
+  },
+  "internal_test_dataset": {
+    "name": "sushi_v7_remediated",
+    "split": "test_internal",
+    "image_count": 484,
+    "manifest_sha256": "f42d05695c0f601c125280062439056413ae48ab91065e7af8f6b9c17a1492ff"
+  },
+  "model_output_classes": 21,
+  "evaluated_classes_internal_test": 20,
+  "unsupported_classes_internal_test": [
+    "gunkan_nori"
+  ]
+}

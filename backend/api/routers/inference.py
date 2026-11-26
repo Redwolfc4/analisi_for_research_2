@@ -80,7 +80,7 @@ async def analyze_sushi_image(
     contents = await image.read()
     if len(contents) > settings.MAX_UPLOAD_SIZE_BYTES:
         raise HTTPException(
-            status_code=status.HTTP_413_REQUEST_ENTITY_TOO_LARGE,
+            status_code=status.HTTP_413_CONTENT_TOO_LARGE,
             detail=f"File size exceeds maximum allowed limit of {settings.MAX_UPLOAD_SIZE_BYTES // (1024 * 1024)} MB.",
         )
 
@@ -89,7 +89,7 @@ async def analyze_sushi_image(
     img_bgr = cv2.imdecode(nparr, cv2.IMREAD_COLOR)
     if img_bgr is None:
         raise HTTPException(
-            status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+            status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
             detail="Failed to decode image file. The image data is corrupted or unreadable.",
         )
 
@@ -101,6 +101,7 @@ async def analyze_sushi_image(
         yolo_service.predict,
         image_bgr=img_bgr,
         conf_thresh=conf_thresh,
+        iou_thresh=iou_thresh,
         auto_mode=auto_mode,
         return_diagnostics=True,
     )

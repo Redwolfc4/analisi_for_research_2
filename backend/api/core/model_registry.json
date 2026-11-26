@@ -1,0 +1,104 @@
+{
+  "registry_version": "1.1.0",
+  "default_locked_model_id": "E9_D_synthetic_expansion",
+  "models": {
+    "E9_D_synthetic_expansion": {
+      "model_id": "E9_D_synthetic_expansion",
+      "model_name": "YOLOv8n E9-D Unified 21-Class (Phase 1 Locked)",
+      "architecture": "YOLOv8n",
+      "checkpoint_path": "backend/runs/sushi/E9_D_synthetic_expansion/weights/best.pt",
+      "checkpoint_sha256": "fbf41cd7a560b19ac44d125aebac0fc7581bb882e4c33ae92b7cd0acf6d615e8",
+      "epochs": 20,
+      "training_dataset_version": "sushi_v7_syn",
+      "evaluation_dataset_version": "sushi_v7_remediated",
+      "evaluation_split": "test_internal",
+      "model_output_classes": 21,
+      "evaluated_classes": 20,
+      "unsupported_evaluation_classes": ["gunkan_nori"],
+      "evaluation_metrics_source": "backend/runs/sushi/evaluation_report_phase01/evaluation_summary.json",
+      "metrics_key": "E9_D_synthetic_expansion",
+      "known_scientific_limitations": [
+        "test_internal covers 20 of 21 classes (gunkan_nori support=0 after 14 confirmed tobiko_gunkan label fixes; validation AP50=99.16%).",
+        "Private frames originate from a single capture session (WIN_20260701).",
+        "Trained with single random seed (42)."
+      ]
+    },
+    "E9_C_augmentation": {
+      "model_id": "E9_C_augmentation",
+      "model_name": "YOLOv8n E9-C Unified 21-Class (Augmentation)",
+      "architecture": "YOLOv8n",
+      "checkpoint_path": "backend/runs/sushi/E9_C_augmentation/weights/best.pt",
+      "checkpoint_sha256": "fb872f39a0dc1bdd5fedfb02e49541d39345be4b9deef648e5055a2bd2f75bdd",
+      "epochs": 20,
+      "training_dataset_version": "sushi_v7_aug",
+      "evaluation_dataset_version": "sushi_v7_remediated",
+      "evaluation_split": "test_internal",
+      "model_output_classes": 21,
+      "evaluated_classes": 20,
+      "unsupported_evaluation_classes": ["gunkan_nori"],
+      "evaluation_metrics_source": "backend/runs/sushi/evaluation_report_phase01/evaluation_summary.json",
+      "metrics_key": "E9_C_augmentation",
+      "known_scientific_limitations": [
+        "test_internal covers 20 of 21 classes (gunkan_nori support=0; validation AP50=99.36%)."
+      ]
+    },
+    "E9_E_class_balanced": {
+      "model_id": "E9_E_class_balanced",
+      "model_name": "YOLOv8n E9-E Unified 21-Class (Class Balanced)",
+      "architecture": "YOLOv8n",
+      "checkpoint_path": "backend/runs/sushi/E9_E_class_balanced/weights/best.pt",
+      "checkpoint_sha256": "df408c32ea63e9aad401349c15b1b22048e4a67a62a3839042f8df8b1cec0875",
+      "epochs": 20,
+      "training_dataset_version": "sushi_v7_bal",
+      "evaluation_dataset_version": "sushi_v7_remediated",
+      "evaluation_split": "test_internal",
+      "model_output_classes": 21,
+      "evaluated_classes": 20,
+      "unsupported_evaluation_classes": ["gunkan_nori"],
+      "evaluation_metrics_source": "backend/runs/sushi/evaluation_report_phase01/evaluation_summary.json",
+      "metrics_key": "E9_E_class_balanced",
+      "known_scientific_limitations": [
+        "test_internal covers 20 of 21 classes (gunkan_nori support=0; validation AP50=99.16%)."
+      ]
+    },
+    "E9_control": {
+      "model_id": "E9_control",
+      "model_name": "YOLOv8n E9-Control Unified 21-Class",
+      "architecture": "YOLOv8n",
+      "checkpoint_path": "backend/runs/sushi/E9_control/weights/best.pt",
+      "checkpoint_sha256": "2c93f84efbd4fe75f17c80ece64302f7d968d36d31446f82e3ff8786fb0fa611",
+      "epochs": 20,
+      "training_dataset_version": "sushi_v7_remediated",
+      "evaluation_dataset_version": "sushi_v7_remediated",
+      "evaluation_split": "test_internal",
+      "model_output_classes": 21,
+      "evaluated_classes": 20,
+      "unsupported_evaluation_classes": ["gunkan_nori"],
+      "evaluation_metrics_source": "backend/runs/sushi/evaluation_report_phase01/evaluation_summary.json",
+      "metrics_key": "E9_control",
+      "known_scientific_limitations": [
+        "test_internal covers 20 of 21 classes (gunkan_nori support=0; validation AP50=98.87%)."
+      ]
+    },
+    "E8_unified_21class_v7": {
+      "model_id": "E8_unified_21class_v7",
+      "model_name": "YOLOv8n E8 Unified 21-Class Physical Bounds",
+      "architecture": "YOLOv8n",
+      "checkpoint_path": "backend/runs/sushi/E8_unified_21class_v7/weights/best.pt",
+      "checkpoint_sha256": "4ac775cfc7e6230dff9b02084b08758d60d70ead4c50efd59b497c6ed31fe0eb",
+      "epochs": 15,
+      "training_dataset_version": "sushi_v6_curated",
+      "evaluation_dataset_version": "sushi_v6_curated",
+      "evaluation_split": "test_internal",
+      "model_output_classes": 21,
+      "evaluated_classes": 21,
+      "unsupported_evaluation_classes": [],
+      "evaluation_metrics_source": "backend/runs/sushi/evaluation_report_v7/evaluation_summary_v7.json",
+      "metrics_key": "overall_metrics",
+      "known_scientific_limitations": [
+        "Historical baseline with potential lineage/temporal overlap in sushi_v6_curated."
+      ]
+    }
+  }
+}
+

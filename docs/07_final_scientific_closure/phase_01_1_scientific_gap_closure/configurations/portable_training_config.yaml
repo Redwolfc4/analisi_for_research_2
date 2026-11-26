@@ -1,0 +1,14 @@
+model: backend/weights/yolov8n.pt
+data: backend/data/sushi_v7_syn/data.yaml
+epochs: 20
+patience: 10
+batch: 16
+imgsz: 640
+optimizer: AdamW
+lr0: 0.001
+seed: 42
+workers: 2
+cache: false
+amp: true
+project: backend/runs/sushi
+name: E9_D_synthetic_expansion

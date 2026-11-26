@@ -1,0 +1,19 @@
+case_id,scenario,provenance,filename,gt_count,std_pred_count,adp_pred_count,std_abs_error,adp_abs_error,std_latency_ms,adp_latency_ms
+ROB-TEST-01,Crowded/Mixed plate,REAL_TEST_IMAGE,private__WIN_20260701_13_58_36_Pro_0344_jpg.rf.08ad30a796eee349efa1308af0a97cae.jpg,7,9,9,2,2,4318.0,9.86
+ROB-TEST-02,Crowded/Mixed plate,REAL_TEST_IMAGE,private__WIN_20260701_13_58_36_Pro_0344_jpg.rf.45c9514e6cac704c35f95545a5d86fab.jpg,7,8,8,1,1,8.06,8.03
+ROB-TEST-03,Crowded/Mixed plate,REAL_TEST_IMAGE,private__WIN_20260701_13_58_36_Pro_0344_jpg.rf.a6fe69e6c5b16a1af047d44643a7fc5a.jpg,7,9,9,2,2,7.72,7.24
+ROB-TEST-04,Crowded/Mixed plate,REAL_TEST_IMAGE,private__WIN_20260701_13_58_36_Pro_0345_jpg.rf.467ca0897c767deadb4e95ebf1225b14.jpg,8,8,8,0,0,7.67,6.85
+ROB-TEST-05,Crowded/Mixed plate,REAL_TEST_IMAGE,private__WIN_20260701_13_58_36_Pro_0346_jpg.rf.70b6a8256452a17a778a9c0ce46b83ac.jpg,5,7,7,2,2,7.41,7.22
+ROB-TEST-06,Crowded/Mixed plate,REAL_TEST_IMAGE,private__WIN_20260701_13_58_36_Pro_0346_jpg.rf.a051bdaf95b7e55f218742967ea5e4e8.jpg,5,8,8,3,3,7.11,6.79
+ROB-TEST-07,Crowded/Mixed plate,REAL_TEST_IMAGE,private__WIN_20260701_13_58_36_Pro_0346_jpg.rf.ebbb6d53b9dc3dcc54e5af06bd543d5e.jpg,5,7,7,2,2,7.33,6.8
+ROB-TEST-08,Crowded/Mixed plate,REAL_TEST_IMAGE,private__WIN_20260701_13_58_36_Pro_0347_jpg.rf.c2a56f459bf9b10314df83c339952397.jpg,7,7,7,0,0,7.32,6.9
+ROB-TEST-09,Crowded/Mixed plate,REAL_TEST_IMAGE,private__WIN_20260701_13_58_36_Pro_0348_jpg.rf.e9a2ea2eadf232972ad48c846c6b2a18.jpg,7,8,8,1,1,6.59,6.96
+ROB-TEST-10,Crowded/Mixed plate,REAL_TEST_IMAGE,private__WIN_20260701_13_58_36_Pro_0349_jpg.rf.706f2d3f243bbe6e4ff5f4e63e901c12.jpg,8,7,7,1,1,6.55,6.68
+ROB-TEST-11,Crowded/Mixed plate,REAL_TEST_IMAGE,private__WIN_20260701_13_58_36_Pro_0349_jpg.rf.92b0443c6f836a5b9c83af4800a7feaf.jpg,8,8,8,0,0,6.71,6.5
+ROB-TEST-12,Crowded/Mixed plate,REAL_TEST_IMAGE,private__WIN_20260701_13_58_36_Pro_0349_jpg.rf.f685a8909f6608096174848f9e864446.jpg,8,7,7,1,1,6.58,6.62
+ROB-16,Gunkan Nori real valid,REAL_VALID_IMAGE,private__WIN_20260701_13_58_36_Pro_0000_jpg.rf.1065af25acaa4d1af5aa43eea980c4a6.jpg,9,8,8,1,1,7.34,6.93
+ROB-14,Empty/Negative plate,REAL_HARD_NEGATIVE,neg_platter_left_plate_0.jpg,0,0,2,0,2,11.53,43.12
+ROB-05,Low-resolution (controlled perturbation),CONTROLLED_PERTURBATION,private__WIN_20260701_13_58_36_Pro_0344_jpg.rf.08ad30a796eee349efa1308af0a97cae.jpg,7,9,9,2,2,7.73,6.94
+ROB-06,Low-light 45% (controlled perturbation),CONTROLLED_PERTURBATION,private__WIN_20260701_13_58_36_Pro_0344_jpg.rf.08ad30a796eee349efa1308af0a97cae.jpg,7,8,8,1,1,6.37,6.45
+ROB-07,Bright-light 135% (controlled perturbation),CONTROLLED_PERTURBATION,private__WIN_20260701_13_58_36_Pro_0344_jpg.rf.08ad30a796eee349efa1308af0a97cae.jpg,7,9,9,2,2,6.6,7.3
+ROB-15,Blank/Non-sushi frame,SYNTHETIC_BLANK_CHECK,private__WIN_20260701_13_58_36_Pro_0344_jpg.rf.08ad30a796eee349efa1308af0a97cae.jpg,0,0,0,0,0,6.69,61.12

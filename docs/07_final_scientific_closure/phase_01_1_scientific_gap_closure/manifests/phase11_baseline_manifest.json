@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-11-26T15:51:49.481908+00:00",
+  "git_branch": "main",
+  "git_head_sha": "6add274f7eefffc2482a1827128701b21c1ed2b4",
+  "git_status_short": "M backend/api/core/config.py\n M backend/api/routers/model.py\n?? backend/scripts/audit/phase11_preflight_and_data_check.py\n?? docs/07_final_scientific_closure/phase_01_1_scientific_gap_closure/",
+  "checkpoints": {
+    "backend/weights/yolov8n.pt": {
+      "sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+      "size_bytes": 6549796
+    },
+    "backend/runs/sushi/E8_unified_21class_v7/weights/best.pt": {
+      "sha256": "4ac775cfc7e6230dff9b02084b08758d60d70ead4c50efd59b497c6ed31fe0eb",
+      "size_bytes": 6513130
+    },
+    "backend/runs/sushi/E9_control/weights/best.pt": {
+      "sha256": "2c93f84efbd4fe75f17c80ece64302f7d968d36d31446f82e3ff8786fb0fa611",
+      "size_bytes": 6513578
+    },
+    "backend/runs/sushi/E9_C_augmentation/weights/best.pt": {
+      "sha256": "fb872f39a0dc1bdd5fedfb02e49541d39345be4b9deef648e5055a2bd2f75bdd",
+      "size_bytes": 6513642
+    },
+    "backend/runs/sushi/E9_D_synthetic_expansion/weights/best.pt": {
+      "sha256": "fbf41cd7a560b19ac44d125aebac0fc7581bb882e4c33ae92b7cd0acf6d615e8",
+      "size_bytes": 6513642
+    },
+    "backend/runs/sushi/E9_E_class_balanced/weights/best.pt": {
+      "sha256": "df408c32ea63e9aad401349c15b1b22048e4a67a62a3839042f8df8b1cec0875",
+      "size_bytes": 6513642
+    }
+  },
+  "datasets_present": [
+    "curated_web_sushi",
+    "manifests",
+    "schemas",
+    "sushi_v3_curated",
+    "sushi_v4_curated",
+    "sushi_v5_curated",
+    "sushi_v6_curated",
+    "sushi_v7_aug",
+    "sushi_v7_bal",
+    "sushi_v7_remediated",
+    "sushi_v7_syn",
+    "sushiportion_bench_real",
+    "web_curated_sushi"
+  ]
+}
