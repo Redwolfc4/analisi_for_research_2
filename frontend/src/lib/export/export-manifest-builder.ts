@@ -74,7 +74,7 @@ export function buildExperimentManifest(params: BuildManifestParams): ExportMani
     model_architecture: "YOLOv8n (E2 Stage 2 Private11)",
     model_checkpoint:
       inference.parameters?.model_checkpoint ||
-      "runs/sushi/E2_stage2_private11/weights/best.pt",
+      "runs/sushi/E8_unified_21class_v7/weights/best.pt",
     checkpoint_sha256: "43194cb25873d281f523b58ebb3d9c9d419f9d706e81d3dc9938f2f1124ef694",
     baseline_engine: inference.summary.baseline_method,
     conf_threshold: inference.parameters?.conf_thresh ?? 0.15,

@@ -203,7 +203,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
               <span className="whitespace-nowrap">Active Weights:</span>
             </div>
             <div className="font-mono font-semibold text-[11px] text-slate-700 dark:text-slate-300 truncate mt-0.5">
-              E2_stage2_private11
+              E8_unified_21class_v7
             </div>
           </div>
 

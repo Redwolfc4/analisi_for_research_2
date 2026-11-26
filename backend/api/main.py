@@ -32,6 +32,7 @@ from fastapi.templating import Jinja2Templates
 from backend.api.core.config import settings
 from backend.api.core.errors import setup_exception_handlers
 from backend.api.routers import health, inference, model
+from backend.api.routers.model import _load_metrics_for_checkpoint, _resolve_active_classes
 from backend.machine_learning.calorie_service import CalorieEstimationService
 from backend.machine_learning.yolo_service import YoloInferenceService
 
@@ -138,12 +139,16 @@ def create_app() -> FastAPI:
                 }
             )
 
-        # Retrieve computing device safely
+        # Retrieve computing device and active model metrics safely
         try:
             yolo_svc = YoloInferenceService.get_instance()
             device_str = yolo_svc.device if yolo_svc else "cuda:0"
         except Exception:
             device_str = "cuda:0"
+
+        model_path_str = str(settings.MODEL_PATH)
+        active_classes = _resolve_active_classes(model_path_str)
+        active_metrics = _load_metrics_for_checkpoint(model_path_str)
 
         return templates.TemplateResponse(
             request=request,
@@ -155,6 +160,13 @@ def create_app() -> FastAPI:
                 "api_prefix": settings.API_PREFIX,
                 "port": settings.PORT,
                 "device": device_str,
+                "model_name": settings.MODEL_NAME,
+                "trained_epochs": settings.MODEL_EPOCHS,
+                "classes_count": len(active_classes),
+                "map50_pct": f"{active_metrics.get('mAP50', 0.9194) * 100:.2f}%",
+                "precision_pct": f"{active_metrics.get('precision', 0.9454) * 100:.2f}%",
+                "recall_pct": f"{active_metrics.get('recall', 0.9149) * 100:.2f}%",
+                "checkpoint_dir": settings.MODEL_PATH.parent.parent.name,
             },
         )
 

@@ -126,7 +126,7 @@ export const TrainDataView: React.FC = () => {
               <div className="grid grid-cols-3 gap-2 font-mono text-center">
                 <div className="p-2.5 rounded-xl bg-[#FFF1EE] dark:bg-rose-950/40 border border-[#FDBA74]/50 dark:border-rose-900/40">
                   <span className="text-[10px] text-[#E15B46] block font-sans font-semibold">mAP@50</span>
-                  <span className="text-lg font-bold text-[#C74431] dark:text-[#FF7A66]">96.28%</span>
+                  <span className="text-lg font-bold text-[#C74431] dark:text-[#FF7A66]">91.94%</span>
                 </div>
                 <div className="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200/80 dark:border-slate-800">
                   <span className="text-[10px] text-slate-400 block font-sans">Precision</span>

@@ -128,7 +128,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               </div>
             </div>
             <div className="text-2xl font-bold font-mono text-slate-900 dark:text-white">
-              96.28%
+              91.94%
             </div>
             <p className="text-xs text-emerald-600 dark:text-emerald-400 font-medium">
               +7.88% vs Baseline E1 • Private11 Test

@@ -156,7 +156,7 @@ export const InteractiveDetectionPreview: React.FC = () => {
                 </span>
               </div>
               <span className="text-[10px] font-mono text-slate-400 hidden sm:inline">
-                mAP50: 96.28% • 6.94 ms
+                Test mAP50: 91.94% • 16.9 ms
               </span>
             </div>
           </div>

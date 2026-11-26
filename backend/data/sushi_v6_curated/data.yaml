@@ -1,5 +1,5 @@
 # Ultralytics YOLOv8 Dataset Configuration - Sushi v6 Anti-Bias Curated
-path: /run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/data/sushi_v6_curated
+path: .
 train: train/images
 val: valid/images
 test: test_internal/images

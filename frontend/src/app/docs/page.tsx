@@ -118,7 +118,7 @@ export default function DocsFaqPage() {
                 GET /api/v1/model/info
               </span>
               <p className="font-sans text-slate-600 dark:text-slate-400 pt-1 leading-relaxed">
-                Mengembalikan metadata checkpoint aktif (`E2_stage2_private11/best.pt`), epoch pelatihan, dan daftar 11 kelas hidangan.
+                Mengembalikan metadata checkpoint aktif (`E8_unified_21class_v7/best.pt`), epoch pelatihan, dan daftar 21 kelas hidangan.
               </p>
             </div>
 

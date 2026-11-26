@@ -23,7 +23,7 @@ export const ScientificDiagnosticsPanel: React.FC<
     ? inferenceResult.parameters.model_checkpoint.split("/").slice(-2).join("/")
     : modelInfo?.checkpoint_path
       ? modelInfo.checkpoint_path.split("/").slice(-2).join("/")
-      : "E2_stage2_private11/best.pt";
+      : "E8_unified_21class_v7/best.pt";
 
   const rawCount = inferenceResult?.detections.length ?? 0;
   const activeCount = inferenceResult?.summary.total_pieces_detected ?? 0;

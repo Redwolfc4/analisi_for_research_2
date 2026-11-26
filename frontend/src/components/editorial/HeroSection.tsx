@@ -34,7 +34,7 @@ export const HeroSection: React.FC = () => {
             <span className="text-slate-300 dark:text-slate-600">•</span>
             <span className="font-mono text-slate-700 dark:text-slate-300">YOLOv8 Edge Engine</span>
             <span className="text-slate-300 dark:text-slate-600">•</span>
-            <span className="font-mono font-semibold text-emerald-600 dark:text-emerald-400">96.28% mAP50</span>
+            <span className="font-mono font-semibold text-emerald-600 dark:text-emerald-400">91.94% Test mAP50</span>
           </div>
 
           <div className="space-y-4">

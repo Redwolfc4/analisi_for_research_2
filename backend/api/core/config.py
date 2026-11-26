@@ -147,10 +147,10 @@ class Settings:
             SCHEMA_PATH: Path = _resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference.csv")
 
     # Model Metadata & Specification (Configurable via .env)
-    MODEL_NAME: str = os.getenv("SUSHI_MODEL_NAME", "YOLOv8n E5 Unified 21-Class")
+    MODEL_NAME: str = os.getenv("SUSHI_MODEL_NAME", "YOLOv8n E8 Unified 21-Class Physical Bounds")
     MODEL_ARCHITECTURE: str = os.getenv("SUSHI_MODEL_ARCHITECTURE", "YOLOv8n")
     MODEL_TASK: str = os.getenv("SUSHI_MODEL_TASK", "Unified 21-Class Sushi Object Detection")
-    MODEL_EPOCHS: int = int(os.getenv("SUSHI_MODEL_EPOCHS", "60"))
+    MODEL_EPOCHS: int = int(os.getenv("SUSHI_MODEL_EPOCHS", "15"))
 
     @property
     def CHECKPOINT_RELATIVE_PATH(self) -> str:

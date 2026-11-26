@@ -33,13 +33,20 @@ class TestSushiAiApi(unittest.TestCase):
         cls.client = TestClient(app)
 
     def test_01_root_endpoint(self):
-        """Verify GET / returns API metadata and online status."""
-        response = self.client.get("/")
-        self.assertEqual(response.status_code, 200)
-        data = response.json()
+        """Verify GET / supports both HTML Developer Portal and JSON content negotiation."""
+        # Programmatic JSON client
+        response_json = self.client.get("/", headers={"Accept": "application/json"})
+        self.assertEqual(response_json.status_code, 200)
+        data = response_json.json()
         self.assertEqual(data["status"], "ONLINE")
         self.assertIn("/api/v1/health", data["endpoints"]["health"])
         self.assertIn("/api/v1/inference/analyze", data["endpoints"]["inference_analyze"])
+
+        # Browser HTML portal
+        response_html = self.client.get("/", headers={"Accept": "text/html"})
+        self.assertEqual(response_html.status_code, 200)
+        self.assertIn("text/html", response_html.headers.get("content-type", ""))
+        self.assertIn("Sushi AI Vision Platform", response_html.text)
 
     def test_02_health_endpoint(self):
         """Verify GET /api/v1/health returns healthy status and loaded engine."""
@@ -57,8 +64,8 @@ class TestSushiAiApi(unittest.TestCase):
         response = self.client.get("/api/v1/model/info")
         self.assertEqual(response.status_code, 200)
         data = response.json()
-        self.assertIn(data["target_classes_count"], [11, 20])
-        self.assertIn(len(data["canonical_classes"]), [11, 20])
+        self.assertIn(data["target_classes_count"], [11, 20, 21])
+        self.assertIn(len(data["canonical_classes"]), [11, 20, 21])
         self.assertIn("aburi_salmon_nigiri", data["canonical_classes"])
         self.assertIn("tobiko_gunkan", data["canonical_classes"])
         self.assertGreater(data["performance_metrics"]["mAP50"], 0.90)

@@ -1322,11 +1322,11 @@
         </div>
 
         <div class="hero-badges">
-          <div class="hero-stat-chip">Model: <strong>YOLOv8n E8</strong></div>
-          <div class="hero-stat-chip">mAP@50: <strong>96.28%</strong></div>
-          <div class="hero-stat-chip">Precision: <strong>87.02%</strong></div>
+          <div class="hero-stat-chip">Model: <strong>{{ model_name }}</strong></div>
+          <div class="hero-stat-chip">Test mAP@50: <strong>{{ map50_pct }}</strong></div>
+          <div class="hero-stat-chip">Precision: <strong>{{ precision_pct }}</strong></div>
           <div class="hero-stat-chip">Device: <strong>{{ device }}</strong></div>
-          <div class="hero-stat-chip">Classes: <strong>11 Canonical</strong></div>
+          <div class="hero-stat-chip">Classes: <strong>{{ classes_count }} Canonical</strong></div>
         </div>
       </div>
 
@@ -1750,8 +1750,8 @@
         </div>
         <div class="status-metric-card">
           <span class="metric-label">Active Model Checkpoint</span>
-          <span class="metric-value" style="font-size: 1rem;">E8_unified_21class_v7</span>
-          <span class="metric-sub">Architecture: YOLOv8n (50 Epochs)</span>
+          <span class="metric-value" style="font-size: 1rem;">{{ checkpoint_dir }}</span>
+          <span class="metric-sub">Architecture: YOLOv8n ({{ trained_epochs }} Epochs)</span>
         </div>
         <div class="status-metric-card">
           <span class="metric-label">Inference Accelerator</span>
@@ -1759,9 +1759,9 @@
           <span class="metric-sub">Hardware Acceleration Enabled</span>
         </div>
         <div class="status-metric-card">
-          <span class="metric-label">Detection Precision</span>
-          <span class="metric-value">96.28% mAP@50</span>
-          <span class="metric-sub">Precision: 87.02% | Recall: 96.92%</span>
+          <span class="metric-label">Detection Accuracy (Test Split)</span>
+          <span class="metric-value">{{ map50_pct }} mAP@50</span>
+          <span class="metric-sub">Precision: {{ precision_pct }} | Recall: {{ recall_pct }}</span>
         </div>
         <div class="status-metric-card">
           <span class="metric-label">Nutritional Standard</span>
@@ -1770,8 +1770,8 @@
         </div>
         <div class="status-metric-card">
           <span class="metric-label">Target Taxonomy</span>
-          <span class="metric-value">11 Classes</span>
-          <span class="metric-sub">Tamago, Tobiko, Kani, Salmon, etc.</span>
+          <span class="metric-value">{{ classes_count }} Classes</span>
+          <span class="metric-sub">Unified 21-Class Sushi Taxonomy</span>
         </div>
       </div>
     </div>

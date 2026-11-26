@@ -163,7 +163,7 @@ export default function EvaluationPage() {
         {/* Comparative Benchmark E1 vs E2 Table */}
         <section className="space-y-4">
           <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-            Perbandingan Eksperimen Multi-Tahap (E1 vs E2)
+            Perbandingan Eksperimen & Evolusi Model (E1, E2, E7, E8)
           </h3>
 
           <div className="rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-[#0f172a] overflow-hidden shadow-subtle dark:shadow-none">
@@ -183,7 +183,7 @@ export default function EvaluationPage() {
                 {EVALUATION_METRICS.experimentComparison.map((exp) => (
                   <tr
                     key={exp.experiment}
-                    className={exp.experiment.includes("Stage 2") ? "bg-[#FFF1EE]/40 dark:bg-rose-950/20" : ""}
+                    className={exp.experiment.includes("Model Aktif") ? "bg-[#FFF1EE]/40 dark:bg-rose-950/20" : ""}
                   >
                     <td className="py-3 px-4 font-sans font-bold text-slate-900 dark:text-white">
                       {exp.experiment}
@@ -204,7 +204,7 @@ export default function EvaluationPage() {
         {/* Per-Class Metric Performance */}
         <section className="space-y-4">
           <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-            Kinerja Deteksi Per Kelas (Private11)
+            Kinerja Deteksi Per Kelas (Unified 21-Class — Test Set)
           </h3>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

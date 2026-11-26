@@ -1,25 +1,25 @@
-# 🍣 SUSHI AI: ESTIMASI KALORI BERBASIS CITRA & ARSITEKTUR MULTI-TAHAP (OPSI C)
+# 🍣 SUSHI AI: ESTIMASI KALORI BERBASIS CITRA & DETEKSI TERPADU 21 KELAS (E8)
 
 [![Python 3.14 / PyTorch CUDA](https://img.shields.io/badge/PyTorch-2.15%2Bcu132-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![Ultralytics YOLOv8](https://img.shields.io/badge/Ultralytics-YOLOv8-blue?logo=yolo)](https://github.com/ultralytics/ultralytics)
+[![Ultralytics YOLOv8](https://img.shields.io/badge/Ultralytics-YOLOv8n-blue?logo=yolo)](https://github.com/ultralytics/ultralytics)
 [![Hardware: NVIDIA RTX 3080](https://img.shields.io/badge/Hardware-RTX%203080%20(8GB)-76B900?logo=nvidia)](https://nvidia.com)
 [![Architecture: Clean & Modular](https://img.shields.io/badge/Architecture-Clean%20Code%20%26%20Modular-success)]()
-[![Tests: 49 Passing](https://img.shields.io/badge/Tests-49%20Passed%20(100%25)-brightgreen)]()
-[![SOTA mAP50: 96.28%](https://img.shields.io/badge/SOTA%20mAP50-96.28%25%20(E2%20Stage%202)-brightgreen)]()
-[![Portion Bench: Modular Ready](https://img.shields.io/badge/Portion%20Bench-Modular%20%26%20Clean-success)]()
-[![Antigravity Swarm](https://img.shields.io/badge/Multi--Agent%20Swarm-Active%20Plugin-FFD700?logo=buffer&logoColor=black)]()
+[![Test mAP50: 91.94%](https://img.shields.io/badge/Test%20mAP50-91.94%25%20(E8%2021--Class)-brightgreen)]()
+[![Nutrition: USDA & MEXT](https://img.shields.io/badge/Nutrition-USDA%20FDC%20%26%20MEXT%20Japan-success)]()
 
 ---
 
-## 📌 Ringkasan Eksekutif & Metodologi Riset
+## 📌 Ringkasan Eksekutif & Arsitektur Runtime Aktual
 
-Proyek **Sushi AI** mengembangkan sistem visi komputer untuk estimasi kalori dan makronutrisi sushi dari citra piring konveyor restoran. Berdasarkan audit mendalam terhadap dataset Combined21, ditemukan bahwa pendekatan *single flat multi-class detector* 21 kelas secara naif menghasilkan degradasi performa (*false penalty*) akibat **Zero Co-occurrence** (dataset privat tidak melabeli komponen bahan terpisah, dan dataset publik tidak melabeli hidangan utuh).
+Proyek **Sushi AI** adalah aplikasi fullstack (FastAPI + Next.js) untuk deteksi objek hidangan sushi dan estimasi kalori berbasis resep (*recipe-derived nutritional intelligence*).
 
-Oleh karena itu, sistem diimplementasikan menggunakan **Arsitektur Opsi C (Pipeline Hierarkis & Moduler Dua Tahap)**:
-1. **Detektor Hidangan (Dish Level - Private11):** Mengenali 11 kelas hidangan resep lengkap (`aburi_salmon_nigiri`, `tamago_nigiri`, dll.). Model terbaik saat ini adalah **E2 Stage 2 (Transfer Learning)** dengan $\text{mAP}_{50}$ **96.28%** dan $\text{mAP}_{50-95}$ **74.03%**.
-2. **Detektor Bahan (Ingredient Level - Public10):** Mengenali 10 kelas topping dan bahan baku seafood (`salmon`, `tamagoyaki`, `crab_meat`, dll.) dengan $\text{mAP}_{50}$ **95.09%**.
-3. **Asosiasi Spasial & Anti-Double Counting (E4 Dual Fusion):** Menghitung rasio *containment* geometris dan mencocokkan dengan basis pengetahuan resep semantik (`RECIPE_COMPATIBILITY_MAP`). Topping yang terbukti merupakan bagian dari hidangan diserap (*subsumed*) sehingga kalorinya **tidak digandakan**.
-4. **Regresi Porsi & Estimasi Kalori:** Mengestimasi volume fisik sushi berbasis quasi-elipsoid 3D dan proksi massa jenis nutrisi USDA FoodData Central, serta protokol benchmarking berat nyata via **SushiPortion-Bench**.
+Pada rilis aktif saat ini (**Opsi 2 — E8 Unified 21-Class Physical Bounds**):
+1. **Detektor Tunggal Terpadu (E8 Unified 21-Class `v7`):** Backend menjalankan satu checkpoint YOLOv8n (`E8_unified_21class_v7/weights/best.pt`) yang dilatih pada dataset kurasi anti-bias `sushi_v6_curated` (**21 kelas**, mencakup 11 kelas Private11 dan 10 kelas Public10 yang telah diselaraskan).
+2. **Hierarchical Containment & Anti-Double Counting:** Engine inferensi menerapkan Non-Maximum Suppression (NMS) dan containment filtering untuk mengecualikan komponen ambigu `gunkan_nori` yang berada di dalam gunkan utuh agar kalori tidak dihitung ganda.
+3. **Kalkulasi Kalori Deterministik (B0 / B1 / B2):** Mengestimasi energi (kcal) dan makronutrisi berbasis skema `usda_verified_nutrition_reference_v4.csv` yang mengacu pada **USDA FoodData Central** dan **MEXT Japan Standard Tables of Food Composition**.
+
+> [!NOTE]
+> **Penyediaan Bobot Model (`.pt`):** File bobot `**/weights/*.pt` di-ignore oleh `.gitignore` agar ukuran repositori tetap ringan. Setelah `git clone`, pastikan file `best.pt` ditempatkan di `backend/runs/sushi/E8_unified_21class_v7/weights/best.pt` atau tentukan lokasinya lewat `SUSHI_MODEL_PATH` di `backend/.env`.
 
 ---
 
@@ -113,17 +113,16 @@ Seluruh **54 dokumen riset** terkatalogisasi rapi berdasarkan peruntukan dan fun
 
 ---
 
-## 📊 Rangkuman Hasil Eksperimen Model
+## 📊 Rangkuman Hasil Eksperimen Model (Test Set Terverifikasi)
 
-Evaluasi resmi diukur pada split `valid` Private11 (144 citra, 1.077 bounding box) dan Public10 (433 citra):
+Hasil berikut dipisahkan sesuai cakupan kelas dan split uji aktual (lihat laporan lengkap di [03_e8_unified21_scientific_alignment_report.md](docs/06_scientific_validation/03_e8_unified21_scientific_alignment_report.md)):
 
-| Eksperimen | Arsitektur / Bobot Awal | Target Dataset | Epochs | Batch | Precision | Recall | $\text{mAP}_{50}$ | $\text{mAP}_{50-95}$ | Status |
-|---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **E1 Baseline** | Pretrained COCO (`yolov8n.pt`) | Private11 | 60 | 8 | 89.23% | 91.46% | 94.85% | 72.43% | **Selesai** |
-| **E2 Stage 1** | Pretrained COCO (`yolov8n.pt`) | Public10 | 60 | 8 | 89.51% | 90.72% | 95.09% | 72.88% | **Selesai** |
-| **E2 Stage 2 (SOTA)** | Pretrained Public10 (`best.pt`) | Private11 | 58 (Early Stop) | 8 | 87.02% | **96.92%** | **96.28%** | **74.03%** | **SOTA MODEL** |
-| **E3 Standalone** | Pretrained COCO (`yolov8n.pt`) | Public10 | 60 | 8 | — | — | — | — | *Siap Pakai* |
-| **E4 Dual Fusion** | E2 Stage 2 (Dish) + E2 Stage 1 (Topping) | Dual Split | Evaluasi | — | — | — | — | — | *Anti-Double Counting Active* |
+| Eksperimen | Cakupan Dataset | Split Uji | Epochs | Precision | Recall | $\text{mAP}_{50}$ | $\text{mAP}_{50-95}$ | Status |
+|---|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **E1 Baseline** | Private11 (11 Kelas) | Test (137 citra) | 60 | 96.37% | 88.86% | 88.90% | 65.99% | **Selesai** |
+| **E2 Stage 2** | Private11 (11 Kelas) | Test (137 citra) | 58 | 95.21% | 87.67% | 88.68% | 64.86% | **Selesai** *(val: 96.28%)* |
+| **E7 Unified v6** | `sushi_v6_curated` (21 Kelas) | Test Eval v6 | 50 | 90.69% | 91.65% | 90.71% | 72.89% | **Selesai** |
+| **E8 Unified v7 (Aktif)** | `sushi_v6_curated` (**21 Kelas**) | **Test (`test_internal`, 484 citra)** | **15** | **94.54%** | **91.49%** | **91.94%** | **73.96%** | **MODEL AKTIF** *(val: 96.64%)* |
 
 ---
 

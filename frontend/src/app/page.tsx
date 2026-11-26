@@ -126,7 +126,7 @@ export default function HomePage() {
               <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800 space-y-1">
                 <div className="text-[10px] uppercase font-bold text-slate-500">Pengenalan Hidangan</div>
                 <div className="text-xs sm:text-sm font-semibold text-emerald-600 dark:text-emerald-400">
-                  Model AI YOLOv8n (96.28% Akurasi)
+                  Model AI YOLOv8n E8 (91.94% Test mAP@50)
                 </div>
                 <p className="text-[11px] text-slate-500">Klasifikasi otomatis 11 menu sushi</p>
               </div>
