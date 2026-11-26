@@ -1,0 +1,11 @@
+{
+  "health_status": 200,
+  "model_info_status": 200,
+  "model_info_name": "YOLOv8n E9-D Unified 21-Class (Phase 1 Locked)",
+  "model_info_classes": 21,
+  "inference_status": 200,
+  "inference_pieces_detected": 8,
+  "inference_total_kcal": 384.09,
+  "empty_frame_false_positives": 0,
+  "anti_double_counting_status": "PASS"
+}

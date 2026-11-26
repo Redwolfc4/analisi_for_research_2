@@ -1,0 +1,3 @@
+source_group,splits_present,train_count,valid_count,test_count,min_frame_distance
+WIN_20260701_13_58_36_Pro,"test_internal,train,valid",731,144,137,9
+public__IMG,"train,valid",868,113,0,8

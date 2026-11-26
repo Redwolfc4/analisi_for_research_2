@@ -1,0 +1,11 @@
+{
+  "active_model": "backend/runs/sushi/E9_D_synthetic_expansion/weights/best.pt",
+  "rollback_target": "backend/runs/sushi/E8_unified_21class_v7/weights/best.pt",
+  "rollback_env_settings": {
+    "SUSHI_MODEL_NAME": "YOLOv8n E8 Unified 21-Class Physical Bounds",
+    "SUSHI_MODEL_EPOCHS": 15,
+    "SUSHI_MODEL_PATH": "backend/runs/sushi/E8_unified_21class_v7/weights/best.pt"
+  },
+  "rollback_instructions": "Restore SUSHI_MODEL_PATH in backend/.env to E8_unified_21class_v7/weights/best.pt and restart Uvicorn."
+}
+

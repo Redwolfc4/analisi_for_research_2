@@ -1,0 +1,1542 @@
+{
+  "selected_e9_candidate_by_valid": "E9_D_synthetic_expansion",
+  "valid_metrics": {
+    "E9_control": {
+      "precision": 0.88084,
+      "recall": 0.95718,
+      "f1": 0.91742,
+      "map50": 0.92966,
+      "map50_95": 0.75854,
+      "speed_inference_ms": 16.49,
+      "per_class": {
+        "hokkigai_surf_clam_nigiri": {
+          "precision": 0.96792,
+          "recall": 0.95575,
+          "f1": 0.9618,
+          "ap50": 0.99177,
+          "ap50_95": 0.84907
+        },
+        "capelin_roe_gunkan": {
+          "precision": 0.91693,
+          "recall": 0.95238,
+          "f1": 0.93432,
+          "ap50": 0.92199,
+          "ap50_95": 0.83533
+        },
+        "crab_meat_nigiri": {
+          "precision": 0.98608,
+          "recall": 1.0,
+          "f1": 0.99299,
+          "ap50": 0.995,
+          "ap50_95": 0.86387
+        },
+        "plain_inari": {
+          "precision": 0.93547,
+          "recall": 0.98438,
+          "f1": 0.9593,
+          "ap50": 0.97993,
+          "ap50_95": 0.85657
+        },
+        "tako_octopus_nigiri": {
+          "precision": 0.86748,
+          "recall": 0.97497,
+          "f1": 0.91809,
+          "ap50": 0.97493,
+          "ap50_95": 0.80914
+        },
+        "salmon_nigiri": {
+          "precision": 0.96702,
+          "recall": 1.0,
+          "f1": 0.98323,
+          "ap50": 0.995,
+          "ap50_95": 0.87849
+        },
+        "ebi_shrimp_nigiri": {
+          "precision": 0.9642,
+          "recall": 0.87344,
+          "f1": 0.91658,
+          "ap50": 0.92064,
+          "ap50_95": 0.79216
+        },
+        "tamago_nigiri_classic": {
+          "precision": 0.71401,
+          "recall": 0.92308,
+          "f1": 0.80519,
+          "ap50": 0.94089,
+          "ap50_95": 0.84611
+        },
+        "tilapia_nigiri": {
+          "precision": 0.93619,
+          "recall": 0.87602,
+          "f1": 0.90511,
+          "ap50": 0.9292,
+          "ap50_95": 0.77231
+        },
+        "maguro_tuna_nigiri": {
+          "precision": 0.83829,
+          "recall": 0.92537,
+          "f1": 0.87968,
+          "ap50": 0.97354,
+          "ap50_95": 0.71005
+        },
+        "aburi_salmon_nigiri": {
+          "precision": 0.73361,
+          "recall": 0.83848,
+          "f1": 0.78255,
+          "ap50": 0.75521,
+          "ap50_95": 0.61597
+        },
+        "aburi_salmon_nigiri_mayo": {
+          "precision": 0.32067,
+          "recall": 1.0,
+          "f1": 0.48562,
+          "ap50": 0.3517,
+          "ap50_95": 0.26542
+        },
+        "corn_mayo_gunkan": {
+          "precision": 0.8582,
+          "recall": 1.0,
+          "f1": 0.92369,
+          "ap50": 0.96323,
+          "ap50_95": 0.78148
+        },
+        "gunkan_nori": {
+          "precision": 0.94678,
+          "recall": 0.91176,
+          "f1": 0.92894,
+          "ap50": 0.98868,
+          "ap50_95": 0.79778
+        },
+        "kani_nigiri": {
+          "precision": 0.88385,
+          "recall": 0.97727,
+          "f1": 0.92822,
+          "ap50": 0.94306,
+          "ap50_95": 0.60729
+        },
+        "kani_salad_inari": {
+          "precision": 0.87948,
+          "recall": 0.93825,
+          "f1": 0.90791,
+          "ap50": 0.932,
+          "ap50_95": 0.74274
+        },
+        "kappa_maki": {
+          "precision": 0.99879,
+          "recall": 0.99593,
+          "f1": 0.99736,
+          "ap50": 0.995,
+          "ap50_95": 0.74932
+        },
+        "tamago_kani_uramaki": {
+          "precision": 1.0,
+          "recall": 0.97374,
+          "f1": 0.98669,
+          "ap50": 0.99352,
+          "ap50_95": 0.73783
+        },
+        "tamago_maki": {
+          "precision": 0.9214,
+          "recall": 1.0,
+          "f1": 0.95909,
+          "ap50": 0.9945,
+          "ap50_95": 0.80559
+        },
+        "tamago_nigiri": {
+          "precision": 0.92483,
+          "recall": 1.0,
+          "f1": 0.96095,
+          "ap50": 0.995,
+          "ap50_95": 0.7852
+        },
+        "tobiko_gunkan": {
+          "precision": 0.93638,
+          "recall": 1.0,
+          "f1": 0.96714,
+          "ap50": 0.98802,
+          "ap50_95": 0.82756
+        }
+      }
+    },
+    "E9_C_augmentation": {
+      "precision": 0.87428,
+      "recall": 0.9452,
+      "f1": 0.90836,
+      "map50": 0.93235,
+      "map50_95": 0.76243,
+      "speed_inference_ms": 16.42,
+      "per_class": {
+        "hokkigai_surf_clam_nigiri": {
+          "precision": 0.96533,
+          "recall": 0.98551,
+          "f1": 0.97531,
+          "ap50": 0.99287,
+          "ap50_95": 0.84775
+        },
+        "capelin_roe_gunkan": {
+          "precision": 0.9172,
+          "recall": 0.94949,
+          "f1": 0.93307,
+          "ap50": 0.92281,
+          "ap50_95": 0.83817
+        },
+        "crab_meat_nigiri": {
+          "precision": 0.95329,
+          "recall": 1.0,
+          "f1": 0.97609,
+          "ap50": 0.995,
+          "ap50_95": 0.86802
+        },
+        "plain_inari": {
+          "precision": 0.90002,
+          "recall": 0.96875,
+          "f1": 0.93312,
+          "ap50": 0.98078,
+          "ap50_95": 0.85604
+        },
+        "tako_octopus_nigiri": {
+          "precision": 0.83709,
+          "recall": 0.98398,
+          "f1": 0.90461,
+          "ap50": 0.96313,
+          "ap50_95": 0.79931
+        },
+        "salmon_nigiri": {
+          "precision": 0.91363,
+          "recall": 1.0,
+          "f1": 0.95486,
+          "ap50": 0.995,
+          "ap50_95": 0.8622
+        },
+        "ebi_shrimp_nigiri": {
+          "precision": 0.94339,
+          "recall": 0.88108,
+          "f1": 0.91117,
+          "ap50": 0.91724,
+          "ap50_95": 0.80461
+        },
+        "tamago_nigiri_classic": {
+          "precision": 0.91698,
+          "recall": 0.84615,
+          "f1": 0.88014,
+          "ap50": 0.9694,
+          "ap50_95": 0.88491
+        },
+        "tilapia_nigiri": {
+          "precision": 0.9351,
+          "recall": 0.89552,
+          "f1": 0.91489,
+          "ap50": 0.92412,
+          "ap50_95": 0.77854
+        },
+        "maguro_tuna_nigiri": {
+          "precision": 0.73072,
+          "recall": 1.0,
+          "f1": 0.84441,
+          "ap50": 0.99054,
+          "ap50_95": 0.75554
+        },
+        "aburi_salmon_nigiri": {
+          "precision": 0.61808,
+          "recall": 0.42274,
+          "f1": 0.50208,
+          "ap50": 0.72918,
+          "ap50_95": 0.63489
+        },
+        "aburi_salmon_nigiri_mayo": {
+          "precision": 0.31078,
+          "recall": 1.0,
+          "f1": 0.4742,
+          "ap50": 0.4155,
+          "ap50_95": 0.32705
+        },
+        "corn_mayo_gunkan": {
+          "precision": 0.94217,
+          "recall": 1.0,
+          "f1": 0.97022,
+          "ap50": 0.96837,
+          "ap50_95": 0.79373
+        },
+        "gunkan_nori": {
+          "precision": 0.88913,
+          "recall": 1.0,
+          "f1": 0.94131,
+          "ap50": 0.99357,
+          "ap50_95": 0.74793
+        },
+        "kani_nigiri": {
+          "precision": 0.87855,
+          "recall": 0.97727,
+          "f1": 0.92529,
+          "ap50": 0.94989,
+          "ap50_95": 0.59573
+        },
+        "kani_salad_inari": {
+          "precision": 0.88024,
+          "recall": 0.94286,
+          "f1": 0.91047,
+          "ap50": 0.90201,
+          "ap50_95": 0.71683
+        },
+        "kappa_maki": {
+          "precision": 0.9701,
+          "recall": 0.99593,
+          "f1": 0.98285,
+          "ap50": 0.99464,
+          "ap50_95": 0.73956
+        },
+        "tamago_kani_uramaki": {
+          "precision": 0.97845,
+          "recall": 1.0,
+          "f1": 0.98911,
+          "ap50": 0.995,
+          "ap50_95": 0.75857
+        },
+        "tamago_maki": {
+          "precision": 0.96761,
+          "recall": 1.0,
+          "f1": 0.98354,
+          "ap50": 0.995,
+          "ap50_95": 0.77354
+        },
+        "tamago_nigiri": {
+          "precision": 0.97738,
+          "recall": 1.0,
+          "f1": 0.98856,
+          "ap50": 0.995,
+          "ap50_95": 0.79627
+        },
+        "tobiko_gunkan": {
+          "precision": 0.93455,
+          "recall": 1.0,
+          "f1": 0.96617,
+          "ap50": 0.9903,
+          "ap50_95": 0.83176
+        }
+      }
+    },
+    "E9_D_synthetic_expansion": {
+      "precision": 0.85926,
+      "recall": 0.95788,
+      "f1": 0.90589,
+      "map50": 0.93635,
+      "map50_95": 0.76651,
+      "speed_inference_ms": 2.26,
+      "per_class": {
+        "hokkigai_surf_clam_nigiri": {
+          "precision": 0.95366,
+          "recall": 0.9646,
+          "f1": 0.9591,
+          "ap50": 0.99129,
+          "ap50_95": 0.83869
+        },
+        "capelin_roe_gunkan": {
+          "precision": 0.90966,
+          "recall": 0.99048,
+          "f1": 0.94835,
+          "ap50": 0.92754,
+          "ap50_95": 0.84748
+        },
+        "crab_meat_nigiri": {
+          "precision": 0.97774,
+          "recall": 1.0,
+          "f1": 0.98874,
+          "ap50": 0.99487,
+          "ap50_95": 0.87133
+        },
+        "plain_inari": {
+          "precision": 0.87993,
+          "recall": 0.98438,
+          "f1": 0.92923,
+          "ap50": 0.98924,
+          "ap50_95": 0.88812
+        },
+        "tako_octopus_nigiri": {
+          "precision": 0.86603,
+          "recall": 0.96288,
+          "f1": 0.91189,
+          "ap50": 0.9624,
+          "ap50_95": 0.78834
+        },
+        "salmon_nigiri": {
+          "precision": 0.84923,
+          "recall": 1.0,
+          "f1": 0.91847,
+          "ap50": 0.995,
+          "ap50_95": 0.83126
+        },
+        "ebi_shrimp_nigiri": {
+          "precision": 0.93666,
+          "recall": 0.91351,
+          "f1": 0.92494,
+          "ap50": 0.93252,
+          "ap50_95": 0.81414
+        },
+        "tamago_nigiri_classic": {
+          "precision": 0.76883,
+          "recall": 1.0,
+          "f1": 0.86931,
+          "ap50": 0.995,
+          "ap50_95": 0.92052
+        },
+        "tilapia_nigiri": {
+          "precision": 0.91746,
+          "recall": 0.76119,
+          "f1": 0.83205,
+          "ap50": 0.88721,
+          "ap50_95": 0.75144
+        },
+        "maguro_tuna_nigiri": {
+          "precision": 0.64881,
+          "recall": 1.0,
+          "f1": 0.78701,
+          "ap50": 0.9874,
+          "ap50_95": 0.75633
+        },
+        "aburi_salmon_nigiri": {
+          "precision": 0.7128,
+          "recall": 0.64766,
+          "f1": 0.67867,
+          "ap50": 0.77133,
+          "ap50_95": 0.66687
+        },
+        "aburi_salmon_nigiri_mayo": {
+          "precision": 0.29335,
+          "recall": 1.0,
+          "f1": 0.45363,
+          "ap50": 0.46224,
+          "ap50_95": 0.36327
+        },
+        "corn_mayo_gunkan": {
+          "precision": 0.92939,
+          "recall": 1.0,
+          "f1": 0.9634,
+          "ap50": 0.96354,
+          "ap50_95": 0.77887
+        },
+        "gunkan_nori": {
+          "precision": 0.92172,
+          "recall": 0.97059,
+          "f1": 0.94552,
+          "ap50": 0.99161,
+          "ap50_95": 0.73946
+        },
+        "kani_nigiri": {
+          "precision": 0.88174,
+          "recall": 0.97727,
+          "f1": 0.92705,
+          "ap50": 0.93102,
+          "ap50_95": 0.59052
+        },
+        "kani_salad_inari": {
+          "precision": 0.85721,
+          "recall": 0.94286,
+          "f1": 0.898,
+          "ap50": 0.92671,
+          "ap50_95": 0.74999
+        },
+        "kappa_maki": {
+          "precision": 0.96058,
+          "recall": 1.0,
+          "f1": 0.97989,
+          "ap50": 0.99496,
+          "ap50_95": 0.7336
+        },
+        "tamago_kani_uramaki": {
+          "precision": 0.96702,
+          "recall": 1.0,
+          "f1": 0.98323,
+          "ap50": 0.995,
+          "ap50_95": 0.76922
+        },
+        "tamago_maki": {
+          "precision": 0.97938,
+          "recall": 1.0,
+          "f1": 0.98958,
+          "ap50": 0.995,
+          "ap50_95": 0.75743
+        },
+        "tamago_nigiri": {
+          "precision": 0.89894,
+          "recall": 1.0,
+          "f1": 0.94678,
+          "ap50": 0.995,
+          "ap50_95": 0.82088
+        },
+        "tobiko_gunkan": {
+          "precision": 0.93426,
+          "recall": 1.0,
+          "f1": 0.96601,
+          "ap50": 0.97441,
+          "ap50_95": 0.81891
+        }
+      }
+    },
+    "E9_E_class_balanced": {
+      "precision": 0.86437,
+      "recall": 0.96438,
+      "f1": 0.91164,
+      "map50": 0.93516,
+      "map50_95": 0.76718,
+      "speed_inference_ms": 2.26,
+      "per_class": {
+        "hokkigai_surf_clam_nigiri": {
+          "precision": 0.96453,
+          "recall": 0.97345,
+          "f1": 0.96897,
+          "ap50": 0.99252,
+          "ap50_95": 0.82804
+        },
+        "capelin_roe_gunkan": {
+          "precision": 0.91147,
+          "recall": 0.98051,
+          "f1": 0.94473,
+          "ap50": 0.91798,
+          "ap50_95": 0.8427
+        },
+        "crab_meat_nigiri": {
+          "precision": 0.96816,
+          "recall": 1.0,
+          "f1": 0.98382,
+          "ap50": 0.99475,
+          "ap50_95": 0.87159
+        },
+        "plain_inari": {
+          "precision": 0.9291,
+          "recall": 0.98438,
+          "f1": 0.95594,
+          "ap50": 0.98099,
+          "ap50_95": 0.86547
+        },
+        "tako_octopus_nigiri": {
+          "precision": 0.83351,
+          "recall": 0.95871,
+          "f1": 0.89174,
+          "ap50": 0.97804,
+          "ap50_95": 0.81518
+        },
+        "salmon_nigiri": {
+          "precision": 0.96601,
+          "recall": 1.0,
+          "f1": 0.98271,
+          "ap50": 0.995,
+          "ap50_95": 0.88092
+        },
+        "ebi_shrimp_nigiri": {
+          "precision": 0.9555,
+          "recall": 0.91351,
+          "f1": 0.93403,
+          "ap50": 0.92056,
+          "ap50_95": 0.80789
+        },
+        "tamago_nigiri_classic": {
+          "precision": 0.79616,
+          "recall": 1.0,
+          "f1": 0.88651,
+          "ap50": 0.995,
+          "ap50_95": 0.93335
+        },
+        "tilapia_nigiri": {
+          "precision": 0.92816,
+          "recall": 0.77142,
+          "f1": 0.84257,
+          "ap50": 0.9063,
+          "ap50_95": 0.77164
+        },
+        "maguro_tuna_nigiri": {
+          "precision": 0.76839,
+          "recall": 1.0,
+          "f1": 0.86903,
+          "ap50": 0.97935,
+          "ap50_95": 0.74913
+        },
+        "aburi_salmon_nigiri": {
+          "precision": 0.65426,
+          "recall": 0.74054,
+          "f1": 0.69473,
+          "ap50": 0.69062,
+          "ap50_95": 0.57568
+        },
+        "aburi_salmon_nigiri_mayo": {
+          "precision": 0.31175,
+          "recall": 1.0,
+          "f1": 0.47532,
+          "ap50": 0.47865,
+          "ap50_95": 0.3868
+        },
+        "corn_mayo_gunkan": {
+          "precision": 0.88801,
+          "recall": 1.0,
+          "f1": 0.94068,
+          "ap50": 0.97229,
+          "ap50_95": 0.78316
+        },
+        "gunkan_nori": {
+          "precision": 0.80353,
+          "recall": 1.0,
+          "f1": 0.89106,
+          "ap50": 0.99159,
+          "ap50_95": 0.71603
+        },
+        "kani_nigiri": {
+          "precision": 0.87766,
+          "recall": 0.97727,
+          "f1": 0.92479,
+          "ap50": 0.93316,
+          "ap50_95": 0.57327
+        },
+        "kani_salad_inari": {
+          "precision": 0.8479,
+          "recall": 0.95566,
+          "f1": 0.89856,
+          "ap50": 0.94856,
+          "ap50_95": 0.76522
+        },
+        "kappa_maki": {
+          "precision": 0.98607,
+          "recall": 1.0,
+          "f1": 0.99298,
+          "ap50": 0.995,
+          "ap50_95": 0.76422
+        },
+        "tamago_kani_uramaki": {
+          "precision": 0.96284,
+          "recall": 0.99662,
+          "f1": 0.97944,
+          "ap50": 0.99425,
+          "ap50_95": 0.71972
+        },
+        "tamago_maki": {
+          "precision": 0.93352,
+          "recall": 1.0,
+          "f1": 0.96562,
+          "ap50": 0.99402,
+          "ap50_95": 0.80806
+        },
+        "tamago_nigiri": {
+          "precision": 0.93904,
+          "recall": 1.0,
+          "f1": 0.96856,
+          "ap50": 0.995,
+          "ap50_95": 0.81816
+        },
+        "tobiko_gunkan": {
+          "precision": 0.92628,
+          "recall": 1.0,
+          "f1": 0.96173,
+          "ap50": 0.98464,
+          "ap50_95": 0.83454
+        }
+      }
+    },
+    "E8_baseline": {
+      "precision": 0.8745,
+      "recall": 0.96847,
+      "f1": 0.91909,
+      "map50": 0.93991,
+      "map50_95": 0.78727,
+      "speed_inference_ms": 2.24,
+      "per_class": {
+        "hokkigai_surf_clam_nigiri": {
+          "precision": 0.95617,
+          "recall": 0.96534,
+          "f1": 0.96074,
+          "ap50": 0.99292,
+          "ap50_95": 0.84581
+        },
+        "capelin_roe_gunkan": {
+          "precision": 0.92051,
+          "recall": 0.9926,
+          "f1": 0.95519,
+          "ap50": 0.94394,
+          "ap50_95": 0.8683
+        },
+        "crab_meat_nigiri": {
+          "precision": 0.96432,
+          "recall": 1.0,
+          "f1": 0.98184,
+          "ap50": 0.99475,
+          "ap50_95": 0.88653
+        },
+        "plain_inari": {
+          "precision": 0.89686,
+          "recall": 0.98438,
+          "f1": 0.93858,
+          "ap50": 0.98217,
+          "ap50_95": 0.89378
+        },
+        "tako_octopus_nigiri": {
+          "precision": 0.83726,
+          "recall": 0.97872,
+          "f1": 0.90248,
+          "ap50": 0.98408,
+          "ap50_95": 0.85281
+        },
+        "salmon_nigiri": {
+          "precision": 0.87439,
+          "recall": 1.0,
+          "f1": 0.93299,
+          "ap50": 0.99289,
+          "ap50_95": 0.86724
+        },
+        "ebi_shrimp_nigiri": {
+          "precision": 0.96278,
+          "recall": 0.92973,
+          "f1": 0.94596,
+          "ap50": 0.93049,
+          "ap50_95": 0.8204
+        },
+        "tamago_nigiri_classic": {
+          "precision": 0.86119,
+          "recall": 0.84615,
+          "f1": 0.85361,
+          "ap50": 0.97045,
+          "ap50_95": 0.88492
+        },
+        "tilapia_nigiri": {
+          "precision": 0.96769,
+          "recall": 0.89413,
+          "f1": 0.92946,
+          "ap50": 0.93752,
+          "ap50_95": 0.81197
+        },
+        "maguro_tuna_nigiri": {
+          "precision": 0.74709,
+          "recall": 1.0,
+          "f1": 0.85524,
+          "ap50": 0.98663,
+          "ap50_95": 0.7257
+        },
+        "aburi_salmon_nigiri": {
+          "precision": 0.72681,
+          "recall": 0.82609,
+          "f1": 0.77327,
+          "ap50": 0.74173,
+          "ap50_95": 0.64949
+        },
+        "aburi_salmon_nigiri_mayo": {
+          "precision": 0.31589,
+          "recall": 1.0,
+          "f1": 0.48012,
+          "ap50": 0.43738,
+          "ap50_95": 0.37301
+        },
+        "corn_mayo_gunkan": {
+          "precision": 0.94359,
+          "recall": 1.0,
+          "f1": 0.97098,
+          "ap50": 0.98856,
+          "ap50_95": 0.80532
+        },
+        "gunkan_nori": {
+          "precision": 0.97141,
+          "recall": 0.99936,
+          "f1": 0.98519,
+          "ap50": 0.99186,
+          "ap50_95": 0.78632
+        },
+        "kani_nigiri": {
+          "precision": 0.85836,
+          "recall": 0.97727,
+          "f1": 0.91396,
+          "ap50": 0.94057,
+          "ap50_95": 0.68825
+        },
+        "kani_salad_inari": {
+          "precision": 0.8703,
+          "recall": 0.97143,
+          "f1": 0.91809,
+          "ap50": 0.94905,
+          "ap50_95": 0.77679
+        },
+        "kappa_maki": {
+          "precision": 0.9933,
+          "recall": 0.99187,
+          "f1": 0.99259,
+          "ap50": 0.99496,
+          "ap50_95": 0.74204
+        },
+        "tamago_kani_uramaki": {
+          "precision": 0.83864,
+          "recall": 0.98077,
+          "f1": 0.90416,
+          "ap50": 0.99312,
+          "ap50_95": 0.74003
+        },
+        "tamago_maki": {
+          "precision": 0.9677,
+          "recall": 1.0,
+          "f1": 0.98359,
+          "ap50": 0.995,
+          "ap50_95": 0.82102
+        },
+        "tamago_nigiri": {
+          "precision": 0.95483,
+          "recall": 1.0,
+          "f1": 0.97689,
+          "ap50": 0.995,
+          "ap50_95": 0.84362
+        },
+        "tobiko_gunkan": {
+          "precision": 0.93538,
+          "recall": 1.0,
+          "f1": 0.96661,
+          "ap50": 0.995,
+          "ap50_95": 0.84935
+        }
+      }
+    }
+  },
+  "test_internal_v7_metrics": {
+    "E9_control": {
+      "precision": 0.94623,
+      "recall": 0.91598,
+      "f1": 0.93086,
+      "map50": 0.96974,
+      "map50_95": 0.77217,
+      "speed_inference_ms": 16.47,
+      "per_class": {
+        "hokkigai_surf_clam_nigiri": {
+          "precision": 0.98222,
+          "recall": 1.0,
+          "f1": 0.99103,
+          "ap50": 0.995,
+          "ap50_95": 0.8482
+        },
+        "capelin_roe_gunkan": {
+          "precision": 0.96683,
+          "recall": 0.80971,
+          "f1": 0.88132,
+          "ap50": 0.92908,
+          "ap50_95": 0.79289
+        },
+        "crab_meat_nigiri": {
+          "precision": 0.9485,
+          "recall": 1.0,
+          "f1": 0.97357,
+          "ap50": 0.995,
+          "ap50_95": 0.923
+        },
+        "plain_inari": {
+          "precision": 0.80904,
+          "recall": 0.97333,
+          "f1": 0.88361,
+          "ap50": 0.95307,
+          "ap50_95": 0.79032
+        },
+        "tako_octopus_nigiri": {
+          "precision": 0.91147,
+          "recall": 0.87879,
+          "f1": 0.89483,
+          "ap50": 0.95635,
+          "ap50_95": 0.76532
+        },
+        "salmon_nigiri": {
+          "precision": 0.91419,
+          "recall": 0.92273,
+          "f1": 0.91844,
+          "ap50": 0.96829,
+          "ap50_95": 0.82545
+        },
+        "ebi_shrimp_nigiri": {
+          "precision": 0.96385,
+          "recall": 0.91085,
+          "f1": 0.9366,
+          "ap50": 0.981,
+          "ap50_95": 0.84493
+        },
+        "tamago_nigiri_classic": {
+          "precision": 0.90588,
+          "recall": 1.0,
+          "f1": 0.95062,
+          "ap50": 0.995,
+          "ap50_95": 0.92025
+        },
+        "tilapia_nigiri": {
+          "precision": 0.98922,
+          "recall": 1.0,
+          "f1": 0.99458,
+          "ap50": 0.995,
+          "ap50_95": 0.88911
+        },
+        "maguro_tuna_nigiri": {
+          "precision": 0.86157,
+          "recall": 1.0,
+          "f1": 0.92564,
+          "ap50": 0.98773,
+          "ap50_95": 0.82973
+        },
+        "aburi_salmon_nigiri": {
+          "precision": 0.95857,
+          "recall": 0.74037,
+          "f1": 0.83546,
+          "ap50": 0.94878,
+          "ap50_95": 0.62552
+        },
+        "aburi_salmon_nigiri_mayo": {
+          "precision": 0.98383,
+          "recall": 0.53623,
+          "f1": 0.69413,
+          "ap50": 0.85714,
+          "ap50_95": 0.59898
+        },
+        "corn_mayo_gunkan": {
+          "precision": 0.98763,
+          "recall": 0.97059,
+          "f1": 0.97904,
+          "ap50": 0.99441,
+          "ap50_95": 0.7431
+        },
+        "kani_nigiri": {
+          "precision": 0.97404,
+          "recall": 0.94118,
+          "f1": 0.95733,
+          "ap50": 0.97451,
+          "ap50_95": 0.61445
+        },
+        "kani_salad_inari": {
+          "precision": 0.9828,
+          "recall": 1.0,
+          "f1": 0.99133,
+          "ap50": 0.995,
+          "ap50_95": 0.78686
+        },
+        "kappa_maki": {
+          "precision": 0.97166,
+          "recall": 0.97627,
+          "f1": 0.97396,
+          "ap50": 0.98343,
+          "ap50_95": 0.7133
+        },
+        "tamago_kani_uramaki": {
+          "precision": 0.9401,
+          "recall": 0.92823,
+          "f1": 0.93413,
+          "ap50": 0.97578,
+          "ap50_95": 0.71991
+        },
+        "tamago_maki": {
+          "precision": 0.97556,
+          "recall": 0.86761,
+          "f1": 0.91842,
+          "ap50": 0.96584,
+          "ap50_95": 0.67234
+        },
+        "tamago_nigiri": {
+          "precision": 0.90942,
+          "recall": 0.93421,
+          "f1": 0.92165,
+          "ap50": 0.96427,
+          "ap50_95": 0.80013
+        },
+        "tobiko_gunkan": {
+          "precision": 0.98819,
+          "recall": 0.9295,
+          "f1": 0.95794,
+          "ap50": 0.98015,
+          "ap50_95": 0.73952
+        }
+      }
+    },
+    "E9_C_augmentation": {
+      "precision": 0.94332,
+      "recall": 0.93963,
+      "f1": 0.94147,
+      "map50": 0.97472,
+      "map50_95": 0.77527,
+      "speed_inference_ms": 16.43,
+      "per_class": {
+        "hokkigai_surf_clam_nigiri": {
+          "precision": 0.98698,
+          "recall": 1.0,
+          "f1": 0.99345,
+          "ap50": 0.995,
+          "ap50_95": 0.85081
+        },
+        "capelin_roe_gunkan": {
+          "precision": 0.96882,
+          "recall": 0.86302,
+          "f1": 0.91287,
+          "ap50": 0.93021,
+          "ap50_95": 0.76954
+        },
+        "crab_meat_nigiri": {
+          "precision": 0.89632,
+          "recall": 1.0,
+          "f1": 0.94533,
+          "ap50": 0.995,
+          "ap50_95": 0.91112
+        },
+        "plain_inari": {
+          "precision": 0.83628,
+          "recall": 0.94667,
+          "f1": 0.88806,
+          "ap50": 0.94212,
+          "ap50_95": 0.75656
+        },
+        "tako_octopus_nigiri": {
+          "precision": 0.93965,
+          "recall": 0.9697,
+          "f1": 0.95444,
+          "ap50": 0.99159,
+          "ap50_95": 0.806
+        },
+        "salmon_nigiri": {
+          "precision": 0.96627,
+          "recall": 0.90231,
+          "f1": 0.9332,
+          "ap50": 0.97661,
+          "ap50_95": 0.82426
+        },
+        "ebi_shrimp_nigiri": {
+          "precision": 0.95125,
+          "recall": 0.93023,
+          "f1": 0.94062,
+          "ap50": 0.9744,
+          "ap50_95": 0.8406
+        },
+        "tamago_nigiri_classic": {
+          "precision": 1.0,
+          "recall": 0.86164,
+          "f1": 0.92568,
+          "ap50": 0.98167,
+          "ap50_95": 0.92113
+        },
+        "tilapia_nigiri": {
+          "precision": 0.90279,
+          "recall": 0.875,
+          "f1": 0.88868,
+          "ap50": 0.94581,
+          "ap50_95": 0.86924
+        },
+        "maguro_tuna_nigiri": {
+          "precision": 0.89271,
+          "recall": 1.0,
+          "f1": 0.94332,
+          "ap50": 0.995,
+          "ap50_95": 0.83376
+        },
+        "aburi_salmon_nigiri": {
+          "precision": 0.94359,
+          "recall": 0.93672,
+          "f1": 0.94014,
+          "ap50": 0.9831,
+          "ap50_95": 0.69416
+        },
+        "aburi_salmon_nigiri_mayo": {
+          "precision": 0.87422,
+          "recall": 0.78261,
+          "f1": 0.82588,
+          "ap50": 0.92842,
+          "ap50_95": 0.60576
+        },
+        "corn_mayo_gunkan": {
+          "precision": 0.99262,
+          "recall": 0.98837,
+          "f1": 0.99049,
+          "ap50": 0.99257,
+          "ap50_95": 0.75458
+        },
+        "kani_nigiri": {
+          "precision": 0.9634,
+          "recall": 0.94118,
+          "f1": 0.95216,
+          "ap50": 0.97333,
+          "ap50_95": 0.60962
+        },
+        "kani_salad_inari": {
+          "precision": 0.98277,
+          "recall": 1.0,
+          "f1": 0.99131,
+          "ap50": 0.995,
+          "ap50_95": 0.78669
+        },
+        "kappa_maki": {
+          "precision": 0.95076,
+          "recall": 0.98182,
+          "f1": 0.96604,
+          "ap50": 0.98502,
+          "ap50_95": 0.71322
+        },
+        "tamago_kani_uramaki": {
+          "precision": 0.93907,
+          "recall": 0.96774,
+          "f1": 0.95319,
+          "ap50": 0.9793,
+          "ap50_95": 0.73636
+        },
+        "tamago_maki": {
+          "precision": 0.98457,
+          "recall": 0.89565,
+          "f1": 0.93801,
+          "ap50": 0.96545,
+          "ap50_95": 0.6722
+        },
+        "tamago_nigiri": {
+          "precision": 0.91267,
+          "recall": 1.0,
+          "f1": 0.95434,
+          "ap50": 0.97949,
+          "ap50_95": 0.79941
+        },
+        "tobiko_gunkan": {
+          "precision": 0.98165,
+          "recall": 0.95,
+          "f1": 0.96556,
+          "ap50": 0.98537,
+          "ap50_95": 0.75029
+        }
+      }
+    },
+    "E9_D_synthetic_expansion": {
+      "precision": 0.91994,
+      "recall": 0.94389,
+      "f1": 0.93176,
+      "map50": 0.97005,
+      "map50_95": 0.76705,
+      "speed_inference_ms": 2.24,
+      "per_class": {
+        "hokkigai_surf_clam_nigiri": {
+          "precision": 0.9867,
+          "recall": 1.0,
+          "f1": 0.99331,
+          "ap50": 0.995,
+          "ap50_95": 0.85098
+        },
+        "capelin_roe_gunkan": {
+          "precision": 0.93655,
+          "recall": 0.82002,
+          "f1": 0.87442,
+          "ap50": 0.91888,
+          "ap50_95": 0.76688
+        },
+        "crab_meat_nigiri": {
+          "precision": 0.81845,
+          "recall": 1.0,
+          "f1": 0.90016,
+          "ap50": 0.995,
+          "ap50_95": 0.91246
+        },
+        "plain_inari": {
+          "precision": 0.831,
+          "recall": 0.93333,
+          "f1": 0.8792,
+          "ap50": 0.88593,
+          "ap50_95": 0.66948
+        },
+        "tako_octopus_nigiri": {
+          "precision": 0.87915,
+          "recall": 0.93939,
+          "f1": 0.90827,
+          "ap50": 0.96824,
+          "ap50_95": 0.78737
+        },
+        "salmon_nigiri": {
+          "precision": 0.92963,
+          "recall": 0.93617,
+          "f1": 0.93289,
+          "ap50": 0.97307,
+          "ap50_95": 0.82018
+        },
+        "ebi_shrimp_nigiri": {
+          "precision": 0.93441,
+          "recall": 0.93867,
+          "f1": 0.93654,
+          "ap50": 0.978,
+          "ap50_95": 0.83809
+        },
+        "tamago_nigiri_classic": {
+          "precision": 0.97797,
+          "recall": 1.0,
+          "f1": 0.98886,
+          "ap50": 0.995,
+          "ap50_95": 0.92563
+        },
+        "tilapia_nigiri": {
+          "precision": 1.0,
+          "recall": 0.87053,
+          "f1": 0.93078,
+          "ap50": 0.995,
+          "ap50_95": 0.91324
+        },
+        "maguro_tuna_nigiri": {
+          "precision": 0.86035,
+          "recall": 1.0,
+          "f1": 0.92493,
+          "ap50": 0.96013,
+          "ap50_95": 0.78762
+        },
+        "aburi_salmon_nigiri": {
+          "precision": 0.87089,
+          "recall": 0.80944,
+          "f1": 0.83904,
+          "ap50": 0.93985,
+          "ap50_95": 0.64607
+        },
+        "aburi_salmon_nigiri_mayo": {
+          "precision": 0.74338,
+          "recall": 0.89855,
+          "f1": 0.81363,
+          "ap50": 0.93576,
+          "ap50_95": 0.64872
+        },
+        "corn_mayo_gunkan": {
+          "precision": 0.98542,
+          "recall": 0.99371,
+          "f1": 0.98955,
+          "ap50": 0.99478,
+          "ap50_95": 0.74567
+        },
+        "kani_nigiri": {
+          "precision": 0.94434,
+          "recall": 0.98039,
+          "f1": 0.96203,
+          "ap50": 0.97543,
+          "ap50_95": 0.61739
+        },
+        "kani_salad_inari": {
+          "precision": 0.94319,
+          "recall": 1.0,
+          "f1": 0.97076,
+          "ap50": 0.995,
+          "ap50_95": 0.78608
+        },
+        "kappa_maki": {
+          "precision": 0.93238,
+          "recall": 0.98644,
+          "f1": 0.95865,
+          "ap50": 0.98716,
+          "ap50_95": 0.71534
+        },
+        "tamago_kani_uramaki": {
+          "precision": 0.93259,
+          "recall": 0.96696,
+          "f1": 0.94946,
+          "ap50": 0.97703,
+          "ap50_95": 0.70322
+        },
+        "tamago_maki": {
+          "precision": 0.97551,
+          "recall": 0.86581,
+          "f1": 0.91739,
+          "ap50": 0.96997,
+          "ap50_95": 0.652
+        },
+        "tamago_nigiri": {
+          "precision": 0.92275,
+          "recall": 0.96053,
+          "f1": 0.94126,
+          "ap50": 0.97678,
+          "ap50_95": 0.79986
+        },
+        "tobiko_gunkan": {
+          "precision": 0.99407,
+          "recall": 0.97778,
+          "f1": 0.98585,
+          "ap50": 0.98489,
+          "ap50_95": 0.75472
+        }
+      }
+    },
+    "E9_E_class_balanced": {
+      "precision": 0.94035,
+      "recall": 0.93418,
+      "f1": 0.93726,
+      "map50": 0.97023,
+      "map50_95": 0.77545,
+      "speed_inference_ms": 2.25,
+      "per_class": {
+        "hokkigai_surf_clam_nigiri": {
+          "precision": 0.99359,
+          "recall": 1.0,
+          "f1": 0.99678,
+          "ap50": 0.995,
+          "ap50_95": 0.85664
+        },
+        "capelin_roe_gunkan": {
+          "precision": 0.92381,
+          "recall": 0.84209,
+          "f1": 0.88106,
+          "ap50": 0.90185,
+          "ap50_95": 0.76238
+        },
+        "crab_meat_nigiri": {
+          "precision": 0.94179,
+          "recall": 1.0,
+          "f1": 0.97002,
+          "ap50": 0.995,
+          "ap50_95": 0.918
+        },
+        "plain_inari": {
+          "precision": 0.79875,
+          "recall": 0.94667,
+          "f1": 0.86644,
+          "ap50": 0.9367,
+          "ap50_95": 0.78327
+        },
+        "tako_octopus_nigiri": {
+          "precision": 0.98492,
+          "recall": 0.87879,
+          "f1": 0.92883,
+          "ap50": 0.94834,
+          "ap50_95": 0.76659
+        },
+        "salmon_nigiri": {
+          "precision": 0.94966,
+          "recall": 0.92126,
+          "f1": 0.93525,
+          "ap50": 0.97259,
+          "ap50_95": 0.8117
+        },
+        "ebi_shrimp_nigiri": {
+          "precision": 0.96664,
+          "recall": 0.93023,
+          "f1": 0.94809,
+          "ap50": 0.97587,
+          "ap50_95": 0.84029
+        },
+        "tamago_nigiri_classic": {
+          "precision": 0.93464,
+          "recall": 1.0,
+          "f1": 0.96621,
+          "ap50": 0.995,
+          "ap50_95": 0.96075
+        },
+        "tilapia_nigiri": {
+          "precision": 0.98804,
+          "recall": 1.0,
+          "f1": 0.99399,
+          "ap50": 0.995,
+          "ap50_95": 0.91788
+        },
+        "maguro_tuna_nigiri": {
+          "precision": 0.83932,
+          "recall": 1.0,
+          "f1": 0.91264,
+          "ap50": 0.99409,
+          "ap50_95": 0.8253
+        },
+        "aburi_salmon_nigiri": {
+          "precision": 0.93102,
+          "recall": 0.8638,
+          "f1": 0.89615,
+          "ap50": 0.95576,
+          "ap50_95": 0.64991
+        },
+        "aburi_salmon_nigiri_mayo": {
+          "precision": 0.81724,
+          "recall": 0.7129,
+          "f1": 0.76151,
+          "ap50": 0.87821,
+          "ap50_95": 0.60858
+        },
+        "corn_mayo_gunkan": {
+          "precision": 0.99261,
+          "recall": 0.98762,
+          "f1": 0.99011,
+          "ap50": 0.99493,
+          "ap50_95": 0.75843
+        },
+        "kani_nigiri": {
+          "precision": 0.96352,
+          "recall": 0.94118,
+          "f1": 0.95222,
+          "ap50": 0.9708,
+          "ap50_95": 0.59413
+        },
+        "kani_salad_inari": {
+          "precision": 0.98353,
+          "recall": 1.0,
+          "f1": 0.9917,
+          "ap50": 0.995,
+          "ap50_95": 0.77751
+        },
+        "kappa_maki": {
+          "precision": 0.9429,
+          "recall": 0.97627,
+          "f1": 0.95929,
+          "ap50": 0.98844,
+          "ap50_95": 0.71974
+        },
+        "tamago_kani_uramaki": {
+          "precision": 0.93281,
+          "recall": 0.95699,
+          "f1": 0.94474,
+          "ap50": 0.98404,
+          "ap50_95": 0.73902
+        },
+        "tamago_maki": {
+          "precision": 0.9894,
+          "recall": 0.81154,
+          "f1": 0.89168,
+          "ap50": 0.96189,
+          "ap50_95": 0.66282
+        },
+        "tamago_nigiri": {
+          "precision": 0.93285,
+          "recall": 0.97368,
+          "f1": 0.95283,
+          "ap50": 0.9876,
+          "ap50_95": 0.82711
+        },
+        "tobiko_gunkan": {
+          "precision": 1.0,
+          "recall": 0.94061,
+          "f1": 0.9694,
+          "ap50": 0.97852,
+          "ap50_95": 0.72886
+        }
+      }
+    },
+    "E8_baseline": {
+      "precision": 0.94679,
+      "recall": 0.96066,
+      "f1": 0.95367,
+      "map50": 0.96932,
+      "map50_95": 0.78031,
+      "speed_inference_ms": 2.24,
+      "per_class": {
+        "hokkigai_surf_clam_nigiri": {
+          "precision": 0.9865,
+          "recall": 1.0,
+          "f1": 0.99321,
+          "ap50": 0.995,
+          "ap50_95": 0.86862
+        },
+        "capelin_roe_gunkan": {
+          "precision": 0.98384,
+          "recall": 0.84539,
+          "f1": 0.90938,
+          "ap50": 0.9216,
+          "ap50_95": 0.7654
+        },
+        "crab_meat_nigiri": {
+          "precision": 0.92467,
+          "recall": 1.0,
+          "f1": 0.96086,
+          "ap50": 0.995,
+          "ap50_95": 0.89888
+        },
+        "plain_inari": {
+          "precision": 0.81346,
+          "recall": 0.94667,
+          "f1": 0.87502,
+          "ap50": 0.8049,
+          "ap50_95": 0.60667
+        },
+        "tako_octopus_nigiri": {
+          "precision": 0.94213,
+          "recall": 0.98691,
+          "f1": 0.964,
+          "ap50": 0.99157,
+          "ap50_95": 0.77878
+        },
+        "salmon_nigiri": {
+          "precision": 0.97537,
+          "recall": 0.93538,
+          "f1": 0.95496,
+          "ap50": 0.97624,
+          "ap50_95": 0.82457
+        },
+        "ebi_shrimp_nigiri": {
+          "precision": 0.94907,
+          "recall": 0.93905,
+          "f1": 0.94403,
+          "ap50": 0.97525,
+          "ap50_95": 0.84522
+        },
+        "tamago_nigiri_classic": {
+          "precision": 0.88636,
+          "recall": 1.0,
+          "f1": 0.93976,
+          "ap50": 0.98167,
+          "ap50_95": 0.9118
+        },
+        "tilapia_nigiri": {
+          "precision": 1.0,
+          "recall": 0.96586,
+          "f1": 0.98264,
+          "ap50": 0.995,
+          "ap50_95": 0.94068
+        },
+        "maguro_tuna_nigiri": {
+          "precision": 0.80785,
+          "recall": 1.0,
+          "f1": 0.89371,
+          "ap50": 0.92446,
+          "ap50_95": 0.80007
+        },
+        "aburi_salmon_nigiri": {
+          "precision": 0.94615,
+          "recall": 0.96,
+          "f1": 0.95302,
+          "ap50": 0.98461,
+          "ap50_95": 0.75547
+        },
+        "aburi_salmon_nigiri_mayo": {
+          "precision": 0.95452,
+          "recall": 0.9126,
+          "f1": 0.93309,
+          "ap50": 0.98079,
+          "ap50_95": 0.6995
+        },
+        "corn_mayo_gunkan": {
+          "precision": 0.99602,
+          "recall": 0.99265,
+          "f1": 0.99433,
+          "ap50": 0.995,
+          "ap50_95": 0.74993
+        },
+        "kani_nigiri": {
+          "precision": 0.96849,
+          "recall": 0.94118,
+          "f1": 0.95464,
+          "ap50": 0.97227,
+          "ap50_95": 0.63441
+        },
+        "kani_salad_inari": {
+          "precision": 0.9887,
+          "recall": 1.0,
+          "f1": 0.99432,
+          "ap50": 0.995,
+          "ap50_95": 0.80025
+        },
+        "kappa_maki": {
+          "precision": 0.94496,
+          "recall": 0.97966,
+          "f1": 0.962,
+          "ap50": 0.98427,
+          "ap50_95": 0.71897
+        },
+        "tamago_kani_uramaki": {
+          "precision": 0.94967,
+          "recall": 0.97312,
+          "f1": 0.96125,
+          "ap50": 0.98051,
+          "ap50_95": 0.72934
+        },
+        "tamago_maki": {
+          "precision": 0.98065,
+          "recall": 0.88155,
+          "f1": 0.92846,
+          "ap50": 0.97166,
+          "ap50_95": 0.6916
+        },
+        "tamago_nigiri": {
+          "precision": 0.93729,
+          "recall": 0.98332,
+          "f1": 0.95975,
+          "ap50": 0.96805,
+          "ap50_95": 0.80983
+        },
+        "tobiko_gunkan": {
+          "precision": 1.0,
+          "recall": 0.96982,
+          "f1": 0.98468,
+          "ap50": 0.99357,
+          "ap50_95": 0.77618
+        }
+      }
+    }
+  }
+}

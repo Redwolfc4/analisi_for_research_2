@@ -1,0 +1,7 @@
+match_type,hash,split_a,file_a,split_b,file_b
+FILE_SHA256,7122596d588b992e,train,neg_platter_left_plate_0.jpg,valid,neg_platter_left_plate_1.jpg
+FILE_SHA256,4546f1e28eddfcbb,train,neg_platter_right_plate_leaf_0.jpg,valid,neg_platter_right_plate_leaf_1.jpg
+FILE_SHA256,d9486bc584d5cc99,train,neg_platter_wood_table_0.jpg,valid,neg_platter_wood_table_1.jpg
+PIXEL_SHA256,b8f871efac35b3b5,train,neg_platter_left_plate_0.jpg,valid,neg_platter_left_plate_1.jpg
+PIXEL_SHA256,560af861792dc70f,train,neg_platter_right_plate_leaf_0.jpg,valid,neg_platter_right_plate_leaf_1.jpg
+PIXEL_SHA256,6528a097cc664319,train,neg_platter_wood_table_0.jpg,valid,neg_platter_wood_table_1.jpg

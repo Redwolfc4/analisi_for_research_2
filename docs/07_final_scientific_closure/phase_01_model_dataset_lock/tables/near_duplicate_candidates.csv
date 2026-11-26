@@ -1,0 +1,8 @@
+split_a,file_a,split_b,file_b,dhash_hamming,same_source_group
+train,tight_kani_black_plate_var_02.jpg,valid,tight_kani_black_plate_var_00.jpg,0,False
+train,tight_kani_black_plate_var_03.jpg,valid,tight_kani_black_plate_var_00.jpg,1,False
+train,tight_kani_black_plate_var_04.jpg,valid,tight_kani_black_plate_var_00.jpg,0,False
+train,user_platter_9piece_tight_var_02.jpg,valid,user_platter_9piece_tight_var_00.jpg,2,False
+train,user_platter_9piece_tight_var_03.jpg,valid,user_platter_9piece_tight_var_00.jpg,1,False
+train,user_platter_9piece_tight_var_04.jpg,valid,user_platter_9piece_tight_var_00.jpg,0,False
+train,user_platter_9piece_tight_var_05.jpg,valid,user_platter_9piece_tight_var_00.jpg,4,False

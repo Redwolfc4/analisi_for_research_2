@@ -1,0 +1,92 @@
+{
+  "timestamp": "2026-11-26T08:22:32.961153+00:00",
+  "git_branch": "main",
+  "git_commit_sha": "972fb4d8ae7e08b5a7353b83d45fbf4048e07bcc",
+  "git_working_tree_clean": false,
+  "git_status_short": "?? backend/scripts/audit/\n?? docs/07_final_scientific_closure/",
+  "protected_historical_artifacts": [
+    "backend/runs/sushi/E1_baseline_private11/weights/best.pt",
+    "backend/runs/sushi/E1_full_private11/weights/best.pt",
+    "backend/runs/sushi/E2_stage1_public10/weights/best.pt",
+    "backend/runs/sushi/E2_stage2_private11/weights/best.pt",
+    "backend/runs/sushi/E4_unified_20class_v3/weights/best.pt",
+    "backend/runs/sushi/E5_unified_21class_v4/weights/best.pt",
+    "backend/runs/sushi/E6_unified_21class_v5/weights/best.pt",
+    "backend/runs/sushi/E7_unified_21class_v6/weights/best.pt",
+    "backend/runs/sushi/E8_unified_21class_v7/weights/best.pt"
+  ],
+  "file_hashes": {
+    "backend/weights/yolov8n.pt": {
+      "sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36",
+      "size_bytes": 6549796
+    },
+    "backend/data/sushi_v6_curated/data.yaml": {
+      "sha256": "c74f2eaa1c24f4a9b11ca5f76415e8bee9d13041b72f2b7c9cd7cd39cef469c4",
+      "size_bytes": 632
+    },
+    "backend/data/schemas/usda_verified_nutrition_reference_v4.csv": {
+      "sha256": "384ff122b72e1ddb00db655134e50758b7da53bcedfe9ebc18a981a20722bf2b",
+      "size_bytes": 5933
+    },
+    "backend/api/core/config.py": {
+      "sha256": "44c9c592dc0e836425443c8d874b5fc56a8fed16f9d43d0b719c54540a477a70",
+      "size_bytes": 6507
+    },
+    "backend/api/routers/model.py": {
+      "sha256": "564752168b9dee70ea9bb8a9a2aad62f1bab06c2f63c60c3a89da6574bba46db",
+      "size_bytes": 5710
+    },
+    "backend/api/schemas/model_info.py": {
+      "sha256": "bef1df568e3ec0cbe2b7a09e436f3c4e594deb054bfd21f475a46041c85faa28",
+      "size_bytes": 2096
+    },
+    "backend/machine_learning/yolo_service.py": {
+      "sha256": "817b47ded52979fd3c99be32c60315ea0818a3d95583da5700037c0d65f76ebc",
+      "size_bytes": 9614
+    },
+    "backend/runs/sushi/eval_summary.json": {
+      "sha256": "77f6620545f3f1c0ee6b82934d99f8b3df6e494ed8664ba133dd375b92625a9a",
+      "size_bytes": 8580
+    },
+    "backend/runs/sushi/evaluation_report_v7/evaluation_summary_v7.json": {
+      "sha256": "486357572640ed3d014266830a1eadafc013fbcaa2076cdb015138d6563a952e",
+      "size_bytes": 3827
+    },
+    "backend/runs/sushi/E1_baseline_private11/weights/best.pt": {
+      "sha256": "bd69c52e2973c5fe7f92bc5676e9c592cc46c703c803214a5d0bd29ecab5d51b",
+      "size_bytes": 6506154
+    },
+    "backend/runs/sushi/E1_full_private11/weights/best.pt": {
+      "sha256": "5de799b86c71ec6c1c23cb189b17369cbd47f55cd39f209b2e305293b2dfd89b",
+      "size_bytes": 6513194
+    },
+    "backend/runs/sushi/E2_stage1_public10/weights/best.pt": {
+      "sha256": "9d8588b470c591f38f410aeab6014e68d2559b0d577c138ead6275fbc72ed646",
+      "size_bytes": 6512554
+    },
+    "backend/runs/sushi/E2_stage2_private11/weights/best.pt": {
+      "sha256": "43194cb25873d281f523b58ebb3d9c9d419f9d706e81d3dc9938f2f1124ef694",
+      "size_bytes": 6513130
+    },
+    "backend/runs/sushi/E4_unified_20class_v3/weights/best.pt": {
+      "sha256": "2a95cea8e03e952786e8d8d54b0f5a4e3229cd10d358a1c7cf3703402d4e62ee",
+      "size_bytes": 6518186
+    },
+    "backend/runs/sushi/E5_unified_21class_v4/weights/best.pt": {
+      "sha256": "70d47be96d517f5b249b8653ea1a469d147b6b5af81357a78a9f96a4ea7fed44",
+      "size_bytes": 6517482
+    },
+    "backend/runs/sushi/E6_unified_21class_v5/weights/best.pt": {
+      "sha256": "76337b9ea1de5a3a30c29a3c52c2e9a6e35f25d27d89ab11d295435303ae77b6",
+      "size_bytes": 6517482
+    },
+    "backend/runs/sushi/E7_unified_21class_v6/weights/best.pt": {
+      "sha256": "c0710fd0f9e3fed9f203de4746529d863fafb8d4a6452ab892443553249b6ba2",
+      "size_bytes": 6517482
+    },
+    "backend/runs/sushi/E8_unified_21class_v7/weights/best.pt": {
+      "sha256": "4ac775cfc7e6230dff9b02084b08758d60d70ead4c50efd59b497c6ed31fe0eb",
+      "size_bytes": 6513130
+    }
+  }
+}

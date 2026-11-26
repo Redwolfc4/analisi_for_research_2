@@ -1,0 +1,19 @@
+{
+  "experiment": "E8_unified_21class_v7",
+  "initial_weights": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/runs/sushi/E7_unified_21class_v6/weights/best.pt",
+  "dataset_yaml": "/run/media/salahudin/New Volume1/github/analisi_for_research_2/backend/data/sushi_v6_curated/data.yaml",
+  "epochs": 15,
+  "batch": 16,
+  "imgsz": 640,
+  "optimizer": "AdamW",
+  "lr0": 0.0003,
+  "seed": 42,
+  "lineage_chain": [
+    "yolov8n.pt (COCO pretrained)",
+    "E4_unified_20class_v3",
+    "E5_unified_21class_v4",
+    "E6_unified_21class_v5",
+    "E7_unified_21class_v6",
+    "E8_unified_21class_v7"
+  ]
+}

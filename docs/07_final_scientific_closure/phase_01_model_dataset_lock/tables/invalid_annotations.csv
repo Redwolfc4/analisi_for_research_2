@@ -1,0 +1,10 @@
+split,file,issue,detail
+train,neg_platter_left_plate_0.txt,EMPTY_ANNOTATION,0 objects
+train,neg_platter_right_plate_leaf_0.txt,EMPTY_ANNOTATION,0 objects
+train,neg_platter_wood_table_0.txt,EMPTY_ANNOTATION,0 objects
+train,private__WIN_20260701_13_58_36_Pro_0077_jpg.rf.581aae8b7537b586ae427367e2293634.txt,EMPTY_ANNOTATION,0 objects
+train,private__WIN_20260701_13_58_36_Pro_0077_jpg.rf.825486d3c6ea76bf51bfbfea83b7c28b.txt,EMPTY_ANNOTATION,0 objects
+train,private__WIN_20260701_13_58_36_Pro_0077_jpg.rf.f194aba5a181bba5dc869077e6d644b1.txt,EMPTY_ANNOTATION,0 objects
+valid,neg_platter_left_plate_1.txt,EMPTY_ANNOTATION,0 objects
+valid,neg_platter_right_plate_leaf_1.txt,EMPTY_ANNOTATION,0 objects
+valid,neg_platter_wood_table_1.txt,EMPTY_ANNOTATION,0 objects

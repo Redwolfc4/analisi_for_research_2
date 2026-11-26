@@ -1,0 +1,36 @@
+{
+  "phase": "PHASE_01",
+  "decision": "CONDITIONAL PASS (Scientific Alignment & Leakage Remediation Verified)",
+  "locked_model": {
+    "name": "E9_D_synthetic_expansion",
+    "weights_path": "backend/runs/sushi/E9_D_synthetic_expansion/weights/best.pt",
+    "architecture": "YOLOv8n",
+    "classes": 21,
+    "initial_weights": "backend/weights/yolov8n.pt",
+    "seed": 42,
+    "epochs": 20,
+    "valid_map50": 0.9364,
+    "test_internal_v7_map50": 0.9700,
+    "test_internal_v7_map50_95": 0.7670,
+    "test_internal_v7_precision": 0.9199,
+    "test_internal_v7_recall": 0.9439
+  },
+  "locked_dataset": {
+    "name": "sushi_v7_remediated",
+    "path": "backend/data/sushi_v7_remediated/data.yaml",
+    "train_images": 2324,
+    "valid_images": 549,
+    "test_internal_images": 484,
+    "exact_duplicates_cross_split": 0,
+    "near_duplicates_cross_split_dhash_le4": 0,
+    "temporal_buffer_frames_around_test": 20,
+    "annotation_corrections_applied": 14
+  },
+  "historical_baseline_preserved": "backend/runs/sushi/E8_unified_21class_v7/weights/best.pt",
+  "known_blockers": [
+    "Single private video session (WIN_20260701) — no session-independent external test set yet.",
+    "Synthetic image generation quota exhausted (HTTP 429) after 3 accepted pilot images.",
+    "Single random seed (42) executed due to GPU training time budget."
+  ]
+}
+

@@ -1,0 +1,4 @@
+filename,semantic_consistency,visual_realism,artifacts_watermarks,resolution,qa_status
+syn_gunkan_nori_01.jpg,PASS,PASS,NONE,1200x896,ACCEPTED_SYNTHETIC
+syn_plain_inari_02.jpg,PASS,PASS,NONE,1200x896,ACCEPTED_SYNTHETIC
+syn_plain_inari_03.jpg,PASS,PASS,NONE,1200x896,ACCEPTED_SYNTHETIC

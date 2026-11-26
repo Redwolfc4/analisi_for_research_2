@@ -1,0 +1,13 @@
+{
+  "total_unique_source_groups": 631,
+  "cross_split_source_groups": 2,
+  "cross_split_win_video_sessions": 1,
+  "exact_duplicate_cross_split_pairs": 6,
+  "near_duplicate_cross_split_pairs_dhash_le4": 7,
+  "buffer_violations": {
+    "le_10_frames": 2,
+    "le_20_frames": 2,
+    "le_30_frames": 2,
+    "le_60_frames": 2
+  }
+}

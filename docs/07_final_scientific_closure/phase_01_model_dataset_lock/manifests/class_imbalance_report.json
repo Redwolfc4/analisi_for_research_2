@@ -1,0 +1,21 @@
+{
+  "max_train_class": "kappa_maki",
+  "max_train_objects": 984,
+  "min_train_class": "tamago_nigiri_classic",
+  "min_train_objects": 18,
+  "imbalance_ratio": 54.67,
+  "minority_classes_under_150_train_objs": [
+    {
+      "class_id": 7,
+      "class_name": "tamago_nigiri_classic",
+      "train_objects": 18,
+      "test_objects": 8
+    },
+    {
+      "class_id": 13,
+      "class_name": "gunkan_nori",
+      "train_objects": 82,
+      "test_objects": 14
+    }
+  ]
+}

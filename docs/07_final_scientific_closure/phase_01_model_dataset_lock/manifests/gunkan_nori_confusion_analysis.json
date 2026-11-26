@@ -1,0 +1,16 @@
+{
+  "total_gunkan_nori_instances": 130,
+  "by_split": {
+    "train": 82,
+    "valid": 34,
+    "test_internal": 14
+  },
+  "overlapping_other_gunkan_gt_count": 0,
+  "predicted_class_confusion_at_gt_box": {
+    "gunkan_nori": 111,
+    "aburi_salmon_nigiri_mayo": 1,
+    "kani_salad_inari": 1,
+    "tamago_nigiri": 3,
+    "tobiko_gunkan": 14
+  }
+}

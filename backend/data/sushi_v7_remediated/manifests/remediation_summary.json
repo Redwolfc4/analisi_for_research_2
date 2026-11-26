@@ -1,0 +1,19 @@
+{
+  "before_v6": {
+    "train_images": 2380,
+    "valid_images": 582,
+    "test_images": 484,
+    "exact_duplicate_cross_split": 3,
+    "near_duplicate_cross_split_dhash_le4": 7,
+    "win_frames_within_20_of_test": 36
+  },
+  "after_v7_remediated": {
+    "train_images": 2324,
+    "valid_images": 549,
+    "test_images": 484,
+    "exact_duplicate_cross_split": 0,
+    "near_duplicate_cross_split_dhash_le4": 0,
+    "win_frames_within_20_of_test": 0,
+    "annotation_corrections_applied": 14
+  }
+}

@@ -1,0 +1,4 @@
+filename,provenance,tool,target_class,width,height,sha256,boxes_count,split_assignment,prompt
+syn_gunkan_nori_01.jpg,SYNTHETIC_GENERATED_IMAGE,Antigravity image-generator subagent,gunkan_nori,1200,896,2c33f900e8761237feb86db142bb1eec33f2b8d92391ee0e883cc8faac28ca0a,1,train_only,45-degree top-down photorealistic shot of single plain gunkan_nori on matte black ceramic plate
+syn_plain_inari_02.jpg,SYNTHETIC_GENERATED_IMAGE,Antigravity image-generator subagent,plain_inari,1200,896,efcd2d57d04e7ddd8111a9a83a9695f1a8d57ed2ef46f14f79d97439d797cc56,1,train_only,30-degree angled photorealistic view of one piece of plain_inari sushi on textured matte black plate
+syn_plain_inari_03.jpg,SYNTHETIC_GENERATED_IMAGE,Antigravity image-generator subagent,plain_inari,1200,896,2dc82908deb77998bbcb0fc3317de8b408586db2014a7bcf8832c881e847f2ff,2,train_only,Top-down photorealistic view of two pieces of plain_inari sushi next to kappa_maki on grey plate
