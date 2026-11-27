@@ -1,0 +1,7 @@
+{
+  "synthetic_in_valid": 0,
+  "synthetic_in_test_internal": 0,
+  "exact_sha256_overlap_new_vs_eval": 0,
+  "perceptual_dhash_overlap_new_vs_eval": 0,
+  "leakage_status": "PASS"
+}

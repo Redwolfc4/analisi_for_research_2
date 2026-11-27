@@ -1,0 +1,7 @@
+{
+  "rollback_target_model_id": "E9_D_synthetic_expansion",
+  "rollback_checkpoint_path": "backend/runs/sushi/E9_D_synthetic_expansion/weights/best.pt",
+  "rollback_checkpoint_sha256": "fbf41cd7a560b19ac44d125aebac0fc7581bb882e4c33ae92b7cd0acf6d615e8",
+  "how_to_rollback": "Set SUSHI_ACTIVE_MODEL_ID=E9_D_synthetic_expansion and SUSHI_MODEL_PATH=backend/runs/sushi/E9_D_synthetic_expansion/weights/best.pt in backend/.env"
+}
+

@@ -1,7 +1,30 @@
 {
-  "registry_version": "1.1.0",
-  "default_locked_model_id": "E9_D_synthetic_expansion",
+  "registry_version": "1.2.0",
+  "default_locked_model_id": "E10_gunkan_nori_expansion",
   "models": {
+    "E10_gunkan_nori_expansion": {
+      "model_id": "E10_gunkan_nori_expansion",
+      "model_name": "YOLOv8n E10 Unified 21-Class (Gunkan Nori Expansion)",
+      "architecture": "YOLOv8n",
+      "checkpoint_path": "backend/runs/sushi/E10_gunkan_nori_expansion/weights/best.pt",
+      "checkpoint_sha256": "c581bfbc05a7b9adaa022988229c9fa64b08db45dce08c904e59e9c7b4614202",
+      "epochs": 30,
+      "training_dataset_version": "sushi_v8_gunkan_nori_expanded",
+      "evaluation_dataset_version": "sushi_v8_gunkan_nori_expanded",
+      "evaluation_split": "test_internal",
+      "model_output_classes": 21,
+      "evaluated_classes": 20,
+      "unsupported_evaluation_classes": [
+        "gunkan_nori"
+      ],
+      "evaluation_metrics_source": "backend/runs/sushi/E10_gunkan_nori_expansion/evaluation_summary_api.json",
+      "metrics_key": "E10_gunkan_nori_expansion",
+      "known_scientific_limitations": [
+        "test_internal covers 20 of 21 classes (gunkan_nori support=0; validation AP50=98.27%).",
+        "220 additional gunkan_nori training images are synthetic (local SD Img2Img); real external gunkan_nori test set remains BLOCKED.",
+        "Trained with single random seed (42) from E9-D checkpoint."
+      ]
+    },
     "E9_D_synthetic_expansion": {
       "model_id": "E9_D_synthetic_expansion",
       "model_name": "YOLOv8n E9-D Unified 21-Class (Phase 1 Locked)",
@@ -14,7 +37,9 @@
       "evaluation_split": "test_internal",
       "model_output_classes": 21,
       "evaluated_classes": 20,
-      "unsupported_evaluation_classes": ["gunkan_nori"],
+      "unsupported_evaluation_classes": [
+        "gunkan_nori"
+      ],
       "evaluation_metrics_source": "backend/runs/sushi/evaluation_report_phase01/evaluation_summary.json",
       "metrics_key": "E9_D_synthetic_expansion",
       "known_scientific_limitations": [
@@ -35,7 +60,9 @@
       "evaluation_split": "test_internal",
       "model_output_classes": 21,
       "evaluated_classes": 20,
-      "unsupported_evaluation_classes": ["gunkan_nori"],
+      "unsupported_evaluation_classes": [
+        "gunkan_nori"
+      ],
       "evaluation_metrics_source": "backend/runs/sushi/evaluation_report_phase01/evaluation_summary.json",
       "metrics_key": "E9_C_augmentation",
       "known_scientific_limitations": [
@@ -54,7 +81,9 @@
       "evaluation_split": "test_internal",
       "model_output_classes": 21,
       "evaluated_classes": 20,
-      "unsupported_evaluation_classes": ["gunkan_nori"],
+      "unsupported_evaluation_classes": [
+        "gunkan_nori"
+      ],
       "evaluation_metrics_source": "backend/runs/sushi/evaluation_report_phase01/evaluation_summary.json",
       "metrics_key": "E9_E_class_balanced",
       "known_scientific_limitations": [
@@ -73,7 +102,9 @@
       "evaluation_split": "test_internal",
       "model_output_classes": 21,
       "evaluated_classes": 20,
-      "unsupported_evaluation_classes": ["gunkan_nori"],
+      "unsupported_evaluation_classes": [
+        "gunkan_nori"
+      ],
       "evaluation_metrics_source": "backend/runs/sushi/evaluation_report_phase01/evaluation_summary.json",
       "metrics_key": "E9_control",
       "known_scientific_limitations": [
@@ -101,4 +132,3 @@
     }
   }
 }
-

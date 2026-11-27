@@ -1,0 +1,30 @@
+{
+  "model_id": "Lykon/dreamshaper-8",
+  "negative_prompt": "fish roe, tobiko, ikura, masago, orange topping, corn, mayonnaise, cartoon, 3d render, watermark, text, blurry, deformed",
+  "prompts": [
+    [
+      "studio_light",
+      "photorealistic food photo of plain white sushi rice wrapped in dark roasted nori seaweed on a ceramic plate, studio softbox lighting, sharp DSLR"
+    ],
+    [
+      "warm_restaurant",
+      "authentic Japanese restaurant food photograph of plain gunkan sushi rice wrapped in dark crisp nori seaweed, warm ambient dining lighting, realistic shadows"
+    ],
+    [
+      "top_down_table",
+      "overhead food photo of plain white short-grain sushi rice inside dark roasted nori seaweed ring, wooden restaurant table, natural daylight"
+    ],
+    [
+      "conveyor_belt",
+      "kaiten-zushi conveyor belt sushi photo of plain gunkan nori rice base on a round plate, realistic indoor lighting, sharp focus"
+    ],
+    [
+      "moody_lowlight",
+      "moody low-light Japanese sushi bar photograph of plain gunkan nori sushi rice cup without topping, realistic dark shadows"
+    ],
+    [
+      "mixed_plate",
+      "authentic Japanese mixed sushi platter photograph with nigiri, maki, and plain gunkan nori sushi rice cup, realistic restaurant lighting"
+    ]
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "pilot_epochs": 3,
+  "checkpoint_created": true,
+  "results_dict": {
+    "metrics/precision(B)": 0.88017,
+    "metrics/recall(B)": 0.95115,
+    "metrics/mAP50(B)": 0.92481,
+    "metrics/mAP50-95(B)": 0.74956,
+    "fitness": 0.74956
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "experiment": "E10_gunkan_nori_expansion",
+  "init_checkpoint": "backend/runs/sushi/E9_D_synthetic_expansion/weights/best.pt",
+  "init_sha256": "fbf41cd7a560b19ac44d125aebac0fc7581bb882e4c33ae92b7cd0acf6d615e8",
+  "best_pt": "backend/runs/sushi/E10_gunkan_nori_expansion/weights/best.pt",
+  "best_sha256": "c581bfbc05a7b9adaa022988229c9fa64b08db45dce08c904e59e9c7b4614202",
+  "last_pt": "backend/runs/sushi/E10_gunkan_nori_expansion/weights/last.pt",
+  "last_sha256": "ce3446392a07422aa88e50b06a7e7acc46b5c256f6c0e7fd3543d190d8ff7b16",
+  "final_val_metrics": {
+    "metrics/precision(B)": 0.86932,
+    "metrics/recall(B)": 0.95896,
+    "metrics/mAP50(B)": 0.93585,
+    "metrics/mAP50-95(B)": 0.76971,
+    "fitness": 0.76971
+  }
+}

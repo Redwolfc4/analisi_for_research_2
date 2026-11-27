@@ -1,0 +1,55 @@
+{
+  "validation": {
+    "E9_D": {
+      "model_id": "E9_D_synthetic_expansion",
+      "split": "val",
+      "precision": 85.93,
+      "recall": 95.79,
+      "f1": 90.59,
+      "mAP50": 93.63,
+      "mAP50_95": 76.65
+    },
+    "E10": {
+      "model_id": "E10_gunkan_nori_expansion",
+      "split": "val",
+      "precision": 86.88,
+      "recall": 95.92,
+      "f1": 91.18,
+      "mAP50": 93.58,
+      "mAP50_95": 76.99
+    }
+  },
+  "test_internal": {
+    "E9_D": {
+      "model_id": "E9_D_synthetic_expansion",
+      "split": "test",
+      "precision": 91.99,
+      "recall": 94.39,
+      "f1": 93.18,
+      "mAP50": 97.0,
+      "mAP50_95": 76.71
+    },
+    "E10": {
+      "model_id": "E10_gunkan_nori_expansion",
+      "split": "test",
+      "precision": 94.79,
+      "recall": 94.72,
+      "f1": 94.76,
+      "mAP50": 96.95,
+      "mAP50_95": 76.38
+    }
+  },
+  "gunkan_nori_valid_ap50": {
+    "E9_D": 99.16,
+    "E10": 98.27
+  },
+  "canonical_anchor_cls13_detected": {
+    "E9_D": 0,
+    "E10": 5
+  },
+  "hard_negative_cls13_false_positives": {
+    "E9_D": 0,
+    "E10": 6
+  },
+  "real_external_gunkan_nori_test": "BLOCKED"
+}

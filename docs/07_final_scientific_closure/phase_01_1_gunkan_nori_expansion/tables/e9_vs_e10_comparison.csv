@@ -1,0 +1,5 @@
+model_id,split,precision,recall,f1,mAP50,mAP50_95
+E9_D_synthetic_expansion,val,85.93,95.79,90.59,93.63,76.65
+E10_gunkan_nori_expansion,val,86.88,95.92,91.18,93.58,76.99
+E9_D_synthetic_expansion,test,91.99,94.39,93.18,97.0,76.71
+E10_gunkan_nori_expansion,test,94.79,94.72,94.76,96.95,76.38
