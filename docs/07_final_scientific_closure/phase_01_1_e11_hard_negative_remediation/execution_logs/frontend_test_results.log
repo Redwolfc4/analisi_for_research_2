@@ -1,0 +1,51 @@
+$ tsc --noEmit
+$ eslint src/
+$ vitest run
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+
+ RUN  v2.1.9 /run/media/salahudin/New Volume/github/analisi_for_research_2/frontend
+
+ ✓ tests/dashboard-metrics.test.ts (7 tests) 13ms
+ ✓ tests/coordinate-math.test.ts (5 tests) 12ms
+ ✓ tests/api-client.test.ts (4 tests) 36ms
+ ✓ tests/studio-store.test.ts (4 tests) 13ms
+ ✓ tests/common-components.test.ts (3 tests) 9ms
+ ✓ tests/reusable-architecture.test.ts (8 tests) 17ms
+ ✓ tests/export-suite.test.ts (8 tests) 25ms
+ ✓ tests/ui-components.test.ts (9 tests) 31ms
+
+ Test Files  8 passed (8)
+      Tests  48 passed (48)
+   Start at  17:58:10
+   Duration  5.53s (transform 3.94s, setup 0ms, collect 7.47s, tests 156ms, environment 3ms, prepare 8.82s)
+
+$ next build
+▲ Next.js 16.4.6 (Turbopack)
+- Environments: .env
+✓ Running next.config.mjs took 64ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.0s
+  Running TypeScript ...
+  Finished TypeScript in 8.0s ...
+  Collecting page data using 10 workers ...
+  Generating static pages using 10 workers (0/9) ...
+  Generating static pages using 10 workers (2/9) 
+  Generating static pages using 10 workers (4/9) 
+  Generating static pages using 10 workers (6/9) 
+✓ Generating static pages using 10 workers (9/9) in 1237ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /dashboard
+├ ○ /dataset-model
+├ ○ /docs
+├ ○ /evaluation
+├ ○ /privacy
+└ ○ /terms
+
+
+○  (Static)  prerendered as static content
+

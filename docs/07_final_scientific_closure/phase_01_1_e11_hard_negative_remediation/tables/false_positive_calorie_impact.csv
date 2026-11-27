@@ -1,0 +1,13 @@
+model_id,split,fp_boxes,estimated_fp_kcal_error
+E9_D,hard_negative_dev,0,0.0
+E9_D,test_hard_negative_historical,0,0.0
+E9_D,test_hard_negative_fresh,0,0.0
+E10,hard_negative_dev,1,33.61
+E10,test_hard_negative_historical,6,201.66
+E10,test_hard_negative_fresh,4,134.44
+E11_control,hard_negative_dev,1,33.61
+E11_control,test_hard_negative_historical,6,201.66
+E11_control,test_hard_negative_fresh,5,168.05
+E11_B,hard_negative_dev,0,0.0
+E11_B,test_hard_negative_historical,6,201.66
+E11_B,test_hard_negative_fresh,4,134.44

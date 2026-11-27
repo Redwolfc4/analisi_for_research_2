@@ -1,7 +1,28 @@
 {
-  "registry_version": "1.2.0",
-  "default_locked_model_id": "E10_gunkan_nori_expansion",
+  "registry_version": "1.3.0",
+  "default_locked_model_id": "E11_B_hard_negative_200",
   "models": {
+    "E11_B_hard_negative_200": {
+      "model_id": "E11_B_hard_negative_200",
+      "model_name": "YOLOv8n E11-B Unified 21-Class (Hard Negative Remediation)",
+      "architecture": "YOLOv8n",
+      "checkpoint_path": "backend/runs/sushi/E11_B_hard_negative_200/weights/best.pt",
+      "checkpoint_sha256": "95758a87106d2af633431b7e77e83540dc1d5c1849d4d013432f74ca80894583",
+      "epochs": 20,
+      "training_dataset_version": "sushi_v9_hard_negative_curated",
+      "evaluation_dataset_version": "sushi_v9_hard_negative_curated",
+      "evaluation_split": "test_internal",
+      "model_output_classes": 21,
+      "evaluated_classes": 20,
+      "unsupported_evaluation_classes": ["gunkan_nori"],
+      "evaluation_metrics_source": "backend/runs/sushi/E11_B_hard_negative_200/evaluation_summary_api.json",
+      "metrics_key": "E11_B_hard_negative_200",
+      "known_scientific_limitations": [
+        "test_internal covers 20 of 21 classes (gunkan_nori support=0; validation AP50=96.82%).",
+        "Eliminated dev hard-negative FP (0/6) while real historical (6/15) and fresh (3/6) out-of-taxonomy topped-gunkan FPs remain.",
+        "Real independent positive gunkan_nori test set remains BLOCKED."
+      ]
+    },
     "E10_gunkan_nori_expansion": {
       "model_id": "E10_gunkan_nori_expansion",
       "model_name": "YOLOv8n E10 Unified 21-Class (Gunkan Nori Expansion)",

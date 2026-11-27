@@ -1,0 +1,13 @@
+model_id,split,total_images,fp_boxes,images_with_fp,image_level_fpr_pct,rejection_rate_pct,max_fp_conf
+E9_D,hard_negative_dev,6,0,0,0.0,100.0,0.0
+E9_D,test_hard_negative_historical,15,0,0,0.0,100.0,0.0
+E9_D,test_hard_negative_fresh,6,0,0,0.0,100.0,0.0
+E10,hard_negative_dev,6,1,1,16.67,83.33,0.2727
+E10,test_hard_negative_historical,15,6,6,40.0,60.0,0.895
+E10,test_hard_negative_fresh,6,4,3,50.0,50.0,0.8825
+E11_control,hard_negative_dev,6,1,1,16.67,83.33,0.2983
+E11_control,test_hard_negative_historical,15,6,6,40.0,60.0,0.9154
+E11_control,test_hard_negative_fresh,6,5,3,50.0,50.0,0.8925
+E11_B,hard_negative_dev,6,0,0,0.0,100.0,0.0
+E11_B,test_hard_negative_historical,15,6,6,40.0,60.0,0.8974
+E11_B,test_hard_negative_fresh,6,4,3,50.0,50.0,0.8467

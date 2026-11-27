@@ -1,0 +1,12 @@
+{
+  "lock_version": "4.0.0-e11",
+  "active_model_id": "E11_B_hard_negative_200",
+  "checkpoint_path": "backend/runs/sushi/E11_B_hard_negative_200/weights/best.pt",
+  "checkpoint_sha256": "95758a87106d2af633431b7e77e83540dc1d5c1849d4d013432f74ca80894583",
+  "training_dataset": "backend/data/sushi_v9_hard_negative_curated",
+  "model_output_classes": 21,
+  "evaluated_classes_internal_test": 20,
+  "unsupported_classes_internal_test": ["gunkan_nori"],
+  "external_gunkan_nori_test_status": "BLOCKED"
+}
+

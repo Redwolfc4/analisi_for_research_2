@@ -1,0 +1,7 @@
+filename,actual_sushi_title,ground_truth_policy,predicted_class,confidence,bbox_xyxy,object_size_pct,resolution
+real_0001.jpg,Marinated Squid gunkan sushi - Sushiko,Out-of-taxonomy hard negative (not empty gunkan_nori),gunkan_nori (13),0.7631,"[292.3, 353.6, 646.1, 688.8]",34.6% x 43.6%,1024x768
+real_0002.jpg,Siroebi siraebi gunkan sushi,Out-of-taxonomy hard negative (not empty gunkan_nori),gunkan_nori (13),0.3445,"[150.6, 321.0, 1608.8, 1674.0]",57.0% x 70.5%,2560x1920
+real_0008.jpg,Kobashira (surf clam) Gunkanmaki,Out-of-taxonomy hard negative (not empty gunkan_nori),gunkan_nori (13),0.8258,"[951.2, 1080.2, 2898.9, 2863.3]",48.3% x 59.0%,4032x3024
+real_0009.jpg,Uni (Sea urchin) Gunkanmaki,Out-of-taxonomy hard negative (not empty gunkan_nori),gunkan_nori (13),0.8728,"[1240.3, 676.5, 2911.7, 2674.9]",41.5% x 66.1%,4032x3024
+real_0010.jpg,Ikura (salmon roe) Gunkanmaki,Out-of-taxonomy hard negative (not empty gunkan_nori),gunkan_nori (13),0.4729,"[806.2, 1024.5, 2700.6, 2186.7]",47.0% x 38.4%,4032x3024
+real_0014.jpg,File:Spicyshrimproll.jpg,Out-of-taxonomy hard negative (not empty gunkan_nori),gunkan_nori (13),0.895,"[180.8, 88.7, 386.4, 350.7]",41.1% x 69.9%,500x375

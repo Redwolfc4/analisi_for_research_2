@@ -1,0 +1,9 @@
+{
+  "os": "Linux-6.18.55-1-cachyos-lts-x86_64-with-glibc2.44",
+  "python": "3.14.7",
+  "torch": "2.15.0+cu132",
+  "cuda_available": true,
+  "cuda_device": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "ultralytics": "8.4.218",
+  "git_sha": "502bd006173df5a870dadec294086f02a063eb67"
+}

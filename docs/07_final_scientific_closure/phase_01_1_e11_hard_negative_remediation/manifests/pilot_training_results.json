@@ -1,0 +1,14 @@
+{
+  "experiment": "E11_pilot_3ep",
+  "data_yaml": "/run/media/salahudin/New Volume/github/analisi_for_research_2/backend/data/sushi_v9_hard_negative_curated/data.yaml",
+  "epochs": 3,
+  "best_pt": "/run/media/salahudin/New Volume/github/analisi_for_research_2/backend/runs/sushi/E11_pilot_3ep/weights/best.pt",
+  "best_sha256": "1602f1ce690e92d33a37f320928f304446101b8a2af2b4d081678100e64eaaeb",
+  "val_metrics": {
+    "metrics/precision(B)": 0.8682,
+    "metrics/recall(B)": 0.95902,
+    "metrics/mAP50(B)": 0.93636,
+    "metrics/mAP50-95(B)": 0.76952,
+    "fitness": 0.76952
+  }
+}

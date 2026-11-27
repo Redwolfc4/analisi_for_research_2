@@ -84,5 +84,8 @@ backend/data/sushi_v7_remediated/
 backend/data/sushi_v7_aug/
 backend/data/sushi_v7_syn/
 backend/data/sushi_v7_bal/
+backend/data/sushi_v9_hard_negative_curated/
 backend/datasets/expansion_phase01/
+backend/datasets/gunkan_nori_hard_negative/
+backend/runs/sushi/E11_pilot_3ep/
 runs/detect/

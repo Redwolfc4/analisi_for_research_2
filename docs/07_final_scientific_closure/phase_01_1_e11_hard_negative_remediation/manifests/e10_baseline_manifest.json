@@ -1,0 +1,13 @@
+{
+  "active_model_id": "E10_gunkan_nori_expansion",
+  "e10_checkpoint": "backend/runs/sushi/E10_gunkan_nori_expansion/weights/best.pt",
+  "e10_sha256": "c581bfbc05a7b9adaa022988229c9fa64b08db45dce08c904e59e9c7b4614202",
+  "e9d_checkpoint": "backend/runs/sushi/E9_D_synthetic_expansion/weights/best.pt",
+  "e9d_sha256": "fbf41cd7a560b19ac44d125aebac0fc7581bb882e4c33ae92b7cd0acf6d615e8",
+  "v8_dataset_counts": {
+    "train": 3021,
+    "valid": 549,
+    "test_internal": 484
+  },
+  "historical_hard_negatives_count": 15
+}

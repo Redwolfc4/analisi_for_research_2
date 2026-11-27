@@ -1,0 +1,11 @@
+{
+  "test_internal_v7_metrics": {
+    "E11_B_hard_negative_200": {
+      "map50": 0.9683,
+      "map50_95": 0.7629,
+      "precision": 0.9515,
+      "recall": 0.9396
+    }
+  }
+}
+

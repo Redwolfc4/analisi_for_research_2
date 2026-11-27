@@ -1,0 +1,48 @@
+{
+  "init_checkpoint": "backend/runs/sushi/E10_gunkan_nori_expansion/weights/best.pt",
+  "init_sha256": "c581bfbc05a7b9adaa022988229c9fa64b08db45dce08c904e59e9c7b4614202",
+  "experiments": {
+    "E11_pilot_3ep": {
+      "experiment": "E11_pilot_3ep",
+      "data_yaml": "/run/media/salahudin/New Volume/github/analisi_for_research_2/backend/data/sushi_v9_hard_negative_curated/data.yaml",
+      "epochs": 3,
+      "best_pt": "/run/media/salahudin/New Volume/github/analisi_for_research_2/backend/runs/sushi/E11_pilot_3ep/weights/best.pt",
+      "best_sha256": "1602f1ce690e92d33a37f320928f304446101b8a2af2b4d081678100e64eaaeb",
+      "val_metrics": {
+        "metrics/precision(B)": 0.8682,
+        "metrics/recall(B)": 0.95902,
+        "metrics/mAP50(B)": 0.93636,
+        "metrics/mAP50-95(B)": 0.76952,
+        "fitness": 0.76952
+      }
+    },
+    "E11_control": {
+      "experiment": "E11_control",
+      "data_yaml": "/run/media/salahudin/New Volume/github/analisi_for_research_2/backend/data/sushi_v8_gunkan_nori_expanded/data.yaml",
+      "epochs": 20,
+      "best_pt": "/run/media/salahudin/New Volume/github/analisi_for_research_2/backend/runs/sushi/E11_control/weights/best.pt",
+      "best_sha256": "766174b4e816be4df36ded5665225b5982c65bce4292a05ea4b138057e67501e",
+      "val_metrics": {
+        "metrics/precision(B)": 0.86243,
+        "metrics/recall(B)": 0.9438,
+        "metrics/mAP50(B)": 0.92761,
+        "metrics/mAP50-95(B)": 0.76543,
+        "fitness": 0.76543
+      }
+    },
+    "E11_B_hard_negative_200": {
+      "experiment": "E11_B_hard_negative_200",
+      "data_yaml": "/run/media/salahudin/New Volume/github/analisi_for_research_2/backend/data/sushi_v9_hard_negative_curated/data.yaml",
+      "epochs": 20,
+      "best_pt": "/run/media/salahudin/New Volume/github/analisi_for_research_2/backend/runs/sushi/E11_B_hard_negative_200/weights/best.pt",
+      "best_sha256": "95758a87106d2af633431b7e77e83540dc1d5c1849d4d013432f74ca80894583",
+      "val_metrics": {
+        "metrics/precision(B)": 0.9021,
+        "metrics/recall(B)": 0.90784,
+        "metrics/mAP50(B)": 0.92672,
+        "metrics/mAP50-95(B)": 0.76648,
+        "fitness": 0.76648
+      }
+    }
+  }
+}
