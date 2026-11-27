@@ -39,6 +39,8 @@ class TestModelRegistryAndStrictLock(unittest.TestCase):
             matched_id, matched_entry, status = _match_registry_entry(str(ckpt), actual_sha=actual_sha)
             self.assertEqual(matched_id, mid)
             self.assertEqual(status, "VERIFIED")
+            self.assertIsNotNone(matched_entry)
+            assert matched_entry is not None
             metrics, m_status = _load_metrics_from_entry(matched_entry)
             self.assertEqual(m_status, "VERIFIED")
             self.assertAlmostEqual(metrics["mAP50"], exp_map50, places=4)

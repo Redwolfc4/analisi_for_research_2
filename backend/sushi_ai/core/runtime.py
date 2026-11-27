@@ -75,7 +75,7 @@ def check_pytorch_cuda() -> Dict[str, Any]:
     """
     Check PyTorch installation, CUDA availability, and device properties.
     """
-    info = {
+    info: Dict[str, Any] = {
         "installed": False,
         "version": None,
         "cuda_available": False,
@@ -103,7 +103,7 @@ def check_ultralytics() -> Dict[str, Any]:
     """
     Check Ultralytics installation and version.
     """
-    info = {"installed": False, "version": None}
+    info: Dict[str, Any] = {"installed": False, "version": None}
     try:
         import ultralytics
         info["installed"] = True
@@ -193,7 +193,9 @@ def run_smoke_inference(
         import torch
         dev = device if torch.cuda.is_available() and device != "cpu" else "cpu"
         results = model.predict(source=str(sample_image), device=dev, imgsz=640, verbose=False)
-        summary["boxes_detected"] = len(results[0].boxes) if results else 0
+        res0 = next(iter(results), None) if results else None
+        boxes = getattr(res0, "boxes", None)
+        summary["boxes_detected"] = len(boxes) if boxes is not None else 0
         summary["success"] = True
     else:
         summary["warning"] = "Sample image not found; model load succeeded but inference skipped."

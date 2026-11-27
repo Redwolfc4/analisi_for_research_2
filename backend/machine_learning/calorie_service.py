@@ -14,6 +14,7 @@ import pandas as pd
 from backend.api.core.config import settings
 from backend.api.schemas.inference import (
     BaselineComparisonResponse,
+    CategorySummaryItem,
     ComponentBreakdown,
     DishDetectionItem,
     PlateSummaryResponse,
@@ -180,7 +181,38 @@ class CalorieEstimationService:
             )
             formatted_detections.append(item)
 
-        # 4. Wrap Summary
+        # 4. Build per-category aggregated summary (grouping duplicate classes)
+        cat_groups: Dict[str, List[DishDetectionItem]] = {}
+        for item in formatted_detections:
+            if not item.excluded_from_total:
+                cat_groups.setdefault(item.detected_class, []).append(item)
+
+        category_summary: List[CategorySummaryItem] = []
+        for cls_name, items in cat_groups.items():
+            qty = len(items)
+            unit_w = items[0].reference_weight_g
+            tot_w = round(sum(i.reference_weight_g for i in items), 2)
+            unit_k = items[0].estimated_kcal
+            tot_k = (
+                round(sum(i.estimated_kcal for i in items if i.estimated_kcal is not None), 2)
+                if all(i.estimated_kcal is not None for i in items)
+                else None
+            )
+            avg_conf = round(sum(i.detection_confidence for i in items) / qty, 4)
+            category_summary.append(
+                CategorySummaryItem(
+                    detected_class=cls_name,
+                    class_id=items[0].class_id,
+                    quantity=qty,
+                    unit_weight_g=unit_w,
+                    total_weight_g=tot_w,
+                    unit_kcal=unit_k,
+                    total_kcal=tot_k,
+                    avg_confidence=avg_conf,
+                )
+            )
+
+        # 5. Wrap Summary
         summary = PlateSummaryResponse(
             total_pieces_detected=primary_eval["summary"]["total_pieces_detected"],
             total_estimated_weight_g=primary_eval["summary"]["total_estimated_weight_g"],
@@ -197,6 +229,7 @@ class CalorieEstimationService:
         return {
             "summary": summary,
             "baseline_comparison": baseline_comparison,
+            "category_summary": category_summary,
             "detections": formatted_detections,
             "warnings": primary_eval.get("warnings", []),
         }

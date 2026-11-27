@@ -51,6 +51,27 @@ class YoloInferenceService:
             return self.model.names[cls_idx]
         return self.canonical_mapping.get(cls_idx, f"unknown_{cls_idx}")
 
+    def _extract_detections(self, results: Any, scale: float) -> List[Dict[str, Any]]:
+        """Extract normalized detection dicts from Ultralytics predict output."""
+        detections: List[Dict[str, Any]] = []
+        res0 = next(iter(results), None) if results else None
+        boxes = getattr(res0, "boxes", None)
+        if boxes is None or len(boxes) == 0:
+            return detections
+        for i in range(len(boxes)):
+            xyxy = boxes.xyxy[i].cpu().numpy().tolist()
+            cls_idx = int(boxes.cls[i].cpu().numpy())
+            conf = float(boxes.conf[i].cpu().numpy())
+            cls_name = self._resolve_class_name(cls_idx)
+            orig_bbox = [round(float(coord) / scale, 2) for coord in xyxy]
+            detections.append({
+                "bbox": orig_bbox,
+                "class_id": cls_idx,
+                "class_name": cls_name,
+                "confidence": round(conf, 4),
+            })
+        return detections
+
     @overload
     def predict(
         self,
@@ -122,24 +143,7 @@ class YoloInferenceService:
             verbose=False,
         )
 
-        raw_detections: List[Dict[str, Any]] = []
-        if results and len(results[0].boxes) > 0:
-            boxes = results[0].boxes
-            for i in range(len(boxes)):
-                xyxy = boxes.xyxy[i].cpu().numpy().tolist()
-                cls_idx = int(boxes.cls[i].cpu().numpy())
-                conf = float(boxes.conf[i].cpu().numpy())
-                cls_name = self._resolve_class_name(cls_idx)
-
-                # Project coordinates back to original image space
-                orig_bbox = [round(float(coord) / scale, 2) for coord in xyxy]
-
-                raw_detections.append({
-                    "bbox": orig_bbox,
-                    "class_id": cls_idx,
-                    "class_name": cls_name,
-                    "confidence": round(conf, 4),
-                })
+        raw_detections = self._extract_detections(results, scale)
 
         # --- Layer 3: Tier 2 Autonomous Adaptive Fallback ---
         if auto_mode and len(raw_detections) == 0:
@@ -154,22 +158,10 @@ class YoloInferenceService:
                 verbose=False,
             )
 
-            if res_tta and len(res_tta[0].boxes) > 0:
+            tta_detections = self._extract_detections(res_tta, scale)
+            if tta_detections:
                 strategy = "auto_scale_tta" if scale > 1.0 else "adaptive_sensitivity_tta"
-                boxes = res_tta[0].boxes
-                for i in range(len(boxes)):
-                    xyxy = boxes.xyxy[i].cpu().numpy().tolist()
-                    cls_idx = int(boxes.cls[i].cpu().numpy())
-                    conf = float(boxes.conf[i].cpu().numpy())
-                    cls_name = self._resolve_class_name(cls_idx)
-                    orig_bbox = [round(float(coord) / scale, 2) for coord in xyxy]
-
-                    raw_detections.append({
-                        "bbox": orig_bbox,
-                        "class_id": cls_idx,
-                        "class_name": cls_name,
-                        "confidence": round(conf, 4),
-                    })
+                raw_detections.extend(tta_detections)
             else:
                 # Tiled Slicing Pass untuk piring sushi padat berukuran kecil
                 sh, sw = work_img.shape[:2]
@@ -181,15 +173,17 @@ class YoloInferenceService:
                 for y in [0, sh - slice_h]:
                     for x in [0, sw - slice_w]:
                         patch = work_img[y:y+slice_h, x:x+slice_w]
-                        r_patch = self.model.predict(
+                        r_list = self.model.predict(
                             patch,
                             conf=effective_thresh,
                             imgsz=640,
                             device=self.device,
                             verbose=False,
-                        )[0]
-                        if r_patch and len(r_patch.boxes) > 0:
-                            for b in r_patch.boxes:
+                        )
+                        r_patch = next(iter(r_list), None) if r_list else None
+                        patch_boxes = getattr(r_patch, "boxes", None)
+                        if patch_boxes is not None and len(patch_boxes) > 0:
+                            for b in patch_boxes:
                                 c_idx = int(b.cls[0].cpu().numpy())
                                 c_conf = float(b.conf[0].cpu().numpy())
                                 p_xyxy = b.xyxy[0].cpu().numpy().tolist()

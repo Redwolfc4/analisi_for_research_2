@@ -175,9 +175,10 @@ def main():
             print(f"  mAP50-95  : {res.get('mAP50_95', 'N/A'):.4f}" if res.get('mAP50_95') is not None else "  mAP50-95  : N/A")
             print(f"  Precision : {res.get('Precision', 'N/A'):.4f}" if res.get('Precision') is not None else "  Precision : N/A")
             print(f"  Recall    : {res.get('Recall', 'N/A'):.4f}" if res.get('Recall') is not None else "  Recall    : N/A")
-            if res.get("per_class"):
+            per_class = res.get("per_class")
+            if isinstance(per_class, dict) and per_class:
                 print("  Per-class:")
-                for cls, m in res["per_class"].items():
+                for cls, m in per_class.items():
                     print(f"    {cls:35s} AP50={m.get('AP50', 0):.3f}  AP50-95={m.get('AP50-95', 0):.3f}  P={m.get('Precision', 0):.3f}  R={m.get('Recall', 0):.3f}")
         else:
             print(f"  ERROR: {res.get('error', 'Unknown')}")

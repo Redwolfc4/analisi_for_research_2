@@ -139,12 +139,12 @@ def main():
     else:
         print("[!] Model file not found, falling back to naive volume/area geometric proxy.")
         if "volume_semi_ellipsoid_est_mm3" in df.columns and not df["volume_semi_ellipsoid_est_mm3"].isna().all():
-            pred_weights = df["volume_semi_ellipsoid_est_mm3"].values * 0.0011
+            pred_weights = np.asarray(df["volume_semi_ellipsoid_est_mm3"].to_numpy(), dtype=float) * 0.0011
         else:
-            pred_weights = df["box_area_px"].values * 0.0002
+            pred_weights = np.asarray(df["box_area_px"].to_numpy(), dtype=float) * 0.0002
 
     # 2. Compute calorie predictions via reusable engine
-    df, w_metrics, cal_metrics, class_summary = compute_calorie_predictions(df, pred_weights)
+    df, w_metrics, cal_metrics, class_summary = compute_calorie_predictions(df, np.asarray(pred_weights, dtype=float))
 
     print("\n" + "=" * 70)
     print(" OVERALL ACCURACY BENCHMARK")

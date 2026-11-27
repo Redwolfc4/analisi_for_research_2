@@ -98,12 +98,13 @@ async def analyze_sushi_image(
     # 4. Run Autonomous YOLO object detection via singleton service in worker threadpool (non-blocking)
     yolo_service = YoloInferenceService.get_instance()
     raw_detections, inference_duration_ms, diagnostics = await run_in_threadpool(
-        yolo_service.predict,
-        image_bgr=img_bgr,
-        conf_thresh=conf_thresh,
-        iou_thresh=iou_thresh,
-        auto_mode=auto_mode,
-        return_diagnostics=True,
+        lambda: yolo_service.predict(
+            image_bgr=img_bgr,
+            conf_thresh=conf_thresh,
+            iou_thresh=iou_thresh,
+            auto_mode=auto_mode,
+            return_diagnostics=True,
+        )
     )
 
     # 5. Process plate through Calorie Engine in worker threadpool (non-blocking)
@@ -146,6 +147,7 @@ async def analyze_sushi_image(
         ),
         summary=plate_results["summary"],
         baseline_comparison=plate_results["baseline_comparison"],
+        category_summary=plate_results.get("category_summary", []),
         detections=plate_results["detections"],
         warnings=plate_results["warnings"],
     )

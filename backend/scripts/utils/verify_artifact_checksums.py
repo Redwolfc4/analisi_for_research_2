@@ -38,23 +38,24 @@ def compute_sha256(file_path: Path) -> str:
 
 def generate_manifest() -> dict:
     """Generates a new artifact manifest dictionary."""
+    artifacts: dict[str, dict[str, object]] = {}
     manifest = {
         "version": "1.0",
         "description": "Cryptographic integrity manifest for Sushi AI research artifacts",
-        "artifacts": {},
+        "artifacts": artifacts,
     }
 
     for name, rel_path in CRITICAL_ARTIFACTS.items():
         abs_path = PROJECT_ROOT / rel_path
         if abs_path.exists():
-            manifest["artifacts"][name] = {
+            artifacts[name] = {
                 "relative_path": rel_path,
                 "sha256": compute_sha256(abs_path),
                 "size_bytes": abs_path.stat().st_size,
                 "exists": True,
             }
         else:
-            manifest["artifacts"][name] = {
+            artifacts[name] = {
                 "relative_path": rel_path,
                 "sha256": None,
                 "size_bytes": None,

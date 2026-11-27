@@ -44,4 +44,4 @@ include = ["sushi_ai*"]
 [tool.pyrefly]
 python-interpreter-path = "Env/bin/python"
 site-packages-path = ["Env/lib/python3.14/site-packages"]
-search-path = [".."]
+search-path = [".", ".."]

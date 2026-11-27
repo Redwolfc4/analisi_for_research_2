@@ -118,6 +118,19 @@ class InferenceParametersResponse(BaseModel):
     effective_conf_thresh: Optional[float] = Field(default=None, description="Actual confidence threshold utilized")
 
 
+class CategorySummaryItem(BaseModel):
+    """Per-category aggregated quantity, weight, and calorie summary."""
+
+    detected_class: str
+    class_id: int
+    quantity: int
+    unit_weight_g: float
+    total_weight_g: float
+    unit_kcal: Optional[float] = None
+    total_kcal: Optional[float] = None
+    avg_confidence: float
+
+
 class InferenceAnalyzeResponse(BaseModel):
     """Complete root response for POST /api/v1/inference/analyze."""
 
@@ -126,6 +139,10 @@ class InferenceAnalyzeResponse(BaseModel):
     parameters: InferenceParametersResponse
     summary: PlateSummaryResponse
     baseline_comparison: BaselineComparisonResponse
+    category_summary: List[CategorySummaryItem] = Field(
+        default_factory=list,
+        description="Per-category aggregated quantity, weight, and calorie totals",
+    )
     detections: List[DishDetectionItem]
     warnings: List[str] = []
 

@@ -89,14 +89,15 @@ def run_baseline_inference(
             continue
 
         # Run YOLO detection
-        predict_kwargs = {"conf": conf_thresh, "verbose": False}
+        predict_kwargs: Dict[str, Any] = {"conf": conf_thresh, "verbose": False}
         if device is not None:
             predict_kwargs["device"] = device
         yolo_res = model.predict(img_bgr, **predict_kwargs)
 
         raw_detections: List[Dict[str, Any]] = []
-        if yolo_res and len(yolo_res[0].boxes) > 0:
-            boxes = yolo_res[0].boxes
+        res0 = next(iter(yolo_res), None) if yolo_res else None
+        boxes = getattr(res0, "boxes", None)
+        if boxes is not None and len(boxes) > 0:
             for i in range(len(boxes)):
                 xyxy = boxes.xyxy[i].cpu().numpy().tolist()
                 cls_idx = int(boxes.cls[i].cpu().numpy())

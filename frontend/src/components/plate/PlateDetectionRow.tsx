@@ -50,7 +50,9 @@ export const PlateDetectionRow: React.FC<PlateDetectionRowProps> = ({
             className={`w-2.5 h-2.5 rounded-full ${color.border} ${color.bg}`}
           />
           <span className="text-xs font-semibold text-slate-800 dark:text-slate-200">
-            #{item.detection_id} {item.detected_class}
+            {item.estimated_quantity > 1
+              ? `${item.estimated_quantity}× ${item.detected_class}`
+              : `#${item.detection_id} ${item.detected_class}`}
           </span>
           <Badge variant="outline" size="sm">
             {(item.detection_confidence * 100).toFixed(1)}%

@@ -268,7 +268,9 @@ def run_sample_ingestion_check(
                 # YOLO model check (WARNING only - Never discard valid physical data!)
                 if yolo_model is not None:
                     res = yolo_model.predict(img_bgr, conf=conf_threshold, verbose=False)
-                    if not res or len(res[0].boxes) == 0:
+                    res0 = next(iter(res), None) if res else None
+                    boxes = getattr(res0, "boxes", None)
+                    if boxes is None or len(boxes) == 0:
                         stats["yolo_missed_count"] += 1
                         warnings.append(
                             f"Row {idx}: [REVIEW REQUIRED] YOLO model detected 0 objects in image '{img_id}'. "
@@ -276,7 +278,7 @@ def run_sample_ingestion_check(
                         )
                     else:
                         stats["yolo_detected_count"] += 1
-                        top_conf = float(res[0].boxes.conf[0].cpu().numpy())
+                        top_conf = float(boxes.conf[0].cpu().numpy())
                         if top_conf < 0.40:
                             warnings.append(
                                 f"Row {idx}: [LOW CONFIDENCE] Top detection confidence is {top_conf:.2f} (< 0.40) in image '{img_id}'."

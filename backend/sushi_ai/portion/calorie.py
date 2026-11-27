@@ -310,114 +310,17 @@ class BaselineCalorieEstimator:
                 "warnings": ["No sushi detections passed confidence threshold."],
             }
 
-        # 1. Non-Maximum Suppression (Overlapping Duplicate Filter)
-        gunkan_dish_classes = {"corn_mayo_gunkan", "tobiko_gunkan"}
+        # 1. Direct Bounding Box Counting (No IoU or gunkan_nori double-counting suppression)
+        # Every detected bounding box is counted with its recipe-derived weight and calories.
         sorted_dets = sorted(detections, key=lambda d: d.get("confidence", 0.0), reverse=True)
-        kept_dets: List[Dict[str, Any]] = []
-
-        for det in sorted_dets:
-            b_curr = det["bbox"]
-            cls_curr = det["class_name"].strip()
-            is_dup = False
-            for kept in kept_dets:
-                b_kept = kept["bbox"]
-                cls_kept = kept["class_name"].strip()
-
-                # Exempt gunkan_nori vs gunkan dishes from duplicate suppression
-                # so the dedicated containment/subsumption logic can track and subsume it properly
-                if (cls_curr == "gunkan_nori" and cls_kept in gunkan_dish_classes) or (
-                    cls_kept == "gunkan_nori" and cls_curr in gunkan_dish_classes
-                ):
-                    continue
-
-                iou = calculate_iou_bbox(b_curr, b_kept)
-                if iou >= iou_threshold:
-                    is_dup = True
-                    warnings.append(
-                        f"Duplicate bounding box suppressed (IoU={iou:.2f} >= {iou_threshold}) "
-                        f"for class '{det['class_name']}'."
-                    )
-                    break
-            if not is_dup:
-                kept_dets.append(dict(det))
-
-        # 2. Hierarchical Component Resolution: gunkan_nori
-        gunkan_dish_classes = {"corn_mayo_gunkan", "tobiko_gunkan"}
         final_pieces: List[Dict[str, Any]] = []
 
-        for idx, det in enumerate(kept_dets):
+        for idx, det in enumerate(sorted_dets):
             cls_name = det["class_name"].strip()
             bbox = det["bbox"]
             conf = float(det.get("confidence", 0.0))
 
-            if cls_name == "gunkan_nori":
-                # Check if it is contained within any gunkan dish detection
-                is_subsumed = False
-                for other in kept_dets:
-                    if other["class_name"] in gunkan_dish_classes:
-                        cont_ratio = calculate_containment(bbox, other["bbox"])
-                        if cont_ratio >= gunkan_containment_threshold:
-                            is_subsumed = True
-                            warnings.append(
-                                f"Detection {idx+1}: gunkan_nori (containment={cont_ratio:.2f} >= {gunkan_containment_threshold}) "
-                                f"subsumed into '{other['class_name']}'. Calorie double-counting prevented."
-                            )
-                            break
-                if is_subsumed:
-                    final_pieces.append({
-                        "detection_id": idx + 1,
-                        "detected_class": cls_name,
-                        "class_id": det.get("class_id", 3),
-                        "detection_confidence": round(conf, 4),
-                        "bbox_xyxy": [round(float(v), 2) for v in bbox],
-                        "estimated_quantity": 0,
-                        "baseline_method": method,
-                        "reference_weight_g": 22.0,
-                        "actual_weight_g": None,
-                        "estimated_kcal": None,
-                        "contribution_to_total_kcal": 0.0,
-                        "excluded_from_total": True,
-                        "suppression_reason": "SUBSUMED_INTO_GUNKAN_DISH",
-                        "nutrition_provenance": "SUBSUMED_COMPONENT",
-                        "weight_provenance": "AMBIGUOUS_COMPONENT",
-                        "validity_status": "AMBIGUOUS_COMPONENT",
-                        "execution_status": "SUCCESS",
-                        "estimate_type": estimate_type,
-                        "empirical_validation_status": empirical_validation_status,
-                        "warnings": ["Subsumed into gunkan dish; excluded from plate calorie sum."],
-                    })
-                    continue
-                else:
-                    # Isolated gunkan_nori detection
-                    warnings.append(
-                        f"Detection {idx+1}: Isolated gunkan_nori detected! Marked as AMBIGUOUS_COMPONENT; "
-                        "excluded from dining portion count."
-                    )
-                    final_pieces.append({
-                        "detection_id": idx + 1,
-                        "detected_class": cls_name,
-                        "class_id": det.get("class_id", 3),
-                        "detection_confidence": round(conf, 4),
-                        "bbox_xyxy": [round(float(v), 2) for v in bbox],
-                        "estimated_quantity": 0,
-                        "baseline_method": method,
-                        "reference_weight_g": 22.0,
-                        "actual_weight_g": None,
-                        "estimated_kcal": None,
-                        "contribution_to_total_kcal": 0.0,
-                        "excluded_from_total": True,
-                        "suppression_reason": "ISOLATED_AMBIGUOUS_COMPONENT",
-                        "nutrition_provenance": "AMBIGUOUS_COMPONENT",
-                        "weight_provenance": "AMBIGUOUS_COMPONENT",
-                        "validity_status": "AMBIGUOUS_COMPONENT",
-                        "execution_status": "SUCCESS",
-                        "estimate_type": estimate_type,
-                        "empirical_validation_status": empirical_validation_status,
-                        "warnings": ["Isolated gunkan_nori component excluded from plate calorie sum."],
-                    })
-                    continue
-
-            # Standard dish piece
+            # Standard dish piece (applies uniformly to all classes including gunkan_nori)
             kcal, n_prov, w_prov, v_stat, details = self.calculate_piece_energy(cls_name, method=method)
             ref = self.reference_data.get(cls_name, {})
             w_ref = ref.get("total_weight_g", 0.0)
@@ -500,24 +403,36 @@ def compute_calorie_predictions(
     df["pred_weight_g"] = pred_weights
 
     densities = [
-        USDA_KCAL_PER_100G.get(s_cls, DEFAULT_KCAL_PER_100G)
+        USDA_KCAL_PER_100G.get(str(s_cls), DEFAULT_KCAL_PER_100G)
         for s_cls in df["sushi_class"]
     ]
     df["kcal_density_100g"] = densities
     df["pred_kcal"] = df["pred_weight_g"] * (df["kcal_density_100g"] / 100.0)
 
     if "target_kcal" in df.columns and not df["target_kcal"].isna().all() and (df["target_kcal"] > 0).any():
-        df["true_kcal"] = df["target_kcal"].values
+        df["true_kcal"] = df["target_kcal"].to_numpy(dtype=float)
     else:
-        df["true_kcal"] = df["target_weight_g"].values * (df["kcal_density_100g"] / 100.0)
+        df["true_kcal"] = df["target_weight_g"].to_numpy(dtype=float) * (df["kcal_density_100g"].to_numpy(dtype=float) / 100.0)
 
-    w_metrics = compute_portion_metrics(df["target_weight_g"].values, df["pred_weight_g"].values)
-    cal_metrics = compute_portion_metrics(df["true_kcal"].values, df["pred_kcal"].values)
+    w_metrics = compute_portion_metrics(
+        np.asarray(df["target_weight_g"].to_numpy(), dtype=float),
+        np.asarray(df["pred_weight_g"].to_numpy(), dtype=float),
+    )
+    cal_metrics = compute_portion_metrics(
+        np.asarray(df["true_kcal"].to_numpy(), dtype=float),
+        np.asarray(df["pred_kcal"].to_numpy(), dtype=float),
+    )
 
     class_summary = []
     for s_cls, group in df.groupby("sushi_class"):
-        c_w = compute_portion_metrics(group["target_weight_g"].values, group["pred_weight_g"].values)
-        c_cal = compute_portion_metrics(group["true_kcal"].values, group["pred_kcal"].values)
+        c_w = compute_portion_metrics(
+            np.asarray(group["target_weight_g"].to_numpy(), dtype=float),
+            np.asarray(group["pred_weight_g"].to_numpy(), dtype=float),
+        )
+        c_cal = compute_portion_metrics(
+            np.asarray(group["true_kcal"].to_numpy(), dtype=float),
+            np.asarray(group["pred_kcal"].to_numpy(), dtype=float),
+        )
         class_summary.append({
             "sushi_class": s_cls,
             "samples": len(group),

@@ -120,9 +120,10 @@ def train_and_eval_methods(
         ml_model.fit(X_train, y_train)
         preds_m3[test_idx] = ml_model.predict(X_test)
 
-    res_m1 = compute_portion_metrics(y, preds_m1)
-    res_m2 = compute_portion_metrics(y, preds_m2)
-    res_m3 = compute_portion_metrics(y, preds_m3)
+    y_arr = np.asarray(y, dtype=float)
+    res_m1 = compute_portion_metrics(y_arr, preds_m1)
+    res_m2 = compute_portion_metrics(y_arr, preds_m2)
+    res_m3 = compute_portion_metrics(y_arr, preds_m3)
 
     return {
         "Method 1: Naive Class Average": {

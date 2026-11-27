@@ -41,10 +41,11 @@ def main():
         verbose=True,
     )
     pilot_best = Path("backend/runs/sushi/E10_pilot_3ep/weights/best.pt")
+    pilot_results_dict = getattr(pilot_res, "results_dict", None) or {}
     pilot_info = {
         "pilot_epochs": 3,
         "checkpoint_created": pilot_best.exists(),
-        "results_dict": {k: round(float(v), 5) for k, v in pilot_res.results_dict.items()},
+        "results_dict": {k: round(float(v), 5) for k, v in pilot_results_dict.items()},
     }
     (DOCS_MAN / "pilot_training_results.json").write_text(json.dumps(pilot_info, indent=2), encoding="utf-8")
     print("PILOT_OK:", json.dumps(pilot_info))
@@ -73,6 +74,7 @@ def main():
     run_dir = Path("backend/runs/sushi/E10_gunkan_nori_expansion")
     best_pt = run_dir / "weights/best.pt"
     last_pt = run_dir / "weights/last.pt"
+    full_results_dict = getattr(full_res, "results_dict", None) or {}
     ckpt_manifest = {
         "experiment": "E10_gunkan_nori_expansion",
         "init_checkpoint": str(E9D_WEIGHTS),
@@ -81,7 +83,7 @@ def main():
         "best_sha256": sha256_file(best_pt) if best_pt.exists() else None,
         "last_pt": str(last_pt),
         "last_sha256": sha256_file(last_pt) if last_pt.exists() else None,
-        "final_val_metrics": {k: round(float(v), 5) for k, v in full_res.results_dict.items()},
+        "final_val_metrics": {k: round(float(v), 5) for k, v in full_results_dict.items()},
     }
     (DOCS_MAN / "checkpoint_manifest.json").write_text(json.dumps(ckpt_manifest, indent=2), encoding="utf-8")
     print("E10_FULL_TRAINING_COMPLETE:", json.dumps(ckpt_manifest, indent=2))

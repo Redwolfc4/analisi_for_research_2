@@ -116,12 +116,24 @@ export interface ClientPerformanceMetrics {
   non_inference_request_time_approx_ms: number;
 }
 
+export interface CategorySummaryItem {
+  detected_class: string;
+  class_id: number;
+  quantity: number;
+  unit_weight_g: number;
+  total_weight_g: number;
+  unit_kcal?: number | null;
+  total_kcal?: number | null;
+  avg_confidence: number;
+}
+
 export interface InferenceAnalyzeResponse {
   status: ExecutionStatus;
   image_metadata: ImageMetadataResponse;
   parameters: InferenceParametersResponse;
   summary: PlateSummaryResponse;
   baseline_comparison: BaselineComparisonResponse;
+  category_summary?: CategorySummaryItem[];
   detections: DishDetectionItem[];
   warnings: string[];
   client_performance?: ClientPerformanceMetrics;
