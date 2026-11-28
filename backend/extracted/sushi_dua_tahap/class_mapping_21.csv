@@ -1,0 +1,22 @@
+﻿unified_id,unified_name,source_dataset,source_class_id,source_label_original,training_stage_class_id,semantic_level,calorie_label_available,notes
+0,public_arctic_surf_clam,public,0,arctic surf clam,0,ingredient/topping,no,ingredient/topping label; NOT a standardized complete sushi recipe
+1,public_capelin_roe,public,1,capelin roe,1,ingredient/topping,no,ingredient/topping label; NOT a standardized complete sushi recipe
+2,public_crab_meat,public,2,crab meat,2,ingredient/topping,no,ingredient/topping label; NOT a standardized complete sushi recipe
+3,public_fried_tofu_pouch,public,3,fried tofu poouch,3,ingredient/topping,no,ingredient/topping label; NOT a standardized complete sushi recipe
+4,public_octopus,public,4,octopus,4,ingredient/topping,no,ingredient/topping label; NOT a standardized complete sushi recipe
+5,public_salmon,public,5,salmon,5,ingredient/topping,no,ingredient/topping label; NOT a standardized complete sushi recipe
+6,public_shrimp,public,6,shrimp,6,ingredient/topping,no,ingredient/topping label; NOT a standardized complete sushi recipe
+7,public_tamagoyaki,public,7,tamagoyaki,7,ingredient/topping,no,ingredient/topping label; NOT a standardized complete sushi recipe
+8,public_tilapia,public,8,tilapia,8,ingredient/topping,no,ingredient/topping label; NOT a standardized complete sushi recipe
+9,public_tuna,public,9,tuna,9,ingredient/topping,no,ingredient/topping label; NOT a standardized complete sushi recipe
+10,private_aburi_salmon_nigiri,private,0,aburi_salmon_nigiri,0,sushi/ingredient (review gunkan_nori),no,recipe-style sushi name; recipe grams still required for kcal
+11,private_aburi_salmon_nigiri_mayo,private,1,aburi_salmon_nigiri_mayo,1,sushi/ingredient (review gunkan_nori),no,recipe-style sushi name; recipe grams still required for kcal
+12,private_corn_mayo_gunkan,private,2,corn_mayo_gunkan,2,sushi/ingredient (review gunkan_nori),no,recipe-style sushi name; recipe grams still required for kcal
+13,private_gunkan_nori,private,3,gunkan_nori,3,sushi/ingredient (review gunkan_nori),no,"AMBIGUOUS: gunkan_nori might be an ingredient, review before calories"
+14,private_kani_nigiri,private,4,kani_nigiri,4,sushi/ingredient (review gunkan_nori),no,recipe-style sushi name; recipe grams still required for kcal
+15,private_kani_salad_inari,private,5,kani_salad_inari,5,sushi/ingredient (review gunkan_nori),no,recipe-style sushi name; recipe grams still required for kcal
+16,private_kappa_maki,private,6,kappa_maki,6,sushi/ingredient (review gunkan_nori),no,recipe-style sushi name; recipe grams still required for kcal
+17,private_tamago_kani_uramaki,private,7,tamago_kani_uramaki,7,sushi/ingredient (review gunkan_nori),no,recipe-style sushi name; recipe grams still required for kcal
+18,private_tamago_maki,private,8,tamago_maki,8,sushi/ingredient (review gunkan_nori),no,recipe-style sushi name; recipe grams still required for kcal
+19,private_tamago_nigiri,private,9,tamago_nigiri,9,sushi/ingredient (review gunkan_nori),no,recipe-style sushi name; recipe grams still required for kcal
+20,private_tobiko_gunkan,private,10,tobiko_gunkan,10,sushi/ingredient (review gunkan_nori),no,recipe-style sushi name; recipe grams still required for kcal

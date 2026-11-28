@@ -1,0 +1,12 @@
+# CONTOH SAJA - belum dieksekusi. Jalankan dari root folder ekstraksi ZIP dua tahap.
+pip install -r requirements.txt
+
+# A. Baseline training on private sushi only
+# yolo detect train model=yolov8n.pt data=private11/data.yaml epochs=60 imgsz=640 project=runs/sushi name=baseline_private11
+
+# B. Preliminary transfer learning public10 -> private11
+# yolo detect train model=yolov8n.pt data=public10/data.yaml epochs=60 imgsz=640 project=runs/sushi name=public10_stage1
+# yolo detect train model=runs/sushi/public10_stage1/weights/best.pt data=private11/data.yaml epochs=60 imgsz=640 project=runs/sushi name=private11_stage2
+
+# All runs should use compatible training settings, repeated seeds, and an independent test dataset.
+# The output prediction head for stage2 has 11 classes (public has 10); expect it to reinitialize/adapt.

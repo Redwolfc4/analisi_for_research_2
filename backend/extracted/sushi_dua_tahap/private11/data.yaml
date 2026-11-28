@@ -1,0 +1,16 @@
+train: train/images
+val: valid/images
+test: test/images
+nc: 11
+names:
+- aburi_salmon_nigiri
+- aburi_salmon_nigiri_mayo
+- corn_mayo_gunkan
+- gunkan_nori
+- kani_nigiri
+- kani_salad_inari
+- kappa_maki
+- tamago_kani_uramaki
+- tamago_maki
+- tamago_nigiri
+- tobiko_gunkan

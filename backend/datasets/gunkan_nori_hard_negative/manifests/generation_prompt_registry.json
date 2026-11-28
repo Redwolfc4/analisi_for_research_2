@@ -1,0 +1,37 @@
+{
+  "model_id": "Lykon/dreamshaper-8",
+  "categories": [
+    [
+      "uni_gunkan",
+      "fresh orange sea urchin uni roe"
+    ],
+    [
+      "ikura_gunkan",
+      "glistening orange-red ikura salmon roe pearls"
+    ],
+    [
+      "shiroebi_gunkan",
+      "translucent white shiroebi baby shrimp"
+    ],
+    [
+      "kobashira_gunkan",
+      "pale cream kobashira scallop muscles"
+    ],
+    [
+      "marinated_squid_gunkan",
+      "glossy marinated squid ika strips"
+    ],
+    [
+      "spicy_shrimp_gunkan",
+      "chopped spicy shrimp mayonnaise ebimayo"
+    ]
+  ],
+  "scenes": [
+    "on a dark ceramic sushi plate, warm Japanese restaurant lighting, DSLR",
+    "on a white porcelain dish, soft studio lighting, sharp food photography",
+    "on a wooden sushi geta board, natural daylight, authentic texture",
+    "on a kaiten-zushi conveyor belt plate, indoor restaurant lighting",
+    "on a black slate stone platter, moody low-light shadows"
+  ],
+  "negative_prompt": "empty gunkan, plain white rice without topping, cartoon, illustration, 3d render, watermark, text, blurry, deformed"
+}

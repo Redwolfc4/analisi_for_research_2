@@ -1,0 +1,15 @@
+train: train/images
+val: valid/images
+test: test/images
+nc: 10
+names:
+- arctic_surf_clam
+- capelin_roe
+- crab_meat
+- fried_tofu_pouch
+- octopus
+- salmon
+- shrimp
+- tamagoyaki
+- tilapia
+- tuna
