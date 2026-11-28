@@ -25,7 +25,7 @@ export const SiteHeader: React.FC<SiteHeaderProps> = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 10);
+      setIsScrolled(window.scrollY > 0);
     };
     handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
@@ -34,9 +34,9 @@ export const SiteHeader: React.FC<SiteHeaderProps> = () => {
 
   return (
     <header
-      className={`sticky top-0 z-50 w-full transition-all duration-300 ${isScrolled
-        ? "bg-white/90 dark:bg-[#060913]/90 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 shadow-sm"
-        : "bg-transparent border-none shadow-none"
+      className={`sticky top-0 z-50 w-full transition-all duration-200 bg-white/95 dark:bg-[#060913]/95 backdrop-blur-md border-b ${isScrolled
+        ? "border-slate-200/90 dark:border-slate-800/90 shadow-sm"
+        : "border-slate-200/50 dark:border-slate-800/50 shadow-none"
         }`}
     >
       <div className="w-full mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 h-20 flex items-center justify-between gap-4">
