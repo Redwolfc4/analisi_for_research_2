@@ -34,6 +34,7 @@ class YoloInferenceService:
 
         # Load YOLO model
         self.model = YOLO(str(self.model_path))
+        self.checkpoint_sha256 = settings.compute_sha256(self.model_path)
 
         # Fallback Private11 mapping (used only if model.names is absent or incomplete)
         self.canonical_mapping = load_canonical_private11_mapping()

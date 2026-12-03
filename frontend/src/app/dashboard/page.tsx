@@ -92,6 +92,7 @@ export default function DashboardStudioPage() {
           isCollapsed={isSidebarCollapsed}
           onToggleCollapse={toggleSidebarCollapse}
           hasActiveInference={Boolean(result)}
+          activeModelId={result?.parameters?.model_id || modelInfo?.active_model_id}
         />
 
         {/* Mobile Floating Studio Navigation Trigger */}

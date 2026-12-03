@@ -24,6 +24,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
   isCollapsed = false,
   onToggleCollapse,
   hasActiveInference = false,
+  activeModelId,
 }) => {
   const menuItems: {
     id: StudioTab;
@@ -202,8 +203,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
               <Cpu className="w-3.5 h-3.5 text-[#E15B46] shrink-0" />
               <span className="whitespace-nowrap">Active Weights:</span>
             </div>
-            <div className="font-mono font-semibold text-[11px] text-slate-700 dark:text-slate-300 truncate mt-0.5">
-              E8_unified_21class_v7
+            <div className="font-mono font-semibold text-[11px] text-slate-700 dark:text-slate-300 truncate mt-0.5" title={activeModelId || "Checking..."}>
+              {activeModelId || "Checking..."}
             </div>
           </div>
 

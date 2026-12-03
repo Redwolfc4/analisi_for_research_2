@@ -70,19 +70,25 @@ export function buildExperimentManifest(params: BuildManifestParams): ExportMani
 
   const scientificMetadata: ScientificProvenanceMetadata = {
     target_journal: "JOUTICA",
-    study_phase: "Tahap 5G Sprint 4 - Scientific Export & Quality Gate",
-    model_architecture: "YOLOv8n (E2 Stage 2 Private11)",
+    study_phase: "Phase 1.1 - Verified Active Model Scientific Export",
+    model_id: inference.parameters?.model_id || "UNKNOWN",
+    model_architecture:
+      inference.parameters?.model_name ||
+      inference.parameters?.model_architecture ||
+      "YOLOv8n",
     model_checkpoint:
-      inference.parameters?.model_checkpoint ||
-      "runs/sushi/E8_unified_21class_v7/weights/best.pt",
-    checkpoint_sha256: "43194cb25873d281f523b58ebb3d9c9d419f9d706e81d3dc9938f2f1124ef694",
+      inference.parameters?.model_checkpoint || "UNKNOWN",
+    checkpoint_sha256:
+      inference.parameters?.checkpoint_sha256 || "UNVERIFIED",
     baseline_engine: inference.summary.baseline_method,
-    conf_threshold: inference.parameters?.conf_thresh ?? 0.15,
+    conf_threshold: inference.parameters?.conf_thresh ?? 0.30,
     iou_threshold: inference.parameters?.iou_thresh ?? 0.55,
     containment_threshold: inference.parameters?.containment_thresh ?? 0.40,
     empirical_validation_status: inference.summary.empirical_validation_status,
     estimate_type: inference.summary.estimate_type,
-    provenance_schema: "data/schemas/usda_verified_nutrition_reference.csv",
+    provenance_schema:
+      inference.parameters?.schema_path ||
+      "backend/data/schemas/usda_verified_nutrition_reference_v4.csv",
     nutrition_provenance_summary: {
       shari: "USDA FDC 168930 (Cooked medium-grain white rice @ 130 kcal/100g)",
       nori: "MEXT Item 09004 (Roasted yaki-nori seaweed sheet @ 297 kcal/100g)",

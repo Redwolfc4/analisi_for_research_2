@@ -19,11 +19,15 @@ export const ScientificDiagnosticsPanel: React.FC<
   const [isOpen, setIsOpen] = useState(true);
 
   // Safe model checkpoint identifier (never expose absolute filesystem paths)
-  const safeCheckpointId = inferenceResult?.parameters.model_checkpoint
-    ? inferenceResult.parameters.model_checkpoint.split("/").slice(-2).join("/")
-    : modelInfo?.checkpoint_path
-      ? modelInfo.checkpoint_path.split("/").slice(-2).join("/")
-      : "E8_unified_21class_v7/best.pt";
+  const resolvedModelId =
+    inferenceResult?.parameters.model_id || modelInfo?.active_model_id;
+  const safeCheckpointId = resolvedModelId
+    ? `${resolvedModelId}/best.pt`
+    : inferenceResult?.parameters.model_checkpoint
+      ? inferenceResult.parameters.model_checkpoint.split("/").slice(-3).join("/")
+      : modelInfo?.checkpoint_path
+        ? modelInfo.checkpoint_path.split("/").slice(-3).join("/")
+        : "UNVERIFIED";
 
   const rawCount = inferenceResult?.detections.length ?? 0;
   const activeCount = inferenceResult?.summary.total_pieces_detected ?? 0;

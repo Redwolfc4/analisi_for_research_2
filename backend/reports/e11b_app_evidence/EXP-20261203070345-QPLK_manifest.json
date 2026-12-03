@@ -1,0 +1,64 @@
+{
+  "manifest_version": "1.0.0",
+  "export_id": "EXP-20261203070345-QPLK",
+  "timestamp": "2026-12-03T07:03:45.712Z",
+  "client_environment": {
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+  },
+  "scientific_metadata": {
+    "target_journal": "JOUTICA",
+    "study_phase": "Phase 1.1 - Verified Active Model Scientific Export",
+    "model_id": "E11_B_hard_negative_200",
+    "model_architecture": "YOLOv8n E11-B Unified 21-Class (Hard Negative Remediation)",
+    "model_checkpoint": "backend/runs/sushi/E11_B_hard_negative_200/weights/best.pt",
+    "checkpoint_sha256": "95758a87106d2af633431b7e77e83540dc1d5c1849d4d013432f74ca80894583",
+    "baseline_engine": "B2",
+    "conf_threshold": 0.3,
+    "iou_threshold": 0.55,
+    "containment_threshold": 0.4,
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "provenance_schema": "backend/data/schemas/usda_verified_nutrition_reference_v4.csv",
+    "nutrition_provenance_summary": {
+      "shari": "USDA FDC 168930 (Cooked medium-grain white rice @ 130 kcal/100g)",
+      "nori": "MEXT Item 09004 (Roasted yaki-nori seaweed sheet @ 297 kcal/100g)",
+      "sauce": "USDA FDC 171009 (Regular mayonnaise @ 680 kcal/100g)",
+      "toppings": "Individual USDA FDC canonical references (Salmon 175167, Surimi 174203, Corn 169999, Cucumber 168409, Tobiko 175132)"
+    },
+    "erratum_5f_reference": "Erratum Notice: Real plate 0344 shari weight is 114.0g (3x kappa maki @ 12g shari). The 122.0g figure in Tahap 5F report was derived from an a priori hypothetical 7-distinct-dish scenario."
+  },
+  "plate_summary": {
+    "total_pieces_detected": 8,
+    "total_estimated_weight_g": 246,
+    "total_estimated_kcal": 384.09,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+  },
+  "image_metadata": {
+    "filename": "golden_plate_0344.jpg",
+    "width": 640,
+    "height": 640,
+    "channels": 3,
+    "inference_time_ms": 1278.18,
+    "scale_factor": 1,
+    "is_auto_adapted": false
+  },
+  "artifacts": {
+    "json_filename": "EXP-20261203070345-QPLK_inference.json",
+    "csv_filename": "EXP-20261203070345-QPLK_detections.csv",
+    "annotated_png_filename": "EXP-20261203070345-QPLK_annotated.png",
+    "input_image_filename": "golden_plate_0344.jpg"
+  },
+  "checksums": {
+    "input_image_sha256": "3752bb778bc0e5c4f609a69fc93ae3101741e3d79a3f98901e12a73b21a6fa12",
+    "json_export_sha256": "98a7b579ac41ce22cb9806d0030fdbbe6e16511ac9c591b8debbeb5295ca8d45",
+    "csv_export_sha256": "923d468c4c053cb7cff623f1895899625eda0ffd6c1472a4ab8d03c5133c7220",
+    "annotated_png_sha256": "2c99826d1c7ae8ed389bf721e18d5ba5f524eb3682106a9d82f565fc80cab79b"
+  },
+  "reproducibility_boundary_statement": "This manifest guarantees cryptographic artifact integrity. Full experiment replication requires access to original high-res input images, model weights best.pt, and canonical USDA reference schema."
+}

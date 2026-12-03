@@ -136,7 +136,12 @@ async def analyze_sushi_image(
             is_auto_adapted=diagnostics.get("is_auto_adapted", False),
         ),
         parameters=InferenceParametersResponse(
+            model_id=settings.ACTIVE_MODEL_ID,
+            model_name=settings.MODEL_NAME,
+            model_architecture=settings.MODEL_ARCHITECTURE,
             model_checkpoint=settings.CHECKPOINT_RELATIVE_PATH,
+            checkpoint_sha256=yolo_service.checkpoint_sha256,
+            schema_path=str(settings.SCHEMA_PATH.relative_to(settings.PROJECT_ROOT)) if settings.SCHEMA_PATH.is_relative_to(settings.PROJECT_ROOT) else str(settings.SCHEMA_PATH),
             baseline_method=baseline_method,
             conf_thresh=round(conf_thresh, 4),
             iou_thresh=round(iou_thresh, 4),

@@ -16,6 +16,7 @@ export interface ExportChecksums {
 export interface ScientificProvenanceMetadata {
   target_journal: "JOUTICA";
   study_phase: string;
+  model_id?: string;
   model_architecture: string;
   model_checkpoint: string;
   checkpoint_sha256?: string;

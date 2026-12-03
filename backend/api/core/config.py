@@ -104,7 +104,7 @@ class Settings:
 
     # Scientific Model Lock Configuration (Phase 1.1)
     MODEL_LOCK_MODE: str = os.getenv("SUSHI_MODEL_LOCK_MODE", "strict").strip().lower()
-    ACTIVE_MODEL_ID: str = os.getenv("SUSHI_ACTIVE_MODEL_ID", "E9_D_synthetic_expansion").strip()
+    ACTIVE_MODEL_ID: str = os.getenv("SUSHI_ACTIVE_MODEL_ID", "E11_B_hard_negative_200").strip()
     MODEL_REGISTRY_PATH: Path = BACKEND_DIR / "api" / "core" / "model_registry.json"
 
     # Model & Schema Paths (Dynamically relative to BACKEND_DIR or PROJECT_ROOT)
@@ -140,7 +140,7 @@ class Settings:
             SCHEMA_PATH: Path = _resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference.csv")
 
     # Model Metadata & Specification (Configurable via .env)
-    MODEL_NAME: str = os.getenv("SUSHI_MODEL_NAME", "YOLOv8n E9-D Unified 21-Class (Phase 1 Locked)")
+    MODEL_NAME: str = os.getenv("SUSHI_MODEL_NAME", "YOLOv8n E11-B Unified 21-Class (Hard Negative Remediation)")
     MODEL_ARCHITECTURE: str = os.getenv("SUSHI_MODEL_ARCHITECTURE", "YOLOv8n")
     MODEL_TASK: str = os.getenv("SUSHI_MODEL_TASK", "Unified 21-Class Sushi Object Detection")
     MODEL_EPOCHS: int = int(os.getenv("SUSHI_MODEL_EPOCHS", "20"))

@@ -120,10 +120,15 @@ describe("Sprint 4.1 Research Export & Provenance Quality Gate", () => {
       inference_time_ms: 45.2,
     },
     parameters: {
-      model_checkpoint: "runs/sushi/E2_stage2_private11/weights/best.pt",
+      model_id: "E11_B_hard_negative_200",
+      model_name: "YOLOv8n E11-B Unified 21-Class (Hard Negative Remediation)",
+      model_architecture: "YOLOv8n",
+      model_checkpoint: "backend/runs/sushi/E11_B_hard_negative_200/weights/best.pt",
+      checkpoint_sha256: "95758a87106d2af633431b7e77e83540dc1d5c1849d4d013432f74ca80894583",
+      schema_path: "backend/data/schemas/usda_verified_nutrition_reference_v4.csv",
       baseline_method: "B2",
-      conf_thresh: 0.25,
-      iou_thresh: 0.45,
+      conf_thresh: 0.30,
+      iou_thresh: 0.55,
       containment_thresh: 0.4,
     },
     client_performance: {
@@ -219,8 +224,9 @@ describe("Sprint 4.1 Research Export & Provenance Quality Gate", () => {
 
     expect(manifest.export_id).toBe("EXP-20261119120000-TEST");
     expect(manifest.scientific_metadata.target_journal).toBe("JOUTICA");
-    expect(manifest.scientific_metadata.model_architecture).toBe("YOLOv8n (E2 Stage 2 Private11)");
-    expect(manifest.scientific_metadata.checkpoint_sha256).toBe("43194cb25873d281f523b58ebb3d9c9d419f9d706e81d3dc9938f2f1124ef694");
+    expect(manifest.scientific_metadata.model_id).toBe("E11_B_hard_negative_200");
+    expect(manifest.scientific_metadata.model_architecture).toBe("YOLOv8n E11-B Unified 21-Class (Hard Negative Remediation)");
+    expect(manifest.scientific_metadata.checkpoint_sha256).toBe("95758a87106d2af633431b7e77e83540dc1d5c1849d4d013432f74ca80894583");
     expect(manifest.scientific_metadata.nutrition_provenance_summary?.shari).toContain("USDA FDC 168930");
     expect(manifest.scientific_metadata.nutrition_provenance_summary?.nori).toContain("MEXT Item 09004");
     expect(manifest.scientific_metadata.nutrition_provenance_summary?.sauce).toContain("USDA FDC 171009");

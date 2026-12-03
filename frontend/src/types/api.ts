@@ -100,7 +100,12 @@ export interface ImageMetadataResponse {
 }
 
 export interface InferenceParametersResponse {
+  model_id?: string;
+  model_name?: string;
+  model_architecture?: string;
   model_checkpoint: string;
+  checkpoint_sha256?: string;
+  schema_path?: string;
   baseline_method: BaselineMethod;
   conf_thresh: number;
   iou_thresh: number;
@@ -152,9 +157,11 @@ export interface HealthResponse {
 }
 
 export interface ModelInfoResponse {
+  active_model_id?: string;
   model_name: string;
   architecture: string;
   checkpoint_path: string;
+  checkpoint_sha256?: string;
   task: string;
   trained_epochs: number;
   target_classes_count: number;

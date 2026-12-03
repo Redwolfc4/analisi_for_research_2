@@ -108,7 +108,12 @@ class ImageMetadataResponse(BaseModel):
 class InferenceParametersResponse(BaseModel):
     """Echoed runtime inference parameters."""
 
+    model_id: Optional[str] = Field(default=None, description="Verified active model ID from registry")
+    model_name: Optional[str] = Field(default=None, description="Verified active model display name")
+    model_architecture: Optional[str] = Field(default=None, description="Model architecture identifier")
     model_checkpoint: str
+    checkpoint_sha256: Optional[str] = Field(default=None, description="SHA-256 hex digest of loaded checkpoint weights")
+    schema_path: Optional[str] = Field(default=None, description="Active nutrition reference schema path")
     baseline_method: BaselineMethodEnum
     conf_thresh: float
     iou_thresh: float

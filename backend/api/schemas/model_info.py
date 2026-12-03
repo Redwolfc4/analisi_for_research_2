@@ -36,7 +36,7 @@ class CanonicalClassItem(BaseModel):
 class ModelInfoResponse(BaseModel):
     """Schema for GET /api/v1/model/info."""
 
-    active_model_id: str = "E9_D_synthetic_expansion"
+    active_model_id: str = "E11_B_hard_negative_200"
     model_name: str = "YOLOv8n E9-D Unified 21-Class (Phase 1 Locked)"
     architecture: str = "YOLOv8n"
     checkpoint_path: str
