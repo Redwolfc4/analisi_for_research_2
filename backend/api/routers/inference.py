@@ -6,13 +6,20 @@ Sushi Image Inference Router
 Handles image upload, format validation, YOLO detection, and baseline calorie estimation.
 """
 
+import asyncio
+import hmac
+import io
 from pathlib import Path
+import re
+from typing import Optional
 import cv2
 import numpy as np
-from fastapi import APIRouter, File, Form, HTTPException, UploadFile, status
+from fastapi import APIRouter, File, Form, Header, HTTPException, Request, UploadFile, status
 from fastapi.concurrency import run_in_threadpool
+from PIL import Image, UnidentifiedImageError
 
 from backend.api.core.config import settings
+from backend.api.core.rate_limit import SlidingWindowRateLimiter
 from backend.api.schemas.common import BaselineMethodEnum, ExecutionStatusEnum
 from backend.api.schemas.inference import (
     ImageMetadataResponse,
@@ -23,10 +30,57 @@ from backend.machine_learning.calorie_service import CalorieEstimationService
 from backend.machine_learning.yolo_service import YoloInferenceService
 
 router = APIRouter(tags=["Inference"])
+_inference_semaphore = asyncio.Semaphore(settings.INFERENCE_MAX_CONCURRENCY)
+_rate_limiter = SlidingWindowRateLimiter()
+_UPLOAD_CHUNK_SIZE = 1024 * 1024  # 1 MB
+
+
+def _has_valid_image_magic_bytes(header: bytes) -> bool:
+    """Validates image file signatures (JPEG, PNG, WebP) by magic bytes."""
+    if header.startswith(b"\xff\xd8\xff"):
+        return True
+    if header.startswith(b"\x89PNG\r\n\x1a\n"):
+        return True
+    if len(header) >= 12 and header[:4] == b"RIFF" and header[8:12] == b"WEBP":
+        return True
+    return False
+
+
+def _validate_image_dimensions_from_header(contents: bytes) -> None:
+    """Inspects image dimensions from header before full decode to prevent decompression bombs."""
+    try:
+        with Image.open(io.BytesIO(contents)) as pil_img:
+            width, height = pil_img.size
+    except Image.DecompressionBombError as exc:
+        raise HTTPException(
+            status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
+            detail="Image dimensions exceed safety limits (potential decompression bomb).",
+        ) from exc
+    except (UnidentifiedImageError, OSError) as exc:
+        raise HTTPException(
+            status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
+            detail="Failed to decode image file. The image data is corrupted or unreadable.",
+        ) from exc
+
+    if (
+        width <= 0
+        or height <= 0
+        or width > settings.MAX_IMAGE_DIMENSION
+        or height > settings.MAX_IMAGE_DIMENSION
+        or (width * height) > settings.MAX_IMAGE_PIXELS
+    ):
+        raise HTTPException(
+            status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
+            detail=(
+                f"Image dimensions ({width}x{height}) exceed maximum allowed limits "
+                f"({settings.MAX_IMAGE_DIMENSION}px max edge, {settings.MAX_IMAGE_PIXELS:,}px max area)."
+            ),
+        )
 
 
 @router.post("/inference/analyze", response_model=InferenceAnalyzeResponse)
 async def analyze_sushi_image(
+    request: Request,
     image: UploadFile = File(..., description="Sushi plate image file (JPG, PNG, WebP, max 10MB)"),
     conf_thresh: float = Form(
         default=settings.DEFAULT_CONF_THRESH,
@@ -54,18 +108,42 @@ async def analyze_sushi_image(
         default=True,
         description="Whether Autonomous Adaptive AI Mode is enabled for zero-effort calibration",
     ),
+    x_api_key: Optional[str] = Header(default=None, alias="X-API-Key"),
 ):
     """
     Executes end-to-end sushi analysis:
-    1. Validates and decodes uploaded image.
-    2. Runs Autonomous Adaptive YOLOv8 object detection.
+    1. Validates API key (if configured), extension, chunked size, magic bytes, and dimensions.
+    2. Runs Autonomous Adaptive YOLOv8 object detection under concurrency semaphore.
     3. Executes hierarchical suppression and anti-double counting.
     4. Calculates recipe-derived baseline calories (B0, B1, B2).
     5. Returns structured detections, component deconstruction, and provenance metadata.
     """
-    # 1. Validate file extension and MIME type
-    filename = image.filename or "unknown_upload.jpg"
-    ext = Path(filename).suffix.lower()
+    if settings.API_KEY:
+        if not x_api_key or not hmac.compare_digest(x_api_key, settings.API_KEY):
+            raise HTTPException(
+                status_code=status.HTTP_401_UNAUTHORIZED,
+                detail="Invalid or missing API key.",
+            )
+
+    if settings.RATE_LIMIT_ENABLED:
+        client_ip = request.client.host if request.client else "unknown"
+        allowed, retry_after = _rate_limiter.check(
+            key=client_ip,
+            max_requests=settings.RATE_LIMIT_REQUESTS,
+            window_seconds=settings.RATE_LIMIT_WINDOW_SECONDS,
+        )
+        if not allowed:
+            raise HTTPException(
+                status_code=status.HTTP_429_TOO_MANY_REQUESTS,
+                detail="Rate limit exceeded. Please retry later.",
+                headers={"Retry-After": str(retry_after)},
+            )
+
+    # 1. Validate file extension and sanitize filename against traversal & payload injection
+    raw_filename = (image.filename or "unknown_upload.jpg").replace("\\", "/")
+    base_name = Path(raw_filename).name or "unknown_upload.jpg"
+    safe_filename = re.sub(r"[^A-Za-z0-9._-]", "_", base_name).lstrip(".") or "unknown_upload.jpg"
+    ext = Path(safe_filename).suffix.lower()
 
     if ext not in settings.ALLOWED_IMAGE_EXTENSIONS:
         raise HTTPException(
@@ -76,13 +154,26 @@ async def analyze_sushi_image(
             ),
         )
 
-    # 2. Read file contents and check size limit
-    contents = await image.read()
-    if len(contents) > settings.MAX_UPLOAD_SIZE_BYTES:
+    # 2. Read file contents in chunks and enforce size limit early
+    chunks = []
+    total_size = 0
+    while chunk := await image.read(_UPLOAD_CHUNK_SIZE):
+        total_size += len(chunk)
+        if total_size > settings.MAX_UPLOAD_SIZE_BYTES:
+            raise HTTPException(
+                status_code=status.HTTP_413_CONTENT_TOO_LARGE,
+                detail=f"File size exceeds maximum allowed limit of {settings.MAX_UPLOAD_SIZE_BYTES // (1024 * 1024)} MB.",
+            )
+        chunks.append(chunk)
+    contents = b"".join(chunks)
+
+    if not contents or not _has_valid_image_magic_bytes(contents[:16]):
         raise HTTPException(
-            status_code=status.HTTP_413_CONTENT_TOO_LARGE,
-            detail=f"File size exceeds maximum allowed limit of {settings.MAX_UPLOAD_SIZE_BYTES // (1024 * 1024)} MB.",
+            status_code=status.HTTP_422_UNPROCESSABLE_CONTENT,
+            detail="Failed to decode image file. Invalid or unsupported image header.",
         )
+
+    _validate_image_dimensions_from_header(contents)
 
     # 3. Decode image with OpenCV
     nparr = np.frombuffer(contents, np.uint8)
@@ -95,27 +186,27 @@ async def analyze_sushi_image(
 
     height, width, channels = img_bgr.shape
 
-    # 4. Run Autonomous YOLO object detection via singleton service in worker threadpool (non-blocking)
-    yolo_service = YoloInferenceService.get_instance()
-    raw_detections, inference_duration_ms, diagnostics = await run_in_threadpool(
-        lambda: yolo_service.predict(
-            image_bgr=img_bgr,
-            conf_thresh=conf_thresh,
-            iou_thresh=iou_thresh,
-            auto_mode=auto_mode,
-            return_diagnostics=True,
+    # 4 & 5. Run Autonomous YOLO detection & Calorie Engine under concurrency semaphore
+    async with _inference_semaphore:
+        yolo_service = YoloInferenceService.get_instance()
+        raw_detections, inference_duration_ms, diagnostics = await run_in_threadpool(
+            lambda: yolo_service.predict(
+                image_bgr=img_bgr,
+                conf_thresh=conf_thresh,
+                iou_thresh=iou_thresh,
+                auto_mode=auto_mode,
+                return_diagnostics=True,
+            )
         )
-    )
 
-    # 5. Process plate through Calorie Engine in worker threadpool (non-blocking)
-    calorie_service = CalorieEstimationService.get_instance()
-    plate_results = await run_in_threadpool(
-        calorie_service.process_plate,
-        raw_detections=raw_detections,
-        method=baseline_method.value,
-        iou_thresh=iou_thresh,
-        containment_thresh=containment_thresh,
-    )
+        calorie_service = CalorieEstimationService.get_instance()
+        plate_results = await run_in_threadpool(
+            calorie_service.process_plate,
+            raw_detections=raw_detections,
+            method=baseline_method.value,
+            iou_thresh=iou_thresh,
+            containment_thresh=containment_thresh,
+        )
 
     # 6. Assemble complete response payload
     exec_status = (
@@ -127,7 +218,7 @@ async def analyze_sushi_image(
     return InferenceAnalyzeResponse(
         status=exec_status,
         image_metadata=ImageMetadataResponse(
-            filename=filename,
+            filename=safe_filename,
             width=width,
             height=height,
             channels=channels,

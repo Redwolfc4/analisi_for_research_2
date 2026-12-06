@@ -68,25 +68,26 @@ async def lifespan(app: FastAPI):
 
 def create_app() -> FastAPI:
     """Factory function for FastAPI application."""
+    is_dev = settings.ENV == "development"
     app = FastAPI(
         title=settings.API_TITLE,
         version=settings.API_VERSION,
         description=settings.API_DESCRIPTION,
         lifespan=lifespan,
-        docs_url="/docs",
-        redoc_url="/redoc",
+        docs_url="/docs" if is_dev else None,
+        redoc_url="/redoc" if is_dev else None,
     )
 
     # Setup CORS middleware
     app.add_middleware(
         CORSMiddleware,
         allow_origins=settings.CORS_ORIGINS,
-        allow_credentials=True,
+        allow_credentials=settings.CORS_ALLOW_CREDENTIALS,
         allow_methods=["GET", "POST", "OPTIONS"],
-        allow_headers=["*"],
+        allow_headers=settings.CORS_ALLOW_HEADERS,
     )
 
-    # SaaS Timing and Platform Headers Middleware
+    # SaaS Timing, Platform, and Security Headers Middleware
     @app.middleware("http")
     async def add_process_time_and_saas_headers(request, call_next):
         import time
@@ -96,6 +97,16 @@ def create_app() -> FastAPI:
         response.headers["X-Process-Time"] = f"{process_time_ms:.2f}ms"
         response.headers["X-Platform"] = "SushiAI-SaaS-Vision"
         response.headers["X-API-Version"] = settings.API_VERSION
+        response.headers["X-Content-Type-Options"] = "nosniff"
+        response.headers["X-Frame-Options"] = "DENY"
+        response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
+        response.headers["X-Permitted-Cross-Domain-Policies"] = "none"
+        response.headers["Permissions-Policy"] = "microphone=(), geolocation=()"
+        if request.url.path.startswith(settings.API_PREFIX):
+            response.headers["Cache-Control"] = "no-store"
+            response.headers["Content-Security-Policy"] = "default-src 'none'; frame-ancestors 'none'"
+        if request.url.scheme == "https" or request.headers.get("x-forwarded-proto") == "https":
+            response.headers["Strict-Transport-Security"] = "max-age=31536000; includeSubDomains"
         return response
 
     # Setup custom exception handlers
@@ -131,7 +142,7 @@ def create_app() -> FastAPI:
                 content={
                     "name": settings.API_TITLE,
                     "version": settings.API_VERSION,
-                    "docs_url": "/docs",
+                    "docs_url": "/docs" if settings.ENV == "development" else None,
                     "endpoints": {
                         "health": f"{settings.API_PREFIX}/health",
                         "model_info": f"{settings.API_PREFIX}/model/info",

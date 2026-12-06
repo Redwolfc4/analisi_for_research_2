@@ -120,6 +120,18 @@ class YoloInferenceService:
         start_time = time.perf_counter()
         orig_h, orig_w = image_bgr.shape[:2]
 
+        if (
+            orig_h <= 0
+            or orig_w <= 0
+            or orig_h > settings.MAX_IMAGE_DIMENSION
+            or orig_w > settings.MAX_IMAGE_DIMENSION
+            or (orig_h * orig_w) > settings.MAX_IMAGE_PIXELS
+        ):
+            raise ValueError(
+                f"Image dimensions ({orig_w}x{orig_h}) exceed maximum allowed limits "
+                f"({settings.MAX_IMAGE_DIMENSION}px max edge, {settings.MAX_IMAGE_PIXELS}px max area)."
+            )
+
         scale = 1.0
         strategy = "direct"
         effective_thresh = conf_thresh

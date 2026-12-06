@@ -78,29 +78,45 @@ class Settings:
     # Environment
     ENV: str = os.getenv("SUSHI_ENV", "development")
     DEBUG: bool = os.getenv("SUSHI_DEBUG", "false").lower() in ("true", "1", "t")
-    HOST: str = os.getenv("SUSHI_HOST", "0.0.0.0")
+    HOST: str = os.getenv("SUSHI_HOST", "127.0.0.1")
     PORT: int = int(os.getenv("SUSHI_PORT", "8008"))
 
     # CORS
-    CORS_ORIGINS: List[str] = [
-        "http://localhost:3000",
-        "http://127.0.0.1:3000",
-        "http://localhost:3001",
-        "http://127.0.0.1:3001",
-        "http://localhost:3002",
-        "http://127.0.0.1:3002",
-        "http://localhost:3333",
-        "http://127.0.0.1:3333",
-        "http://localhost:8000",
-        "http://127.0.0.1:8000",
-        "http://localhost:8008",
-        "http://127.0.0.1:8008",
-    ]
+    _raw_cors_origins = os.getenv("SUSHI_CORS_ORIGINS", "").strip()
+    CORS_ORIGINS: List[str] = (
+        [origin.strip() for origin in _raw_cors_origins.split(",") if origin.strip()]
+        if _raw_cors_origins
+        else [
+            "http://localhost:3000",
+            "http://127.0.0.1:3000",
+            "http://localhost:3001",
+            "http://127.0.0.1:3001",
+            "http://localhost:3002",
+            "http://127.0.0.1:3002",
+            "http://localhost:3333",
+            "http://127.0.0.1:3333",
+            "http://localhost:8000",
+            "http://127.0.0.1:8000",
+            "http://localhost:8008",
+            "http://127.0.0.1:8008",
+        ]
+    )
+    CORS_ALLOW_CREDENTIALS: bool = os.getenv("SUSHI_CORS_ALLOW_CREDENTIALS", "false").lower() in ("true", "1", "t")
+    CORS_ALLOW_HEADERS: List[str] = ["Content-Type", "Authorization", "X-API-Key"]
 
-    # File Upload Limits
+    # File Upload & Image Safety Limits
     MAX_UPLOAD_SIZE_BYTES: int = 10 * 1024 * 1024  # 10 MB
+    MAX_IMAGE_DIMENSION: int = int(os.getenv("SUSHI_MAX_IMAGE_DIMENSION", "8192"))
+    MAX_IMAGE_PIXELS: int = int(os.getenv("SUSHI_MAX_IMAGE_PIXELS", "25000000"))
     ALLOWED_IMAGE_TYPES: List[str] = ["image/jpeg", "image/png", "image/webp"]
     ALLOWED_IMAGE_EXTENSIONS: List[str] = [".jpg", ".jpeg", ".png", ".webp"]
+
+    # Concurrency, Rate Limiting & Optional API Key Security
+    INFERENCE_MAX_CONCURRENCY: int = max(1, int(os.getenv("SUSHI_INFERENCE_MAX_CONCURRENCY", "2")))
+    RATE_LIMIT_ENABLED: bool = os.getenv("SUSHI_RATE_LIMIT_ENABLED", "true").lower() in ("true", "1", "t")
+    RATE_LIMIT_REQUESTS: int = max(1, int(os.getenv("SUSHI_RATE_LIMIT_REQUESTS", "30")))
+    RATE_LIMIT_WINDOW_SECONDS: int = max(1, int(os.getenv("SUSHI_RATE_LIMIT_WINDOW_SECONDS", "60")))
+    API_KEY: Optional[str] = os.getenv("SUSHI_API_KEY") or None
 
     # Scientific Model Lock Configuration (Phase 1.1)
     MODEL_LOCK_MODE: str = os.getenv("SUSHI_MODEL_LOCK_MODE", "strict").strip().lower()
@@ -177,6 +193,11 @@ class Settings:
         target_path = model_path_override or self.MODEL_PATH
         target_id = active_id_override or self.ACTIVE_MODEL_ID
         registry = self.load_model_registry().get("models", {})
+
+        if self.ENV != "development" and self.MODEL_LOCK_MODE != "strict":
+            raise RuntimeError(
+                "STRICT_LOCK_ERROR: SUSHI_MODEL_LOCK_MODE must be 'strict' in non-development environments."
+            )
 
         if self.MODEL_LOCK_MODE == "strict":
             if target_id not in registry:
