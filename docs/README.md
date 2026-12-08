@@ -1,17 +1,15 @@
 # 📚 SUSHI AI: INDEKS DOKUMENTASI & LAPORAN AUDIT RISET
 
-**Proyek:** Sushi AI — Estimasi Kalori & Makronutrisi Berbasis Citra Menggunakan Deteksi Objek Multi-Tahap (Opsi C)  
-**Arsitektur Dokumen:** Modular Clean Documentation (63 Dokumen Terkatalogisasi)  
-**Arsitektur Dokumen:** Modular Clean Documentation (64 Dokumen Terkatalogisasi)  
-**Terakhir Diperbarui:** 19 November 2026  
-**Status Keseluruhan:** MODEL SOTA E2 STAGE 2 DITETAPKAN (mAP50 96.28%) — TAHAP 5G SPRINT 1-4.1 PASS PENUH — TAHAP 5H E2E FULL PASS (100%) — TAHAP 6 FASE 1 AUDIT PUBLIKASI SELESAI (CONDITIONAL GO OPSI B)  
-**Status Keseluruhan:** MODEL SOTA E2 STAGE 2 DITETAPKAN (mAP50 96.28%) — TAHAP 5G SPRINT 1-4.1 PASS PENUH — TAHAP 5H E2E FULL PASS (100%) — TAHAP 6 FASE 2 BLUEPRINT MANUSKRIP JOUTICA APPROVED-READY (OPSI B)  
+**Proyek:** Sushi AI — Estimasi Kalori & Makronutrisi Berbasis Citra dengan Detektor Terpadu 21 Kelas (**E11-B**)  
+**Arsitektur Dokumen:** Modular Clean Documentation (135 Dokumen Riset + Indeks ini)  
+**Terakhir Diperbarui:** 8 Desember 2026  
+**Model Aktif Terkunci:** `E11_B_hard_negative_200` (`test_internal` mAP50 **96.83%**, dev HN FPR **0/6**) pada `backend/data/sushi_v9_hard_negative_curated/` — Phase 1.1 Hard Negative Remediation (`CONDITIONAL PASS`)  
 
 ---
 
 ## 🧭 Panduan Navigasi Dokumentasi
 
-Seluruh 54 dokumen teknis, audit data, desain dataset, protokol lapangan, laporan eksperimen, dan spesifikasi arsitektur aplikasi dikelompokkan secara modular ke dalam 5 direktori utama:
+Seluruh dokumen teknis, audit data, desain dataset, protokol lapangan, laporan eksperimen, spesifikasi aplikasi web, dan penutupan ilmiah (`07_final_scientific_closure/`) dikelompokkan secara modular ke dalam 7 direktori utama:
 
 ```
 docs/
@@ -82,11 +80,15 @@ docs/
 │   ├── 12_laporan_quality_gate_sprint4_1.md
 │   ├── 13_rencana_final_testing_tahap5h.md
 │   └── 14_laporan_final_pengujian_tahap5h.md
-└── 06_scientific_validation/           # 📁 1 Dokumen Validasi Ilmiah & Kesiapan Publikasi (Tahap 6)
-    └── 01_audit_publication_readiness.md
-└── 06_scientific_validation/           # 📁 2 Dokumen Validasi Ilmiah & Kesiapan Publikasi (Tahap 6)
-    ├── 01_audit_publication_readiness.md
-    └── 02_literature_gap_and_manuscript_blueprint.md
+├── 06_scientific_validation/           # 📁 3 Dokumen Validasi Ilmiah & Penyelarasan Publikasi
+│   ├── 01_audit_publication_readiness.md
+│   ├── 02_literature_gap_and_manuscript_blueprint.md
+│   └── 03_e8_unified21_scientific_alignment_report.md
+└── 07_final_scientific_closure/        # 📁 70 Dokumen Closure Phase 1, Phase 1.1, E10, & E11-B (Aktif)
+    ├── phase_01_model_dataset_lock/
+    ├── phase_01_1_scientific_gap_closure/
+    ├── phase_01_1_gunkan_nori_expansion/
+    └── phase_01_1_e11_hard_negative_remediation/   # Laporan Resmi Model Aktif E11-B & sushi_v9
 ```
 
 ---
@@ -206,6 +208,20 @@ Fokus: Audit bukti ilmiah, keselarasan pertanyaan penelitian, evaluasi kelayakan
 |:--:|---|:---:|---|:---:|
 | 01 | [01_audit_publication_readiness.md](06_scientific_validation/01_audit_publication_readiness.md) | 19 Nov 2026 | Audit Kelayakan Publikasi Ilmiah, Matriks Keterlacakan Bukti, Gap Analysis, Opsi A vs B, dan Rekomendasi JOUTICA. | **CONDITIONAL GO (OPSI B)** |
 | 02 | [02_literature_gap_and_manuscript_blueprint.md](06_scientific_validation/02_literature_gap_and_manuscript_blueprint.md) | 19 Nov 2026 | Tinjauan Literatur 10 Artikel (2023–2026), Koreksi 10 Klaim, Novelty Audit, dan Blueprint Naskah IMRAD JOUTICA. | **BLUEPRINT READY (FASE 3)** |
+| 03 | [03_e8_unified21_scientific_alignment_report.md](06_scientific_validation/03_e8_unified21_scientific_alignment_report.md) | 26 Nov 2026 | Laporan penyelarasan ilmiah model Unified 21-Class E8 sebelum masuk ke Phase 1 / Phase 1.1. | **SUPERSEDED BY E11-B** |
+
+---
+
+## 7. Kelompok 07: Penutupan Ilmiah & Rilis Aktif (`07_final_scientific_closure/`)
+
+Fokus: Audit kebocoran data, penyelarasan kelas `gunkan_nori`, ekspansi data sintetis terkontrol, *hard-negative mining*, dan penguncian model aktif **`E11_B_hard_negative_200`** di atas dataset **`sushi_v9_hard_negative_curated`**.
+
+| Fase / Subdirektori | Dokumen Utama | Status | Ringkasan Hasil |
+|---|---|:---:|---|
+| `phase_01_model_dataset_lock/` | [PHASE_01_FINAL_REPORT.md](07_final_scientific_closure/phase_01_model_dataset_lock/PHASE_01_FINAL_REPORT.md) | **LOCKED** | Pembuktian akar masalah 14 label `gunkan_nori` salah di `test_internal` dan eksperimen E9. |
+| `phase_01_1_scientific_gap_closure/` | [PHASE_01_1_FINAL_REPORT.md](07_final_scientific_closure/phase_01_1_scientific_gap_closure/PHASE_01_1_FINAL_REPORT.md) | **COMPLETED** | Implementasi *strict model lock* SHA-256 pada API & evaluasi per-kelas transparan. |
+| `phase_01_1_gunkan_nori_expansion/` | [GUNKAN_NORI_FINAL_REPORT.md](07_final_scientific_closure/phase_01_1_gunkan_nori_expansion/GUNKAN_NORI_FINAL_REPORT.md) | **COMPLETED** | Pelatihan `E10` (`220` citra sintetis `gunkan_nori`, anchor `5/5`). |
+| **`phase_01_1_e11_hard_negative_remediation/`** | **[E11_FINAL_REPORT.md](07_final_scientific_closure/phase_01_1_e11_hard_negative_remediation/E11_FINAL_REPORT.md)** | **MODEL AKTIF (`CONDITIONAL PASS`)** | **Pelatihan `E11-B` pada `sushi_v9_hard_negative_curated` (`test_internal` mAP50 `96.83%`, dev HN FPR `0/6`, anchor `5/5`).** |
 
 ---
 

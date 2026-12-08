@@ -32,7 +32,7 @@ from ultralytics import YOLO
 from sushi_ai.core.class_mapping import load_canonical_private11_mapping
 from sushi_ai.portion.calorie import BaselineCalorieEstimator
 
-DEFAULT_MODEL_PATH = "runs/sushi/E2_stage2_private11/weights/best.pt"
+DEFAULT_MODEL_PATH = "runs/sushi/E11_B_hard_negative_200/weights/best.pt"
 
 
 def run_baseline_inference(
@@ -102,7 +102,8 @@ def run_baseline_inference(
                 xyxy = boxes.xyxy[i].cpu().numpy().tolist()
                 cls_idx = int(boxes.cls[i].cpu().numpy())
                 conf = float(boxes.conf[i].cpu().numpy())
-                cls_name = canonical_mapping.get(cls_idx, model.names.get(cls_idx, f"unknown_{cls_idx}"))
+                model_names = getattr(model, "names", None) or {}
+                cls_name = model_names.get(cls_idx, canonical_mapping.get(cls_idx, f"unknown_{cls_idx}"))
 
                 raw_detections.append({
                     "bbox": xyxy,
