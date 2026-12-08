@@ -27,7 +27,7 @@ backend/
 │   ├── main.py                         # FastAPI entrypoint, lifespan lock, security headers, Developer Portal
 │   ├── core/
 │   │   ├── config.py                   # Settings dinamis, .env loader, & strict SHA-256 model lock
-│   │   ├── model_registry.json         # Registry resmi checkpoint (E8, E9-*, E10, E11-B)
+│   │   ├── model_registry.json         # Registry resmi & konfigurasi SHA-256 checkpoint aktif E11-B
 │   │   ├── rate_limit.py               # Thread-safe SlidingWindowRateLimiter per IP
 │   │   └── errors.py                   # Global HTTP & unhandled exception handlers (DEBUG-gated details)
 │   ├── routers/
@@ -51,7 +51,7 @@ backend/
 ├── datasets/                           # Dataset analisis ekspansi & hard-negative (E9–E11)
 ├── extracted/sushi_dua_tahap/          # Split Private11 & Public10 (dipakai test API, 5C.1, & baseline 5E/5F)
 ├── reports/e11b_app_evidence/          # Bukti artefak & screenshot uji E11-B
-├── runs/                               # Checkpoints terdaftar (E8..E11-B) & output evaluasi 5E/5F
+├── runs/                               # Checkpoint aktif E11-B, registry checkpoints, baseline_5e, & sensitivity_5f
 ├── scripts/                            # Skrip audit, preparasi dataset, training, & evaluasi
 ├── tests/                              # 11 berkas uji (71 automated tests)
 ├── pyproject.toml                      # Definisi paket Python & console script `sushi-ai`
