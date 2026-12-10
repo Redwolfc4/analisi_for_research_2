@@ -1,0 +1,748 @@
+{
+  "val_full": {
+    "tag": "val_full",
+    "split": "valid",
+    "n_images": 549,
+    "n_unique_sources": 222,
+    "total_instances": 1520,
+    "P": 90.24,
+    "R": 90.85,
+    "F1": 90.54,
+    "mAP50": 92.68,
+    "mAP50_95": 76.8,
+    "n_eval_classes": 21,
+    "per_class": {
+      "hokkigai_surf_clam_nigiri": {
+        "class_id": 0,
+        "instances": 113,
+        "P": 98.2,
+        "R": 90.27,
+        "AP50": 99.16,
+        "AP50_95": 84.93
+      },
+      "capelin_roe_gunkan": {
+        "class_id": 1,
+        "instances": 105,
+        "P": 91.58,
+        "R": 93.27,
+        "AP50": 92.67,
+        "AP50_95": 84.6
+      },
+      "crab_meat_nigiri": {
+        "class_id": 2,
+        "instances": 78,
+        "P": 100.0,
+        "R": 99.72,
+        "AP50": 99.5,
+        "AP50_95": 88.11
+      },
+      "plain_inari": {
+        "class_id": 3,
+        "instances": 64,
+        "P": 92.6,
+        "R": 97.72,
+        "AP50": 98.26,
+        "AP50_95": 87.7
+      },
+      "tako_octopus_nigiri": {
+        "class_id": 4,
+        "instances": 47,
+        "P": 91.25,
+        "R": 93.62,
+        "AP50": 96.65,
+        "AP50_95": 80.0
+      },
+      "salmon_nigiri": {
+        "class_id": 5,
+        "instances": 53,
+        "P": 98.97,
+        "R": 100.0,
+        "AP50": 99.5,
+        "AP50_95": 84.4
+      },
+      "ebi_shrimp_nigiri": {
+        "class_id": 6,
+        "instances": 185,
+        "P": 98.47,
+        "R": 88.65,
+        "AP50": 91.89,
+        "AP50_95": 80.87
+      },
+      "tamago_nigiri_classic": {
+        "class_id": 7,
+        "instances": 13,
+        "P": 92.82,
+        "R": 99.46,
+        "AP50": 99.0,
+        "AP50_95": 93.6
+      },
+      "tilapia_nigiri": {
+        "class_id": 8,
+        "instances": 67,
+        "P": 97.97,
+        "R": 71.64,
+        "AP50": 90.15,
+        "AP50_95": 77.97
+      },
+      "maguro_tuna_nigiri": {
+        "class_id": 9,
+        "instances": 67,
+        "P": 82.41,
+        "R": 98.51,
+        "AP50": 98.95,
+        "AP50_95": 76.01
+      },
+      "aburi_salmon_nigiri": {
+        "class_id": 10,
+        "instances": 23,
+        "P": 62.44,
+        "R": 8.7,
+        "AP50": 63.64,
+        "AP50_95": 52.79
+      },
+      "aburi_salmon_nigiri_mayo": {
+        "class_id": 11,
+        "instances": 11,
+        "P": 30.3,
+        "R": 90.91,
+        "AP50": 35.55,
+        "AP50_95": 31.59
+      },
+      "corn_mayo_gunkan": {
+        "class_id": 12,
+        "instances": 78,
+        "P": 95.47,
+        "R": 100.0,
+        "AP50": 98.52,
+        "AP50_95": 79.76
+      },
+      "gunkan_nori": {
+        "class_id": 13,
+        "instances": 34,
+        "P": 93.73,
+        "R": 87.89,
+        "AP50": 96.82,
+        "AP50_95": 77.43
+      },
+      "kani_nigiri": {
+        "class_id": 14,
+        "instances": 44,
+        "P": 90.97,
+        "R": 97.73,
+        "AP50": 95.06,
+        "AP50_95": 59.5
+      },
+      "kani_salad_inari": {
+        "class_id": 15,
+        "instances": 70,
+        "P": 87.72,
+        "R": 91.43,
+        "AP50": 93.76,
+        "AP50_95": 78.05
+      },
+      "kappa_maki": {
+        "class_id": 16,
+        "instances": 246,
+        "P": 99.59,
+        "R": 98.3,
+        "AP50": 99.48,
+        "AP50_95": 73.53
+      },
+      "tamago_kani_uramaki": {
+        "class_id": 17,
+        "instances": 52,
+        "P": 99.63,
+        "R": 100.0,
+        "AP50": 99.5,
+        "AP50_95": 73.77
+      },
+      "tamago_maki": {
+        "class_id": 18,
+        "instances": 39,
+        "P": 98.77,
+        "R": 100.0,
+        "AP50": 99.5,
+        "AP50_95": 80.92
+      },
+      "tamago_nigiri": {
+        "class_id": 19,
+        "instances": 34,
+        "P": 97.44,
+        "R": 100.0,
+        "AP50": 99.5,
+        "AP50_95": 81.66
+      },
+      "tobiko_gunkan": {
+        "class_id": 20,
+        "instances": 97,
+        "P": 94.82,
+        "R": 100.0,
+        "AP50": 99.18,
+        "AP50_95": 85.69
+      }
+    }
+  },
+  "val_public": {
+    "tag": "val_public",
+    "split": "valid",
+    "n_images": 433,
+    "n_unique_sources": 174,
+    "total_instances": 792,
+    "P": 94.45,
+    "R": 93.27,
+    "F1": 93.86,
+    "mAP50": 96.57,
+    "mAP50_95": 83.82,
+    "n_eval_classes": 10,
+    "per_class": {
+      "hokkigai_surf_clam_nigiri": {
+        "class_id": 0,
+        "instances": 113,
+        "P": 98.22,
+        "R": 90.27,
+        "AP50": 99.16,
+        "AP50_95": 84.93
+      },
+      "capelin_roe_gunkan": {
+        "class_id": 1,
+        "instances": 105,
+        "P": 91.58,
+        "R": 93.24,
+        "AP50": 92.67,
+        "AP50_95": 84.6
+      },
+      "crab_meat_nigiri": {
+        "class_id": 2,
+        "instances": 78,
+        "P": 100.0,
+        "R": 99.7,
+        "AP50": 99.5,
+        "AP50_95": 88.11
+      },
+      "plain_inari": {
+        "class_id": 3,
+        "instances": 64,
+        "P": 92.6,
+        "R": 97.7,
+        "AP50": 98.28,
+        "AP50_95": 87.71
+      },
+      "tako_octopus_nigiri": {
+        "class_id": 4,
+        "instances": 47,
+        "P": 91.28,
+        "R": 93.62,
+        "AP50": 96.65,
+        "AP50_95": 80.0
+      },
+      "salmon_nigiri": {
+        "class_id": 5,
+        "instances": 53,
+        "P": 98.98,
+        "R": 100.0,
+        "AP50": 99.5,
+        "AP50_95": 84.4
+      },
+      "ebi_shrimp_nigiri": {
+        "class_id": 6,
+        "instances": 185,
+        "P": 98.51,
+        "R": 88.65,
+        "AP50": 91.89,
+        "AP50_95": 80.87
+      },
+      "tamago_nigiri_classic": {
+        "class_id": 7,
+        "instances": 13,
+        "P": 92.81,
+        "R": 99.34,
+        "AP50": 99.0,
+        "AP50_95": 93.6
+      },
+      "tilapia_nigiri": {
+        "class_id": 8,
+        "instances": 67,
+        "P": 98.11,
+        "R": 71.64,
+        "AP50": 90.15,
+        "AP50_95": 77.97
+      },
+      "maguro_tuna_nigiri": {
+        "class_id": 9,
+        "instances": 67,
+        "P": 82.44,
+        "R": 98.51,
+        "AP50": 98.95,
+        "AP50_95": 76.01
+      }
+    }
+  },
+  "val_private": {
+    "tag": "val_private",
+    "split": "valid",
+    "n_images": 116,
+    "n_unique_sources": 48,
+    "total_instances": 728,
+    "P": 83.55,
+    "R": 94.74,
+    "F1": 88.79,
+    "mAP50": 89.4,
+    "mAP50_95": 70.62,
+    "n_eval_classes": 11,
+    "per_class": {
+      "aburi_salmon_nigiri": {
+        "class_id": 10,
+        "instances": 23,
+        "P": 60.45,
+        "R": 56.52,
+        "AP50": 64.45,
+        "AP50_95": 53.35
+      },
+      "aburi_salmon_nigiri_mayo": {
+        "class_id": 11,
+        "instances": 11,
+        "P": 29.5,
+        "R": 100.0,
+        "AP50": 35.55,
+        "AP50_95": 31.59
+      },
+      "corn_mayo_gunkan": {
+        "class_id": 12,
+        "instances": 78,
+        "P": 92.64,
+        "R": 100.0,
+        "AP50": 98.52,
+        "AP50_95": 79.76
+      },
+      "gunkan_nori": {
+        "class_id": 13,
+        "instances": 34,
+        "P": 94.41,
+        "R": 94.12,
+        "AP50": 98.71,
+        "AP50_95": 78.83
+      },
+      "kani_nigiri": {
+        "class_id": 14,
+        "instances": 44,
+        "P": 87.84,
+        "R": 97.73,
+        "AP50": 95.06,
+        "AP50_95": 59.5
+      },
+      "kani_salad_inari": {
+        "class_id": 15,
+        "instances": 70,
+        "P": 83.95,
+        "R": 94.29,
+        "AP50": 93.96,
+        "AP50_95": 78.2
+      },
+      "kappa_maki": {
+        "class_id": 16,
+        "instances": 246,
+        "P": 98.79,
+        "R": 99.45,
+        "AP50": 99.48,
+        "AP50_95": 73.52
+      },
+      "tamago_kani_uramaki": {
+        "class_id": 17,
+        "instances": 52,
+        "P": 96.07,
+        "R": 100.0,
+        "AP50": 99.5,
+        "AP50_95": 73.84
+      },
+      "tamago_maki": {
+        "class_id": 18,
+        "instances": 39,
+        "P": 89.72,
+        "R": 100.0,
+        "AP50": 99.5,
+        "AP50_95": 80.92
+      },
+      "tamago_nigiri": {
+        "class_id": 19,
+        "instances": 34,
+        "P": 91.46,
+        "R": 100.0,
+        "AP50": 99.5,
+        "AP50_95": 81.66
+      },
+      "tobiko_gunkan": {
+        "class_id": 20,
+        "instances": 97,
+        "P": 94.18,
+        "R": 100.0,
+        "AP50": 99.18,
+        "AP50_95": 85.69
+      }
+    }
+  },
+  "test_full": {
+    "tag": "test_full",
+    "split": "test_internal",
+    "n_images": 484,
+    "n_unique_sources": 214,
+    "total_instances": 2083,
+    "P": 95.15,
+    "R": 93.96,
+    "F1": 94.55,
+    "mAP50": 96.83,
+    "mAP50_95": 76.29,
+    "n_eval_classes": 20,
+    "per_class": {
+      "hokkigai_surf_clam_nigiri": {
+        "class_id": 0,
+        "instances": 42,
+        "P": 97.93,
+        "R": 100.0,
+        "AP50": 99.5,
+        "AP50_95": 85.72
+      },
+      "capelin_roe_gunkan": {
+        "class_id": 1,
+        "instances": 72,
+        "P": 93.83,
+        "R": 88.89,
+        "AP50": 92.28,
+        "AP50_95": 76.46
+      },
+      "crab_meat_nigiri": {
+        "class_id": 2,
+        "instances": 8,
+        "P": 94.11,
+        "R": 100.0,
+        "AP50": 99.5,
+        "AP50_95": 91.16
+      },
+      "plain_inari": {
+        "class_id": 3,
+        "instances": 75,
+        "P": 83.0,
+        "R": 92.0,
+        "AP50": 91.82,
+        "AP50_95": 68.3
+      },
+      "tako_octopus_nigiri": {
+        "class_id": 4,
+        "instances": 33,
+        "P": 97.03,
+        "R": 87.88,
+        "AP50": 95.1,
+        "AP50_95": 78.71
+      },
+      "salmon_nigiri": {
+        "class_id": 5,
+        "instances": 127,
+        "P": 95.79,
+        "R": 89.76,
+        "AP50": 92.94,
+        "AP50_95": 77.01
+      },
+      "ebi_shrimp_nigiri": {
+        "class_id": 6,
+        "instances": 258,
+        "P": 96.87,
+        "R": 91.09,
+        "AP50": 96.94,
+        "AP50_95": 83.63
+      },
+      "tamago_nigiri_classic": {
+        "class_id": 7,
+        "instances": 8,
+        "P": 96.52,
+        "R": 100.0,
+        "AP50": 99.5,
+        "AP50_95": 91.74
+      },
+      "tilapia_nigiri": {
+        "class_id": 8,
+        "instances": 16,
+        "P": 100.0,
+        "R": 85.6,
+        "AP50": 99.5,
+        "AP50_95": 90.94
+      },
+      "maguro_tuna_nigiri": {
+        "class_id": 9,
+        "instances": 43,
+        "P": 88.59,
+        "R": 100.0,
+        "AP50": 96.44,
+        "AP50_95": 80.22
+      },
+      "aburi_salmon_nigiri": {
+        "class_id": 10,
+        "instances": 125,
+        "P": 88.61,
+        "R": 80.89,
+        "AP50": 92.62,
+        "AP50_95": 59.42
+      },
+      "aburi_salmon_nigiri_mayo": {
+        "class_id": 11,
+        "instances": 69,
+        "P": 94.41,
+        "R": 86.96,
+        "AP50": 93.41,
+        "AP50_95": 62.5
+      },
+      "corn_mayo_gunkan": {
+        "class_id": 12,
+        "instances": 136,
+        "P": 99.65,
+        "R": 98.53,
+        "AP50": 99.49,
+        "AP50_95": 76.46
+      },
+      "kani_nigiri": {
+        "class_id": 14,
+        "instances": 51,
+        "P": 98.0,
+        "R": 96.07,
+        "AP50": 98.19,
+        "AP50_95": 59.89
+      },
+      "kani_salad_inari": {
+        "class_id": 15,
+        "instances": 53,
+        "P": 98.18,
+        "R": 100.0,
+        "AP50": 99.5,
+        "AP50_95": 80.18
+      },
+      "kappa_maki": {
+        "class_id": 16,
+        "instances": 295,
+        "P": 97.18,
+        "R": 98.64,
+        "AP50": 98.79,
+        "AP50_95": 72.25
+      },
+      "tamago_kani_uramaki": {
+        "class_id": 17,
+        "instances": 186,
+        "P": 93.66,
+        "R": 95.7,
+        "AP50": 98.23,
+        "AP50_95": 70.14
+      },
+      "tamago_maki": {
+        "class_id": 18,
+        "instances": 230,
+        "P": 97.96,
+        "R": 95.22,
+        "AP50": 97.1,
+        "AP50_95": 66.62
+      },
+      "tamago_nigiri": {
+        "class_id": 19,
+        "instances": 76,
+        "P": 93.38,
+        "R": 97.37,
+        "AP50": 97.72,
+        "AP50_95": 79.53
+      },
+      "tobiko_gunkan": {
+        "class_id": 20,
+        "instances": 180,
+        "P": 98.27,
+        "R": 94.66,
+        "AP50": 98.01,
+        "AP50_95": 74.97
+      }
+    }
+  },
+  "test_public": {
+    "tag": "test_public",
+    "split": "test_internal",
+    "n_images": 347,
+    "n_unique_sources": 153,
+    "total_instances": 682,
+    "P": 95.0,
+    "R": 93.18,
+    "F1": 94.08,
+    "mAP50": 96.35,
+    "mAP50_95": 82.39,
+    "n_eval_classes": 10,
+    "per_class": {
+      "hokkigai_surf_clam_nigiri": {
+        "class_id": 0,
+        "instances": 42,
+        "P": 98.2,
+        "R": 100.0,
+        "AP50": 99.5,
+        "AP50_95": 85.72
+      },
+      "capelin_roe_gunkan": {
+        "class_id": 1,
+        "instances": 72,
+        "P": 95.43,
+        "R": 88.89,
+        "AP50": 92.28,
+        "AP50_95": 76.46
+      },
+      "crab_meat_nigiri": {
+        "class_id": 2,
+        "instances": 8,
+        "P": 94.78,
+        "R": 100.0,
+        "AP50": 99.5,
+        "AP50_95": 91.16
+      },
+      "plain_inari": {
+        "class_id": 3,
+        "instances": 75,
+        "P": 83.53,
+        "R": 92.0,
+        "AP50": 91.82,
+        "AP50_95": 68.3
+      },
+      "tako_octopus_nigiri": {
+        "class_id": 4,
+        "instances": 33,
+        "P": 97.72,
+        "R": 87.88,
+        "AP50": 95.1,
+        "AP50_95": 78.71
+      },
+      "salmon_nigiri": {
+        "class_id": 5,
+        "instances": 127,
+        "P": 95.78,
+        "R": 89.44,
+        "AP50": 92.94,
+        "AP50_95": 77.01
+      },
+      "ebi_shrimp_nigiri": {
+        "class_id": 6,
+        "instances": 258,
+        "P": 97.49,
+        "R": 90.7,
+        "AP50": 96.95,
+        "AP50_95": 83.63
+      },
+      "tamago_nigiri_classic": {
+        "class_id": 7,
+        "instances": 8,
+        "P": 98.32,
+        "R": 100.0,
+        "AP50": 99.5,
+        "AP50_95": 91.74
+      },
+      "tilapia_nigiri": {
+        "class_id": 8,
+        "instances": 16,
+        "P": 100.0,
+        "R": 82.91,
+        "AP50": 99.5,
+        "AP50_95": 90.94
+      },
+      "maguro_tuna_nigiri": {
+        "class_id": 9,
+        "instances": 43,
+        "P": 88.71,
+        "R": 100.0,
+        "AP50": 96.44,
+        "AP50_95": 80.24
+      }
+    }
+  },
+  "test_private": {
+    "tag": "test_private",
+    "split": "test_internal",
+    "n_images": 137,
+    "n_unique_sources": 61,
+    "total_instances": 1401,
+    "P": 95.79,
+    "R": 94.46,
+    "F1": 95.12,
+    "mAP50": 97.31,
+    "mAP50_95": 70.19,
+    "n_eval_classes": 10,
+    "per_class": {
+      "aburi_salmon_nigiri": {
+        "class_id": 10,
+        "instances": 125,
+        "P": 88.65,
+        "R": 81.27,
+        "AP50": 92.62,
+        "AP50_95": 59.42
+      },
+      "aburi_salmon_nigiri_mayo": {
+        "class_id": 11,
+        "instances": 69,
+        "P": 94.15,
+        "R": 86.96,
+        "AP50": 93.44,
+        "AP50_95": 62.52
+      },
+      "corn_mayo_gunkan": {
+        "class_id": 12,
+        "instances": 136,
+        "P": 99.26,
+        "R": 98.54,
+        "AP50": 99.49,
+        "AP50_95": 76.46
+      },
+      "kani_nigiri": {
+        "class_id": 14,
+        "instances": 51,
+        "P": 97.83,
+        "R": 96.08,
+        "AP50": 98.19,
+        "AP50_95": 59.89
+      },
+      "kani_salad_inari": {
+        "class_id": 15,
+        "instances": 53,
+        "P": 98.07,
+        "R": 100.0,
+        "AP50": 99.5,
+        "AP50_95": 80.18
+      },
+      "kappa_maki": {
+        "class_id": 16,
+        "instances": 295,
+        "P": 97.11,
+        "R": 98.64,
+        "AP50": 98.79,
+        "AP50_95": 72.25
+      },
+      "tamago_kani_uramaki": {
+        "class_id": 17,
+        "instances": 186,
+        "P": 93.45,
+        "R": 95.7,
+        "AP50": 98.23,
+        "AP50_95": 70.14
+      },
+      "tamago_maki": {
+        "class_id": 18,
+        "instances": 230,
+        "P": 97.78,
+        "R": 95.22,
+        "AP50": 97.1,
+        "AP50_95": 66.57
+      },
+      "tamago_nigiri": {
+        "class_id": 19,
+        "instances": 76,
+        "P": 93.31,
+        "R": 97.37,
+        "AP50": 97.72,
+        "AP50_95": 79.53
+      },
+      "tobiko_gunkan": {
+        "class_id": 20,
+        "instances": 180,
+        "P": 98.27,
+        "R": 94.84,
+        "AP50": 98.01,
+        "AP50_95": 74.98
+      }
+    }
+  }
+}

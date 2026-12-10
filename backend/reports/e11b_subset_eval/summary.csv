@@ -1,0 +1,7 @@
+subset,split,n_images,n_unique_sources,total_instances,n_eval_classes,P,R,F1,mAP50,mAP50_95
+val_full,valid,549,222,1520,21,90.24,90.85,90.54,92.68,76.8
+val_public,valid,433,174,792,10,94.45,93.27,93.86,96.57,83.82
+val_private,valid,116,48,728,11,83.55,94.74,88.79,89.4,70.62
+test_full,test_internal,484,214,2083,20,95.15,93.96,94.55,96.83,76.29
+test_public,test_internal,347,153,682,10,95.0,93.18,94.08,96.35,82.39
+test_private,test_internal,137,61,1401,10,95.79,94.46,95.12,97.31,70.19
