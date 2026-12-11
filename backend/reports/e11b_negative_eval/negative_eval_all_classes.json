@@ -1,0 +1,715 @@
+{
+  "dev": {
+    "folder": "/run/media/salahudin/New Volume/github/analisi_for_research_2/backend/data/sushi_v9_hard_negative_curated/hard_negative_dev",
+    "n_images": 6,
+    "filenames": [
+      "real_hn_0002.jpg",
+      "real_hn_0003.jpg",
+      "real_hn_0005.jpg",
+      "real_hn_0007.jpg",
+      "real_hn_0011.jpg",
+      "real_hn_0024.jpg"
+    ],
+    "thresholds": {
+      "0.25": {
+        "images_with_fp": 0,
+        "total_detections": 0,
+        "class_counts": {},
+        "per_image": [
+          {
+            "filename": "real_hn_0002.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_hn_0003.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_hn_0005.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_hn_0007.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_hn_0011.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_hn_0024.jpg",
+            "n_detections": 0,
+            "detections": []
+          }
+        ]
+      },
+      "0.3": {
+        "images_with_fp": 0,
+        "total_detections": 0,
+        "class_counts": {},
+        "per_image": [
+          {
+            "filename": "real_hn_0002.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_hn_0003.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_hn_0005.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_hn_0007.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_hn_0011.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_hn_0024.jpg",
+            "n_detections": 0,
+            "detections": []
+          }
+        ]
+      }
+    }
+  },
+  "historical": {
+    "folder": "/run/media/salahudin/New Volume/github/analisi_for_research_2/backend/data/sushi_v9_hard_negative_curated/test_hard_negative_historical",
+    "n_images": 15,
+    "filenames": [
+      "real_0001.jpg",
+      "real_0002.jpg",
+      "real_0003.jpg",
+      "real_0004.jpg",
+      "real_0005.jpg",
+      "real_0006.jpg",
+      "real_0007.jpg",
+      "real_0008.jpg",
+      "real_0009.jpg",
+      "real_0010.jpg",
+      "real_0011.jpg",
+      "real_0012.jpg",
+      "real_0013.jpg",
+      "real_0014.jpg",
+      "real_0015.jpg"
+    ],
+    "thresholds": {
+      "0.25": {
+        "images_with_fp": 7,
+        "total_detections": 7,
+        "class_counts": {
+          "gunkan_nori": 7
+        },
+        "per_image": [
+          {
+            "filename": "real_0001.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.8245,
+                "bbox": [
+                  289.62,
+                  408.99,
+                  630.07,
+                  695.43
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_0002.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.5661,
+                "bbox": [
+                  1744.95,
+                  576.83,
+                  2560.0,
+                  1920.0
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_0003.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_0004.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_0005.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_0006.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_0007.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_0008.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_0009.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.8906,
+                "bbox": [
+                  1456.56,
+                  855.68,
+                  2869.94,
+                  2053.32
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_0010.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.8325,
+                "bbox": [
+                  1486.61,
+                  1015.72,
+                  2639.13,
+                  2212.11
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_0011.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_0012.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.6786,
+                "bbox": [
+                  617.85,
+                  269.28,
+                  869.2,
+                  624.08
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_0013.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_0014.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.7998,
+                "bbox": [
+                  182.19,
+                  90.04,
+                  382.88,
+                  357.16
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_0015.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.4001,
+                "bbox": [
+                  146.53,
+                  916.9,
+                  507.16,
+                  1296.0
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "0.3": {
+        "images_with_fp": 7,
+        "total_detections": 7,
+        "class_counts": {
+          "gunkan_nori": 7
+        },
+        "per_image": [
+          {
+            "filename": "real_0001.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.8245,
+                "bbox": [
+                  289.62,
+                  408.99,
+                  630.07,
+                  695.43
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_0002.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.5661,
+                "bbox": [
+                  1744.95,
+                  576.83,
+                  2560.0,
+                  1920.0
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_0003.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_0004.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_0005.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_0006.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_0007.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_0008.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_0009.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.8906,
+                "bbox": [
+                  1456.56,
+                  855.68,
+                  2869.94,
+                  2053.32
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_0010.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.8325,
+                "bbox": [
+                  1486.61,
+                  1015.72,
+                  2639.13,
+                  2212.11
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_0011.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_0012.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.6786,
+                "bbox": [
+                  617.85,
+                  269.28,
+                  869.2,
+                  624.08
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_0013.jpg",
+            "n_detections": 0,
+            "detections": []
+          },
+          {
+            "filename": "real_0014.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.7998,
+                "bbox": [
+                  182.19,
+                  90.04,
+                  382.88,
+                  357.16
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_0015.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.4001,
+                "bbox": [
+                  146.53,
+                  916.9,
+                  507.16,
+                  1296.0
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "fresh": {
+    "folder": "/run/media/salahudin/New Volume/github/analisi_for_research_2/backend/data/sushi_v9_hard_negative_curated/test_hard_negative_fresh",
+    "n_images": 6,
+    "filenames": [
+      "real_hn_0001.jpg",
+      "real_hn_0006.jpg",
+      "real_hn_0008.jpg",
+      "real_hn_0023.jpg",
+      "real_hn_0025.jpg",
+      "real_hn_0026.jpg"
+    ],
+    "thresholds": {
+      "0.25": {
+        "images_with_fp": 5,
+        "total_detections": 6,
+        "class_counts": {
+          "gunkan_nori": 3,
+          "tobiko_gunkan": 1,
+          "capelin_roe_gunkan": 1,
+          "plain_inari": 1
+        },
+        "per_image": [
+          {
+            "filename": "real_hn_0001.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.4143,
+                "bbox": [
+                  260.64,
+                  882.99,
+                  1337.22,
+                  2582.18
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_hn_0006.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.7703,
+                "bbox": [
+                  245.0,
+                  168.44,
+                  552.64,
+                  515.37
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_hn_0008.jpg",
+            "n_detections": 2,
+            "detections": [
+              {
+                "class_id_0based": 20,
+                "class_num_1based": 21,
+                "class_name": "tobiko_gunkan",
+                "confidence": 0.5461,
+                "bbox": [
+                  900.55,
+                  349.26,
+                  1585.65,
+                  1226.28
+                ]
+              },
+              {
+                "class_id_0based": 1,
+                "class_num_1based": 2,
+                "class_name": "capelin_roe_gunkan",
+                "confidence": 0.4264,
+                "bbox": [
+                  3080.61,
+                  297.9,
+                  3255.0,
+                  1076.88
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_hn_0023.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.8333,
+                "bbox": [
+                  504.4,
+                  524.9,
+                  1876.88,
+                  2439.09
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_hn_0025.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 3,
+                "class_num_1based": 4,
+                "class_name": "plain_inari",
+                "confidence": 0.4002,
+                "bbox": [
+                  2824.83,
+                  1490.29,
+                  4017.03,
+                  2207.94
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_hn_0026.jpg",
+            "n_detections": 0,
+            "detections": []
+          }
+        ]
+      },
+      "0.3": {
+        "images_with_fp": 5,
+        "total_detections": 6,
+        "class_counts": {
+          "gunkan_nori": 3,
+          "tobiko_gunkan": 1,
+          "capelin_roe_gunkan": 1,
+          "plain_inari": 1
+        },
+        "per_image": [
+          {
+            "filename": "real_hn_0001.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.4143,
+                "bbox": [
+                  260.64,
+                  882.99,
+                  1337.22,
+                  2582.18
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_hn_0006.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.7703,
+                "bbox": [
+                  245.0,
+                  168.44,
+                  552.64,
+                  515.37
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_hn_0008.jpg",
+            "n_detections": 2,
+            "detections": [
+              {
+                "class_id_0based": 20,
+                "class_num_1based": 21,
+                "class_name": "tobiko_gunkan",
+                "confidence": 0.5461,
+                "bbox": [
+                  900.55,
+                  349.26,
+                  1585.65,
+                  1226.28
+                ]
+              },
+              {
+                "class_id_0based": 1,
+                "class_num_1based": 2,
+                "class_name": "capelin_roe_gunkan",
+                "confidence": 0.4264,
+                "bbox": [
+                  3080.61,
+                  297.9,
+                  3255.0,
+                  1076.88
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_hn_0023.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 13,
+                "class_num_1based": 14,
+                "class_name": "gunkan_nori",
+                "confidence": 0.8333,
+                "bbox": [
+                  504.4,
+                  524.9,
+                  1876.88,
+                  2439.09
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_hn_0025.jpg",
+            "n_detections": 1,
+            "detections": [
+              {
+                "class_id_0based": 3,
+                "class_num_1based": 4,
+                "class_name": "plain_inari",
+                "confidence": 0.4002,
+                "bbox": [
+                  2824.83,
+                  1490.29,
+                  4017.03,
+                  2207.94
+                ]
+              }
+            ]
+          },
+          {
+            "filename": "real_hn_0026.jpg",
+            "n_detections": 0,
+            "detections": []
+          }
+        ]
+      }
+    }
+  }
+}

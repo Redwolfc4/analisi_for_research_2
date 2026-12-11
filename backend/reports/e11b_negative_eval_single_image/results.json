@@ -1,0 +1,2699 @@
+{
+ "real_hn_0002.jpg": {
+  "set": "dev",
+  "direct_0.25": [],
+  "direct_0.3": [],
+  "size": [
+   2432,
+   3648
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "adaptive_sensitivity_tta",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.219
+    ],
+    [
+     9,
+     "tilapia_nigiri",
+     0.1628
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 56.0,
+    "total_estimated_kcal": 73.05,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "adaptive_sensitivity_tta",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.219
+    ],
+    [
+     9,
+     "tilapia_nigiri",
+     0.1628
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 56.0,
+    "total_estimated_kcal": 73.05,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_hn_0003.jpg": {
+  "set": "dev",
+  "direct_0.25": [],
+  "direct_0.3": [],
+  "size": [
+   2448,
+   3264
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_hn_0005.jpg": {
+  "set": "dev",
+  "direct_0.25": [],
+  "direct_0.3": [],
+  "size": [
+   716,
+   1024
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "tiled_multi_scale",
+   "dets": [
+    [
+     21,
+     "tobiko_gunkan",
+     0.6472
+    ],
+    [
+     21,
+     "tobiko_gunkan",
+     0.1322
+    ],
+    [
+     21,
+     "tobiko_gunkan",
+     0.1259
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 3,
+    "total_estimated_weight_g": 108.0,
+    "total_estimated_kcal": 156.27,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "tiled_multi_scale",
+   "dets": [
+    [
+     21,
+     "tobiko_gunkan",
+     0.6472
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 36.0,
+    "total_estimated_kcal": 52.09,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_hn_0007.jpg": {
+  "set": "dev",
+  "direct_0.25": [],
+  "direct_0.3": [],
+  "size": [
+   2304,
+   3072
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "tiled_multi_scale",
+   "dets": [
+    [
+     10,
+     "maguro_tuna_nigiri",
+     0.3897
+    ],
+    [
+     14,
+     "gunkan_nori",
+     0.3588
+    ],
+    [
+     10,
+     "maguro_tuna_nigiri",
+     0.1388
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 3,
+    "total_estimated_weight_g": 90.0,
+    "total_estimated_kcal": 116.13,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "tiled_multi_scale",
+   "dets": [
+    [
+     10,
+     "maguro_tuna_nigiri",
+     0.3897
+    ],
+    [
+     14,
+     "gunkan_nori",
+     0.3588
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 56.0,
+    "total_estimated_kcal": 74.87,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_hn_0011.jpg": {
+  "set": "dev",
+  "direct_0.25": [],
+  "direct_0.3": [],
+  "size": [
+   1858,
+   2690
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_hn_0024.jpg": {
+  "set": "dev",
+  "direct_0.25": [],
+  "direct_0.3": [],
+  "size": [
+   3456,
+   4608
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "adaptive_sensitivity_tta",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.535
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "adaptive_sensitivity_tta",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.535
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_0001.jpg": {
+  "set": "historical",
+  "direct_0.25": [
+   [
+    14,
+    "gunkan_nori",
+    0.8431
+   ]
+  ],
+  "direct_0.3": [
+   [
+    14,
+    "gunkan_nori",
+    0.8431
+   ]
+  ],
+  "size": [
+   768,
+   1024
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8431
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8431
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8431
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8431
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_0002.jpg": {
+  "set": "historical",
+  "direct_0.25": [
+   [
+    14,
+    "gunkan_nori",
+    0.3441
+   ]
+  ],
+  "direct_0.3": [
+   [
+    14,
+    "gunkan_nori",
+    0.3441
+   ]
+  ],
+  "size": [
+   1920,
+   2560
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.3441
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.3441
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.3441
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.3441
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_0003.jpg": {
+  "set": "historical",
+  "direct_0.25": [],
+  "direct_0.3": [],
+  "size": [
+   771,
+   1157
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "tiled_multi_scale",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.7271
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "tiled_multi_scale",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.7271
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_0004.jpg": {
+  "set": "historical",
+  "direct_0.25": [
+   [
+    4,
+    "plain_inari",
+    0.486
+   ]
+  ],
+  "direct_0.3": [
+   [
+    4,
+    "plain_inari",
+    0.486
+   ]
+  ],
+  "size": [
+   1200,
+   1600
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     4,
+     "plain_inari",
+     0.486
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 42.0,
+    "total_estimated_kcal": 79.8,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     4,
+     "plain_inari",
+     0.486
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 42.0,
+    "total_estimated_kcal": 79.8,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     4,
+     "plain_inari",
+     0.486
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 42.0,
+    "total_estimated_kcal": 79.8,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     4,
+     "plain_inari",
+     0.486
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 42.0,
+    "total_estimated_kcal": 79.8,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_0005.jpg": {
+  "set": "historical",
+  "direct_0.25": [],
+  "direct_0.3": [],
+  "size": [
+   2100,
+   2800
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_0006.jpg": {
+  "set": "historical",
+  "direct_0.25": [],
+  "direct_0.3": [],
+  "size": [
+   533,
+   800
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "tiled_multi_scale",
+   "dets": [
+    [
+     4,
+     "plain_inari",
+     0.1489
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 42.0,
+    "total_estimated_kcal": 79.8,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_0007.jpg": {
+  "set": "historical",
+  "direct_0.25": [],
+  "direct_0.3": [],
+  "size": [
+   1936,
+   2592
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "tiled_multi_scale",
+   "dets": [
+    [
+     10,
+     "maguro_tuna_nigiri",
+     0.6452
+    ],
+    [
+     10,
+     "maguro_tuna_nigiri",
+     0.412
+    ],
+    [
+     10,
+     "maguro_tuna_nigiri",
+     0.2508
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 3,
+    "total_estimated_weight_g": 102.0,
+    "total_estimated_kcal": 123.78,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "tiled_multi_scale",
+   "dets": [
+    [
+     10,
+     "maguro_tuna_nigiri",
+     0.6452
+    ],
+    [
+     10,
+     "maguro_tuna_nigiri",
+     0.412
+    ],
+    [
+     10,
+     "maguro_tuna_nigiri",
+     0.2508
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 3,
+    "total_estimated_weight_g": 102.0,
+    "total_estimated_kcal": 123.78,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_0008.jpg": {
+  "set": "historical",
+  "direct_0.25": [],
+  "direct_0.3": [],
+  "size": [
+   3024,
+   4032
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "adaptive_sensitivity_tta",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8875
+    ],
+    [
+     14,
+     "gunkan_nori",
+     0.2475
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 44.0,
+    "total_estimated_kcal": 67.22,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "adaptive_sensitivity_tta",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8875
+    ],
+    [
+     14,
+     "gunkan_nori",
+     0.2475
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 44.0,
+    "total_estimated_kcal": 67.22,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_0009.jpg": {
+  "set": "historical",
+  "direct_0.25": [
+   [
+    14,
+    "gunkan_nori",
+    0.8974
+   ]
+  ],
+  "direct_0.3": [
+   [
+    14,
+    "gunkan_nori",
+    0.8974
+   ]
+  ],
+  "size": [
+   3024,
+   4032
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8974
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8974
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8974
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8974
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_0010.jpg": {
+  "set": "historical",
+  "direct_0.25": [
+   [
+    14,
+    "gunkan_nori",
+    0.8146
+   ]
+  ],
+  "direct_0.3": [
+   [
+    14,
+    "gunkan_nori",
+    0.8146
+   ]
+  ],
+  "size": [
+   3024,
+   4032
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8146
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8146
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8146
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8146
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_0011.jpg": {
+  "set": "historical",
+  "direct_0.25": [],
+  "direct_0.3": [],
+  "size": [
+   686,
+   1024
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_0012.jpg": {
+  "set": "historical",
+  "direct_0.25": [
+   [
+    14,
+    "gunkan_nori",
+    0.6271
+   ]
+  ],
+  "direct_0.3": [
+   [
+    14,
+    "gunkan_nori",
+    0.6271
+   ]
+  ],
+  "size": [
+   686,
+   1024
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.6271
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.6271
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.6271
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.6271
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_0013.jpg": {
+  "set": "historical",
+  "direct_0.25": [],
+  "direct_0.3": [],
+  "size": [
+   686,
+   1024
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "tiled_multi_scale",
+   "dets": [
+    [
+     6,
+     "salmon_nigiri",
+     0.2656
+    ],
+    [
+     6,
+     "salmon_nigiri",
+     0.2132
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 68.0,
+    "total_estimated_kcal": 110.24,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "tiled_multi_scale",
+   "dets": [
+    [
+     6,
+     "salmon_nigiri",
+     0.2656
+    ],
+    [
+     6,
+     "salmon_nigiri",
+     0.2132
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 68.0,
+    "total_estimated_kcal": 110.24,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_0014.jpg": {
+  "set": "historical",
+  "direct_0.25": [
+   [
+    14,
+    "gunkan_nori",
+    0.8115
+   ]
+  ],
+  "direct_0.3": [
+   [
+    14,
+    "gunkan_nori",
+    0.8115
+   ]
+  ],
+  "size": [
+   375,
+   500
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8115
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "auto_scale_lanczos",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8144
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8115
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "auto_scale_lanczos",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8144
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_0015.jpg": {
+  "set": "historical",
+  "direct_0.25": [],
+  "direct_0.3": [],
+  "size": [
+   1296,
+   1936
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "adaptive_sensitivity_tta",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.236
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "adaptive_sensitivity_tta",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.236
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_hn_0001.jpg": {
+  "set": "fresh",
+  "direct_0.25": [
+   [
+    14,
+    "gunkan_nori",
+    0.4322
+   ]
+  ],
+  "direct_0.3": [
+   [
+    14,
+    "gunkan_nori",
+    0.4322
+   ]
+  ],
+  "size": [
+   2592,
+   1936
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.4322
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.4322
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.4322
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.4322
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_hn_0006.jpg": {
+  "set": "fresh",
+  "direct_0.25": [
+   [
+    14,
+    "gunkan_nori",
+    0.7552
+   ]
+  ],
+  "direct_0.3": [
+   [
+    14,
+    "gunkan_nori",
+    0.7552
+   ]
+  ],
+  "size": [
+   532,
+   800
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.7552
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.7552
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.7552
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.7552
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 1,
+    "total_estimated_weight_g": 22.0,
+    "total_estimated_kcal": 33.61,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_hn_0008.jpg": {
+  "set": "fresh",
+  "direct_0.25": [
+   [
+    21,
+    "tobiko_gunkan",
+    0.5265
+   ],
+   [
+    2,
+    "capelin_roe_gunkan",
+    0.4378
+   ]
+  ],
+  "direct_0.3": [
+   [
+    21,
+    "tobiko_gunkan",
+    0.5265
+   ],
+   [
+    2,
+    "capelin_roe_gunkan",
+    0.4378
+   ]
+  ],
+  "size": [
+   1716,
+   3255
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     21,
+     "tobiko_gunkan",
+     0.5265
+    ],
+    [
+     2,
+     "capelin_roe_gunkan",
+     0.4378
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 72.0,
+    "total_estimated_kcal": 104.18,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     21,
+     "tobiko_gunkan",
+     0.5265
+    ],
+    [
+     2,
+     "capelin_roe_gunkan",
+     0.4378
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 72.0,
+    "total_estimated_kcal": 104.18,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     21,
+     "tobiko_gunkan",
+     0.5265
+    ],
+    [
+     2,
+     "capelin_roe_gunkan",
+     0.4378
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 72.0,
+    "total_estimated_kcal": 104.18,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     21,
+     "tobiko_gunkan",
+     0.5265
+    ],
+    [
+     2,
+     "capelin_roe_gunkan",
+     0.4378
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 72.0,
+    "total_estimated_kcal": 104.18,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_hn_0023.jpg": {
+  "set": "fresh",
+  "direct_0.25": [
+   [
+    14,
+    "gunkan_nori",
+    0.8467
+   ],
+   [
+    14,
+    "gunkan_nori",
+    0.3037
+   ]
+  ],
+  "direct_0.3": [
+   [
+    14,
+    "gunkan_nori",
+    0.8467
+   ],
+   [
+    14,
+    "gunkan_nori",
+    0.3037
+   ]
+  ],
+  "size": [
+   3024,
+   4032
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8467
+    ],
+    [
+     14,
+     "gunkan_nori",
+     0.3037
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 44.0,
+    "total_estimated_kcal": 67.22,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8467
+    ],
+    [
+     14,
+     "gunkan_nori",
+     0.3037
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 44.0,
+    "total_estimated_kcal": 67.22,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8467
+    ],
+    [
+     14,
+     "gunkan_nori",
+     0.3037
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 44.0,
+    "total_estimated_kcal": 67.22,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     14,
+     "gunkan_nori",
+     0.8467
+    ],
+    [
+     14,
+     "gunkan_nori",
+     0.3037
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 44.0,
+    "total_estimated_kcal": 67.22,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_hn_0025.jpg": {
+  "set": "fresh",
+  "direct_0.25": [
+   [
+    9,
+    "tilapia_nigiri",
+    0.4854
+   ],
+   [
+    4,
+    "plain_inari",
+    0.3751
+   ],
+   [
+    9,
+    "tilapia_nigiri",
+    0.2705
+   ]
+  ],
+  "direct_0.3": [
+   [
+    9,
+    "tilapia_nigiri",
+    0.4854
+   ],
+   [
+    4,
+    "plain_inari",
+    0.3751
+   ]
+  ],
+  "size": [
+   3468,
+   4624
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     9,
+     "tilapia_nigiri",
+     0.4854
+    ],
+    [
+     4,
+     "plain_inari",
+     0.3751
+    ],
+    [
+     9,
+     "tilapia_nigiri",
+     0.2705
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 3,
+    "total_estimated_weight_g": 110.0,
+    "total_estimated_kcal": 158.68,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     9,
+     "tilapia_nigiri",
+     0.4854
+    ],
+    [
+     4,
+     "plain_inari",
+     0.3751
+    ],
+    [
+     9,
+     "tilapia_nigiri",
+     0.2705
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 3,
+    "total_estimated_weight_g": 110.0,
+    "total_estimated_kcal": 158.68,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [
+    [
+     9,
+     "tilapia_nigiri",
+     0.4854
+    ],
+    [
+     4,
+     "plain_inari",
+     0.3751
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 76.0,
+    "total_estimated_kcal": 119.24,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [
+    [
+     9,
+     "tilapia_nigiri",
+     0.4854
+    ],
+    [
+     4,
+     "plain_inari",
+     0.3751
+    ]
+   ],
+   "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_weight_g": 76.0,
+    "total_estimated_kcal": 119.24,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ },
+ "real_hn_0026.jpg": {
+  "set": "fresh",
+  "direct_0.25": [],
+  "direct_0.3": [],
+  "size": [
+   1024,
+   576
+  ],
+  "app_0.25_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.25_auto1": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto0": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  },
+  "app_0.3_auto1": {
+   "strategy": "direct",
+   "dets": [],
+   "summary": {
+    "total_pieces_detected": 0,
+    "total_estimated_weight_g": 0.0,
+    "total_estimated_kcal": 0.0,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": false,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+   }
+  }
+ }
+}

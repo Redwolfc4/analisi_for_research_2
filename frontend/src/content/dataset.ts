@@ -173,7 +173,7 @@ export const PRIVATE11_CLASSES: SushiClassItem[] = [
 export const PUBLIC10_COMPONENTS = [
   { name: "salmon", role: "Topping Ikan", energyDensity100g: 208, source: "USDA FDC 175167" },
   { name: "tuna", role: "Topping Ikan", energyDensity100g: 144, source: "USDA FDC 175168" },
-  { name: "prawn", role: "Topping Seafood", energyDensity100g: 99, source: "USDA FDC 175179" },
+  { name: "prawn", role: "Topping Seafood", energyDensity100g: 99, source: "USDA FDC 175180" },
   { name: "tamago", role: "Topping Telur", energyDensity100g: 154, source: "USDA FDC 172185" },
   { name: "unagi", role: "Topping Belut", energyDensity100g: 255, source: "MEXT Japan 10234" },
   { name: "nori", role: "Rumput Laut", energyDensity100g: 297, source: "MEXT Japan 09004" },

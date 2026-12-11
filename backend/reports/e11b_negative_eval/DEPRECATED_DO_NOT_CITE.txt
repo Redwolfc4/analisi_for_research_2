@@ -1,0 +1,10 @@
+DEPRECATED — DO NOT CITE
+
+The files in this directory (`eval_negatives_all_classes.py`, `negative_detections.csv`,
+`negative_eval_all_classes.json`) used Ultralytics batch inference (`source=imgs`) with
+default NMS `iou=0.7`, which alters letterbox padding across mixed-resolution images and
+shifts confidence scores relative to single-image application inference (`iou=0.55`).
+
+Use the authoritative single-image and application-pipeline results in:
+  backend/reports/e11b_negative_eval_single_image/
+

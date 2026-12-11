@@ -10,7 +10,7 @@ export const DEFAULT_ANALYSIS_PARAMETERS: AnalysisParameters = {
   iouThresh: 0.55,
   containmentThresh: 0.4,
   baselineMethod: "B2",
-  autoMode: true,
+  autoMode: false,
 };
 
 export const PARAMETER_BOUNDS = {

@@ -1,0 +1,4118 @@
+{
+ "summary": {
+  "train_class11": {
+   "n_sharp": 74,
+   "above_0_15": 15
+  },
+  "train_class12": {
+   "n_sharp": 54,
+   "above_0_15": 53
+  },
+  "valid_class11": {
+   "n_sharp": 11,
+   "above_0_15": 11
+  },
+  "valid_class12": {
+   "n_sharp": 6,
+   "above_0_15": 5
+  },
+  "test_internal_class11": {
+   "n_sharp": 57,
+   "above_0_15": 0
+  },
+  "test_internal_class12": {
+   "n_sharp": 33,
+   "above_0_15": 33
+  }
+ },
+ "rows": [
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0024_jpg.rf.38ef9b4bce06639e30aad875ad5217c5.txt",
+   "class_1based": 12,
+   "sharpness": 17.91,
+   "mayo_share": 0.1869
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0025_jpg.rf.b1a38e9079746a2847c26ba5c9970bac.txt",
+   "class_1based": 12,
+   "sharpness": 18.41,
+   "mayo_share": 0.2041
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0025_jpg.rf.c4b44ede98fe550af763efa998bdc5bd.txt",
+   "class_1based": 12,
+   "sharpness": 2.07,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0025_jpg.rf.cbf2ea922e0c6814d27eb257c3787bc7.txt",
+   "class_1based": 12,
+   "sharpness": 10.58,
+   "mayo_share": 0.156
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0026_jpg.rf.4567f74aac321f40bd2da77024aaf932.txt",
+   "class_1based": 12,
+   "sharpness": 2.65,
+   "mayo_share": 0.0213
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0026_jpg.rf.9fd86e2b8e1772197bb13d1e3c64b437.txt",
+   "class_1based": 12,
+   "sharpness": 18.5,
+   "mayo_share": 0.1902
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0026_jpg.rf.b798ad237c8b86a793530fbb21a32e3a.txt",
+   "class_1based": 12,
+   "sharpness": 2.47,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0027_jpg.rf.1ef1cb56ba9e333f2780670ced8b7d0e.txt",
+   "class_1based": 11,
+   "sharpness": 2.94,
+   "mayo_share": 0.1356
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0027_jpg.rf.71f19f543ccef9174d9259ec207ba255.txt",
+   "class_1based": 11,
+   "sharpness": 16.21,
+   "mayo_share": 0.2168
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0027_jpg.rf.c893f2513d79356277b3514000d8e397.txt",
+   "class_1based": 11,
+   "sharpness": 2.44,
+   "mayo_share": 0.0138
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0028_jpg.rf.28cb40f9112e546309b6f2366c0b3180.txt",
+   "class_1based": 11,
+   "sharpness": 15.41,
+   "mayo_share": 0.2042
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0028_jpg.rf.bbe20b61857380d7966fa05ddb0e280f.txt",
+   "class_1based": 11,
+   "sharpness": 2.65,
+   "mayo_share": 0.0317
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0028_jpg.rf.d6128cdd6a6705f25fd46dc7234f89c3.txt",
+   "class_1based": 11,
+   "sharpness": 2.5,
+   "mayo_share": 0.0006
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0029_jpg.rf.871bfbd983d7618f685247b68a737071.txt",
+   "class_1based": 12,
+   "sharpness": 2.16,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0029_jpg.rf.8fa7be07f0d09b5da6b83758ad10557a.txt",
+   "class_1based": 12,
+   "sharpness": 2.11,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0029_jpg.rf.a27f5c3949af962b650f58467f7d38e7.txt",
+   "class_1based": 12,
+   "sharpness": 16.71,
+   "mayo_share": 0.1729
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0030_jpg.rf.34141c454a2dd1c96e5b27a91091201a.txt",
+   "class_1based": 12,
+   "sharpness": 3.85,
+   "mayo_share": 0.0561
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0030_jpg.rf.959ceb624177a0a59e400eed1dfc44d3.txt",
+   "class_1based": 12,
+   "sharpness": 17.56,
+   "mayo_share": 0.1932
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0030_jpg.rf.b17aafda1066a7d70d71898e3d8b50f6.txt",
+   "class_1based": 12,
+   "sharpness": 3.59,
+   "mayo_share": 0.0016
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0031_jpg.rf.45eadce4250f4dfb9ddcfd9fd1ee9590.txt",
+   "class_1based": 12,
+   "sharpness": 2.5,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0031_jpg.rf.5631934201aba6a6171e102c3c99c709.txt",
+   "class_1based": 12,
+   "sharpness": 17.81,
+   "mayo_share": 0.1938
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0031_jpg.rf.88e1d2493c6ff337945116f473f7c6c2.txt",
+   "class_1based": 12,
+   "sharpness": 2.77,
+   "mayo_share": 0.0008
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0032_jpg.rf.bb1e41b7568cd391ab4f262eaff1e85a.txt",
+   "class_1based": 11,
+   "sharpness": 5.71,
+   "mayo_share": 0.1922
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0033_jpg.rf.1a035a9b23a53df845467cf9772c25ad.txt",
+   "class_1based": 11,
+   "sharpness": 15.84,
+   "mayo_share": 0.2326
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0034_jpg.rf.55e73a7b956c2dda356b4f10cfa9a73d.txt",
+   "class_1based": 12,
+   "sharpness": 2.0,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0034_jpg.rf.76f8677263b24b1e20f671bb950d1a4c.txt",
+   "class_1based": 12,
+   "sharpness": 14.96,
+   "mayo_share": 0.2279
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0034_jpg.rf.8a09505e70e8752475dd79a29c6c573c.txt",
+   "class_1based": 12,
+   "sharpness": 3.11,
+   "mayo_share": 0.125
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0035_jpg.rf.4d1f2aa866be7987a4882be8b7307c65.txt",
+   "class_1based": 12,
+   "sharpness": 15.77,
+   "mayo_share": 0.1938
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0035_jpg.rf.75f18bba1defab680b1a0888b1824922.txt",
+   "class_1based": 12,
+   "sharpness": 2.87,
+   "mayo_share": 0.0363
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0035_jpg.rf.f581f93d3c47392d64d836af7cbc8681.txt",
+   "class_1based": 12,
+   "sharpness": 5.64,
+   "mayo_share": 0.2098
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0037_jpg.rf.9fd71c85daf068aa8b815f3327d5f527.txt",
+   "class_1based": 12,
+   "sharpness": 2.55,
+   "mayo_share": 0.0752
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0037_jpg.rf.b20d4510cb710d213e173201e663c09e.txt",
+   "class_1based": 12,
+   "sharpness": 6.98,
+   "mayo_share": 0.2096
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0037_jpg.rf.b5faa598e07e0e5744f2584e059ca124.txt",
+   "class_1based": 12,
+   "sharpness": 2.66,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0042_jpg.rf.463723cea9da8251e9b49d1a1cae4223.txt",
+   "class_1based": 12,
+   "sharpness": 4.43,
+   "mayo_share": 0.237
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0042_jpg.rf.87132c3f7824dbac1aa0b515ef409f19.txt",
+   "class_1based": 12,
+   "sharpness": 14.23,
+   "mayo_share": 0.3663
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0042_jpg.rf.bc0eaf25b8e16f96c975f41d74882d8e.txt",
+   "class_1based": 12,
+   "sharpness": 3.0,
+   "mayo_share": 0.3152
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0043_jpg.rf.409ef75547b8dbdafa79b83327a524f6.txt",
+   "class_1based": 12,
+   "sharpness": 14.12,
+   "mayo_share": 0.4458
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0043_jpg.rf.51bde11f63f89cdb6f36c0416aea8987.txt",
+   "class_1based": 12,
+   "sharpness": 6.7,
+   "mayo_share": 0.2831
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0043_jpg.rf.a39a70aee3ae507e0c87963d9c9fed03.txt",
+   "class_1based": 12,
+   "sharpness": 2.08,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0044_jpg.rf.1e86670220e3cb6e4b22fe2149b186e6.txt",
+   "class_1based": 12,
+   "sharpness": 6.37,
+   "mayo_share": 0.3341
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0044_jpg.rf.a44fd1002572580dfef47d35c21c6649.txt",
+   "class_1based": 12,
+   "sharpness": 14.41,
+   "mayo_share": 0.3923
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0044_jpg.rf.fe7aeafc397c4733a708647e372d41e7.txt",
+   "class_1based": 12,
+   "sharpness": 3.21,
+   "mayo_share": 0.2281
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0045_jpg.rf.9073dc7181ad3c7534c8c351551807aa.txt",
+   "class_1based": 11,
+   "sharpness": 3.88,
+   "mayo_share": 0.3324
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0046_jpg.rf.0c0f2f078ddcb90aee4001d06fa077c8.txt",
+   "class_1based": 12,
+   "sharpness": 15.36,
+   "mayo_share": 0.3676
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0046_jpg.rf.663ad2cf7d8b9c1c96e7089dc89fe6f6.txt",
+   "class_1based": 12,
+   "sharpness": 2.55,
+   "mayo_share": 0.0186
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0046_jpg.rf.f57ac90d1c6f549981452d871b267a1a.txt",
+   "class_1based": 12,
+   "sharpness": 2.67,
+   "mayo_share": 0.0433
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0047_jpg.rf.001a41e389c0581c114bc8e253479084.txt",
+   "class_1based": 12,
+   "sharpness": 2.92,
+   "mayo_share": 0.0892
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0047_jpg.rf.6ceecf63b51357e26cc9aca074da61e6.txt",
+   "class_1based": 12,
+   "sharpness": 16.04,
+   "mayo_share": 0.343
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0047_jpg.rf.d24f51436d45fdca8a1ca4d7956c2acd.txt",
+   "class_1based": 12,
+   "sharpness": 6.45,
+   "mayo_share": 0.2368
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0048_jpg.rf.06c64fa129a2a4b3ba47d75924516070.txt",
+   "class_1based": 11,
+   "sharpness": 2.54,
+   "mayo_share": 0.0708
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0048_jpg.rf.317bcac52acdb2c71e2f200726ed32e0.txt",
+   "class_1based": 11,
+   "sharpness": 13.64,
+   "mayo_share": 0.3047
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0048_jpg.rf.68c9f89c570220f11b98b278892346b3.txt",
+   "class_1based": 11,
+   "sharpness": 2.11,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0049_jpg.rf.75966c01690a21bddc0512527559396e.txt",
+   "class_1based": 12,
+   "sharpness": 2.69,
+   "mayo_share": 0.0001
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0049_jpg.rf.cf5f0871f4391a88f69a3fc13ac4c118.txt",
+   "class_1based": 12,
+   "sharpness": 15.16,
+   "mayo_share": 0.2602
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0049_jpg.rf.ebbba4b525dfea83627241f3791cc963.txt",
+   "class_1based": 12,
+   "sharpness": 2.55,
+   "mayo_share": 0.0005
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0050_jpg.rf.0c24f939e9a5c307cfe38b2a3564fa9a.txt",
+   "class_1based": 11,
+   "sharpness": 2.1,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0050_jpg.rf.81ee6e2a624fa1165159fa83fd118c0a.txt",
+   "class_1based": 11,
+   "sharpness": 3.03,
+   "mayo_share": 0.0713
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0050_jpg.rf.f07d919fc53055690c4f10eeaaf89227.txt",
+   "class_1based": 11,
+   "sharpness": 12.92,
+   "mayo_share": 0.2217
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0051_jpg.rf.339dc9e8f3153e4ce0cfcd16f3ea480a.txt",
+   "class_1based": 11,
+   "sharpness": 3.23,
+   "mayo_share": 0.0088
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0051_jpg.rf.9943ab0aa6847d52e6e05db3617bec98.txt",
+   "class_1based": 11,
+   "sharpness": 18.56,
+   "mayo_share": 0.2133
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0051_jpg.rf.f819bad650aef3ab051809675b5187a9.txt",
+   "class_1based": 11,
+   "sharpness": 3.0,
+   "mayo_share": 0.0426
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0052_jpg.rf.0d2b266921367ba5d671f73ac49dfb89.txt",
+   "class_1based": 12,
+   "sharpness": 3.1,
+   "mayo_share": 0.1153
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0052_jpg.rf.8f76ab2cafefdd2baa8eca9b48d199b2.txt",
+   "class_1based": 12,
+   "sharpness": 2.6,
+   "mayo_share": 0.0022
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0052_jpg.rf.c987b7527fe9a872e075ff6b8b3e613e.txt",
+   "class_1based": 12,
+   "sharpness": 12.83,
+   "mayo_share": 0.1936
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0094_jpg.rf.66bb510d7d78da7b372d2d7af0a28e4d.txt",
+   "class_1based": 11,
+   "sharpness": 3.34,
+   "mayo_share": 0.0361
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0094_jpg.rf.69fb0f7db2284244f58a7f3745f03849.txt",
+   "class_1based": 11,
+   "sharpness": 7.95,
+   "mayo_share": 0.2707
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0094_jpg.rf.cd75ac11cbfea1d055591ecfb0b58537.txt",
+   "class_1based": 11,
+   "sharpness": 2.27,
+   "mayo_share": 0.0065
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0095_jpg.rf.272be012150989976b8f68ff6410c046.txt",
+   "class_1based": 11,
+   "sharpness": 14.05,
+   "mayo_share": 0.3315
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0096_jpg.rf.153a1b87824478641dc3232494e235e1.txt",
+   "class_1based": 12,
+   "sharpness": 11.36,
+   "mayo_share": 0.3727
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0096_jpg.rf.441280b5ae01fc994de037e6edeabc82.txt",
+   "class_1based": 12,
+   "sharpness": 2.65,
+   "mayo_share": 0.2419
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0096_jpg.rf.4cf2d22ce03c1e9b7f1c9fe37610e0b8.txt",
+   "class_1based": 12,
+   "sharpness": 2.58,
+   "mayo_share": 0.1293
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0097_jpg.rf.532ade9a9b9fb3bf833b0f4f88c31e8c.txt",
+   "class_1based": 11,
+   "sharpness": 5.47,
+   "mayo_share": 0.2133
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0097_jpg.rf.592a10719950e81a62494d0d6e355b93.txt",
+   "class_1based": 11,
+   "sharpness": 14.01,
+   "mayo_share": 0.3519
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0097_jpg.rf.b70b55cf4631aa83c52c02edb45b023c.txt",
+   "class_1based": 11,
+   "sharpness": 2.99,
+   "mayo_share": 0.2765
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0099_jpg.rf.2914577a93d8f35fcc09caca9d95de67.txt",
+   "class_1based": 12,
+   "sharpness": 2.79,
+   "mayo_share": 0.0036
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0099_jpg.rf.495de319cb14fb3c312b95e63af5dd56.txt",
+   "class_1based": 12,
+   "sharpness": 2.17,
+   "mayo_share": 0.0134
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0099_jpg.rf.c52e17f3e50cb4d51747296d90c3495e.txt",
+   "class_1based": 12,
+   "sharpness": 13.01,
+   "mayo_share": 0.2688
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0100_jpg.rf.0d1675114592d574511f8bdf6321a3e8.txt",
+   "class_1based": 11,
+   "sharpness": 4.93,
+   "mayo_share": 0.1715
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0100_jpg.rf.5b21764584448957870c5844ea0dd6fe.txt",
+   "class_1based": 11,
+   "sharpness": 11.95,
+   "mayo_share": 0.2584
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0100_jpg.rf.9031bf0bc89cc8e137615a5488b34dbd.txt",
+   "class_1based": 11,
+   "sharpness": 3.73,
+   "mayo_share": 0.1294
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0101_jpg.rf.5e21268c28a3be19064473526965d6ba.txt",
+   "class_1based": 12,
+   "sharpness": 3.87,
+   "mayo_share": 0.1008
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0101_jpg.rf.9fbae24c6fc89ca19f5b8d31cd52c169.txt",
+   "class_1based": 12,
+   "sharpness": 13.82,
+   "mayo_share": 0.3235
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0101_jpg.rf.dec62710d2ea93e98ee0a22d4e9877a3.txt",
+   "class_1based": 12,
+   "sharpness": 2.37,
+   "mayo_share": 0.0694
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0102_jpg.rf.3ebf07df6871fd7f6a217bf9e3b7a74f.txt",
+   "class_1based": 12,
+   "sharpness": 12.14,
+   "mayo_share": 0.4005
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0102_jpg.rf.d70518d26eccf5dc43e3c1a3a39df5c1.txt",
+   "class_1based": 12,
+   "sharpness": 2.98,
+   "mayo_share": 0.3485
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0102_jpg.rf.e449b5501ead29e578859752d62cf2eb.txt",
+   "class_1based": 12,
+   "sharpness": 2.54,
+   "mayo_share": 0.1616
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0103_jpg.rf.a400c7a5f475091a5939d75e333fb4a3.txt",
+   "class_1based": 11,
+   "sharpness": 4.54,
+   "mayo_share": 0.1048
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0103_jpg.rf.aa68c890304e8b019047329b0fa894db.txt",
+   "class_1based": 11,
+   "sharpness": 11.3,
+   "mayo_share": 0.1687
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0103_jpg.rf.e1c7e450759b0e0640dd689a2cb0ac7a.txt",
+   "class_1based": 11,
+   "sharpness": 2.17,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0104_jpg.rf.a67413961286fe029067d5b071e66ec1.txt",
+   "class_1based": 11,
+   "sharpness": 3.42,
+   "mayo_share": 0.1524
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0105_jpg.rf.29cb1b72563f7d6689b2e6bba73d2bfc.txt",
+   "class_1based": 11,
+   "sharpness": 15.2,
+   "mayo_share": 0.2735
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0106_jpg.rf.c55c3f151345140fb92f19c4d499d313.txt",
+   "class_1based": 12,
+   "sharpness": 11.83,
+   "mayo_share": 0.3004
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0107_jpg.rf.6eb48bf59303b4ebd65e359bceb72e81.txt",
+   "class_1based": 12,
+   "sharpness": 12.24,
+   "mayo_share": 0.3592
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0107_jpg.rf.721f87406b206cf5ace4aa24e2103910.txt",
+   "class_1based": 12,
+   "sharpness": 3.38,
+   "mayo_share": 0.2106
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0107_jpg.rf.a187adfcca5076ce7575ab84def2479c.txt",
+   "class_1based": 12,
+   "sharpness": 11.12,
+   "mayo_share": 0.2975
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0108_jpg.rf.5b65430250a9a4be0c7c9253f9169ba8.txt",
+   "class_1based": 12,
+   "sharpness": 13.98,
+   "mayo_share": 0.3306
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0110_jpg.rf.5f31625710bcfa9760ce6d015a75193a.txt",
+   "class_1based": 12,
+   "sharpness": 11.89,
+   "mayo_share": 0.4119
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0110_jpg.rf.7c298684c0f8a09d67d372b4db75fe8d.txt",
+   "class_1based": 12,
+   "sharpness": 2.42,
+   "mayo_share": 0.0552
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0110_jpg.rf.b04febbc7da87bde4521591cfcd0dcdd.txt",
+   "class_1based": 12,
+   "sharpness": 2.34,
+   "mayo_share": 0.2147
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0111_jpg.rf.598abbda143c7b0b30d02f43791f4f99.txt",
+   "class_1based": 12,
+   "sharpness": 12.28,
+   "mayo_share": 0.3838
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0112_jpg.rf.24d92393e14471ca67c11c7d31538579.txt",
+   "class_1based": 11,
+   "sharpness": 15.36,
+   "mayo_share": 0.1976
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0113_jpg.rf.916d7a4b2b9643fbb3863e33f52f0127.txt",
+   "class_1based": 11,
+   "sharpness": 16.43,
+   "mayo_share": 0.2041
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0114_jpg.rf.052e2b4bb97e916c6f7f6b4959e9cf52.txt",
+   "class_1based": 12,
+   "sharpness": 5.11,
+   "mayo_share": 0.5019
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0114_jpg.rf.21bf11c0daab6fc9bbe352d5945bfe20.txt",
+   "class_1based": 12,
+   "sharpness": 2.06,
+   "mayo_share": 0.0789
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0114_jpg.rf.3d8b5dd7aab702feb0919d7a088980cd.txt",
+   "class_1based": 12,
+   "sharpness": 12.12,
+   "mayo_share": 0.5038
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0115_jpg.rf.2fcfdc757763b104a19d06db9823c5b5.txt",
+   "class_1based": 11,
+   "sharpness": 2.61,
+   "mayo_share": 0.371
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0115_jpg.rf.4c33d5f2250f5f5e0a4a4f6535eecde1.txt",
+   "class_1based": 11,
+   "sharpness": 16.17,
+   "mayo_share": 0.4463
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0115_jpg.rf.cadbfe6322952d28bb3abe4cd662c732.txt",
+   "class_1based": 11,
+   "sharpness": 3.44,
+   "mayo_share": 0.3498
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0116_jpg.rf.29f6def0cbfc34039a25e5bbb334fb2f.txt",
+   "class_1based": 11,
+   "sharpness": 9.59,
+   "mayo_share": 0.3874
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0133_jpg.rf.38b6ee73c75328f8085ea4fd41ab045a.txt",
+   "class_1based": 11,
+   "sharpness": 2.44,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0133_jpg.rf.50b59d890226b8e3be1969f532557b4a.txt",
+   "class_1based": 11,
+   "sharpness": 2.47,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0133_jpg.rf.d96c73124f58b4e08c883b9466343489.txt",
+   "class_1based": 11,
+   "sharpness": 14.04,
+   "mayo_share": 0.0013
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0134_jpg.rf.0a58f4666c0193c5cddbfbbd80b1c347.txt",
+   "class_1based": 11,
+   "sharpness": 4.76,
+   "mayo_share": 0.0113
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0134_jpg.rf.79db40f99ed756185277f91dab4e90c9.txt",
+   "class_1based": 11,
+   "sharpness": 12.91,
+   "mayo_share": 0.0029
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0134_jpg.rf.e67ce7ce1149f335ec533eaa3b082bcf.txt",
+   "class_1based": 11,
+   "sharpness": 2.86,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0135_jpg.rf.207dc6a5b472078243d34b3221a69284.txt",
+   "class_1based": 11,
+   "sharpness": 2.79,
+   "mayo_share": 0.0002
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0135_jpg.rf.8351767c5905fd7465db73fc8e0e68a2.txt",
+   "class_1based": 11,
+   "sharpness": 2.59,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0135_jpg.rf.bcc9d9461958e2d9d9c9ac28f6850aea.txt",
+   "class_1based": 11,
+   "sharpness": 9.13,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0136_jpg.rf.1a86245b184047fe473bd645200de1f6.txt",
+   "class_1based": 11,
+   "sharpness": 13.53,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0137_jpg.rf.379f7d1275ca8146f740ae609102d10d.txt",
+   "class_1based": 11,
+   "sharpness": 2.98,
+   "mayo_share": 0.0089
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0137_jpg.rf.964f82618f8efbdc8dde6723bb7a40b2.txt",
+   "class_1based": 11,
+   "sharpness": 14.23,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0137_jpg.rf.d3f014316cae602dc3a0c1cf42169ac7.txt",
+   "class_1based": 11,
+   "sharpness": 2.38,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0138_jpg.rf.2aaa7220b1e4d1893661b05b4aecbf9e.txt",
+   "class_1based": 11,
+   "sharpness": 3.91,
+   "mayo_share": 0.0019
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0138_jpg.rf.9d9f8c7b3aaebe00c7e2f3dadceb18b5.txt",
+   "class_1based": 11,
+   "sharpness": 2.42,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0138_jpg.rf.bd6333fc0860eb632837ab13df2ce89a.txt",
+   "class_1based": 11,
+   "sharpness": 10.15,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0139_jpg.rf.af2bc474cc4a73c84acbc99e6920ec57.txt",
+   "class_1based": 11,
+   "sharpness": 10.3,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0140_jpg.rf.2c23d63ef0763b6d2f550b2afc8fe0ac.txt",
+   "class_1based": 11,
+   "sharpness": 1.71,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0140_jpg.rf.8c155b7eda888b77890cb38caff34c1e.txt",
+   "class_1based": 11,
+   "sharpness": 11.08,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0140_jpg.rf.d00b7dedfa16d69332540adadabccc78.txt",
+   "class_1based": 11,
+   "sharpness": 2.55,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0141_jpg.rf.164272a45e2cec6ee09bbbe731b39b6d.txt",
+   "class_1based": 11,
+   "sharpness": 3.59,
+   "mayo_share": 0.0065
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0141_jpg.rf.3a3360aa3afa43f22d13ddb6a265de71.txt",
+   "class_1based": 11,
+   "sharpness": 2.5,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0141_jpg.rf.646f0c7ef39de0d9a173ab5220216944.txt",
+   "class_1based": 11,
+   "sharpness": 6.83,
+   "mayo_share": 0.0031
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0142_jpg.rf.ab7066c4aac8f223d39bb8c4027b6fd6.txt",
+   "class_1based": 11,
+   "sharpness": 6.94,
+   "mayo_share": 0.0099
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0142_jpg.rf.ac82faf848d35aed9d1482625aadb560.txt",
+   "class_1based": 11,
+   "sharpness": 2.97,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0142_jpg.rf.f2d9c1db0d747e1e958cd4a7b4664e73.txt",
+   "class_1based": 11,
+   "sharpness": 2.85,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0143_jpg.rf.7167a419767792c592ef54960b76a1b5.txt",
+   "class_1based": 11,
+   "sharpness": 2.7,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0143_jpg.rf.a52ccde33dd5d94cf914154531be1c41.txt",
+   "class_1based": 11,
+   "sharpness": 5.5,
+   "mayo_share": 0.0268
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0143_jpg.rf.e738ce1e4f9d6386e65809bb8f9e39f5.txt",
+   "class_1based": 11,
+   "sharpness": 14.0,
+   "mayo_share": 0.0362
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0144_jpg.rf.0457f6ce62fef0ecc03c01aa789e9d1f.txt",
+   "class_1based": 11,
+   "sharpness": 9.41,
+   "mayo_share": 0.0462
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0145_jpg.rf.3800378cc22990fbbaab36670942f9fb.txt",
+   "class_1based": 11,
+   "sharpness": 2.05,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0145_jpg.rf.56a7ae38b6559875991bc9d0bf28994d.txt",
+   "class_1based": 11,
+   "sharpness": 2.1,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0145_jpg.rf.cb18a289b00e9bcd3f67b1c88ff347c1.txt",
+   "class_1based": 11,
+   "sharpness": 11.26,
+   "mayo_share": 0.0479
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0146_jpg.rf.f7ae316730803a5488ea37ee0e040571.txt",
+   "class_1based": 11,
+   "sharpness": 8.6,
+   "mayo_share": 0.0185
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0147_jpg.rf.3e435392632b680450a0ef75ffc71a5f.txt",
+   "class_1based": 11,
+   "sharpness": 5.01,
+   "mayo_share": 0.0258
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0148_jpg.rf.512cd5b91c7fb989e3c7ab1bdf935e00.txt",
+   "class_1based": 11,
+   "sharpness": 11.89,
+   "mayo_share": 0.0001
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0149_jpg.rf.217c1bbb73caefbdd106ded25e61303a.txt",
+   "class_1based": 11,
+   "sharpness": 11.87,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0149_jpg.rf.25da1256971868b0a00c9522a0150ec8.txt",
+   "class_1based": 11,
+   "sharpness": 3.19,
+   "mayo_share": 0.0032
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0149_jpg.rf.6d95c60675478e51fef0d08370e73869.txt",
+   "class_1based": 11,
+   "sharpness": 4.22,
+   "mayo_share": 0.001
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0150_jpg.rf.240729052fd092a2cf5ff6aa5debd671.txt",
+   "class_1based": 11,
+   "sharpness": 2.95,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0150_jpg.rf.629c848c1eda8312001b4549a001adc2.txt",
+   "class_1based": 11,
+   "sharpness": 11.44,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0150_jpg.rf.9131ad8f4ae96a7de32c7f140bc2f72e.txt",
+   "class_1based": 11,
+   "sharpness": 2.4,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0151_jpg.rf.274f5c1154cfb3665aa1af04aaa88481.txt",
+   "class_1based": 11,
+   "sharpness": 2.81,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0151_jpg.rf.4750adbb54e8c820b2a708e1cd799aab.txt",
+   "class_1based": 11,
+   "sharpness": 14.03,
+   "mayo_share": 0.004
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0151_jpg.rf.95284cd7b0a37bb943035a0c15e03e97.txt",
+   "class_1based": 11,
+   "sharpness": 2.91,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0152_jpg.rf.74687e2f61ccf92bf2d0478c194b4805.txt",
+   "class_1based": 11,
+   "sharpness": 9.33,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0152_jpg.rf.b659a099bd5ccd190b334d4bada8c72d.txt",
+   "class_1based": 11,
+   "sharpness": 2.36,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0152_jpg.rf.e08f70ee5485bd9285a0f0f6884b30ce.txt",
+   "class_1based": 11,
+   "sharpness": 2.91,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0153_jpg.rf.834228fa26be2cdcf6a10ddb2dd446fe.txt",
+   "class_1based": 11,
+   "sharpness": 2.46,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0153_jpg.rf.990662aa5dc2840d31cd69d3f57035b8.txt",
+   "class_1based": 11,
+   "sharpness": 2.58,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0153_jpg.rf.af036c7c2532ff182d97bcc81861cb5f.txt",
+   "class_1based": 11,
+   "sharpness": 11.91,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0154_jpg.rf.03cca9ceeb97918bac74b391c44cac20.txt",
+   "class_1based": 11,
+   "sharpness": 2.9,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0154_jpg.rf.627a06902e1f1cbab7b18e6a593e84f2.txt",
+   "class_1based": 11,
+   "sharpness": 2.18,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0154_jpg.rf.95d0d53152d4a964b6a21c315aa959f2.txt",
+   "class_1based": 11,
+   "sharpness": 3.5,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0155_jpg.rf.569bd912fd6d2b904de7aae4c97f1f42.txt",
+   "class_1based": 11,
+   "sharpness": 3.32,
+   "mayo_share": 0.0011
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0155_jpg.rf.90c04f725755e8ab9f9b14408bfed8aa.txt",
+   "class_1based": 11,
+   "sharpness": 2.39,
+   "mayo_share": 0.0009
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0155_jpg.rf.c781121160b624a7f1e10bce03b45fd1.txt",
+   "class_1based": 11,
+   "sharpness": 3.41,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0158_jpg.rf.57e3afc72a6281195f452887fa48e175.txt",
+   "class_1based": 11,
+   "sharpness": 4.58,
+   "mayo_share": 0.0004
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0158_jpg.rf.afda1e415ba8097415e9417973e0bd73.txt",
+   "class_1based": 11,
+   "sharpness": 8.54,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0158_jpg.rf.e1cb71ee83f59aa9f3757b7bb424491f.txt",
+   "class_1based": 11,
+   "sharpness": 2.8,
+   "mayo_share": 0.0013
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0159_jpg.rf.0991ae04ce40fcc0f093a827a9241b5b.txt",
+   "class_1based": 11,
+   "sharpness": 9.02,
+   "mayo_share": 0.0001
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0159_jpg.rf.50168fd6784a6e7ee17be7497b051db5.txt",
+   "class_1based": 11,
+   "sharpness": 2.5,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0159_jpg.rf.9769ed29bc9dd68bf8a72a82aad157bf.txt",
+   "class_1based": 11,
+   "sharpness": 1.77,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0160_jpg.rf.286e0067379f25848230464910ec9f4f.txt",
+   "class_1based": 11,
+   "sharpness": 9.18,
+   "mayo_share": 0.0022
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0160_jpg.rf.4dd50f267c2ad7b777da89fbdf26e84c.txt",
+   "class_1based": 11,
+   "sharpness": 2.3,
+   "mayo_share": 0.0002
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0160_jpg.rf.e3be7e476840e569211d59470e4fc5f8.txt",
+   "class_1based": 11,
+   "sharpness": 3.09,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0161_jpg.rf.0199d4d629be5e93b70b208d9ba02df3.txt",
+   "class_1based": 11,
+   "sharpness": 2.74,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0161_jpg.rf.1156a69910345b4df79e92d7e4fb12e1.txt",
+   "class_1based": 11,
+   "sharpness": 2.51,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0161_jpg.rf.1e23186077cd3356258be83c50d215fc.txt",
+   "class_1based": 11,
+   "sharpness": 9.6,
+   "mayo_share": 0.0018
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0162_jpg.rf.70fbb645074232097c7b15a26953e141.txt",
+   "class_1based": 11,
+   "sharpness": 2.1,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0162_jpg.rf.d9bb9f1fcccc9685e1613a5877fa7ac1.txt",
+   "class_1based": 11,
+   "sharpness": 10.02,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0162_jpg.rf.faf1a6464b6d3e0137721af4b2504fdf.txt",
+   "class_1based": 11,
+   "sharpness": 2.65,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0163_jpg.rf.4937fc3fa70cc30ff52cbeba34dae39f.txt",
+   "class_1based": 11,
+   "sharpness": 10.0,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0163_jpg.rf.5ef3b1e820fc18574ffa72caf0e474b6.txt",
+   "class_1based": 11,
+   "sharpness": 2.61,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0163_jpg.rf.78aa3a582f77c4c2f98dc4a6cbd44eea.txt",
+   "class_1based": 11,
+   "sharpness": 2.57,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0164_jpg.rf.4bd4caea7c7e26a57eaa6c2256e34cea.txt",
+   "class_1based": 11,
+   "sharpness": 2.46,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0164_jpg.rf.9f939bbdc97e5c95b8c1c2c1b346e471.txt",
+   "class_1based": 11,
+   "sharpness": 5.33,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0164_jpg.rf.ea4d773c70262738d4b6c0600ac4b8a9.txt",
+   "class_1based": 11,
+   "sharpness": 10.76,
+   "mayo_share": 0.0017
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0165_jpg.rf.4c08ca2bc0b7a2a9b2e8142b02630008.txt",
+   "class_1based": 11,
+   "sharpness": 2.7,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0165_jpg.rf.9e27d703653635b223eaf9fc2c5bb73c.txt",
+   "class_1based": 11,
+   "sharpness": 10.73,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0165_jpg.rf.ea8b5b6f6f83d4277a358c35335036d6.txt",
+   "class_1based": 11,
+   "sharpness": 3.25,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0166_jpg.rf.4ad7cfd1e5b0fc56d721f540ce718b61.txt",
+   "class_1based": 11,
+   "sharpness": 9.74,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0167_jpg.rf.2d7355f33549344fbd10c2b1c5b67204.txt",
+   "class_1based": 11,
+   "sharpness": 11.03,
+   "mayo_share": 0.0001
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0167_jpg.rf.8fc7c75c31ffe7ae2a0f8ccec06fc465.txt",
+   "class_1based": 11,
+   "sharpness": 2.93,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0167_jpg.rf.97de16ca2ae5f8b1d313c6336c6aae36.txt",
+   "class_1based": 11,
+   "sharpness": 2.84,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0168_jpg.rf.aed416c653cf0a5b5bd7d732d74c24af.txt",
+   "class_1based": 11,
+   "sharpness": 9.86,
+   "mayo_share": 0.0008
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0169_jpg.rf.a8759da3ab807f9463b3e0422fc5e385.txt",
+   "class_1based": 11,
+   "sharpness": 3.63,
+   "mayo_share": 0.0075
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0169_jpg.rf.c6bf4627cfec6d2934da5bbc622bdc53.txt",
+   "class_1based": 11,
+   "sharpness": 7.06,
+   "mayo_share": 0.0048
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0169_jpg.rf.da82cd6fbea5bfd51b4dfca749c33e33.txt",
+   "class_1based": 11,
+   "sharpness": 2.35,
+   "mayo_share": 0.0048
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0170_jpg.rf.d53746bd86f186aa2f54471216765f6d.txt",
+   "class_1based": 11,
+   "sharpness": 15.76,
+   "mayo_share": 0.0225
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0171_jpg.rf.007087dfee478e104c2c943239650c4b.txt",
+   "class_1based": 11,
+   "sharpness": 2.66,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0171_jpg.rf.22470cb59025148d99b0cddd05d1b2e4.txt",
+   "class_1based": 11,
+   "sharpness": 4.37,
+   "mayo_share": 0.0133
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0171_jpg.rf.b25ef6f5e013876a7e8d8e74ea7d95a6.txt",
+   "class_1based": 11,
+   "sharpness": 11.61,
+   "mayo_share": 0.0087
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0172_jpg.rf.41bbd5812fc398dc5e0e3cf1b7e37a07.txt",
+   "class_1based": 11,
+   "sharpness": 19.58,
+   "mayo_share": 0.0006
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0173_jpg.rf.13888ade2faebf2bc707cc593204ef6c.txt",
+   "class_1based": 11,
+   "sharpness": 4.43,
+   "mayo_share": 0.0044
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0173_jpg.rf.396bbb975def832de4634020d83d9861.txt",
+   "class_1based": 11,
+   "sharpness": 3.98,
+   "mayo_share": 0.0011
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0173_jpg.rf.4475505a89b10485e219fa444e986d47.txt",
+   "class_1based": 11,
+   "sharpness": 8.61,
+   "mayo_share": 0.0106
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0174_jpg.rf.1f7964059027a3d6e14b357f0caac1a1.txt",
+   "class_1based": 11,
+   "sharpness": 9.01,
+   "mayo_share": 0.0053
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0175_jpg.rf.1c63b4f4c8f903991ca417bbb65f1855.txt",
+   "class_1based": 11,
+   "sharpness": 2.03,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0175_jpg.rf.97dca43799a337bfac57c7fa64f1c933.txt",
+   "class_1based": 11,
+   "sharpness": 10.61,
+   "mayo_share": 0.0012
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0175_jpg.rf.c10affdefb3f2827e21f142b4b4ea7dd.txt",
+   "class_1based": 11,
+   "sharpness": 2.29,
+   "mayo_share": 0.0001
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0176_jpg.rf.14261be682b5916410c30bfa9477bc83.txt",
+   "class_1based": 11,
+   "sharpness": 2.1,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0176_jpg.rf.29465712c8c8d5a1010240757b7b98cb.txt",
+   "class_1based": 11,
+   "sharpness": 13.57,
+   "mayo_share": 0.0015
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0176_jpg.rf.b373720338594fd116f5a6211ff29073.txt",
+   "class_1based": 11,
+   "sharpness": 9.58,
+   "mayo_share": 0.001
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0178_jpg.rf.13f8445dd0143418714d7bf82a989209.txt",
+   "class_1based": 11,
+   "sharpness": 3.72,
+   "mayo_share": 0.0088
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0178_jpg.rf.167ec26a68899068c94c4c462d567eee.txt",
+   "class_1based": 11,
+   "sharpness": 2.16,
+   "mayo_share": 0.0013
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0178_jpg.rf.8371a67ea6b4cd3152a3c689fe7f5d9e.txt",
+   "class_1based": 11,
+   "sharpness": 10.56,
+   "mayo_share": 0.0011
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0179_jpg.rf.160fec91b5f2b91d836a20c832166437.txt",
+   "class_1based": 11,
+   "sharpness": 11.13,
+   "mayo_share": 0.0032
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0179_jpg.rf.4e4211cf9e87622d8303c09cb323be19.txt",
+   "class_1based": 11,
+   "sharpness": 3.39,
+   "mayo_share": 0.0001
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0179_jpg.rf.74db9116323755c100301671da54afd5.txt",
+   "class_1based": 11,
+   "sharpness": 2.43,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0180_jpg.rf.a310309dd5570b907c83dae4be6a1873.txt",
+   "class_1based": 11,
+   "sharpness": 11.01,
+   "mayo_share": 0.0019
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0181_jpg.rf.98e425e69f3961f7004fa326bad67745.txt",
+   "class_1based": 11,
+   "sharpness": 11.27,
+   "mayo_share": 0.0049
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0182_jpg.rf.2f04b080167b7b66a7a5f067a028f290.txt",
+   "class_1based": 11,
+   "sharpness": 11.09,
+   "mayo_share": 0.0019
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0182_jpg.rf.4be5cacf020fcc879caeb0eeb969ca55.txt",
+   "class_1based": 11,
+   "sharpness": 4.4,
+   "mayo_share": 0.0044
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0182_jpg.rf.82212795b823098e989ff57e61e2c2bc.txt",
+   "class_1based": 11,
+   "sharpness": 2.55,
+   "mayo_share": 0.0078
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0183_jpg.rf.d3a14bc8c0b67dcfd8a604a0a01bf726.txt",
+   "class_1based": 11,
+   "sharpness": 12.28,
+   "mayo_share": 0.0014
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0320_jpg.rf.05323985c32be89bd5191560973cccd3.txt",
+   "class_1based": 11,
+   "sharpness": 1.98,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0320_jpg.rf.c6a28f7849586232feb1dc729c09cab3.txt",
+   "class_1based": 11,
+   "sharpness": 18.87,
+   "mayo_share": 0.0021
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0320_jpg.rf.ef481532b1579924d891c4617044424e.txt",
+   "class_1based": 11,
+   "sharpness": 3.02,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0321_jpg.rf.96661769205dcdd1eea06596e2fc2570.txt",
+   "class_1based": 11,
+   "sharpness": 21.65,
+   "mayo_share": 0.0001
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0322_jpg.rf.3a4cd139c50e935c72bcaa7cd0a5bce6.txt",
+   "class_1based": 11,
+   "sharpness": 3.2,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0322_jpg.rf.70f1e91d2c15086165627418c660df75.txt",
+   "class_1based": 11,
+   "sharpness": 21.67,
+   "mayo_share": 0.0003
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0322_jpg.rf.89dd94ef9e44585355daebd238dfa06b.txt",
+   "class_1based": 11,
+   "sharpness": 14.26,
+   "mayo_share": 0.0004
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0323_jpg.rf.431d9cb00eff5e169f1e43ee218f4f2c.txt",
+   "class_1based": 11,
+   "sharpness": 5.3,
+   "mayo_share": 0.0002
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0323_jpg.rf.cc3ada51c3d3e07eb9ad0956c59f18f9.txt",
+   "class_1based": 11,
+   "sharpness": 23.02,
+   "mayo_share": 0.0004
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0323_jpg.rf.e95a14c6d2ebf1dafbe76bbcfc826b3c.txt",
+   "class_1based": 11,
+   "sharpness": 1.46,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0456_jpg.rf.35a94236c7ea0c1d2ffb086f0ff5509e.txt",
+   "class_1based": 12,
+   "sharpness": 3.29,
+   "mayo_share": 0.2513
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0456_jpg.rf.35a94236c7ea0c1d2ffb086f0ff5509e.txt",
+   "class_1based": 11,
+   "sharpness": 2.45,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0456_jpg.rf.41902d08c7d3eec3fb2786dabd75f55c.txt",
+   "class_1based": 12,
+   "sharpness": 19.34,
+   "mayo_share": 0.3995
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0456_jpg.rf.41902d08c7d3eec3fb2786dabd75f55c.txt",
+   "class_1based": 11,
+   "sharpness": 10.85,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0456_jpg.rf.88143103081101eb54139501c273821b.txt",
+   "class_1based": 12,
+   "sharpness": 2.47,
+   "mayo_share": 0.0353
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0456_jpg.rf.88143103081101eb54139501c273821b.txt",
+   "class_1based": 11,
+   "sharpness": 2.17,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0457_jpg.rf.76f10de50f0c6d289deddd3a98af6e36.txt",
+   "class_1based": 12,
+   "sharpness": 18.77,
+   "mayo_share": 0.4577
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0457_jpg.rf.76f10de50f0c6d289deddd3a98af6e36.txt",
+   "class_1based": 11,
+   "sharpness": 9.37,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0458_jpg.rf.a2cf99da39eebe2fa07d5b2b2504cc61.txt",
+   "class_1based": 12,
+   "sharpness": 17.61,
+   "mayo_share": 0.4631
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0458_jpg.rf.a2cf99da39eebe2fa07d5b2b2504cc61.txt",
+   "class_1based": 11,
+   "sharpness": 13.36,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0458_jpg.rf.b9fc05d04138a3d03b6888470637df6e.txt",
+   "class_1based": 12,
+   "sharpness": 3.04,
+   "mayo_share": 0.1726
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0458_jpg.rf.b9fc05d04138a3d03b6888470637df6e.txt",
+   "class_1based": 11,
+   "sharpness": 3.04,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0458_jpg.rf.e5c3c27e8019c980faaee5f619abccff.txt",
+   "class_1based": 12,
+   "sharpness": 3.64,
+   "mayo_share": 0.3435
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0458_jpg.rf.e5c3c27e8019c980faaee5f619abccff.txt",
+   "class_1based": 11,
+   "sharpness": 3.63,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0459_jpg.rf.0b7cdbd6eba3e34e1121fc45beaba4b5.txt",
+   "class_1based": 11,
+   "sharpness": 15.5,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0459_jpg.rf.0b7cdbd6eba3e34e1121fc45beaba4b5.txt",
+   "class_1based": 12,
+   "sharpness": 18.5,
+   "mayo_share": 0.4574
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0459_jpg.rf.756ff388757f20e59d0d294adacdfd3d.txt",
+   "class_1based": 11,
+   "sharpness": 2.63,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0459_jpg.rf.756ff388757f20e59d0d294adacdfd3d.txt",
+   "class_1based": 12,
+   "sharpness": 2.49,
+   "mayo_share": 0.1694
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0459_jpg.rf.9f830a7d1eee6e57e31408df46f55179.txt",
+   "class_1based": 11,
+   "sharpness": 2.93,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0459_jpg.rf.9f830a7d1eee6e57e31408df46f55179.txt",
+   "class_1based": 12,
+   "sharpness": 2.93,
+   "mayo_share": 0.0204
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0460_jpg.rf.42ea78a533fb9af4fd8d30abd6ba2c66.txt",
+   "class_1based": 11,
+   "sharpness": 13.78,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0460_jpg.rf.42ea78a533fb9af4fd8d30abd6ba2c66.txt",
+   "class_1based": 12,
+   "sharpness": 16.87,
+   "mayo_share": 0.458
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0460_jpg.rf.d61b889db7b1f30c8ce45225ae3d1491.txt",
+   "class_1based": 11,
+   "sharpness": 3.98,
+   "mayo_share": 0.0002
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0460_jpg.rf.d61b889db7b1f30c8ce45225ae3d1491.txt",
+   "class_1based": 12,
+   "sharpness": 3.7,
+   "mayo_share": 0.3514
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0460_jpg.rf.d6c362b13fac1475a742e6e605f54dec.txt",
+   "class_1based": 11,
+   "sharpness": 3.37,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0460_jpg.rf.d6c362b13fac1475a742e6e605f54dec.txt",
+   "class_1based": 12,
+   "sharpness": 3.97,
+   "mayo_share": 0.3073
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0463_jpg.rf.16feebd0e2a8a8b80cba97a5b2b32907.txt",
+   "class_1based": 12,
+   "sharpness": 11.4,
+   "mayo_share": 0.377
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0463_jpg.rf.3266689599f8c4c4db5b707df296a3e2.txt",
+   "class_1based": 12,
+   "sharpness": 3.53,
+   "mayo_share": 0.3108
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0463_jpg.rf.6b47d9b07eacfa364cd0b2b2f66d70b6.txt",
+   "class_1based": 12,
+   "sharpness": 4.39,
+   "mayo_share": 0.1072
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0464_jpg.rf.16d86fda0b3a7f8a18d1b3f203c7834a.txt",
+   "class_1based": 12,
+   "sharpness": 2.39,
+   "mayo_share": 0.089
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0464_jpg.rf.88087f9be8e5e536b5bdc05d0751a4ee.txt",
+   "class_1based": 12,
+   "sharpness": 6.98,
+   "mayo_share": 0.3771
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0464_jpg.rf.a1f41746fde5f0c85088f1c0b79d985b.txt",
+   "class_1based": 12,
+   "sharpness": 4.74,
+   "mayo_share": 0.3059
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0466_jpg.rf.7b2ecfe5a27670ad1a80eb1b8de79110.txt",
+   "class_1based": 12,
+   "sharpness": 19.71,
+   "mayo_share": 0.3929
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0466_jpg.rf.7b2ecfe5a27670ad1a80eb1b8de79110.txt",
+   "class_1based": 11,
+   "sharpness": 10.71,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0466_jpg.rf.bc66ff3835dcb2506ebcfbb262d16365.txt",
+   "class_1based": 12,
+   "sharpness": 3.81,
+   "mayo_share": 0.1342
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0466_jpg.rf.bc66ff3835dcb2506ebcfbb262d16365.txt",
+   "class_1based": 11,
+   "sharpness": 3.49,
+   "mayo_share": 0.0001
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0466_jpg.rf.fd843ef2254a7b83f967c560405eb0ab.txt",
+   "class_1based": 12,
+   "sharpness": 13.09,
+   "mayo_share": 0.3584
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0466_jpg.rf.fd843ef2254a7b83f967c560405eb0ab.txt",
+   "class_1based": 11,
+   "sharpness": 7.99,
+   "mayo_share": 0.0003
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0467_jpg.rf.2c4aadf75113903de58a0192de607c25.txt",
+   "class_1based": 12,
+   "sharpness": 4.33,
+   "mayo_share": 0.3468
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0467_jpg.rf.2c4aadf75113903de58a0192de607c25.txt",
+   "class_1based": 11,
+   "sharpness": 2.65,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0467_jpg.rf.c236943484e62b21347c7b367ee42190.txt",
+   "class_1based": 12,
+   "sharpness": 24.75,
+   "mayo_share": 0.4043
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0467_jpg.rf.c236943484e62b21347c7b367ee42190.txt",
+   "class_1based": 11,
+   "sharpness": 10.32,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0467_jpg.rf.e38755f3cd90b88b8e5633b416e0b32f.txt",
+   "class_1based": 12,
+   "sharpness": 2.06,
+   "mayo_share": 0.0179
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0467_jpg.rf.e38755f3cd90b88b8e5633b416e0b32f.txt",
+   "class_1based": 11,
+   "sharpness": 1.96,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0468_jpg.rf.0141c4f83a1e4ea67567fc66436fdf37.txt",
+   "class_1based": 12,
+   "sharpness": 2.15,
+   "mayo_share": 0.0086
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0468_jpg.rf.0141c4f83a1e4ea67567fc66436fdf37.txt",
+   "class_1based": 11,
+   "sharpness": 2.11,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0468_jpg.rf.7000e7199d24826a1b0a325c04d465d9.txt",
+   "class_1based": 12,
+   "sharpness": 18.73,
+   "mayo_share": 0.3773
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0468_jpg.rf.7000e7199d24826a1b0a325c04d465d9.txt",
+   "class_1based": 11,
+   "sharpness": 10.52,
+   "mayo_share": 0.0006
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0468_jpg.rf.bde50d54374d8ac33482e5d45d286776.txt",
+   "class_1based": 12,
+   "sharpness": 3.17,
+   "mayo_share": 0.2104
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0468_jpg.rf.bde50d54374d8ac33482e5d45d286776.txt",
+   "class_1based": 11,
+   "sharpness": 2.54,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0469_jpg.rf.ed346ecfa6458e6fdbfabbd8cf23d3dd.txt",
+   "class_1based": 12,
+   "sharpness": 21.37,
+   "mayo_share": 0.3594
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0469_jpg.rf.ed346ecfa6458e6fdbfabbd8cf23d3dd.txt",
+   "class_1based": 11,
+   "sharpness": 8.29,
+   "mayo_share": 0.0005
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0470_jpg.rf.45b28f2c7f282e8cf0c63e405d0a473c.txt",
+   "class_1based": 12,
+   "sharpness": 22.12,
+   "mayo_share": 0.4052
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0470_jpg.rf.45b28f2c7f282e8cf0c63e405d0a473c.txt",
+   "class_1based": 11,
+   "sharpness": 12.56,
+   "mayo_share": 0.0022
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0470_jpg.rf.47b88cc4270b90729f7e7fadeb41ada1.txt",
+   "class_1based": 12,
+   "sharpness": 2.74,
+   "mayo_share": 0.3115
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0470_jpg.rf.47b88cc4270b90729f7e7fadeb41ada1.txt",
+   "class_1based": 11,
+   "sharpness": 2.65,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0470_jpg.rf.af820ebf807d4963ea7fa2c64b0de7ea.txt",
+   "class_1based": 12,
+   "sharpness": 3.72,
+   "mayo_share": 0.354
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0470_jpg.rf.af820ebf807d4963ea7fa2c64b0de7ea.txt",
+   "class_1based": 11,
+   "sharpness": 2.56,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0472_jpg.rf.520a562f72188eaf66bf17907761b61c.txt",
+   "class_1based": 12,
+   "sharpness": 1.41,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0472_jpg.rf.8c3f9266e06fbf26ce3536708a50145d.txt",
+   "class_1based": 12,
+   "sharpness": 1.78,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0472_jpg.rf.9a7630f9fc3c6afd6bc494faa208583b.txt",
+   "class_1based": 12,
+   "sharpness": 7.2,
+   "mayo_share": 0.0029
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0473_jpg.rf.36d106febc15e892522dfc6f278a1b8f.txt",
+   "class_1based": 12,
+   "sharpness": 8.8,
+   "mayo_share": 0.013
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0474_jpg.rf.c2106a0f6cc8af55af1319a9df6eb54f.txt",
+   "class_1based": 11,
+   "sharpness": 4.29,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0474_jpg.rf.c2106a0f6cc8af55af1319a9df6eb54f.txt",
+   "class_1based": 12,
+   "sharpness": 8.16,
+   "mayo_share": 0.4207
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0475_jpg.rf.40490175c8f66d940c4ce3a024340310.txt",
+   "class_1based": 12,
+   "sharpness": 2.14,
+   "mayo_share": 0.1053
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0475_jpg.rf.40490175c8f66d940c4ce3a024340310.txt",
+   "class_1based": 11,
+   "sharpness": 1.83,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0475_jpg.rf.b8b85469608d5a646cd5790911d8b33b.txt",
+   "class_1based": 12,
+   "sharpness": 3.19,
+   "mayo_share": 0.3548
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0475_jpg.rf.b8b85469608d5a646cd5790911d8b33b.txt",
+   "class_1based": 11,
+   "sharpness": 2.19,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0475_jpg.rf.e25d910a43213ab97fa1b9e61e74221c.txt",
+   "class_1based": 12,
+   "sharpness": 17.86,
+   "mayo_share": 0.4445
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0475_jpg.rf.e25d910a43213ab97fa1b9e61e74221c.txt",
+   "class_1based": 11,
+   "sharpness": 5.42,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0476_jpg.rf.ffa59f58dfa63563d3a98583ba4dd003.txt",
+   "class_1based": 12,
+   "sharpness": 14.13,
+   "mayo_share": 0.4649
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0476_jpg.rf.ffa59f58dfa63563d3a98583ba4dd003.txt",
+   "class_1based": 11,
+   "sharpness": 4.31,
+   "mayo_share": 0.0002
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0477_jpg.rf.433001e1f8709f3f0801314e3535a34e.txt",
+   "class_1based": 12,
+   "sharpness": 9.12,
+   "mayo_share": 0.3861
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0477_jpg.rf.433001e1f8709f3f0801314e3535a34e.txt",
+   "class_1based": 11,
+   "sharpness": 5.35,
+   "mayo_share": 0.0076
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0477_jpg.rf.6c5ccbaa54b80b181bbffbe14a85d10f.txt",
+   "class_1based": 12,
+   "sharpness": 2.71,
+   "mayo_share": 0.3549
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0477_jpg.rf.6c5ccbaa54b80b181bbffbe14a85d10f.txt",
+   "class_1based": 11,
+   "sharpness": 2.04,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0477_jpg.rf.97c7a7c2ad97435dd06a0d55988eee98.txt",
+   "class_1based": 12,
+   "sharpness": 16.96,
+   "mayo_share": 0.4992
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0477_jpg.rf.97c7a7c2ad97435dd06a0d55988eee98.txt",
+   "class_1based": 11,
+   "sharpness": 4.39,
+   "mayo_share": 0.0026
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0478_jpg.rf.743ff8068ad9acb969bc2f0955f28121.txt",
+   "class_1based": 11,
+   "sharpness": 3.12,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0478_jpg.rf.743ff8068ad9acb969bc2f0955f28121.txt",
+   "class_1based": 12,
+   "sharpness": 3.89,
+   "mayo_share": 0.307
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0478_jpg.rf.7df44404b47dd935692b0a4b9ea26b98.txt",
+   "class_1based": 11,
+   "sharpness": 7.65,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0478_jpg.rf.7df44404b47dd935692b0a4b9ea26b98.txt",
+   "class_1based": 12,
+   "sharpness": 18.6,
+   "mayo_share": 0.4076
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0478_jpg.rf.ee37c474271d9093ffecc60b2d53e754.txt",
+   "class_1based": 11,
+   "sharpness": 2.21,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0478_jpg.rf.ee37c474271d9093ffecc60b2d53e754.txt",
+   "class_1based": 12,
+   "sharpness": 3.05,
+   "mayo_share": 0.0676
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0479_jpg.rf.5c0ff012b7a1d2b9030071069266dee5.txt",
+   "class_1based": 11,
+   "sharpness": 7.19,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0479_jpg.rf.5c0ff012b7a1d2b9030071069266dee5.txt",
+   "class_1based": 12,
+   "sharpness": 19.58,
+   "mayo_share": 0.4237
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0479_jpg.rf.b641ffb2a3b4c872a9999e84d15a800c.txt",
+   "class_1based": 11,
+   "sharpness": 2.31,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0479_jpg.rf.b641ffb2a3b4c872a9999e84d15a800c.txt",
+   "class_1based": 12,
+   "sharpness": 2.4,
+   "mayo_share": 0.1468
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0479_jpg.rf.ba0b47a951690fc34118562f9ebf0081.txt",
+   "class_1based": 11,
+   "sharpness": 2.02,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0479_jpg.rf.ba0b47a951690fc34118562f9ebf0081.txt",
+   "class_1based": 12,
+   "sharpness": 2.88,
+   "mayo_share": 0.1827
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0480_jpg.rf.0f2149cbe25c06faf532af25bc1f1bf6.txt",
+   "class_1based": 11,
+   "sharpness": 6.33,
+   "mayo_share": 0.0015
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0480_jpg.rf.0f2149cbe25c06faf532af25bc1f1bf6.txt",
+   "class_1based": 12,
+   "sharpness": 15.28,
+   "mayo_share": 0.4942
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0480_jpg.rf.7fd1576969e03c05b6ada91789a36e4a.txt",
+   "class_1based": 11,
+   "sharpness": 2.23,
+   "mayo_share": 0.0013
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0480_jpg.rf.7fd1576969e03c05b6ada91789a36e4a.txt",
+   "class_1based": 12,
+   "sharpness": 2.38,
+   "mayo_share": 0.4749
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0480_jpg.rf.d3da876adc5b673ddd0240c37bc3c8e4.txt",
+   "class_1based": 11,
+   "sharpness": 2.76,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0480_jpg.rf.d3da876adc5b673ddd0240c37bc3c8e4.txt",
+   "class_1based": 12,
+   "sharpness": 3.05,
+   "mayo_share": 0.4197
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0481_jpg.rf.4020a91786eaca45857ecb6ffef3a67a.txt",
+   "class_1based": 11,
+   "sharpness": 3.16,
+   "mayo_share": 0.0117
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0481_jpg.rf.4020a91786eaca45857ecb6ffef3a67a.txt",
+   "class_1based": 12,
+   "sharpness": 6.03,
+   "mayo_share": 0.4134
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0481_jpg.rf.7c7474af9b8613a91c6c65262f4052cb.txt",
+   "class_1based": 11,
+   "sharpness": 2.27,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0481_jpg.rf.7c7474af9b8613a91c6c65262f4052cb.txt",
+   "class_1based": 12,
+   "sharpness": 2.61,
+   "mayo_share": 0.3484
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0481_jpg.rf.84287107745761e645878187d493847b.txt",
+   "class_1based": 11,
+   "sharpness": 2.05,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0481_jpg.rf.84287107745761e645878187d493847b.txt",
+   "class_1based": 12,
+   "sharpness": 2.05,
+   "mayo_share": 0.3032
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0483_jpg.rf.07fb4ee59935befd4ff82e1533a1fcc2.txt",
+   "class_1based": 12,
+   "sharpness": 16.95,
+   "mayo_share": 0.4474
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0483_jpg.rf.07fb4ee59935befd4ff82e1533a1fcc2.txt",
+   "class_1based": 11,
+   "sharpness": 5.37,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0484_jpg.rf.162a1704682808fad1173555148b4095.txt",
+   "class_1based": 12,
+   "sharpness": 2.86,
+   "mayo_share": 0.2097
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0484_jpg.rf.162a1704682808fad1173555148b4095.txt",
+   "class_1based": 11,
+   "sharpness": 2.22,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0484_jpg.rf.1899a9daac0bf4fba5ba5f1df217874d.txt",
+   "class_1based": 12,
+   "sharpness": 16.19,
+   "mayo_share": 0.4697
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0484_jpg.rf.1899a9daac0bf4fba5ba5f1df217874d.txt",
+   "class_1based": 11,
+   "sharpness": 5.6,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0484_jpg.rf.25c79882a949bfb00256c026adf87c7a.txt",
+   "class_1based": 12,
+   "sharpness": 2.08,
+   "mayo_share": 0.006
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0484_jpg.rf.25c79882a949bfb00256c026adf87c7a.txt",
+   "class_1based": 11,
+   "sharpness": 1.96,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0485_jpg.rf.1a27574dc8c58d21fa84e6fe93e08f7c.txt",
+   "class_1based": 11,
+   "sharpness": 5.89,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0485_jpg.rf.1a27574dc8c58d21fa84e6fe93e08f7c.txt",
+   "class_1based": 12,
+   "sharpness": 15.81,
+   "mayo_share": 0.3774
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0485_jpg.rf.715cd0bd2ab6cd9221f06f300fcafc35.txt",
+   "class_1based": 11,
+   "sharpness": 8.34,
+   "mayo_share": 0.001
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0485_jpg.rf.715cd0bd2ab6cd9221f06f300fcafc35.txt",
+   "class_1based": 12,
+   "sharpness": 14.6,
+   "mayo_share": 0.2942
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0485_jpg.rf.79c0800af107af9be73cb2a3e008c86f.txt",
+   "class_1based": 11,
+   "sharpness": 2.3,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0485_jpg.rf.79c0800af107af9be73cb2a3e008c86f.txt",
+   "class_1based": 12,
+   "sharpness": 2.44,
+   "mayo_share": 0.0602
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0486_jpg.rf.fd959b23a766e1244ff4d1f5c30acdb3.txt",
+   "class_1based": 12,
+   "sharpness": 17.43,
+   "mayo_share": 0.4522
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0486_jpg.rf.fd959b23a766e1244ff4d1f5c30acdb3.txt",
+   "class_1based": 11,
+   "sharpness": 5.54,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0487_jpg.rf.33c4b9b15e48da9bd21351ef9ad9cb39.txt",
+   "class_1based": 12,
+   "sharpness": 13.78,
+   "mayo_share": 0.3924
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0487_jpg.rf.878d4570bd81f09763707584a146b8cd.txt",
+   "class_1based": 12,
+   "sharpness": 1.52,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "train",
+   "file": "private__WIN_20260701_13_58_36_Pro_0487_jpg.rf.dfc4f9089bfef6efc22989c005bc0290.txt",
+   "class_1based": 12,
+   "sharpness": 1.86,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0000_jpg.rf.1065af25acaa4d1af5aa43eea980c4a6.txt",
+   "class_1based": 11,
+   "sharpness": 2.45,
+   "mayo_share": 0.0504
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0000_jpg.rf.a5a643e499d3aa3582cead1b225f2a0a.txt",
+   "class_1based": 11,
+   "sharpness": 18.93,
+   "mayo_share": 0.3271
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0000_jpg.rf.b83b888fa15018ffd33151d7ed81f3b9.txt",
+   "class_1based": 11,
+   "sharpness": 2.38,
+   "mayo_share": 0.1256
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0001_jpg.rf.875bc879a1103c92bbd1ccc2a49a3668.txt",
+   "class_1based": 12,
+   "sharpness": 18.22,
+   "mayo_share": 0.2998
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0002_jpg.rf.21ad527768c914e03b9fa30d41d0bb0a.txt",
+   "class_1based": 12,
+   "sharpness": 19.04,
+   "mayo_share": 0.315
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0002_jpg.rf.9a70f883873949d86e90d41c8a970e96.txt",
+   "class_1based": 12,
+   "sharpness": 3.05,
+   "mayo_share": 0.1908
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0002_jpg.rf.f16b5605510440d985f3983ea59adbbc.txt",
+   "class_1based": 12,
+   "sharpness": 2.52,
+   "mayo_share": 0.1122
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0003_jpg.rf.572cf633e4145e77cfaac1689127e2db.txt",
+   "class_1based": 11,
+   "sharpness": 2.57,
+   "mayo_share": 0.1772
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0003_jpg.rf.704983d0b4262d8de0d5aa90731594e2.txt",
+   "class_1based": 11,
+   "sharpness": 2.86,
+   "mayo_share": 0.1785
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0003_jpg.rf.81a25d2c91a6364b1f30654a74e98177.txt",
+   "class_1based": 11,
+   "sharpness": 17.49,
+   "mayo_share": 0.3295
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0004_jpg.rf.5b87dcc7766006f65d44d1ae4949f384.txt",
+   "class_1based": 12,
+   "sharpness": 5.38,
+   "mayo_share": 0.2755
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0004_jpg.rf.98d818dd4ad6fd768c81769e48383cce.txt",
+   "class_1based": 12,
+   "sharpness": 9.26,
+   "mayo_share": 0.2242
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0004_jpg.rf.f1fd3452f59c329bf3ce817a7b1828f0.txt",
+   "class_1based": 12,
+   "sharpness": 19.05,
+   "mayo_share": 0.3126
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0005_jpg.rf.1ff6095e55a8974b92da1a396461143d.txt",
+   "class_1based": 11,
+   "sharpness": 2.64,
+   "mayo_share": 0.0189
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0005_jpg.rf.431467b2291168ee4937f657da56abf9.txt",
+   "class_1based": 11,
+   "sharpness": 3.44,
+   "mayo_share": 0.276
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0005_jpg.rf.e1473146d766fff3be28b65b148008d4.txt",
+   "class_1based": 11,
+   "sharpness": 14.95,
+   "mayo_share": 0.3665
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0006_jpg.rf.f4ecfab95c4b07b493cd8c36114cdb87.txt",
+   "class_1based": 11,
+   "sharpness": 16.19,
+   "mayo_share": 0.3315
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0007_jpg.rf.e7b6cc34e3d70c9e0a33efe57aef60b4.txt",
+   "class_1based": 11,
+   "sharpness": 17.36,
+   "mayo_share": 0.3026
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0008_jpg.rf.08638e67eca91778e4efe583f735ef32.txt",
+   "class_1based": 12,
+   "sharpness": 19.61,
+   "mayo_share": 0.2489
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0008_jpg.rf.1ebe6a806415c4b0024582bf11ec04b4.txt",
+   "class_1based": 12,
+   "sharpness": 3.44,
+   "mayo_share": 0.2371
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0008_jpg.rf.b4e091fdfb708423dd1857bb09fe84f8.txt",
+   "class_1based": 12,
+   "sharpness": 2.99,
+   "mayo_share": 0.0687
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0009_jpg.rf.0a2798f8adff98439dda6a2dd29abaf1.txt",
+   "class_1based": 11,
+   "sharpness": 2.88,
+   "mayo_share": 0.0743
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0009_jpg.rf.87a2048665e071db97c9f729ada01419.txt",
+   "class_1based": 11,
+   "sharpness": 18.11,
+   "mayo_share": 0.2324
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0009_jpg.rf.8c422652621825a0dcaac098bf1d153b.txt",
+   "class_1based": 11,
+   "sharpness": 2.44,
+   "mayo_share": 0.0287
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0010_jpg.rf.3e9a9c2c2356fb50928679fa62fc7376.txt",
+   "class_1based": 11,
+   "sharpness": 17.63,
+   "mayo_share": 0.2063
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0011_jpg.rf.8103fe125edc2962ce665160b5a66226.txt",
+   "class_1based": 12,
+   "sharpness": 18.5,
+   "mayo_share": 0.116
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0012_jpg.rf.b4011793f73d98b82c3552de18d72374.txt",
+   "class_1based": 11,
+   "sharpness": 17.14,
+   "mayo_share": 0.1986
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0013_jpg.rf.3427d4e5122c68833141146382235d88.txt",
+   "class_1based": 11,
+   "sharpness": 3.78,
+   "mayo_share": 0.1501
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0013_jpg.rf.856027c8f9a0df2ea43ba8e96989604c.txt",
+   "class_1based": 11,
+   "sharpness": 17.37,
+   "mayo_share": 0.2972
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0013_jpg.rf.d6195fafe99e595f520c597aac4a5397.txt",
+   "class_1based": 11,
+   "sharpness": 4.75,
+   "mayo_share": 0.2422
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0014_jpg.rf.602a6a7c1ad128f5bf92bb1b14ceb731.txt",
+   "class_1based": 11,
+   "sharpness": 17.18,
+   "mayo_share": 0.3112
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0015_jpg.rf.0e41edc97c34feec4c1c724a494e0481.txt",
+   "class_1based": 11,
+   "sharpness": 15.67,
+   "mayo_share": 0.313
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0015_jpg.rf.1f760bb920ddec68907df40812632c67.txt",
+   "class_1based": 11,
+   "sharpness": 2.38,
+   "mayo_share": 0.1309
+  },
+  {
+   "split": "valid",
+   "file": "private__WIN_20260701_13_58_36_Pro_0015_jpg.rf.dff4307df983a53595bce12f00a2208b.txt",
+   "class_1based": 11,
+   "sharpness": 2.43,
+   "mayo_share": 0.0159
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0344_jpg.rf.08ad30a796eee349efa1308af0a97cae.txt",
+   "class_1based": 11,
+   "sharpness": 17.65,
+   "mayo_share": 0.0042
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0344_jpg.rf.45c9514e6cac704c35f95545a5d86fab.txt",
+   "class_1based": 11,
+   "sharpness": 3.93,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0344_jpg.rf.a6fe69e6c5b16a1af047d44643a7fc5a.txt",
+   "class_1based": 11,
+   "sharpness": 1.84,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0345_jpg.rf.467ca0897c767deadb4e95ebf1225b14.txt",
+   "class_1based": 11,
+   "sharpness": 17.28,
+   "mayo_share": 0.014
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0346_jpg.rf.70b6a8256452a17a778a9c0ce46b83ac.txt",
+   "class_1based": 11,
+   "sharpness": 6.99,
+   "mayo_share": 0.0039
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0346_jpg.rf.a051bdaf95b7e55f218742967ea5e4e8.txt",
+   "class_1based": 11,
+   "sharpness": 16.16,
+   "mayo_share": 0.0158
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0346_jpg.rf.ebbb6d53b9dc3dcc54e5af06bd543d5e.txt",
+   "class_1based": 11,
+   "sharpness": 3.27,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0347_jpg.rf.c2a56f459bf9b10314df83c339952397.txt",
+   "class_1based": 11,
+   "sharpness": 11.99,
+   "mayo_share": 0.0111
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0348_jpg.rf.e9a2ea2eadf232972ad48c846c6b2a18.txt",
+   "class_1based": 11,
+   "sharpness": 20.12,
+   "mayo_share": 0.0079
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0349_jpg.rf.706f2d3f243bbe6e4ff5f4e63e901c12.txt",
+   "class_1based": 11,
+   "sharpness": 1.59,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0349_jpg.rf.92b0443c6f836a5b9c83af4800a7feaf.txt",
+   "class_1based": 11,
+   "sharpness": 24.69,
+   "mayo_share": 0.0068
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0349_jpg.rf.f685a8909f6608096174848f9e864446.txt",
+   "class_1based": 11,
+   "sharpness": 1.83,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0350_jpg.rf.1f580f38ecfb8aab79fc580755c137af.txt",
+   "class_1based": 11,
+   "sharpness": 25.61,
+   "mayo_share": 0.0039
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0350_jpg.rf.8d546a5db147d6cabb271f966a514abf.txt",
+   "class_1based": 11,
+   "sharpness": 3.62,
+   "mayo_share": 0.0003
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0350_jpg.rf.adaf6192f190269906c921d577a9949e.txt",
+   "class_1based": 11,
+   "sharpness": 2.04,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0351_jpg.rf.6f5885ce494207a05c2fd62b74f39992.txt",
+   "class_1based": 11,
+   "sharpness": 5.72,
+   "mayo_share": 0.0019
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0351_jpg.rf.7062544b14efa8b20c829f754f16ace3.txt",
+   "class_1based": 11,
+   "sharpness": 9.75,
+   "mayo_share": 0.0001
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0351_jpg.rf.fb338eed8d4896621259e6b6cb6a016a.txt",
+   "class_1based": 11,
+   "sharpness": 26.01,
+   "mayo_share": 0.0039
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0352_jpg.rf.7e39d694f6cc6e58a30a09f5e682709d.txt",
+   "class_1based": 11,
+   "sharpness": 3.3,
+   "mayo_share": 0.0006
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0352_jpg.rf.88e4178a4fe671071fe53c7f215b1ef2.txt",
+   "class_1based": 11,
+   "sharpness": 7.88,
+   "mayo_share": 0.0095
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0352_jpg.rf.96c4123ffec2c70aaf09bcbb890c7312.txt",
+   "class_1based": 11,
+   "sharpness": 2.88,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0353_jpg.rf.8495534db300f4004816de291cac3039.txt",
+   "class_1based": 11,
+   "sharpness": 16.8,
+   "mayo_share": 0.0047
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0353_jpg.rf.e2e8af57e5a564833dd2b2e9cd5c76e9.txt",
+   "class_1based": 11,
+   "sharpness": 3.32,
+   "mayo_share": 0.0001
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0353_jpg.rf.fbb0bc140052f0b9c975bfa6ed5f3125.txt",
+   "class_1based": 11,
+   "sharpness": 3.96,
+   "mayo_share": 0.0064
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0354_jpg.rf.0750761eea099c1e144c92b4b9b539ac.txt",
+   "class_1based": 11,
+   "sharpness": 13.91,
+   "mayo_share": 0.0092
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0355_jpg.rf.a3c9060f8b46455728b6a289f3b21d8b.txt",
+   "class_1based": 11,
+   "sharpness": 2.74,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0355_jpg.rf.a8d0e50fd259d16c3c40261bf8f1516c.txt",
+   "class_1based": 11,
+   "sharpness": 2.54,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0355_jpg.rf.ad372d65f7da5124f9663657db8f2baa.txt",
+   "class_1based": 11,
+   "sharpness": 16.95,
+   "mayo_share": 0.0049
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0356_jpg.rf.160bfb2b883ab40d4642eae4f67d0b40.txt",
+   "class_1based": 11,
+   "sharpness": 18.27,
+   "mayo_share": 0.0074
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0356_jpg.rf.c0d0ee16b02338c0d7649835e218cd51.txt",
+   "class_1based": 11,
+   "sharpness": 8.28,
+   "mayo_share": 0.0086
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0356_jpg.rf.d96a77eca003afe1d726137f05fc11d0.txt",
+   "class_1based": 11,
+   "sharpness": 7.28,
+   "mayo_share": 0.0081
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0357_jpg.rf.440c8ebb57698eeb0c521ca98afbc6f8.txt",
+   "class_1based": 11,
+   "sharpness": 16.26,
+   "mayo_share": 0.0039
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0358_jpg.rf.5419abdb1c99a16d87cd01d7f51363bd.txt",
+   "class_1based": 11,
+   "sharpness": 1.37,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0358_jpg.rf.8ecb8b7c4420163f01127c8ddab9d689.txt",
+   "class_1based": 11,
+   "sharpness": 2.59,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0358_jpg.rf.cec1aec7556e959e0cf9b92ef3b68b0f.txt",
+   "class_1based": 11,
+   "sharpness": 14.61,
+   "mayo_share": 0.0009
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0359_jpg.rf.356f973a8d82428da4bf29366ecf98b3.txt",
+   "class_1based": 11,
+   "sharpness": 2.89,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0359_jpg.rf.3dc5ce931b46137d353851b591b9e261.txt",
+   "class_1based": 11,
+   "sharpness": 14.47,
+   "mayo_share": 0.0005
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0359_jpg.rf.56939305c21c45bf0b3a81bf50ccff09.txt",
+   "class_1based": 11,
+   "sharpness": 2.89,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0360_jpg.rf.16356bd05645957289f2c80c13ab1afb.txt",
+   "class_1based": 11,
+   "sharpness": 12.54,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0361_jpg.rf.5adb5c49cf9a75d8ad4e121a3329ce25.txt",
+   "class_1based": 11,
+   "sharpness": 4.41,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0361_jpg.rf.604d4bf748dfb75bd051eb6a4d435d59.txt",
+   "class_1based": 11,
+   "sharpness": 4.04,
+   "mayo_share": 0.0001
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0361_jpg.rf.d2f6ea16db7c50643cf882e821e0e66c.txt",
+   "class_1based": 11,
+   "sharpness": 9.06,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0362_jpg.rf.10f9cc28545c48988fd9f72d8705310c.txt",
+   "class_1based": 11,
+   "sharpness": 3.31,
+   "mayo_share": 0.0006
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0362_jpg.rf.84522d053531ffd9aff35a9be699bbc9.txt",
+   "class_1based": 11,
+   "sharpness": 6.19,
+   "mayo_share": 0.0042
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0362_jpg.rf.c0890562a5a84d11c1aea1a819fb4b2a.txt",
+   "class_1based": 11,
+   "sharpness": 14.2,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0363_jpg.rf.d6bb99dc3ba340d821f5aa25b3891091.txt",
+   "class_1based": 11,
+   "sharpness": 15.02,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0364_jpg.rf.2dbc6dafc6d7889810bdec6d784e33a3.txt",
+   "class_1based": 11,
+   "sharpness": 1.92,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0364_jpg.rf.b7acc287a4924bce4b9d65167eb7b00e.txt",
+   "class_1based": 11,
+   "sharpness": 14.84,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0364_jpg.rf.ffbd87e8cc9d4da5ea3c748386fc8f83.txt",
+   "class_1based": 11,
+   "sharpness": 12.49,
+   "mayo_share": 0.0151
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0365_jpg.rf.7060b82ce1564871eeef09a212e719d8.txt",
+   "class_1based": 11,
+   "sharpness": 11.4,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0365_jpg.rf.77e95183fc29349b01e3ee909c462f03.txt",
+   "class_1based": 11,
+   "sharpness": 2.72,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0365_jpg.rf.8602abf7ac787c2519e558625e932d0c.txt",
+   "class_1based": 11,
+   "sharpness": 2.86,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0366_jpg.rf.4a7c3a98a867bf09b05b0e2c02348959.txt",
+   "class_1based": 11,
+   "sharpness": 10.8,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0367_jpg.rf.825398cfc7ab4063a8542d6da3b30075.txt",
+   "class_1based": 11,
+   "sharpness": 1.28,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0367_jpg.rf.8f8b19b246ea9892112774478aa64eb6.txt",
+   "class_1based": 11,
+   "sharpness": 14.34,
+   "mayo_share": 0.0001
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0367_jpg.rf.e9fdb5cd5c881ee8860cd8dad84b2334.txt",
+   "class_1based": 11,
+   "sharpness": 3.2,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0374_jpg.rf.81c2f63bd860e11d2711cd0a076dd78c.txt",
+   "class_1based": 12,
+   "sharpness": 23.48,
+   "mayo_share": 0.3487
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0374_jpg.rf.81c2f63bd860e11d2711cd0a076dd78c.txt",
+   "class_1based": 11,
+   "sharpness": 21.12,
+   "mayo_share": 0.0043
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0375_jpg.rf.c6df2f0db3d13e493281ea8bfa5fe326.txt",
+   "class_1based": 12,
+   "sharpness": 31.78,
+   "mayo_share": 0.3626
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0375_jpg.rf.c6df2f0db3d13e493281ea8bfa5fe326.txt",
+   "class_1based": 11,
+   "sharpness": 22.52,
+   "mayo_share": 0.0001
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0404_jpg.rf.a95190767c13394d6e6174d71255c180.txt",
+   "class_1based": 12,
+   "sharpness": 49.0,
+   "mayo_share": 0.4151
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0404_jpg.rf.a95190767c13394d6e6174d71255c180.txt",
+   "class_1based": 11,
+   "sharpness": 26.41,
+   "mayo_share": 0.0106
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0405_jpg.rf.3a403bbbc4cd0a85667ed517ccac4f23.txt",
+   "class_1based": 12,
+   "sharpness": 43.14,
+   "mayo_share": 0.4017
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0405_jpg.rf.3a403bbbc4cd0a85667ed517ccac4f23.txt",
+   "class_1based": 11,
+   "sharpness": 24.8,
+   "mayo_share": 0.0137
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0405_jpg.rf.3d41168350bc0b7561e46dbe67aaff9f.txt",
+   "class_1based": 12,
+   "sharpness": 2.38,
+   "mayo_share": 0.0894
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0405_jpg.rf.3d41168350bc0b7561e46dbe67aaff9f.txt",
+   "class_1based": 11,
+   "sharpness": 2.14,
+   "mayo_share": 0.0037
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0405_jpg.rf.3d4190027fe97d7b1d2da1c7a4b81994.txt",
+   "class_1based": 12,
+   "sharpness": 6.4,
+   "mayo_share": 0.2694
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0405_jpg.rf.3d4190027fe97d7b1d2da1c7a4b81994.txt",
+   "class_1based": 11,
+   "sharpness": 5.86,
+   "mayo_share": 0.094
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0406_jpg.rf.b17038b3cef3b44d8ac96abcbcf4df07.txt",
+   "class_1based": 12,
+   "sharpness": 37.3,
+   "mayo_share": 0.3903
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0406_jpg.rf.b17038b3cef3b44d8ac96abcbcf4df07.txt",
+   "class_1based": 11,
+   "sharpness": 23.83,
+   "mayo_share": 0.0042
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0407_jpg.rf.58e81e09fe0afdff15ba699267388d3b.txt",
+   "class_1based": 12,
+   "sharpness": 3.56,
+   "mayo_share": 0.2607
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0407_jpg.rf.58e81e09fe0afdff15ba699267388d3b.txt",
+   "class_1based": 11,
+   "sharpness": 3.39,
+   "mayo_share": 0.0163
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0407_jpg.rf.5ac08acdb715047f9ee55f79b6ee55e5.txt",
+   "class_1based": 12,
+   "sharpness": 39.54,
+   "mayo_share": 0.399
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0407_jpg.rf.5ac08acdb715047f9ee55f79b6ee55e5.txt",
+   "class_1based": 11,
+   "sharpness": 23.83,
+   "mayo_share": 0.0119
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0407_jpg.rf.61f1eb265216cf2be2459c0253d349c5.txt",
+   "class_1based": 12,
+   "sharpness": 6.49,
+   "mayo_share": 0.327
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0407_jpg.rf.61f1eb265216cf2be2459c0253d349c5.txt",
+   "class_1based": 11,
+   "sharpness": 4.97,
+   "mayo_share": 0.0073
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0408_jpg.rf.0426dd2e834fe7704f3ede4daeef1131.txt",
+   "class_1based": 12,
+   "sharpness": 32.17,
+   "mayo_share": 0.3839
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0408_jpg.rf.0426dd2e834fe7704f3ede4daeef1131.txt",
+   "class_1based": 11,
+   "sharpness": 19.66,
+   "mayo_share": 0.0062
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0408_jpg.rf.0bb2c66e61380c6c05e5b3afd5a6707a.txt",
+   "class_1based": 12,
+   "sharpness": 3.85,
+   "mayo_share": 0.2974
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0408_jpg.rf.0bb2c66e61380c6c05e5b3afd5a6707a.txt",
+   "class_1based": 11,
+   "sharpness": 3.03,
+   "mayo_share": 0.0007
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0408_jpg.rf.7937887368ff68cd9ee72616f72e55e2.txt",
+   "class_1based": 12,
+   "sharpness": 3.0,
+   "mayo_share": 0.2208
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0408_jpg.rf.7937887368ff68cd9ee72616f72e55e2.txt",
+   "class_1based": 11,
+   "sharpness": 2.69,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0409_jpg.rf.4ff530f0075af9a2c44fce07cea0d20a.txt",
+   "class_1based": 12,
+   "sharpness": 3.9,
+   "mayo_share": 0.2026
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0409_jpg.rf.4ff530f0075af9a2c44fce07cea0d20a.txt",
+   "class_1based": 11,
+   "sharpness": 3.33,
+   "mayo_share": 0.0401
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0409_jpg.rf.5757fe43703a78e03a921b57b7e7c57f.txt",
+   "class_1based": 12,
+   "sharpness": 2.81,
+   "mayo_share": 0.0936
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0409_jpg.rf.5757fe43703a78e03a921b57b7e7c57f.txt",
+   "class_1based": 11,
+   "sharpness": 2.71,
+   "mayo_share": 0.0118
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0409_jpg.rf.aaaad75bfb747fbb7aa1eec88249e46b.txt",
+   "class_1based": 12,
+   "sharpness": 47.1,
+   "mayo_share": 0.3815
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0409_jpg.rf.aaaad75bfb747fbb7aa1eec88249e46b.txt",
+   "class_1based": 11,
+   "sharpness": 26.19,
+   "mayo_share": 0.0074
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0410_jpg.rf.84551a89f532217c9ea979cb0ae440d4.txt",
+   "class_1based": 12,
+   "sharpness": 2.52,
+   "mayo_share": 0.2083
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0410_jpg.rf.84551a89f532217c9ea979cb0ae440d4.txt",
+   "class_1based": 11,
+   "sharpness": 2.34,
+   "mayo_share": 0.0178
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0410_jpg.rf.953d427182bacc46e43333f9eebf8d6a.txt",
+   "class_1based": 12,
+   "sharpness": 37.31,
+   "mayo_share": 0.3772
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0410_jpg.rf.953d427182bacc46e43333f9eebf8d6a.txt",
+   "class_1based": 11,
+   "sharpness": 22.97,
+   "mayo_share": 0.0121
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0410_jpg.rf.d18dc6021ef09c372d13707e70a2d164.txt",
+   "class_1based": 12,
+   "sharpness": 7.38,
+   "mayo_share": 0.2999
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0410_jpg.rf.d18dc6021ef09c372d13707e70a2d164.txt",
+   "class_1based": 11,
+   "sharpness": 5.87,
+   "mayo_share": 0.068
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0411_jpg.rf.96a3b25149ec9c08807677282c0aa187.txt",
+   "class_1based": 12,
+   "sharpness": 47.55,
+   "mayo_share": 0.409
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0411_jpg.rf.96a3b25149ec9c08807677282c0aa187.txt",
+   "class_1based": 11,
+   "sharpness": 30.01,
+   "mayo_share": 0.0234
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0412_jpg.rf.4acefcbc79c8cf60e79d687ac1ff2947.txt",
+   "class_1based": 12,
+   "sharpness": 44.7,
+   "mayo_share": 0.3898
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0412_jpg.rf.4acefcbc79c8cf60e79d687ac1ff2947.txt",
+   "class_1based": 11,
+   "sharpness": 28.1,
+   "mayo_share": 0.0207
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0413_jpg.rf.442f28684af38ef153c48648e4a0e784.txt",
+   "class_1based": 12,
+   "sharpness": 2.15,
+   "mayo_share": 0.0128
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0413_jpg.rf.442f28684af38ef153c48648e4a0e784.txt",
+   "class_1based": 11,
+   "sharpness": 2.32,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0413_jpg.rf.64006ef23d1b2b6b5d8aceec69a04b2d.txt",
+   "class_1based": 12,
+   "sharpness": 2.4,
+   "mayo_share": 0.1152
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0413_jpg.rf.64006ef23d1b2b6b5d8aceec69a04b2d.txt",
+   "class_1based": 11,
+   "sharpness": 2.38,
+   "mayo_share": 0.0127
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0413_jpg.rf.85a43522afddffcc1007454e73904e76.txt",
+   "class_1based": 12,
+   "sharpness": 43.24,
+   "mayo_share": 0.391
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0413_jpg.rf.85a43522afddffcc1007454e73904e76.txt",
+   "class_1based": 11,
+   "sharpness": 26.9,
+   "mayo_share": 0.0239
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0414_jpg.rf.e675d9bed2e3d4a5e7fb5cf096c548d8.txt",
+   "class_1based": 12,
+   "sharpness": 44.31,
+   "mayo_share": 0.3925
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0414_jpg.rf.e675d9bed2e3d4a5e7fb5cf096c548d8.txt",
+   "class_1based": 11,
+   "sharpness": 29.76,
+   "mayo_share": 0.0233
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0415_jpg.rf.25618a67a0bc35cc6a2fd62e3badca9f.txt",
+   "class_1based": 12,
+   "sharpness": 32.58,
+   "mayo_share": 0.454
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0415_jpg.rf.25618a67a0bc35cc6a2fd62e3badca9f.txt",
+   "class_1based": 11,
+   "sharpness": 28.91,
+   "mayo_share": 0.0172
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0415_jpg.rf.74752b9365e37cd78b85a84bd5ce9134.txt",
+   "class_1based": 12,
+   "sharpness": 2.51,
+   "mayo_share": 0.1913
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0415_jpg.rf.74752b9365e37cd78b85a84bd5ce9134.txt",
+   "class_1based": 11,
+   "sharpness": 2.24,
+   "mayo_share": 0.0078
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0415_jpg.rf.aef839bca42e721184710039bdfe8118.txt",
+   "class_1based": 12,
+   "sharpness": 3.4,
+   "mayo_share": 0.355
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0415_jpg.rf.aef839bca42e721184710039bdfe8118.txt",
+   "class_1based": 11,
+   "sharpness": 3.09,
+   "mayo_share": 0.0001
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0416_jpg.rf.29c578cdfab4914201c8a4731ec35f58.txt",
+   "class_1based": 12,
+   "sharpness": 2.97,
+   "mayo_share": 0.2915
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0416_jpg.rf.29c578cdfab4914201c8a4731ec35f58.txt",
+   "class_1based": 11,
+   "sharpness": 2.47,
+   "mayo_share": 0.0074
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0416_jpg.rf.ae2b44bf2c95493e8d7301d7027a5ffb.txt",
+   "class_1based": 12,
+   "sharpness": 4.04,
+   "mayo_share": 0.1315
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0416_jpg.rf.ae2b44bf2c95493e8d7301d7027a5ffb.txt",
+   "class_1based": 11,
+   "sharpness": 3.04,
+   "mayo_share": 0.0001
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0416_jpg.rf.d83c2e82c018df13f552f093e113575a.txt",
+   "class_1based": 12,
+   "sharpness": 27.26,
+   "mayo_share": 0.448
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0416_jpg.rf.d83c2e82c018df13f552f093e113575a.txt",
+   "class_1based": 11,
+   "sharpness": 12.07,
+   "mayo_share": 0.0103
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0417_jpg.rf.207b37e97f69c2ee4a1d1afe93a845f6.txt",
+   "class_1based": 12,
+   "sharpness": 3.91,
+   "mayo_share": 0.2245
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0417_jpg.rf.207b37e97f69c2ee4a1d1afe93a845f6.txt",
+   "class_1based": 11,
+   "sharpness": 2.89,
+   "mayo_share": 0.0076
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0417_jpg.rf.dc85adb8d1058b5e7a2420aa90b216eb.txt",
+   "class_1based": 12,
+   "sharpness": 25.74,
+   "mayo_share": 0.414
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0417_jpg.rf.dc85adb8d1058b5e7a2420aa90b216eb.txt",
+   "class_1based": 11,
+   "sharpness": 12.44,
+   "mayo_share": 0.0112
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0417_jpg.rf.e9c569dbe50fb997d6cc74396bcbefb0.txt",
+   "class_1based": 12,
+   "sharpness": 2.28,
+   "mayo_share": 0.0027
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0417_jpg.rf.e9c569dbe50fb997d6cc74396bcbefb0.txt",
+   "class_1based": 11,
+   "sharpness": 2.63,
+   "mayo_share": 0.0
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0418_jpg.rf.5bffd1b5371f764f208a88250d54fb11.txt",
+   "class_1based": 12,
+   "sharpness": 27.33,
+   "mayo_share": 0.4117
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0418_jpg.rf.5bffd1b5371f764f208a88250d54fb11.txt",
+   "class_1based": 11,
+   "sharpness": 14.74,
+   "mayo_share": 0.0104
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0419_jpg.rf.97b0227e71511b80075a84a2a9cc0884.txt",
+   "class_1based": 12,
+   "sharpness": 15.51,
+   "mayo_share": 0.3404
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0419_jpg.rf.97b0227e71511b80075a84a2a9cc0884.txt",
+   "class_1based": 11,
+   "sharpness": 7.72,
+   "mayo_share": 0.0269
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0419_jpg.rf.ddee406a34c11f096c18909b3e9e6024.txt",
+   "class_1based": 12,
+   "sharpness": 28.96,
+   "mayo_share": 0.4401
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0419_jpg.rf.ddee406a34c11f096c18909b3e9e6024.txt",
+   "class_1based": 11,
+   "sharpness": 12.3,
+   "mayo_share": 0.0141
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0419_jpg.rf.e474857455846fdfc101081abb428eb8.txt",
+   "class_1based": 12,
+   "sharpness": 3.23,
+   "mayo_share": 0.2025
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0419_jpg.rf.e474857455846fdfc101081abb428eb8.txt",
+   "class_1based": 11,
+   "sharpness": 2.79,
+   "mayo_share": 0.0097
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0420_jpg.rf.35c60f43db3a6d0b21dd69a89614b9bd.txt",
+   "class_1based": 12,
+   "sharpness": 2.73,
+   "mayo_share": 0.2054
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0420_jpg.rf.35c60f43db3a6d0b21dd69a89614b9bd.txt",
+   "class_1based": 11,
+   "sharpness": 2.7,
+   "mayo_share": 0.0085
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0420_jpg.rf.42ebd1485cfa634c3b6d7bf43e6e0fcb.txt",
+   "class_1based": 12,
+   "sharpness": 2.61,
+   "mayo_share": 0.0578
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0420_jpg.rf.42ebd1485cfa634c3b6d7bf43e6e0fcb.txt",
+   "class_1based": 11,
+   "sharpness": 2.44,
+   "mayo_share": 0.0072
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0420_jpg.rf.8e32ff7ef2f7e930a51e6ca5ecc3d562.txt",
+   "class_1based": 12,
+   "sharpness": 28.26,
+   "mayo_share": 0.4309
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0420_jpg.rf.8e32ff7ef2f7e930a51e6ca5ecc3d562.txt",
+   "class_1based": 11,
+   "sharpness": 12.34,
+   "mayo_share": 0.0098
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0421_jpg.rf.3c96583802f50950dd30264c4f173cd3.txt",
+   "class_1based": 12,
+   "sharpness": 2.58,
+   "mayo_share": 0.0966
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0421_jpg.rf.3c96583802f50950dd30264c4f173cd3.txt",
+   "class_1based": 11,
+   "sharpness": 2.25,
+   "mayo_share": 0.0017
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0421_jpg.rf.48fa30c065a47a323ea5c45ecedad8a0.txt",
+   "class_1based": 12,
+   "sharpness": 25.26,
+   "mayo_share": 0.4363
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0421_jpg.rf.48fa30c065a47a323ea5c45ecedad8a0.txt",
+   "class_1based": 11,
+   "sharpness": 12.51,
+   "mayo_share": 0.0076
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0421_jpg.rf.5fc73f2e5c0cf87fb90a51eca90437f2.txt",
+   "class_1based": 12,
+   "sharpness": 2.42,
+   "mayo_share": 0.0129
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0421_jpg.rf.5fc73f2e5c0cf87fb90a51eca90437f2.txt",
+   "class_1based": 11,
+   "sharpness": 2.28,
+   "mayo_share": 0.005
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0422_jpg.rf.12e5968fabcdfbb732e48b554d9e5b11.txt",
+   "class_1based": 12,
+   "sharpness": 28.26,
+   "mayo_share": 0.4415
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0422_jpg.rf.12e5968fabcdfbb732e48b554d9e5b11.txt",
+   "class_1based": 11,
+   "sharpness": 12.54,
+   "mayo_share": 0.02
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0423_jpg.rf.3c1b69479f067df46812736f2a0d5805.txt",
+   "class_1based": 12,
+   "sharpness": 29.75,
+   "mayo_share": 0.4747
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0423_jpg.rf.3c1b69479f067df46812736f2a0d5805.txt",
+   "class_1based": 11,
+   "sharpness": 12.93,
+   "mayo_share": 0.0187
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0424_jpg.rf.354665296b09d73c4fea2ec41e413f1f.txt",
+   "class_1based": 12,
+   "sharpness": 25.23,
+   "mayo_share": 0.4432
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0424_jpg.rf.354665296b09d73c4fea2ec41e413f1f.txt",
+   "class_1based": 11,
+   "sharpness": 11.14,
+   "mayo_share": 0.0151
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0425_jpg.rf.7bc1fcd7fdecf93fee2724d8f078caf5.txt",
+   "class_1based": 12,
+   "sharpness": 3.98,
+   "mayo_share": 0.1535
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0425_jpg.rf.7bc1fcd7fdecf93fee2724d8f078caf5.txt",
+   "class_1based": 11,
+   "sharpness": 3.39,
+   "mayo_share": 0.0003
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0425_jpg.rf.e8813d7b4b1048cc5f2847c67b97a824.txt",
+   "class_1based": 12,
+   "sharpness": 5.48,
+   "mayo_share": 0.3212
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0425_jpg.rf.e8813d7b4b1048cc5f2847c67b97a824.txt",
+   "class_1based": 11,
+   "sharpness": 3.84,
+   "mayo_share": 0.0108
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0425_jpg.rf.f92503f616ffe105847439e3b2de1910.txt",
+   "class_1based": 12,
+   "sharpness": 25.4,
+   "mayo_share": 0.4174
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0425_jpg.rf.f92503f616ffe105847439e3b2de1910.txt",
+   "class_1based": 11,
+   "sharpness": 14.54,
+   "mayo_share": 0.0126
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0426_jpg.rf.044c8ea0bef2c22801c240980ca3b833.txt",
+   "class_1based": 12,
+   "sharpness": 6.87,
+   "mayo_share": 0.3774
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0426_jpg.rf.044c8ea0bef2c22801c240980ca3b833.txt",
+   "class_1based": 11,
+   "sharpness": 4.69,
+   "mayo_share": 0.0172
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0426_jpg.rf.1adb5e11b9a22403aecbd31d4de3a018.txt",
+   "class_1based": 12,
+   "sharpness": 2.36,
+   "mayo_share": 0.0624
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0426_jpg.rf.1adb5e11b9a22403aecbd31d4de3a018.txt",
+   "class_1based": 11,
+   "sharpness": 2.3,
+   "mayo_share": 0.0085
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0426_jpg.rf.ef00564d746201cbca6b639857cfa5ec.txt",
+   "class_1based": 12,
+   "sharpness": 23.53,
+   "mayo_share": 0.4339
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0426_jpg.rf.ef00564d746201cbca6b639857cfa5ec.txt",
+   "class_1based": 11,
+   "sharpness": 13.42,
+   "mayo_share": 0.027
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0427_jpg.rf.fdc3f8911f98b019897d7f07fb03c438.txt",
+   "class_1based": 12,
+   "sharpness": 24.16,
+   "mayo_share": 0.4374
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0427_jpg.rf.fdc3f8911f98b019897d7f07fb03c438.txt",
+   "class_1based": 11,
+   "sharpness": 10.98,
+   "mayo_share": 0.0244
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0428_jpg.rf.244c5615ee6ee03eb3bf6f791f69205b.txt",
+   "class_1based": 12,
+   "sharpness": 22.35,
+   "mayo_share": 0.4792
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0428_jpg.rf.244c5615ee6ee03eb3bf6f791f69205b.txt",
+   "class_1based": 11,
+   "sharpness": 12.5,
+   "mayo_share": 0.0387
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0428_jpg.rf.9d78227d0bfedaf8ee75b42327df4ecc.txt",
+   "class_1based": 12,
+   "sharpness": 2.89,
+   "mayo_share": 0.1735
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0428_jpg.rf.9d78227d0bfedaf8ee75b42327df4ecc.txt",
+   "class_1based": 11,
+   "sharpness": 2.84,
+   "mayo_share": 0.0492
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0428_jpg.rf.a32e9c4c07e9969cbdbd2870ff2ca0cc.txt",
+   "class_1based": 12,
+   "sharpness": 3.03,
+   "mayo_share": 0.384
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0428_jpg.rf.a32e9c4c07e9969cbdbd2870ff2ca0cc.txt",
+   "class_1based": 11,
+   "sharpness": 2.61,
+   "mayo_share": 0.0271
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0429_jpg.rf.72034ec0334340aa3d92e16a7fc8ffc3.txt",
+   "class_1based": 12,
+   "sharpness": 2.96,
+   "mayo_share": 0.2455
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0429_jpg.rf.72034ec0334340aa3d92e16a7fc8ffc3.txt",
+   "class_1based": 11,
+   "sharpness": 2.58,
+   "mayo_share": 0.0136
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0429_jpg.rf.a84e7cc6c2db83b07c13ebcbff10c584.txt",
+   "class_1based": 12,
+   "sharpness": 2.25,
+   "mayo_share": 0.3739
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0429_jpg.rf.a84e7cc6c2db83b07c13ebcbff10c584.txt",
+   "class_1based": 11,
+   "sharpness": 2.37,
+   "mayo_share": 0.0422
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0429_jpg.rf.b821710ef88b71e1077fb0871f5b9ed1.txt",
+   "class_1based": 12,
+   "sharpness": 20.03,
+   "mayo_share": 0.4917
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0429_jpg.rf.b821710ef88b71e1077fb0871f5b9ed1.txt",
+   "class_1based": 11,
+   "sharpness": 10.74,
+   "mayo_share": 0.0312
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0430_jpg.rf.4a996c1b1bd125e3b5c7d3bdf03b0556.txt",
+   "class_1based": 12,
+   "sharpness": 22.93,
+   "mayo_share": 0.4565
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0430_jpg.rf.4a996c1b1bd125e3b5c7d3bdf03b0556.txt",
+   "class_1based": 11,
+   "sharpness": 10.36,
+   "mayo_share": 0.0249
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0430_jpg.rf.6176d7fd9313e13dce7f2e94cc577872.txt",
+   "class_1based": 12,
+   "sharpness": 10.13,
+   "mayo_share": 0.3421
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0430_jpg.rf.6176d7fd9313e13dce7f2e94cc577872.txt",
+   "class_1based": 11,
+   "sharpness": 6.87,
+   "mayo_share": 0.0798
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0430_jpg.rf.dd7352cd856da807c7a9b56f04c385a6.txt",
+   "class_1based": 12,
+   "sharpness": 2.89,
+   "mayo_share": 0.3647
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0430_jpg.rf.dd7352cd856da807c7a9b56f04c385a6.txt",
+   "class_1based": 11,
+   "sharpness": 2.52,
+   "mayo_share": 0.0135
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0431_jpg.rf.1fe2926edfb5558e2565c224f4113c7a.txt",
+   "class_1based": 12,
+   "sharpness": 2.2,
+   "mayo_share": 0.0129
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0431_jpg.rf.1fe2926edfb5558e2565c224f4113c7a.txt",
+   "class_1based": 11,
+   "sharpness": 2.17,
+   "mayo_share": 0.0019
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0431_jpg.rf.96c295c4f3fccb8afac8c3439885135a.txt",
+   "class_1based": 12,
+   "sharpness": 26.49,
+   "mayo_share": 0.4576
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0431_jpg.rf.96c295c4f3fccb8afac8c3439885135a.txt",
+   "class_1based": 11,
+   "sharpness": 16.21,
+   "mayo_share": 0.0414
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0431_jpg.rf.9fa9c013dcdb404cf21a6eeb5b8d5f48.txt",
+   "class_1based": 12,
+   "sharpness": 3.76,
+   "mayo_share": 0.3426
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0431_jpg.rf.9fa9c013dcdb404cf21a6eeb5b8d5f48.txt",
+   "class_1based": 11,
+   "sharpness": 3.65,
+   "mayo_share": 0.0439
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0432_jpg.rf.27bd99b0543b2f96e55506741063d586.txt",
+   "class_1based": 12,
+   "sharpness": 25.4,
+   "mayo_share": 0.4553
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0432_jpg.rf.27bd99b0543b2f96e55506741063d586.txt",
+   "class_1based": 11,
+   "sharpness": 11.62,
+   "mayo_share": 0.032
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0432_jpg.rf.338239e02da4b64628dbbdd19e6ccb5c.txt",
+   "class_1based": 12,
+   "sharpness": 2.4,
+   "mayo_share": 0.1111
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0432_jpg.rf.338239e02da4b64628dbbdd19e6ccb5c.txt",
+   "class_1based": 11,
+   "sharpness": 2.18,
+   "mayo_share": 0.0074
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0432_jpg.rf.4f2f353a089dd2525502b8da6961229b.txt",
+   "class_1based": 12,
+   "sharpness": 4.71,
+   "mayo_share": 0.3829
+  },
+  {
+   "split": "test_internal",
+   "file": "private__WIN_20260701_13_58_36_Pro_0432_jpg.rf.4f2f353a089dd2525502b8da6961229b.txt",
+   "class_1based": 11,
+   "sharpness": 3.37,
+   "mayo_share": 0.0213
+  }
+ ]
+}

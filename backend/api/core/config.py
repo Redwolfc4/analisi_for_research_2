@@ -147,11 +147,8 @@ class Settings:
         SCHEMA_PATH: Path = _sp
     else:
         _v4_schema = _resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference_v4.csv")
-        _v3_schema = _resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference_v3.csv")
         if _v4_schema.exists():
             SCHEMA_PATH: Path = _v4_schema
-        elif _v3_schema.exists():
-            SCHEMA_PATH: Path = _v3_schema
         else:
             SCHEMA_PATH: Path = _resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference.csv")
 

@@ -105,8 +105,8 @@ async def analyze_sushi_image(
         description="Baseline calorie estimation formulation (B0, B1, or B2)",
     ),
     auto_mode: bool = Form(
-        default=True,
-        description="Whether Autonomous Adaptive AI Mode is enabled for zero-effort calibration",
+        default=False,
+        description="Disabled by default: direct single-pass inference without adaptive fallback",
     ),
     x_api_key: Optional[str] = Header(default=None, alias="X-API-Key"),
 ):

@@ -29,18 +29,17 @@ from sushi_ai.core.runtime import resolve_project_path
 from sushi_ai.portion.regression import compute_portion_metrics
 
 DEFAULT_SCHEMA_PATH = resolve_project_path("data/schemas/usda_verified_nutrition_reference.csv")
-DEFAULT_V3_SCHEMA_PATH = resolve_project_path("data/schemas/usda_verified_nutrition_reference_v3.csv")
 DEFAULT_V4_SCHEMA_PATH = resolve_project_path("data/schemas/usda_verified_nutrition_reference_v4.csv")
 
 # Standard composite densities (kcal / 100g) derived analytically from B2 component recipes
 # Strictly aligned with the 20 canonical classes of Unified v3 and 11 classes of Private11
 USDA_KCAL_PER_100G: Dict[str, float] = {
     # Unified 20 Classes
-    "hokkigai_surf_clam_nigiri": 106.94, # ID 0
+    "hokkigai_surf_clam_nigiri": 111.88, # ID 0
     "capelin_roe_gunkan": 144.69,        # ID 1
-    "crab_meat_nigiri": 118.47,          # ID 2
+    "crab_meat_nigiri": 116.94,          # ID 2
     "plain_inari": 190.00,               # ID 3
-    "tako_octopus_nigiri": 115.57,       # ID 4
+    "tako_octopus_nigiri": 148.37,       # ID 4
     "ebi_shrimp_nigiri": 117.79,         # ID 6
     "tamago_nigiri_classic": 145.13,     # ID 7
     "tilapia_nigiri": 116.00,            # ID 8

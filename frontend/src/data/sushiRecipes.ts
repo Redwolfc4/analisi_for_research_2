@@ -192,7 +192,7 @@ export const SUSHI_RECIPES: RecipeRow[] = [
 export const PUBLIC10_CLASSES: Public10Component[] = [
   { name: "salmon", role: "Topping Utama", refKcal100g: 208, source: "USDA FDC 175167" },
   { name: "tuna", role: "Topping Utama", refKcal100g: 144, source: "USDA FDC 175168" },
-  { name: "prawn", role: "Topping Utama", refKcal100g: 99, source: "USDA FDC 175179" },
+  { name: "prawn", role: "Topping Utama", refKcal100g: 99, source: "USDA FDC 175180" },
   { name: "tamago", role: "Topping / Isian", refKcal100g: 154, source: "USDA FDC 172185" },
   { name: "unagi", role: "Topping Panggang", refKcal100g: 255, source: "MEXT Japan 10234" },
   { name: "nori", role: "Pembungkus", refKcal100g: 297, source: "MEXT Japan 09004" },
