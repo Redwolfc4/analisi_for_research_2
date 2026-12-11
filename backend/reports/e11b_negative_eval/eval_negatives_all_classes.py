@@ -5,6 +5,7 @@ import glob
 import json
 import os
 from collections import Counter
+from typing import Any
 from ultralytics import YOLO
 
 BACKEND_DIR = "/run/media/salahudin/New Volume/github/analisi_for_research_2/backend"
@@ -33,22 +34,23 @@ def get_images(folder: str) -> list[str]:
     return sorted(files)
 
 
-def main():
-    summary = {}
-    all_detections = []
+def main() -> None:
+    summary: dict[str, dict[str, Any]] = {}
+    all_detections: list[list[Any]] = []
 
     for set_name, folder in SETS:
         imgs = get_images(folder)
+        thresholds: dict[str, dict[str, Any]] = {}
         summary[set_name] = {
             "folder": folder,
             "n_images": len(imgs),
             "filenames": [os.path.basename(p) for p in imgs],
-            "thresholds": {},
+            "thresholds": thresholds,
         }
         for conf_th in (0.25, 0.30):
             imgs_with_fp = 0
             class_counts: Counter[str] = Counter()
-            per_image = []
+            per_image: list[dict[str, Any]] = []
             preds = model.predict(
                 source=imgs,
                 imgsz=640,
@@ -59,12 +61,12 @@ def main():
             for img_path, res in zip(imgs, preds):
                 bname = os.path.basename(img_path)
                 boxes = res.boxes
-                dets = []
+                dets: list[dict[str, Any]] = []
                 if boxes is not None and len(boxes) > 0:
                     imgs_with_fp += 1
                     for cls_t, conf_t, xyxy in zip(boxes.cls, boxes.conf, boxes.xyxy):
                         cid = int(cls_t.item())
-                        cname = res.names[cid]
+                        cname = str(res.names[cid])
                         cscore = round(float(conf_t.item()), 4)
                         class_counts[cname] += 1
                         dets.append({
@@ -79,7 +81,7 @@ def main():
                         ])
                 per_image.append({"filename": bname, "n_detections": len(dets), "detections": dets})
 
-            summary[set_name]["thresholds"][str(conf_th)] = {
+            thresholds[str(conf_th)] = {
                 "images_with_fp": imgs_with_fp,
                 "total_detections": sum(class_counts.values()),
                 "class_counts": dict(class_counts),
