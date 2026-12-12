@@ -1,0 +1,122 @@
+{
+ "scenarios": {
+  "baseline": {
+   "exported_0344": 384.09,
+   "annotated_only": 274.89,
+   "border_piece": 109.2,
+   "border_share_pct": 28.4,
+   "hist_extra": 281.46,
+   "new_extra": 357.86
+  },
+  "all masses -20%": {
+   "exported_0344": 307.27,
+   "annotated_only": 219.91,
+   "border_piece": 87.36,
+   "border_share_pct": 28.4,
+   "hist_extra": 225.17,
+   "new_extra": 286.29
+  },
+  "all masses +20%": {
+   "exported_0344": 460.91,
+   "annotated_only": 329.87,
+   "border_piece": 131.04,
+   "border_share_pct": 28.4,
+   "hist_extra": 337.75,
+   "new_extra": 429.43
+  },
+  "rice -20%": {
+   "exported_0344": 348.21,
+   "annotated_only": 245.25,
+   "border_piece": 102.96,
+   "border_share_pct": 29.6,
+   "hist_extra": 245.58,
+   "new_extra": 316.78
+  },
+  "rice +20%": {
+   "exported_0344": 419.97,
+   "annotated_only": 304.53,
+   "border_piece": 115.44,
+   "border_share_pct": 27.5,
+   "hist_extra": 317.34,
+   "new_extra": 398.94
+  },
+  "topping -20%": {
+   "exported_0344": 358.78,
+   "annotated_only": 259.74,
+   "border_piece": 99.04,
+   "border_share_pct": 27.6,
+   "hist_extra": 271.74,
+   "new_extra": 336.87
+  },
+  "topping +20%": {
+   "exported_0344": 409.4,
+   "annotated_only": 290.04,
+   "border_piece": 119.36,
+   "border_share_pct": 29.2,
+   "hist_extra": 291.18,
+   "new_extra": 378.85
+  },
+  "nori -20%": {
+   "exported_0344": 379.34,
+   "annotated_only": 270.14,
+   "border_piece": 109.2,
+   "border_share_pct": 28.8,
+   "hist_extra": 270.77,
+   "new_extra": 348.36
+  },
+  "nori +20%": {
+   "exported_0344": 388.84,
+   "annotated_only": 279.64,
+   "border_piece": 109.2,
+   "border_share_pct": 28.1,
+   "hist_extra": 292.15,
+   "new_extra": 367.36
+  },
+  "mayonnaise -20%": {
+   "exported_0344": 373.21,
+   "annotated_only": 269.45,
+   "border_piece": 103.76,
+   "border_share_pct": 27.8,
+   "hist_extra": 281.46,
+   "new_extra": 357.86
+  },
+  "mayonnaise +20%": {
+   "exported_0344": 394.97,
+   "annotated_only": 280.33,
+   "border_piece": 114.64,
+   "border_share_pct": 29.0,
+   "hist_extra": 281.46,
+   "new_extra": 357.86
+  }
+ },
+ "monte_carlo_independent_per_class_ingredient_pm20pct": {
+  "draws": 10000,
+  "seed": 42,
+  "columns": "2.5%, median, 97.5%",
+  "exported_0344": [
+   360.15,
+   384.17,
+   407.64
+  ],
+  "annotated_only": [
+   256.44,
+   274.95,
+   293.81
+  ],
+  "border_share_pct": [
+   25.39,
+   28.38,
+   31.41
+  ],
+  "hist_extra": [
+   246.15,
+   281.44,
+   316.61
+  ],
+  "new_extra": [
+   329.04,
+   357.84,
+   386.5
+  ]
+ }
+}
