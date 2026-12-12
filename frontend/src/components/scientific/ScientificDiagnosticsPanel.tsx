@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import type { ScientificDiagnosticsPanelProps } from "@/types";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/Card";
+import { DEFAULT_ANALYSIS_PARAMETERS } from "@/constants/parameters";
 import {
   Cpu,
   ChevronDown,
@@ -173,7 +174,7 @@ export const ScientificDiagnosticsPanel: React.FC<
                 <div className="bg-white dark:bg-slate-900/80 p-2.5 rounded-lg border border-slate-200 dark:border-slate-800 space-y-1 shadow-subtle dark:shadow-none">
                   <span className="text-xs sm:text-sm text-slate-500 dark:text-slate-400 block font-sans font-medium">Conf Thresh:</span>
                   <span className="text-base sm:text-lg font-bold text-slate-800 dark:text-slate-200 block">
-                    {inferenceResult?.parameters.conf_thresh ?? "0.15"}
+                    {inferenceResult?.parameters.conf_thresh ?? DEFAULT_ANALYSIS_PARAMETERS.confThresh.toFixed(2)}
                   </span>
                 </div>
                 <div className="bg-white dark:bg-slate-900/80 p-2.5 rounded-lg border border-slate-200 dark:border-slate-800 space-y-1 shadow-subtle dark:shadow-none">
