@@ -17,6 +17,12 @@ jobs:
         env:
           SSH_KEY: ${{ secrets.INSTABOX_SSH_KEY }}
         run: |
+          test -n "$SSH_KEY" || { echo "Missing INSTABOX_SSH_KEY" >&2; exit 1; }
+          test -n "${{ secrets.INSTABOX_HOST }}" || { echo "Missing INSTABOX_HOST" >&2; exit 1; }
+          test -n "${{ secrets.INSTABOX_PORT }}" || { echo "Missing INSTABOX_PORT" >&2; exit 1; }
+          test -n "${{ secrets.INSTABOX_USER }}" || { echo "Missing INSTABOX_USER" >&2; exit 1; }
+          test -n "${{ secrets.INSTABOX_DEPLOY_DIR }}" || { echo "Missing INSTABOX_DEPLOY_DIR" >&2; exit 1; }
+          test -n "${{ secrets.PROD_ENV_FILE }}" || { echo "Missing PROD_ENV_FILE" >&2; exit 1; }
           install -m 700 -d ~/.ssh
           printf '%s\n' "$SSH_KEY" > ~/.ssh/instabox_key
           chmod 600 ~/.ssh/instabox_key
