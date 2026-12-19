@@ -1,0 +1,14 @@
+**/.env
+**/.env.*
+!.env.example
+**/node_modules
+**/.next
+**/__pycache__
+**/*.pyc
+**/datasets
+**/extracted
+**/playwright-report
+backend/runs/*
+!backend/runs/sushi/E11_B_hard_negative_200/
+!backend/runs/sushi/E11_B_hard_negative_200/weights/
+!backend/runs/sushi/E11_B_hard_negative_200/weights/best.pt

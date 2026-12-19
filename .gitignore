@@ -57,7 +57,9 @@ bun.report*
 .env.test.local
 .env.production.local
 *.env
+.env.prod
 !.env.example
+!.env.prod.example
 
 # Playwright MCP artifacts
 .playwright-mcp/

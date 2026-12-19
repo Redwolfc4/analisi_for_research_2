@@ -1,0 +1,11 @@
+datasets
+extracted
+runs/*
+runs/sushi/*
+!runs/sushi/E11_B_hard_negative_200/
+!runs/sushi/E11_B_hard_negative_200/weights/
+!runs/sushi/E11_B_hard_negative_200/weights/best.pt
+__pycache__
+*.pyc
+.env*
+tests
