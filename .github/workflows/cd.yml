@@ -21,7 +21,6 @@ jobs:
           test -n "${{ secrets.INSTABOX_HOST }}" || { echo "Missing INSTABOX_HOST" >&2; exit 1; }
           test -n "${{ secrets.INSTABOX_PORT }}" || { echo "Missing INSTABOX_PORT" >&2; exit 1; }
           test -n "${{ secrets.INSTABOX_USER }}" || { echo "Missing INSTABOX_USER" >&2; exit 1; }
-          test -n "${{ secrets.INSTABOX_DEPLOY_DIR }}" || { echo "Missing INSTABOX_DEPLOY_DIR" >&2; exit 1; }
           test -n "${{ secrets.PROD_ENV_FILE }}" || { echo "Missing PROD_ENV_FILE" >&2; exit 1; }
           install -m 700 -d ~/.ssh
           printf '%s\n' "$SSH_KEY" > ~/.ssh/instabox_key
@@ -32,17 +31,15 @@ jobs:
           HOST: ${{ secrets.INSTABOX_HOST }}
           PORT: ${{ secrets.INSTABOX_PORT }}
           USER: ${{ secrets.INSTABOX_USER }}
-          DEPLOY_DIR: ${{ secrets.INSTABOX_DEPLOY_DIR }}
           PROD_ENV: ${{ secrets.PROD_ENV_FILE }}
         run: |
           tar --exclude=.git --exclude=.env.prod --exclude='frontend/node_modules' --exclude='frontend/.next' --exclude='backend/datasets' --exclude='backend/extracted' -czf /tmp/sushi-ai-deploy.tgz .
           scp -i ~/.ssh/instabox_key -P "$PORT" /tmp/sushi-ai-deploy.tgz "$USER@$HOST:/tmp/sushi-ai-deploy.tgz"
-          printf '%s\n' "$PROD_ENV" | ssh -i ~/.ssh/instabox_key -p "$PORT" "$USER@$HOST" "mkdir -p '$DEPLOY_DIR' && umask 077 && cat > '$DEPLOY_DIR/.env.prod'"
-          ssh -i ~/.ssh/instabox_key -p "$PORT" "$USER@$HOST" "tar -xzf /tmp/sushi-ai-deploy.tgz -C '$DEPLOY_DIR' && rm -f /tmp/sushi-ai-deploy.tgz && cd '$DEPLOY_DIR' && docker compose -f docker-compose.prod.yml up -d --build --remove-orphans && docker compose -f docker-compose.prod.yml ps"
+          printf '%s\n' "$PROD_ENV" | ssh -i ~/.ssh/instabox_key -p "$PORT" "$USER@$HOST" 'DEPLOY_DIR="$HOME/sushi-ai"; mkdir -p "$DEPLOY_DIR"; umask 077; cat > "$DEPLOY_DIR/.env.prod"'
+          ssh -i ~/.ssh/instabox_key -p "$PORT" "$USER@$HOST" 'DEPLOY_DIR="$HOME/sushi-ai"; tar -xzf /tmp/sushi-ai-deploy.tgz -C "$DEPLOY_DIR"; rm -f /tmp/sushi-ai-deploy.tgz; cd "$DEPLOY_DIR"; docker compose -f docker-compose.prod.yml up -d --build --remove-orphans; docker compose -f docker-compose.prod.yml ps'
       - name: Verify production health
         env:
           HOST: ${{ secrets.INSTABOX_HOST }}
           PORT: ${{ secrets.INSTABOX_PORT }}
           USER: ${{ secrets.INSTABOX_USER }}
-          DEPLOY_DIR: ${{ secrets.INSTABOX_DEPLOY_DIR }}
-        run: ssh -i ~/.ssh/instabox_key -p "$PORT" "$USER@$HOST" "cd '$DEPLOY_DIR' && docker compose -f docker-compose.prod.yml ps --format json | grep -q 'healthy'"
+        run: ssh -i ~/.ssh/instabox_key -p "$PORT" "$USER@$HOST" 'cd "$HOME/sushi-ai" && docker compose -f docker-compose.prod.yml ps --format json | grep -q healthy'
