@@ -11,6 +11,7 @@ import {
   GOLDEN_PLATE_DETECTIONS,
   GOLDEN_PLATE_METADATA,
 } from "@/data/goldenPlateSample";
+import { EVALUATION_METRICS } from "@/content/evaluation";
 import { getClassVisualConfig } from "@/constants/classes";
 import { PreviewMode } from "@/types";
 
@@ -23,9 +24,9 @@ export const InteractiveDetectionPreview: React.FC = () => {
   return (
     <section id="preview-deteksi" className="space-y-8 scroll-mt-24 pt-6">
       <SectionHeading
-        badge="Live AI Detection Preview"
-        title="Inspeksi Hasil Deteksi & Anotasi Bounding Box Nyata"
-        description="Pratinjau visual inferensi model YOLOv8n E2 Stage 2 pada citra piring sushi restoran. Bounding box mendeteksi hidangan secara presisi dan mengekstrak komponen untuk estimasi kalori deterministik."
+        badge="Example"
+        title="Detections on a test plate"
+        description="Output of the E12 detector on one plate from the test set, with the recipe energy of each piece."
       />
 
       {/* Mode Selector Tabs */}
@@ -40,7 +41,7 @@ export const InteractiveDetectionPreview: React.FC = () => {
                 : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60"
             }`}
           >
-            Piring Nigiri Restoran (Deteksi Bounding Box)
+            Detections
           </button>
           <button
             type="button"
@@ -51,7 +52,7 @@ export const InteractiveDetectionPreview: React.FC = () => {
                 : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60"
             }`}
           >
-            Batch Validasi Uji (Val Batch YOLOv8n)
+            Test images
           </button>
           <button
             type="button"
@@ -62,13 +63,13 @@ export const InteractiveDetectionPreview: React.FC = () => {
                 : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/60"
             }`}
           >
-            Citra Mentah Kamera (Original Image)
+            Original photo
           </button>
         </div>
 
         <div className="hidden sm:flex items-center gap-2 text-xs font-mono text-slate-500">
           <Cpu className="w-3.5 h-3.5 text-[#E15B46]" />
-          <span>YOLOv8n E2 Stage 2</span>
+          <span>YOLOv8n E12</span>
         </div>
       </div>
 
@@ -80,13 +81,12 @@ export const InteractiveDetectionPreview: React.FC = () => {
               <>
                 <Image
                   src="/images/hero/hero-sushi-plate.jpg"
-                  alt="Hasil Deteksi YOLOv8n Piring Nigiri"
+                  alt="YOLOv8n detections on a sushi plate"
                   fill
                   sizes="(max-width: 1024px) 100vw, 55vw"
                   className="object-contain"
                 />
 
-                {/* 7 Exact Bounding Boxes matching YOLOv8n E2 Ground Truth */}
                 {GOLDEN_PLATE_DETECTIONS.map((det) => {
                   const isHovered = hoveredId === det.id;
                   const visual = getClassVisualConfig(det.class);
@@ -125,8 +125,8 @@ export const InteractiveDetectionPreview: React.FC = () => {
 
             {mode === "val_batch" && (
               <Image
-                src="/evaluation/val_batch0_pred.jpg"
-                alt="Validasi Batch Ground Truth YOLOv8n"
+                src="/evaluation/test_predictions.jpg"
+                alt="YOLOv8n predictions on nine test images"
                 fill
                 sizes="(max-width: 1024px) 100vw, 55vw"
                 className="object-contain bg-slate-950"
@@ -136,7 +136,7 @@ export const InteractiveDetectionPreview: React.FC = () => {
             {mode === "raw" && (
               <Image
                 src="/images/hero/hero-sushi-plate.jpg"
-                alt="Citra Mentah Kamera Piring Sushi"
+                alt="Original photo of a sushi plate"
                 fill
                 sizes="(max-width: 1024px) 100vw, 55vw"
                 className="object-contain"
@@ -149,21 +149,21 @@ export const InteractiveDetectionPreview: React.FC = () => {
                 <Layers className="w-4 h-4 text-[#E15B46]" />
                 <span className="font-semibold text-slate-100">
                   {mode === "detected"
-                    ? "7 Objek Terdeteksi (YOLOv8n E2 Stage 2)"
+                    ? `${GOLDEN_PLATE_METADATA.totalPieces} pieces detected`
                     : mode === "val_batch"
-                    ? "Ground Truth Multikelas Validasi Private11"
-                    : "Citra Kamera Resolusi Penuh (Tanpa Bounding Box)"}
+                    ? "Predictions on nine test images"
+                    : "Original photo without boxes"}
                 </span>
               </div>
               <span className="text-[10px] font-mono text-slate-400 hidden sm:inline">
-                Test mAP50: 91.94% • 16.9 ms
+                Test mAP50: {EVALUATION_METRICS.overall.map50}%
               </span>
             </div>
           </div>
 
           <div className="flex items-center justify-between text-xs text-slate-500 px-1 max-w-xl mx-auto">
-            <span>Citra Golden Plate #0344 (Private11 Test Set)</span>
-            <span className="font-mono">Resolusi Asli: 640×640 px</span>
+            <span>Plate 0344, test set</span>
+            <span className="font-mono">640 × 640 px</span>
           </div>
         </div>
 
@@ -172,36 +172,36 @@ export const InteractiveDetectionPreview: React.FC = () => {
           <div className="space-y-2">
             <div className="flex items-center gap-2">
               <Badge variant="outline" size="sm">
-                AI Vision Engine
+                YOLOv8n E12
               </Badge>
               <span className="text-[11px] font-mono text-emerald-600 dark:text-emerald-400 font-medium">
-                Standar Gizi USDA & MEXT
+                Recipe energy
               </span>
             </div>
             <h3 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
-              Dekonstruksi Porsi & Analisis Nutrisi
+              Pieces, weight and energy
             </h3>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed font-normal">
-              Setiap objek sushi di piring dianalisis hingga ke level bahan penyusun (nasi cuka shari, protein topping, dan nori) untuk kalkulasi kalori dan makronutrisi yang akurat.
+              Each detected piece is shown with its reference recipe. The weights are reference values, not measurements.
             </p>
           </div>
 
           {/* Quick Metrics Cards */}
           <div className="grid grid-cols-3 gap-2.5">
             <div className="p-3 rounded-2xl bg-white dark:bg-[#0f172a] border border-slate-200/90 dark:border-slate-800 text-center space-y-1">
-              <div className="text-[10px] uppercase font-semibold text-slate-500">Objek</div>
+              <div className="text-[10px] uppercase font-semibold text-slate-500">Pieces</div>
               <div className="text-lg font-bold font-mono text-slate-900 dark:text-white">
-                {GOLDEN_PLATE_METADATA.totalPieces} Pcs
+                {GOLDEN_PLATE_METADATA.totalPieces} pcs
               </div>
             </div>
             <div className="p-3 rounded-2xl bg-white dark:bg-[#0f172a] border border-slate-200/90 dark:border-slate-800 text-center space-y-1">
-              <div className="text-[10px] uppercase font-semibold text-slate-500">Total Berat</div>
+              <div className="text-[10px] uppercase font-semibold text-slate-500">Reference weight</div>
               <div className="text-lg font-bold font-mono text-slate-900 dark:text-white">
                 {GOLDEN_PLATE_METADATA.referenceWeightG.toFixed(1)} g
               </div>
             </div>
             <div className="p-3 rounded-2xl bg-[#FFF1EE] dark:bg-rose-950/40 border border-[#FDBA74]/50 dark:border-rose-900/50 text-center space-y-1">
-              <div className="text-[10px] uppercase font-semibold text-[#E15B46] dark:text-[#FF7A66]">Formula B2</div>
+              <div className="text-[10px] uppercase font-semibold text-[#E15B46] dark:text-[#FF7A66]">Energy (B2)</div>
               <div className="text-lg font-bold font-mono text-[#E15B46] dark:text-[#FF7A66]">
                 {GOLDEN_PLATE_METADATA.estimatedKcalB2.toFixed(2)} kcal
               </div>
@@ -230,12 +230,12 @@ export const InteractiveDetectionPreview: React.FC = () => {
                       #{det.id} {det.class}
                     </span>
                     <span className="text-emerald-600 dark:text-emerald-400 font-bold">
-                      {(det.conf * 100).toFixed(0)}% Conf
+                      {(det.conf * 100).toFixed(0)}%
                     </span>
                   </div>
                   <div className="text-[11px] font-sans text-slate-600 dark:text-slate-400 mt-1 flex items-center justify-between">
                     <span>
-                      {det.toppingName} ({det.toppingG}g) + Shari ({det.shariG}g)
+                      {det.toppingName} ({det.toppingG}g) + rice ({det.shariG}g)
                     </span>
                     <span className="font-mono font-semibold text-slate-800 dark:text-slate-200">
                       {det.weightG}g • {det.kcal.toFixed(1)} kcal
@@ -254,7 +254,7 @@ export const InteractiveDetectionPreview: React.FC = () => {
                 size="md"
                 className="w-full justify-center gap-2 shadow-subtle text-xs sm:text-sm font-semibold"
               >
-                <span>Buka Visualizer Studio untuk Coba Foto Anda</span>
+                <span>Try your own photo in the studio</span>
                 <ArrowRight className="w-4 h-4" />
               </Button>
             </Link>

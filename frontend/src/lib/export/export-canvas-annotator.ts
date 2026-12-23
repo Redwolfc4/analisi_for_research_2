@@ -130,7 +130,7 @@ export async function renderAnnotatedSushiImage(
     const kcalStr =
       det.estimated_kcal !== null ? `${det.estimated_kcal.toFixed(1)} kcal` : "Excluded";
     const labelText = isExcluded
-      ? `#${det.detection_id} ${det.detected_class} (${confPct}%) [SUBSUMED]`
+      ? `#${det.detection_id} ${det.detected_class} (${confPct}%) [EXCLUDED]`
       : `#${det.detection_id} ${det.detected_class} (${confPct}%) • ${kcalStr}`;
 
     const textMetrics = ctx.measureText(labelText);

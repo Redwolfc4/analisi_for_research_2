@@ -1,5 +1,6 @@
 "use client";
 
+import { placeLabels } from "@/lib/label-placement";
 import React, { useRef, useState, useEffect, useMemo } from "react";
 import {
   calculateContainGeometry,
@@ -15,6 +16,9 @@ import {
 } from "@/types";
 
 export type { SushiCanvasVisualizerProps };
+
+/** The viewport has p-2 on every side; the photo frame has to fit inside it. */
+const VIEWPORT_PADDING = 16;
 
 export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
   imageUrl,
@@ -45,8 +49,8 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
     const updateSize = () => {
       if (containerRef.current) {
         setContainerSize({
-          width: containerRef.current.clientWidth,
-          height: containerRef.current.clientHeight,
+          width: containerRef.current.clientWidth - VIEWPORT_PADDING,
+          height: containerRef.current.clientHeight - VIEWPORT_PADDING,
         });
       }
     };
@@ -91,8 +95,8 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
       });
       if (containerRef.current) {
         setContainerSize({
-          width: containerRef.current.clientWidth,
-          height: containerRef.current.clientHeight,
+          width: containerRef.current.clientWidth - VIEWPORT_PADDING,
+          height: containerRef.current.clientHeight - VIEWPORT_PADDING,
         });
       }
     }
@@ -125,26 +129,37 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
 
   const hasValidNaturalDimensions = imageNaturalSize.width > 0 && imageNaturalSize.height > 0;
 
+  const labelSpots = placeLabels(
+    visibleDetections.map((det) => ({
+      id: det.detection_id,
+      bbox: det.bbox,
+      text: `${det.detected_class} ${(det.detection_confidence * 100).toFixed(0)}%`,
+    })),
+    geometry.scale,
+    imageNaturalSize.width,
+    imageNaturalSize.height
+  );
+
   return (
     <div className="flex flex-col h-full bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-subtle dark:shadow-none overflow-hidden">
       {/* Visualizer Toolbar */}
       <div className="flex flex-wrap items-center justify-between px-4 py-3 bg-slate-50/80 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 text-xs gap-2">
         <div className="flex items-center gap-2">
           <Layers className="w-4 h-4 text-[#E15B46] dark:text-sky-400" />
-          <span className="font-semibold text-slate-800 dark:text-slate-200">YOLO Visualizer</span>
+          <span className="font-semibold text-slate-800 dark:text-slate-200">Detections</span>
           {isLoading ? (
             <Badge variant="warning" size="sm" className="animate-pulse flex items-center gap-1.5 bg-[#FFF1EE] dark:bg-rose-950/60 text-[#E15B46] dark:text-[#FF7A66] border-[#FDBA74]/50 dark:border-rose-900/50">
               <Loader2 className="w-3 h-3 animate-spin" />
-              <span>Memproses Inferensi...</span>
+              <span>Running inference...</span>
             </Badge>
           ) : (
             <>
               <Badge variant="info" size="sm">
-                {detections.filter((d) => !isSuppressed(d)).length} Aktif
+                {detections.filter((d) => !isSuppressed(d)).length} Counted
               </Badge>
               {detections.some((d) => isSuppressed(d)) && (
                 <Badge variant="warning" size="sm">
-                  {detections.filter((d) => isSuppressed(d)).length} Disupresi
+                  {detections.filter((d) => isSuppressed(d)).length} Excluded
                 </Badge>
               )}
             </>
@@ -159,10 +174,10 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
               <select
                 value={selectedClassFilter}
                 onChange={(e) => onClassFilterChange(e.target.value)}
-                aria-label="Filter berdasarkan kelas sushi"
+                aria-label="Filter by sushi class"
                 className="bg-white dark:bg-slate-950 border border-slate-200 dark:border-slate-800 rounded-lg px-2.5 py-1 text-xs text-slate-800 dark:text-slate-200 focus:outline-none focus:border-[#E15B46] dark:focus:border-sky-500 font-mono shadow-xs"
               >
-                <option value="ALL">Semua Kelas ({detections.length})</option>
+                <option value="ALL">All classes ({detections.length})</option>
                 {availableClasses.map((cls) => (
                   <option key={cls} value={cls}>
                     {cls}
@@ -176,24 +191,24 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
             type="button"
             onClick={() => setShowLabels(!showLabels)}
             className="flex items-center gap-1 text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-200 transition-colors"
-            title="Sembunyikan/Tampilkan Label Kelas"
+            title="Show or hide class labels"
           >
             {showLabels ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5" />}
-            <span>Label</span>
+            <span>Labels</span>
           </button>
 
           <button
             type="button"
             onClick={() => setShowSuppressed(!showSuppressed)}
             className="flex items-center gap-1 text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-200 transition-colors"
-            title="Tampilkan Komponen Tertutup (gunkan_nori)"
+            title="Show detections left out of the total"
           >
             {showSuppressed ? (
               <Eye className="w-3.5 h-3.5 text-amber-500 dark:text-amber-400" />
             ) : (
               <EyeOff className="w-3.5 h-3.5" />
             )}
-            <span>Diagnostik</span>
+            <span>Excluded</span>
           </button>
         </div>
       </div>
@@ -239,16 +254,16 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
                 <div className="space-y-1">
                   <h4 className="text-xs sm:text-sm font-semibold text-white tracking-wide flex items-center justify-center gap-1.5">
                     <Loader2 className="w-3.5 h-3.5 text-[#E15B46] animate-spin" />
-                    <span>Menganalisis Citra Sushi</span>
+                    <span>Analyzing the photo</span>
                   </h4>
                   <p className="text-[11px] text-slate-300/80 leading-relaxed font-normal">
-                    Model YOLOv8n mendeteksi objek &amp; mengekstrak kontur porsi...
+                    YOLOv8n is detecting the sushi pieces...
                   </p>
                 </div>
 
                 <div className="px-2.5 py-1 rounded-full bg-slate-800/80 border border-slate-700 text-[10px] font-mono text-slate-400 flex items-center gap-2">
                   <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-ping" />
-                  <span>Inferensi Sedang Berjalan</span>
+                  <span>Inference running</span>
                 </div>
               </div>
             </div>
@@ -258,7 +273,7 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
           {!isLoading && visibleDetections.length === 0 && detections.length > 0 && (
             <div className="absolute inset-0 flex items-center justify-center bg-slate-950/70 p-4 text-center">
               <p className="text-xs text-slate-400">
-                Tidak ada objek yang sesuai dengan filter kelas &quot;{selectedClassFilter}&quot;.
+                No detection matches the class filter &quot;{selectedClassFilter}&quot;.
               </p>
             </div>
           )}
@@ -276,13 +291,14 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
               const isSelected = selectedDetectionId === det.detection_id;
               const isHovered = hoveredDetectionId === det.detection_id;
               const suppressed = isSuppressed(det);
+              const spot = labelSpots.get(det.detection_id);
 
               return (
                 <div
                   key={det.detection_id}
                   tabIndex={0}
                   role="button"
-                  aria-label={`Deteksi ${det.detected_class} #${det.detection_id}`}
+                  aria-label={`Detection ${det.detected_class} #${det.detection_id}`}
                   onClick={() =>
                     onSelectDetection(isSelected ? null : det.detection_id)
                   }
@@ -313,7 +329,7 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
                   {/* Box Tag/Label */}
                   {showLabels && (
                     <div
-                      className={`absolute -top-6 left-0 px-1.5 py-0.5 text-[10px] font-mono font-medium rounded shadow flex items-center gap-1 whitespace-nowrap z-20 ${suppressed
+                      className={`absolute ${spot?.below ? "top-full mt-0.5" : "-top-6"} ${spot?.alignRight ? "right-0" : "left-0"} px-1.5 py-0.5 text-[10px] font-mono font-medium rounded shadow flex items-center gap-1 whitespace-nowrap z-20 ${suppressed
                         ? "bg-slate-900/95 text-emerald-300 border border-emerald-600/60"
                         : "bg-slate-900/95 text-slate-100 border border-slate-700"
                         }`}
@@ -324,7 +340,7 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
                       </span>
                       {suppressed && (
                         <span className="text-[9px] text-amber-400 font-sans">
-                          [Subsumed]
+                          [excluded]
                         </span>
                       )}
                     </div>
@@ -338,10 +354,10 @@ export const SushiCanvasVisualizer: React.FC<SushiCanvasVisualizerProps> = ({
       {/* Canvas Footer Status */}
       <div className="px-4 py-2.5 bg-slate-50/80 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-900 text-[11px] text-slate-600 dark:text-slate-400 flex justify-between items-center font-mono">
         <div>
-          Resolusi Asli: {imageNaturalSize.width} × {imageNaturalSize.height} px
+          Original size: {imageNaturalSize.width} × {imageNaturalSize.height} px
         </div>
         <div>
-          Skala Render: {(geometry.scale * 100).toFixed(1)}% | Ukuran: (
+          Display scale: {(geometry.scale * 100).toFixed(1)}% | Size: (
           {geometry.renderedWidth.toFixed(0)} × {geometry.renderedHeight.toFixed(0)} px)
         </div>
       </div>

@@ -80,7 +80,7 @@ export function useSushiInference(): UseSushiInferenceReturn {
         const msg =
           err instanceof ApiError
             ? err.message
-            : "Terjadi kesalahan tidak terduga saat melakukan inferensi.";
+            : "An unexpected error occurred during inference.";
         setError(msg);
         setStatus("error");
       } finally {
@@ -127,7 +127,7 @@ export function useSushiInference(): UseSushiInferenceReturn {
 
   const runAnalysis = useCallback(async () => {
     if (!selectedFile) {
-      setError("Silakan pilih atau unggah gambar sushi terlebih dahulu.");
+      setError("Please choose or upload a sushi photo first.");
       return;
     }
     await analyzeFile(selectedFile, parameters);

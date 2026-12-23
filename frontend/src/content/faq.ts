@@ -4,64 +4,62 @@ export type { FAQItem, FAQCategory };
 
 export const FAQ_LIST: FAQItem[] = [
   {
-    category: "Umum",
-    question: "Apa itu Sushi AI Visualizer Studio?",
+    category: "General",
+    question: "What does Sushi AI do?",
     answer:
-      "Sushi AI Visualizer Studio adalah sistem komputasi visi pintar berbasis YOLOv8n yang dirancang untuk mendeteksi objek sushi piring secara otomatis, mengisolasi komponen penyusunnya (shari, topping, nori), dan menghitung estimasi gizi berdasarkan data komposisi bahan baku resmi.",
+      "It detects the sushi pieces in a photo, links each piece to a reference recipe and adds up the recipe energy. Each value in the result can be traced to a detection and a recipe.",
   },
   {
-    category: "AI & Model",
-    question: "Bagaimana cara model mendeteksi sushi bertingkat?",
+    category: "Model",
+    question: "Which model does the app use?",
     answer:
-      "Sistem menggunakan model YOLOv8n yang telah melalui transfer learning dua tahap: Stage 1 pretraining pada Public10 (fitur bahan/topping dasar) dan Stage 2 fine-tuning pada Private11 (hidangan komersial piring restoran). Sistem mendeteksi bounding box, mengklasifikasikan kelas hidangan, dan menerapkan algoritma supresi rasio containment untuk menghindari double-counting komponen.",
+      "The app uses YOLOv8n, checkpoint E12. The model was trained from COCO weights in three steps and detects 18 sushi classes. It predicts all pieces in one pass.",
   },
   {
-    category: "Kalkulasi Gizi",
-    question: "Apakah hasil estimasi kalori dan berat merupakan hasil timbangan nyata?",
+    category: "Energy",
+    question: "Is the food weighed?",
     answer:
-      "Estimasi kalori dan nutrisi dihitung secara deterministik menggunakan rujukan data komposisi makanan resmi (USDA FoodData Central dan MEXT Japan Standard Tables) berdasarkan proksi resep piring terverifikasi.",
+      "No. The weights are reference portions assumed in this study, and the energy is a recipe calculation. The app cannot tell whether a real piece is larger or smaller than its reference portion.",
   },
   {
-    category: "Kalkulasi Gizi",
-    question: "Apa perbedaan antara Baseline B0, B1, dan B2?",
+    category: "Energy",
+    question: "What is the difference between B1 and B2?",
     answer:
-      "B0 adalah survei langsung per potong hidangan utuh (USDA FNDDS). B1 adalah perkalian bobot referensi hidangan dengan densitas kalori komposit (kcal/100g). B2 adalah rekomendasi utama kami: penjumlahan deterministik dari setiap dekonstruksi bahan (Shari + Topping + Nori + Saus).",
+      "B2 sums the energy of the rice, topping, nori and sauce. B1 multiplies the reference weight by the energy density of the class. The density comes from the same recipe, so B1 and B2 agree within rounding and do not validate each other.",
   },
   {
-    category: "AI & Model",
-    question: "Mengapa confidence score bisa berbeda-beda pada setiap objek?",
+    category: "Energy",
+    question: "Why is the energy of a gunkan so low?",
     answer:
-      "Confidence score mencerminkan kepastian probabilitas model terhadap fitur visual yang terdeteksi. Variasi sudut pandang, pencahayaan restoran, oklusi antar-potong sushi, atau pantulan saus dapat memengaruhi kepastian deteksi fitur.",
+      "The class gunkan_nori covers every gunkan, whatever its topping. The app does not identify the topping, so the 33.61 kcal is the base energy of 19 g rice and 3 g nori. The topping is not included, and the energy of the whole piece is higher.",
   },
   {
-    category: "Teknis",
-    question: "Apa yang terjadi jika backend FastAPI dalam status Standby / Offline?",
+    category: "Energy",
+    question: "Where do the energy values come from?",
     answer:
-      "Jika backend offline, visualizer studio akan menampilkan indikator OFFLINE di header. Pengguna tetap dapat mengeksplorasi antarmuka dan dataset, namun permintaan inferensi baru akan menampilkan pesan kesalahan yang ramah hingga service backend dijalankan kembali.",
+      "The energy per 100 g comes from the food composition databases described by Fukagawa et al. (2022) and by Watanabe and Kawai (2018). The CSV export lists the reference code of each component.",
   },
   {
-    category: "Teknis",
-    question: "Bagaimana cara membaca hasil bundel ekspor data?",
+    category: "Model",
+    question: "Why does the confidence score differ between pieces?",
     answer:
-      "Fitur 'Ekspor Hasil Deteksi' menghasilkan berkas lengkap: 1) JSON data komprehensif, 2) CSV rincian deteksi per objek, 3) PNG citra piring beranotasi resolusi asli, dan 4) manifest integritas dengan hash SHA-256 independen untuk verifikasi data.",
+      "The score shows how strongly the image features match a class. The camera angle, the lighting, overlapping pieces and sauce can change it.",
   },
   {
-    category: "Umum",
-    question: "Format gambar apa saja yang didukung untuk analisis?",
+    category: "Technical",
+    question: "What happens when the backend is offline?",
     answer:
-      "Sistem mendukung gambar berformat JPEG (.jpg, .jpeg), PNG (.png), dan WebP (.webp) dengan ukuran maksimal hingga 15 MB per berkas.",
+      "The header shows OFFLINE. You can still open the pages, but a new analysis returns an error until the backend runs again.",
   },
   {
-    category: "AI & Model",
-    question: "Berapa lama waktu yang dibutuhkan untuk menganalisis satu foto piring?",
+    category: "Technical",
+    question: "What does the export contain?",
     answer:
-      "Pada perangkat GPU NVIDIA (CUDA), waktu komputasi inferensi model YOLOv8n rata-rata hanya 6.94 ms. Total waktu respons end-to-end melalui soket HTTP lokal umumnya berada di kisaran 15–25 ms.",
+      "The export has four files: the JSON result, a CSV with one row per detection, the annotated image and a manifest. The manifest lists the SHA-256 checksums of the photo and the other files.",
   },
   {
-    category: "Kalkulasi Gizi",
-    question: "Mengapa komponen nori (gunkan_nori) terkadang diberi label [Subsumed]?",
-    answer:
-      "Ketika komponen rumput laut nori terdeteksi berada di dalam batas geometri hidangan gunkan (seperti tobiko_gunkan), algoritma penyerapan heuristik otomatis menandainya sebagai 'Subsumed' agar kalorinya tidak dihitung dua kali.",
+    category: "General",
+    question: "Which image formats can I upload?",
+    answer: "JPEG, PNG and WebP files up to 10 MB.",
   },
 ];
-

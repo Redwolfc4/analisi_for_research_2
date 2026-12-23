@@ -61,6 +61,7 @@ export interface DishDetectionItem {
   is_suppressed?: boolean; // Derived or explicit convenience
   suppression_reason: string | null;
   components_breakdown: ComponentBreakdown | null;
+  energy_scope?: "COMPLETE_RECIPE" | "BASE_WITHOUT_TOPPING";
   nutrition_provenance: string;
   weight_provenance: string;
   validity_status: string;
@@ -130,6 +131,7 @@ export interface CategorySummaryItem {
   unit_kcal?: number | null;
   total_kcal?: number | null;
   avg_confidence: number;
+  energy_scope?: "COMPLETE_RECIPE" | "BASE_WITHOUT_TOPPING";
 }
 
 export interface InferenceAnalyzeResponse {

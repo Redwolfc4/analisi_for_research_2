@@ -5,8 +5,8 @@
 
 import { AllowedImageExtension } from "@/types";
 
-export const MAX_FILE_SIZE_BYTES = 15 * 1024 * 1024; // 15 MB
-export const MAX_FILE_SIZE_MB = 15;
+export const MAX_FILE_SIZE_BYTES = 10 * 1024 * 1024; // 10 MB (same as backend MAX_UPLOAD_SIZE_BYTES)
+export const MAX_FILE_SIZE_MB = 10;
 
 export const ALLOWED_IMAGE_EXTENSIONS = ["jpg", "jpeg", "png", "webp"] as const;
 export type { AllowedImageExtension };

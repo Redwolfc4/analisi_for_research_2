@@ -9,41 +9,41 @@ export const HowItWorksSection: React.FC = () => {
     {
       num: "01",
       icon: Upload,
-      title: "Unggah Foto Piring",
-      desc: "Ambil foto piring sushi komersial dari sudut 45–60° dalam format JPG, PNG, atau WebP (hingga 15 MB).",
+      title: "Upload a photo",
+      desc: "Take a photo of the plate at an angle of 45 to 60 degrees. JPG, PNG and WebP files up to 10 MB are accepted.",
     },
     {
       num: "02",
       icon: Eye,
-      title: "Deteksi Objek YOLOv8n",
-      desc: "Model mendeteksi koordinat bounding box setiap potong sushi dalam latensi inferensi 6.94 ms.",
+      title: "Detect the pieces",
+      desc: "YOLOv8n predicts a box, a class and a confidence score for each piece.",
     },
     {
       num: "03",
       icon: Layers,
-      title: "Supresi Hierarkis",
-      desc: "Algoritma containment ratio (0.40) menekan komponen pembungkus nori agar kalorinya tidak digandakan.",
+      title: "Filter the boxes",
+      desc: "Predictions below the confidence threshold are dropped. Non-maximum suppression removes duplicate boxes.",
     },
     {
       num: "04",
       icon: Scale,
-      title: "Dekonstruksi Porsi",
-      desc: "Sistem memecah hidangan menjadi gramasi komponen penyusun (shari, topping, nori, dan saus).",
+      title: "Recipe",
+      desc: "Each remaining piece is linked to the reference recipe of its class.",
     },
     {
       num: "05",
       icon: Flame,
-      title: "Estimasi Kalori Deterministik",
-      desc: "Menghitung energi berdasarkan standar nutrisi terverifikasi MEXT Japan & USDA FoodData Central.",
+      title: "Add up the energy",
+      desc: "The energy of the components is summed for each piece and for the plate.",
     },
   ];
 
   return (
     <section id="how-it-works" className="space-y-10 scroll-mt-24">
       <SectionHeading
-        badge="Alur Kerja Sistem"
-        title="Proses Transparan dari Piksel Menuju Komposisi Gizi"
-        description="Sistem tidak sekadar menebak kalori secara acak, melainkan melalui lima tahapan komputasi visi dan pemetaan resep deterministik yang dapat diaudit."
+        badge="How it works"
+        title="From the photo to the energy record"
+        description="Five steps. Every value in the result can be traced to a detection and a recipe."
       />
 
       <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4">

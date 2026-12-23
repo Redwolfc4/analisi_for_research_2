@@ -58,6 +58,8 @@ export interface GoldenPlateMetadata {
   inferenceSpeedMs: number;
 }
 
+export type EnergyScope = "COMPLETE_RECIPE" | "BASE_WITHOUT_TOPPING";
+
 export interface RecipeRow {
   classId: number;
   canonicalClass: string;
@@ -71,34 +73,14 @@ export interface RecipeRow {
   totalWeightG: number;
   b2Kcal: number;
   b1DensityKcal100g: number;
-  b0Kcal?: number;
-  fdcIdShari: string;
-  fdcIdTopping: string;
-  validityStatus: string;
+  refIdShari: string;
+  refIdTopping: string;
+  refIdNori: string;
+  refIdSauce: string;
+  energyScope: EnergyScope;
 }
 
-export interface Public10Component {
-  name: string;
-  role: string;
-  refKcal100g: number;
-  source: string;
-}
-
-export interface SushiClassItem {
-  id: number;
-  name: string;
-  category: "Nigiri" | "Gunkan" | "Maki" | "Uramaki" | "Inari";
-  shariWeightG: number;
-  toppingName: string;
-  toppingWeightG: number;
-  noriWeightG: number;
-  sauceName?: string;
-  sauceWeightG?: number;
-  totalWeightG: number;
-  b2Kcal: number;
-  b1Density: number;
-  b0Kcal?: number;
-  fdcId: string;
+export interface SushiClassItem extends RecipeRow {
   imageSrc: string;
 }
 

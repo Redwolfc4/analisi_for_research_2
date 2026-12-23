@@ -1,0 +1,12 @@
+split,family,n_images
+hard_negative_dev,other,6
+test_hard_negative_fresh,other,6
+test_hard_negative_historical,other,15
+test_internal,private,137
+test_internal,public,347
+train,other,3
+train,private,991
+train,public,1774
+train,syn,463
+valid,private,116
+valid,public,433

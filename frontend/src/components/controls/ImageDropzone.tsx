@@ -31,13 +31,13 @@ export const ImageDropzone: React.FC<ImageDropzoneProps> = ({
     const isExtValid = isAllowedImageExtension(file.name);
 
     if (!isMimeValid && !isExtValid) {
-      setValidationError("Format file tidak didukung. Harap unggah berkas format JPG, PNG, atau WebP.");
+      setValidationError("Unsupported file format. Please upload a JPG, PNG or WebP file.");
       return;
     }
 
     if (file.size > MAX_FILE_SIZE_BYTES) {
       setValidationError(
-        `Ukuran file (${(file.size / (1024 * 1024)).toFixed(1)} MB) melebihi batas ${MAX_FILE_SIZE_MB} MB.`
+        `The file size (${(file.size / (1024 * 1024)).toFixed(1)} MB) exceeds the limit of ${MAX_FILE_SIZE_MB} MB.`
       );
       return;
     }
@@ -112,10 +112,10 @@ export const ImageDropzone: React.FC<ImageDropzoneProps> = ({
             </div>
             <div>
               <p className="text-sm font-medium text-slate-700 dark:text-slate-200">
-                Pilih atau seret gambar sushi ke sini
+                Choose a sushi photo or drop it here
               </p>
               <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-                JPG, PNG, atau WebP (Maksimum 15 MB)
+                JPG, PNG or WebP (10 MB maximum)
               </p>
             </div>
           </div>
@@ -144,7 +144,7 @@ export const ImageDropzone: React.FC<ImageDropzoneProps> = ({
             className="text-slate-500 hover:text-rose-600 dark:text-slate-400 dark:hover:text-rose-400"
           >
             <X className="w-4 h-4 mr-1" />
-            Hapus
+            Remove
           </Button>
         </div>
       )}

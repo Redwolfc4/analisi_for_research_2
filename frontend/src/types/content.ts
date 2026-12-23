@@ -20,7 +20,7 @@ export interface FooterSection {
   links: FooterLink[];
 }
 
-export type FAQCategory = "Umum" | "Kalkulasi Gizi" | "AI & Model" | "Teknis";
+export type FAQCategory = "General" | "Energy" | "Model" | "Technical";
 
 export interface FAQItem {
   question: string;

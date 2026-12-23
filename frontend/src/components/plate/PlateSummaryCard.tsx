@@ -17,7 +17,7 @@ export const PlateSummaryCard: React.FC<PlateSummaryCardProps> = ({
       <CardHeader className="flex flex-row items-center justify-between py-3">
         <div className="flex items-center gap-2">
           <Utensils className="w-4 h-4 text-[#E15B46] dark:text-sky-400" />
-          <CardTitle>Ringkasan Estimasi Piring (Plate Summary)</CardTitle>
+          <CardTitle>Plate summary</CardTitle>
         </div>
         <ProvenanceBadge status={summary.empirical_validation_status} />
       </CardHeader>
@@ -27,29 +27,29 @@ export const PlateSummaryCard: React.FC<PlateSummaryCardProps> = ({
         <div className="grid grid-cols-3 gap-3">
           <MetricItem
             icon={<Utensils className="w-3.5 h-3.5" />}
-            label="Jumlah Potong"
+            label="Pieces"
             value={summary.total_pieces_detected}
             unit="pcs"
             subtext={`Status: ${summary.execution_status}`}
           />
           <MetricItem
             icon={<Scale className="w-3.5 h-3.5" />}
-            label="Berat Referensi"
+            label="Ref. weight"
             value={summary.total_estimated_weight_g.toFixed(1)}
             unit="g"
-            subtext="Fisik: null (Belum Diukur)"
+            subtext="Not weighed"
             variant="warning"
           />
           <MetricItem
             icon={<Flame className="w-3.5 h-3.5" />}
-            label="Total Energi"
+            label="Total energy"
             value={
               summary.total_estimated_kcal !== null
                 ? summary.total_estimated_kcal.toFixed(2)
                 : "null"
             }
             unit="kcal"
-            subtext={`Metode: ${baselineMethod}`}
+            subtext={`Estimator: ${baselineMethod}`}
             variant="primary"
           />
         </div>
@@ -58,14 +58,14 @@ export const PlateSummaryCard: React.FC<PlateSummaryCardProps> = ({
         {summary.has_unverified_assumptions && (
           <div className="flex items-center gap-2 p-2.5 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-900/50 text-xs text-amber-800 dark:text-amber-300">
             <AlertCircle className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0" />
-            <span>Memiliki asumsi resep belum tervalidasi fisik (porsi proksi resep).</span>
+            <span>The portion weights are assumptions and were not weighed.</span>
           </div>
         )}
 
         {/* Execution Latency Notice */}
         {latencyMs !== undefined && (
           <div className="flex items-center justify-between text-[11px] text-slate-500 font-mono pt-1 border-t border-slate-100 dark:border-slate-800/80">
-            <span>Inferensi YOLOv8n + Calorie Latency:</span>
+            <span>Inference time:</span>
             <span>{latencyMs.toFixed(1)} ms</span>
           </div>
         )}

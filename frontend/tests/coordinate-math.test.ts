@@ -1,3 +1,4 @@
+import { CANONICAL_CLASSES } from "@/constants/classes";
 import { describe, it, expect } from "vitest";
 import {
   calculateContainGeometry,
@@ -64,20 +65,8 @@ describe("Coordinate Math - Contain Geometry", () => {
     expect(geom.renderedWidth).toBe(0);
   });
 
-  it("should assign distinct color styling for all 11 Private11 classes", () => {
-    const classes = [
-      "salmon_nigiri",
-      "aburi_salmon_nigiri",
-      "tamago_nigiri",
-      "tuna_maki",
-      "tobiko_gunkan",
-      "inari_sushi",
-      "kani_nigiri",
-      "saba_nigiri",
-      "ebi_nigiri",
-      "unagi_nigiri",
-      "gunkan_nori",
-    ];
+  it("should assign distinct color styling for all the model classes", () => {
+    const classes = Object.keys(CANONICAL_CLASSES);
 
     for (const c of classes) {
       const style = getClassColor(c);

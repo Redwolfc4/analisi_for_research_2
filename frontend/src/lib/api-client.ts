@@ -77,7 +77,7 @@ export class SushiApiClient {
     if (!isAllowedImageExtension(file.name)) {
       const ext = file.name.split(".").pop()?.toLowerCase();
       throw new ApiError(
-        `Format file tidak didukung: .${ext || "unknown"}. Gunakan JPG, PNG, atau WebP.`,
+        `Unsupported file format: .${ext || "unknown"}. Gunakan JPG, PNG, atau WebP.`,
         { status: 400 }
       );
     }
@@ -85,7 +85,7 @@ export class SushiApiClient {
     // Validate size (max limit from constants)
     if (file.size > MAX_FILE_SIZE_BYTES) {
       throw new ApiError(
-        `Ukuran file terlalu besar (${(file.size / (1024 * 1024)).toFixed(1)} MB). Batas maksimum adalah ${MAX_FILE_SIZE_MB} MB.`,
+        `The file is too large (${(file.size / (1024 * 1024)).toFixed(1)} MB). The limit is ${MAX_FILE_SIZE_MB} MB.`,
         { status: 413 }
       );
     }
@@ -180,13 +180,13 @@ export class SushiApiClient {
 
       // Check for user-initiated abort or timeout
       if (init?.signal?.aborted) {
-        const abortErr = new Error("Permintaan dibatalkan oleh pengguna.");
+        const abortErr = new Error("The request was cancelled.");
         abortErr.name = "AbortError";
         throw abortErr;
       }
 
       if (timeoutController.signal.aborted) {
-        throw new ApiError("Permintaan inferensi timed out setelah 45 detik.", {
+        throw new ApiError("The inference request timed out after 45 seconds.", {
           isNetworkError: true,
         });
       }
@@ -194,7 +194,7 @@ export class SushiApiClient {
       // Network / connection error
       const originalMsg = (err as Error)?.message || "";
       throw new ApiError(
-        `Gagal terhubung ke backend FastAPI (${this.baseUrl}): ${originalMsg}. Pastikan server backend sedang aktif.`,
+        `Could not reach the FastAPI backend (${this.baseUrl}): ${originalMsg}. Pastikan server backend sedang aktif.`,
         { isNetworkError: true }
       );
     }

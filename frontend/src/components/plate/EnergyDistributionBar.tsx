@@ -1,7 +1,7 @@
 import React from "react";
 import type { EnergyDistributionBarProps, ClassEnergyAggregate } from "@/types";
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/Card";
-import { getClassColor } from "@/lib/coordinate-math";
+import { getClassHexColor } from "@/constants/classes";
 import { PieChart } from "lucide-react";
 
 export type { EnergyDistributionBarProps, ClassEnergyAggregate };
@@ -52,17 +52,17 @@ export const EnergyDistributionBar: React.FC<EnergyDistributionBarProps> = ({
       <CardHeader className="py-3 flex flex-row items-center justify-between">
         <div className="flex items-center gap-2">
           <PieChart className="w-4 h-4 text-[#E15B46] dark:text-sky-400" />
-          <CardTitle>Distribusi Kontribusi Energi per Kelas</CardTitle>
+          <CardTitle>Energy by class</CardTitle>
         </div>
         <span className="text-xs font-mono text-slate-500">
-          {classAggregates.length} Kelas Aktif
+          {classAggregates.length} classes
         </span>
       </CardHeader>
 
       <CardContent className="space-y-4">
         {!hasEnergy ? (
           <div className="text-xs text-slate-500 text-center py-4">
-            Tidak ada data kontribusi energi yang tersedia untuk dianalisis.
+            No energy data to show.
           </div>
         ) : (
           <>
@@ -70,15 +70,14 @@ export const EnergyDistributionBar: React.FC<EnergyDistributionBarProps> = ({
             <div
               className="h-3 w-full bg-slate-100 dark:bg-slate-950 rounded-full overflow-hidden flex border border-slate-200 dark:border-slate-800"
               role="progressbar"
-              aria-label="Distribusi energi per kelas sushi"
+              aria-label="Energy by sushi class"
             >
               {classAggregates.map((item) => {
-                const color = getClassColor(item.className);
                 return (
                   <div
                     key={item.className}
-                    style={{ width: `${item.percentage}%` }}
-                    className={`h-full transition-all duration-300 ${color.bg.replace('/20', '')}`}
+                    style={{ width: `${item.percentage}%`, backgroundColor: getClassHexColor(item.className) }}
+                    className="h-full transition-all duration-300"
                     title={`${item.className}: ${item.totalKcal.toFixed(1)} kcal (${item.percentage.toFixed(1)}%)`}
                   />
                 );
@@ -86,9 +85,8 @@ export const EnergyDistributionBar: React.FC<EnergyDistributionBarProps> = ({
             </div>
 
             {/* List breakdown with percentage and kcal */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+            <div className="grid grid-cols-1 gap-2 text-xs">
               {classAggregates.map((item) => {
-                const color = getClassColor(item.className);
                 return (
                   <div
                     key={item.className}
@@ -96,7 +94,8 @@ export const EnergyDistributionBar: React.FC<EnergyDistributionBarProps> = ({
                   >
                     <div className="flex items-center gap-2 overflow-hidden">
                       <span
-                        className={`w-2.5 h-2.5 rounded-full shrink-0 ${color.border} ${color.bg}`}
+                        className="w-2.5 h-2.5 rounded-full shrink-0"
+                        style={{ backgroundColor: getClassHexColor(item.className) }}
                       />
                       <span className="text-slate-700 dark:text-slate-200 font-sans truncate font-medium">
                         {item.className}

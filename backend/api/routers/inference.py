@@ -98,11 +98,11 @@ async def analyze_sushi_image(
         default=settings.DEFAULT_CONTAINMENT_THRESH,
         ge=0.05,
         le=0.95,
-        description="Hierarchical containment threshold for gunkan_nori (0.05 - 0.95)",
+        description="Kept for compatibility; it does not change the result (0.05 - 0.95)",
     ),
     baseline_method: BaselineMethodEnum = Form(
         default=BaselineMethodEnum.B2,
-        description="Baseline calorie estimation formulation (B0, B1, or B2)",
+        description="Energy estimate: B2 (recipe) or B1 (composite density). B0 is kept for compatibility and returns no value",
     ),
     auto_mode: bool = Form(
         default=False,
@@ -113,9 +113,9 @@ async def analyze_sushi_image(
     """
     Executes end-to-end sushi analysis:
     1. Validates API key (if configured), extension, chunked size, magic bytes, and dimensions.
-    2. Runs Autonomous Adaptive YOLOv8 object detection under concurrency semaphore.
-    3. Executes hierarchical suppression and anti-double counting.
-    4. Calculates recipe-derived baseline calories (B0, B1, B2).
+    2. Runs one YOLOv8n pass under a concurrency semaphore.
+    3. Counts every returned box once.
+    4. Calculates recipe-based energy (B1, B2).
     5. Returns structured detections, component deconstruction, and provenance metadata.
     """
     if settings.API_KEY:

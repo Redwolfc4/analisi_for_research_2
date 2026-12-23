@@ -4,9 +4,9 @@ import { ScrollToTopButton } from "@/components/layout/ScrollToTopButton";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Sushi AI - Visualizer Studio & Calorie Estimator",
+  title: "Sushi AI: sushi detection and recipe energy",
   description:
-    "Platform Computer Vision modern berbasis YOLOv8 untuk pengenalan menu sushi otomatis, dekonstruksi porsi bahan, dan estimasi kalori transparan terverifikasi standar resmi (MEXT Japan & USDA FDC).",
+    "Sushi AI detects sushi pieces with YOLOv8n and estimates the recipe energy of each piece from published food composition data.",
   icons: {
     icon: "/images/sushi-logo.svg",
   },

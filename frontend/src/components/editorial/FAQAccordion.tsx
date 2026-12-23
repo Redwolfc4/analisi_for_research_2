@@ -10,7 +10,7 @@ export const FAQAccordion: React.FC<{ className?: string }> = ({
   const [openIndex, setOpenIndex] = useState<number | null>(0);
   const [selectedCategory, setSelectedCategory] = useState<string>("ALL");
 
-  const categories = ["ALL", "Umum", "Kalkulasi Gizi", "AI & Model", "Teknis"];
+  const categories = ["ALL", "General", "Energy", "Model", "Technical"];
 
   const filteredFaqs = FAQ_LIST.filter(
     (item) => selectedCategory === "ALL" || item.category === selectedCategory

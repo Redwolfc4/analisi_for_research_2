@@ -21,6 +21,7 @@ import {
   LayoutDashboard,
 } from "lucide-react";
 import Image from "next/image";
+import { EVALUATION_METRICS } from "@/content/evaluation";
 
 export const DashboardView: React.FC<DashboardViewProps> = ({
   onSelectSample,
@@ -33,8 +34,8 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
     <div className="w-full space-y-6 sm:space-y-8 animate-fadeIn">
       {/* Studio View Header */}
       <ViewHeader
-        title="Dashboard Studio"
-        subtitle="Ringkasan performa model inferensi, metrik benchmark & pemilihan sampel instan"
+        title="Dashboard"
+        subtitle="Model summary, test results and sample plates"
         icon={LayoutDashboard}
         badge={backendHealth?.model_loaded ? "Model Ready" : "Standby"}
         actions={
@@ -45,7 +46,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             onClick={onNavigateToAnalysis}
             className="gap-2 text-xs"
           >
-            Buka Studio Analisis
+            Open analysis studio
             <ArrowRight className="w-3.5 h-3.5" />
           </Button>
         }
@@ -57,7 +58,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#FFF1EE] dark:bg-rose-950/50 text-[#E15B46] dark:text-[#FF7A66] border border-[#FDBA74]/50 dark:border-rose-900/50">
               <Sparkles className="w-3.5 h-3.5" />
-              Sistem Deteksi & Estimasi Gizi Cerdas
+              Sushi detection and recipe energy
             </span>
             <Badge
               variant={backendHealth?.model_loaded ? "success" : "danger"}
@@ -72,12 +73,10 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           </h1>
 
           <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed font-normal">
-            Platform komputasi visi & dekonstruksi porsi kuliner Jepang berbasis arsitektur{" "}
-            <strong className="text-slate-900 dark:text-white font-semibold">YOLOv8n E2</strong>. 
-            Mendeteksi objek sushi bertingkat, mengisolasi komponen (shari, topping, nori), dan menghitung 
-            estimasi kalori deterministik berdasarkan tabel standar gizi{" "}
-            <span className="text-slate-900 dark:text-white font-medium">MEXT Japan</span> dan{" "}
-            <span className="text-slate-900 dark:text-white font-medium">USDA FoodData Central</span>.
+            Detects sushi pieces and links them to reference recipes, using{" "}
+            <strong className="text-slate-900 dark:text-white font-semibold">YOLOv8n E12</strong>. The app detects sushi pieces, links each piece to a reference recipe (rice, topping, nori and sauce) and adds up the energy from the data described by{" "}
+            <span className="text-slate-900 dark:text-white font-medium">Fukagawa et al. (2022)</span> and{" "}
+            <span className="text-slate-900 dark:text-white font-medium">Watanabe and Kawai (2018)</span>.
           </p>
 
           <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -88,7 +87,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               onClick={onNavigateToAnalysis}
               className="gap-2 shadow-subtle text-sm"
             >
-              Buka Studio Analisis
+              Open analysis studio
               <ArrowRight className="w-4 h-4" />
             </Button>
           </div>
@@ -104,7 +103,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         <Card className="hover:border-slate-300 dark:hover:border-slate-700 transition-all">
           <CardContent className="p-5 space-y-2">
             <div className="flex items-center justify-between">
-              <span className="text-xs font-medium text-slate-500 dark:text-slate-400">Arsitektur Model</span>
+              <span className="text-xs font-medium text-slate-500 dark:text-slate-400">Detector</span>
               <div className="p-2 rounded-xl bg-orange-50 dark:bg-slate-800 text-[#E15B46]">
                 <Cpu className="w-4 h-4" />
               </div>
@@ -113,7 +112,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               {modelInfo?.architecture || "YOLOv8n"}
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Transfer Learning E2 Stage 2 • 3.2M Params
+              E12 • about 3 M parameters
             </p>
           </CardContent>
         </Card>
@@ -122,16 +121,16 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         <Card className="hover:border-slate-300 dark:hover:border-slate-700 transition-all">
           <CardContent className="p-5 space-y-2">
             <div className="flex items-center justify-between">
-              <span className="text-xs font-medium text-slate-500 dark:text-slate-400">Akurasi mAP@0.50</span>
+              <span className="text-xs font-medium text-slate-500 dark:text-slate-400">mAP at IoU 0.50</span>
               <div className="p-2 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 text-emerald-600 dark:text-emerald-400">
                 <CheckCircle2 className="w-4 h-4" />
               </div>
             </div>
             <div className="text-2xl font-bold font-mono text-slate-900 dark:text-white">
-              91.94%
+              {EVALUATION_METRICS.overall.map50}%
             </div>
             <p className="text-xs text-emerald-600 dark:text-emerald-400 font-medium">
-              +7.88% vs Baseline E1 • Private11 Test
+              Test set of 484 images
             </p>
           </CardContent>
         </Card>
@@ -140,16 +139,16 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         <Card className="hover:border-slate-300 dark:hover:border-slate-700 transition-all">
           <CardContent className="p-5 space-y-2">
             <div className="flex items-center justify-between">
-              <span className="text-xs font-medium text-slate-500 dark:text-slate-400">Latensi GPU (Warm)</span>
+              <span className="text-xs font-medium text-slate-500 dark:text-slate-400">Detection time</span>
               <div className="p-2 rounded-xl bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400">
                 <Zap className="w-4 h-4" />
               </div>
             </div>
             <div className="text-2xl font-bold font-mono text-slate-900 dark:text-white">
-              6.94 <span className="text-sm font-normal text-slate-400">ms</span>
+              {EVALUATION_METRICS.overall.warm_gpu_latency_ms} <span className="text-sm font-normal text-slate-400">ms</span>
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Inferensi Real-Time Conveyor Belt Ready
+              Median per image on the test computer
             </p>
           </CardContent>
         </Card>
@@ -158,16 +157,16 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         <Card className="hover:border-slate-300 dark:hover:border-slate-700 transition-all">
           <CardContent className="p-5 space-y-2">
             <div className="flex items-center justify-between">
-              <span className="text-xs font-medium text-slate-500 dark:text-slate-400">Cakupan Hirarki</span>
+              <span className="text-xs font-medium text-slate-500 dark:text-slate-400">Classes</span>
               <div className="p-2 rounded-xl bg-purple-50 dark:bg-purple-950/40 text-purple-600 dark:text-purple-400">
                 <Layers className="w-4 h-4" />
               </div>
             </div>
             <div className="text-2xl font-bold font-mono text-slate-900 dark:text-white">
-              11 <span className="text-sm font-normal text-slate-400">/ 10</span>
+              18
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              11 Hidangan Utama • 10 Topping Komponen
+              One class for every gunkan
             </p>
           </CardContent>
         </Card>
@@ -179,13 +178,13 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           <div>
             <h2 className="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
               <ImageIcon className="w-5 h-5 text-[#E15B46]" />
-              Uji Coba Cepat Sampel Piring Sushi
+              Try a sample plate
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Pilih foto piring sushi komersial di bawah untuk langsung menguji visualizer & kalkulasi nutrisi bahan.
+              Pick a photo to run the detector and the energy estimate.
             </p>
           </div>
-          <span className="text-xs font-mono text-slate-400">Sampel Piring Demo</span>
+          <span className="text-xs font-mono text-slate-400">Sample plates</span>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -194,19 +193,19 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             <div className="relative h-48 w-full bg-slate-100 dark:bg-slate-900 overflow-hidden">
               <Image
                 src="/samples/golden_plate_0344.jpg"
-                alt="Sampel Golden Plate 0344"
+                alt="Sample plate 0344"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover group-hover:scale-105 transition-transform duration-300"
               />
               <div className="absolute top-3 left-3">
                 <Badge variant="default" size="sm" className="bg-slate-900/80 text-white backdrop-blur-sm">
-                  Sampel #0344 • Golden Plate
+                  Sample 0344
                 </Badge>
               </div>
               <div className="absolute bottom-3 right-3">
                 <span className="px-2 py-1 rounded bg-emerald-950/80 text-emerald-300 text-[10px] font-mono border border-emerald-700/60 backdrop-blur-sm">
-                  Confidence Tinggi
+                  Test set
                 </span>
               </div>
             </div>
@@ -214,16 +213,16 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             <CardContent className="p-5 space-y-4">
               <div className="space-y-1.5">
                 <h3 className="font-bold text-slate-900 dark:text-white text-base">
-                  Piring Sushi Campuran (Nigiri & Tamago)
+                  Mixed plate with nigiri, maki and gunkan
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-                  Menampilkan hidangan nigiri salmon, tamago nigiri, dan nori dengan kontras pencahayaan restoran optimal.
+                  One plate from the test set with several sushi classes.
                 </p>
               </div>
 
               <div className="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800">
                 <div className="text-xs font-mono text-slate-500">
-                  Format: JPG (50.5 KB)
+                  JPG, 50.5 KB
                 </div>
                 <Button
                   type="button"
@@ -239,7 +238,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                   className="gap-1.5"
                 >
                   <Activity className="w-3.5 h-3.5" />
-                  Muat & Analisis di Studio
+                  Analyze this plate
                 </Button>
               </div>
             </CardContent>
@@ -250,19 +249,19 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             <div className="relative h-48 w-full bg-slate-100 dark:bg-slate-900 overflow-hidden">
               <Image
                 src="/samples/multi_nigiri_0350.jpg"
-                alt="Sampel Multi-Nigiri 0350"
+                alt="Sample plate 0350"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover group-hover:scale-105 transition-transform duration-300"
               />
               <div className="absolute top-3 left-3">
                 <Badge variant="default" size="sm" className="bg-slate-900/80 text-white backdrop-blur-sm">
-                  Sampel #0350 • Multi-Class Plate
+                  Sample 0350
                 </Badge>
               </div>
               <div className="absolute bottom-3 right-3">
                 <span className="px-2 py-1 rounded bg-sky-950/80 text-sky-300 text-[10px] font-mono border border-sky-700/60 backdrop-blur-sm">
-                  Multi-Objek Kompleks
+                  Several classes
                 </span>
               </div>
             </div>
@@ -270,16 +269,16 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             <CardContent className="p-5 space-y-4">
               <div className="space-y-1.5">
                 <h3 className="font-bold text-slate-900 dark:text-white text-base">
-                  Piring Sushi Majemuk (Tobiko & Gunkan)
+                  Mixed plate with several pieces
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-                  Menampilkan variasi topping roe tobiko, ikatan nori gunkan, dan supresi komponen anatomis otomatis.
+                  A second plate from the same session, with a different arrangement.
                 </p>
               </div>
 
               <div className="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800">
                 <div className="text-xs font-mono text-slate-500">
-                  Format: JPG (52.6 KB)
+                  JPG, 52.6 KB
                 </div>
                 <Button
                   type="button"
@@ -295,7 +294,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                   className="gap-1.5"
                 >
                   <Activity className="w-3.5 h-3.5" />
-                  Muat & Analisis di Studio
+                  Analyze this plate
                 </Button>
               </div>
             </CardContent>
@@ -307,7 +306,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
       <section className="space-y-4">
         <h2 className="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
           <BookOpen className="w-5 h-5 text-[#E15B46]" />
-          Formula Kalkulasi & Dekonstruksi Gizi
+          How the energy is calculated
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -317,11 +316,10 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 01
               </div>
               <h3 className="font-semibold text-slate-900 dark:text-white text-sm">
-                Deteksi Bertingkat (Tiered Detection)
+                Detect the pieces
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-                YOLOv8n mendeteksi kelas hidangan (Private11) dan komponen fisik (Public10). 
-                Algoritma penyerapan berbasis rasio containment menekan duplikasi komponen seperti nori pembungkus.
+                YOLOv8n finds each piece in one pass. Boxes below the confidence threshold are dropped, and non-maximum suppression removes duplicates.
               </p>
             </CardContent>
           </Card>
@@ -332,11 +330,10 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 02
               </div>
               <h3 className="font-semibold text-slate-900 dark:text-white text-sm">
-                Dekonstruksi Bahan (Sum-of-Parts B2)
+                Link each piece to a recipe
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-                Setiap hidangan dipecah menjadi komponen penyusun: shari (nasi cuka), topping protein/sayur, dan nori. 
-                Memungkinkan analisis makronutrisi yang transparan dan dapat diaudit.
+                Each class has a reference portion of rice, topping, nori and sauce. A gunkan has only rice and nori, because its topping is not identified.
               </p>
             </CardContent>
           </Card>
@@ -347,11 +344,10 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 03
               </div>
               <h3 className="font-semibold text-slate-900 dark:text-white text-sm">
-                Evaluasi Multi-Baseline (B0 vs B1 vs B2)
+                Add up the energy (B2)
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-                Membandingkan pendekatan survei langsung porsi utuh (B0), densitas komposit hidangan (B1), 
-                dan penjumlahan resep anatomis (B2) untuk mengukur sensitivitas estimasi energi.
+                B2 sums the energy of the components. B1 expresses the same recipe as an energy density, so both give the same total within rounding.
               </p>
             </CardContent>
           </Card>

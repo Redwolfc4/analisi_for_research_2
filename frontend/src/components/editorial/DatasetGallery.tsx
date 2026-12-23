@@ -3,14 +3,14 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import { SectionHeading } from "@/components/editorial/SectionHeading";
-import { PRIVATE11_CLASSES } from "@/content/dataset";
+import { SUSHI_CLASSES } from "@/content/dataset";
 
 export const DatasetGallery: React.FC = () => {
   const [activeCategory, setActiveCategory] = useState<string>("ALL");
 
   const categories = ["ALL", "Nigiri", "Gunkan", "Maki", "Uramaki", "Inari"];
 
-  const filteredItems = PRIVATE11_CLASSES.filter(
+  const filteredItems = SUSHI_CLASSES.filter(
     (item) => activeCategory === "ALL" || item.category === activeCategory
   );
 
@@ -18,9 +18,9 @@ export const DatasetGallery: React.FC = () => {
     <section id="dataset-gallery" className="space-y-10 scroll-mt-24">
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <SectionHeading
-          badge="Katalog Menu & Bahan"
-          title="Katalog Visual 11 Kategori Hidangan Sushi"
-          description="Contoh visual piring sushi komersial yang dikenali secara presisi oleh model deteksi YOLOv8n E2."
+          badge="Sushi classes"
+          title="The 18 classes in the app"
+          description="Each photo shows the category, not the exact class. Any gunkan belongs to one class because the topping varies."
         />
 
         {/* Filter Tabs */}
@@ -46,28 +46,28 @@ export const DatasetGallery: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
         {filteredItems.map((item) => (
           <div
-            key={item.id}
+            key={item.classId}
             className="rounded-2xl overflow-hidden bg-white dark:bg-[#0f172a] border border-slate-200/90 dark:border-slate-800 shadow-subtle dark:shadow-none hover:border-[#E15B46]/40 transition-all group flex flex-col justify-between"
           >
             <div className="relative h-44 w-full bg-slate-100 dark:bg-slate-900 overflow-hidden">
               <Image
                 src={item.imageSrc}
-                alt={item.name}
+                alt={item.canonicalClass}
                 fill
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                 className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute top-2.5 left-2.5">
                 <span className="px-2 py-0.5 rounded-md text-[10px] font-mono font-medium bg-slate-950/80 text-white backdrop-blur-sm">
-                  #{item.id} {item.category}
+                  #{item.classId} {item.category}
                 </span>
               </div>
             </div>
 
             <div className="p-4 space-y-3 flex-1 flex flex-col justify-between">
               <div>
-                <h4 className="font-mono font-bold text-slate-900 dark:text-white text-xs truncate" title={item.name}>
-                  {item.name}
+                <h4 className="font-mono font-bold text-slate-900 dark:text-white text-xs truncate" title={item.canonicalClass}>
+                  {item.canonicalClass}
                 </h4>
                 <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">
                   {item.toppingName}

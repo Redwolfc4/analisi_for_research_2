@@ -178,6 +178,7 @@ class CalorieEstimationService:
                 nutrition_provenance=det["nutrition_provenance"],
                 weight_provenance=det["weight_provenance"],
                 validity_status=det["validity_status"],
+                energy_scope=det["energy_scope"],
             )
             formatted_detections.append(item)
 
@@ -209,6 +210,7 @@ class CalorieEstimationService:
                     unit_kcal=unit_k,
                     total_kcal=tot_k,
                     avg_confidence=avg_conf,
+                    energy_scope=items[0].energy_scope,
                 )
             )
 

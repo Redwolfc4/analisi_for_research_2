@@ -16,6 +16,6 @@ export const DEFAULT_ANALYSIS_PARAMETERS: AnalysisParameters = {
 export const PARAMETER_BOUNDS = {
   confThresh: { min: 0.01, max: 0.95, step: 0.01, label: "Detection Confidence Threshold" },
   iouThresh: { min: 0.05, max: 0.95, step: 0.01, label: "NMS IoU Threshold" },
-  containmentThresh: { min: 0.05, max: 0.95, step: 0.01, label: "Gunkan Nori Containment Ratio" },
+  containmentThresh: { min: 0.05, max: 0.95, step: 0.01, label: "Containment ratio (no effect in the current model)" },
 } as const;
 

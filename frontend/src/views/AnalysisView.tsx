@@ -75,10 +75,10 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
     <div className="w-full space-y-6 animate-fadeIn">
       {/* Studio View Header with Actions at Top-Right */}
       <ViewHeader
-        title="Analysis Studio"
-        subtitle="Visualizer deteksi sushi real-time & estimasi kalori otomatis"
+        title="Analysis"
+        subtitle="Sushi detection and recipe energy"
         icon={Microscope}
-        badge="Unified 20-Class · Auto-AI"
+        badge="18 classes"
         actions={
           <div className="flex items-center gap-2">
             <Button
@@ -102,7 +102,7 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
                 className="border-[#E15B46]/40 text-[#E15B46] hover:bg-[#FFF1EE] dark:hover:bg-rose-950/40"
               >
                 <Download className="w-4 h-4 mr-1.5" />
-                Ekspor Hasil Deteksi
+                Export results
               </Button>
             )}
           </div>
@@ -137,8 +137,8 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
           ) : (
             <EmptyState
               icon={Activity}
-              title="Belum ada gambar sushi yang dimuat"
-              description="Unggah berkas foto piring sushi di bawah atau pilih sampel di tab Dashboard untuk memulai inferensi YOLOv8n dan estimasi kalori B0/B1/B2."
+              title="No photo loaded yet"
+              description="Upload a photo of a sushi plate below or pick a sample on the Dashboard to run the detector and the energy estimate."
               className="h-[360px] sm:h-[440px] rounded-2xl border-2 border-dashed border-slate-200 dark:border-slate-800 bg-white dark:bg-[#0f172a]/60 shadow-subtle dark:shadow-none"
             />
           )}
@@ -156,7 +156,7 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
             <Alert variant="destructive" className="rounded-2xl p-4 shadow-subtle flex-row justify-between items-center">
               <div>
                 <AlertTitle className="font-semibold text-xs text-rose-800 dark:text-rose-200">
-                  Gagal Menjalankan Inferensi
+                  The analysis failed
                 </AlertTitle>
                 <AlertDescription className="mt-1">{error}</AlertDescription>
               </div>
@@ -169,7 +169,7 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
                   isLoading={isLoading}
                   className="shrink-0 text-xs text-rose-700 border-rose-300 dark:border-rose-800 hover:bg-rose-100 dark:hover:bg-rose-900/40"
                 >
-                  Coba Lagi
+                  Try again
                 </Button>
               )}
             </Alert>
@@ -178,7 +178,7 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
           {/* Execution Warnings */}
           {result?.warnings && result.warnings.length > 0 && (
             <Alert variant="warning" className="rounded-2xl p-3.5 shadow-subtle">
-              <AlertTitle className="font-semibold text-xs">Catatan Diagnostik Inferensi:</AlertTitle>
+              <AlertTitle className="font-semibold text-xs">Notes on this analysis:</AlertTitle>
               <AlertDescription>
                 <ul className="list-disc pl-5 space-y-0.5 text-amber-900/90 dark:text-amber-200/90 text-[11px] mt-1">
                   {result.warnings.map((w, idx) => (
@@ -200,10 +200,10 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
               <div className="space-y-1.5">
                 <h3 className="text-sm font-semibold text-slate-800 dark:text-slate-200 flex items-center justify-center gap-2">
                   <Loader2 className="w-4 h-4 text-[#E15B46] animate-spin" />
-                  <span>Memproses Dekonstruksi Nutrisi...</span>
+                  <span>Calculating the recipe energy...</span>
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 max-w-xs mx-auto leading-relaxed">
-                  Menghitung estimasi kalori B0/B1/B2, asosiasi spasial anti-double counting, dan pembagian makronutrisi dari bounding box.
+                  Linking the detections to their recipes and adding up the energy.
                 </p>
               </div>
             </div>
@@ -249,10 +249,10 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
               </div>
               <div className="space-y-1.5">
                 <h3 className="text-sm font-semibold text-slate-800 dark:text-slate-200">
-                  Menunggu Eksekusi Inferensi
+                  No analysis yet
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 max-w-xs mx-auto leading-relaxed">
-                  Pilih gambar sushi dan klik &quot;Analisis Gambar&quot; untuk melihat deteksi bounding box, estimasi gramasi referensi, dan perbandingan baseline kalori B0/B1/B2.
+                  Upload a photo to see the detected pieces, the reference weights and the energy estimates.
                 </p>
               </div>
             </div>

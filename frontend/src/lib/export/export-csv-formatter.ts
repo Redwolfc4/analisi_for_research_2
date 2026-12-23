@@ -85,6 +85,7 @@ export const CSV_RESEARCH_HEADERS: string[] = [
   "validity_status",
   "nutrition_provenance",
   "weight_provenance",
+  "energy_scope",
 ];
 
 /**
@@ -132,6 +133,7 @@ export function formatDetectionsToCsv(detections: DishDetectionItem[]): string {
       det.validity_status,
       det.nutrition_provenance,
       det.weight_provenance,
+      det.energy_scope ?? null,
     ];
 
     rows.push(cells.map(escapeCsvCell).join(","));

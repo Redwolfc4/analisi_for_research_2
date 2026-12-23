@@ -36,26 +36,26 @@ export const Sidebar: React.FC<SidebarProps> = ({
       {
         id: "dashboard",
         label: "Dashboard",
-        description: "Ringkasan model & metrik",
+        description: "Model summary and metrics",
         icon: LayoutDashboard,
       },
       {
         id: "analysis",
         label: "Analysis",
-        description: "Visualizer & estimasi porsi",
+        description: "Detections and energy",
         icon: Microscope,
         badge: hasActiveInference ? "ACTIVE" : undefined,
       },
       {
         id: "train-data",
-        label: "Train Data",
-        description: "Dataset & resep kanonis",
+        label: "Recipes",
+        description: "Dataset and recipes",
         icon: Database,
       },
       {
         id: "settings",
-        label: "Pengaturan",
-        description: "Parameter inferensi & batas",
+        label: "Settings",
+        description: "Inference parameters",
         icon: Sliders,
       },
     ];
@@ -156,12 +156,12 @@ export const Sidebar: React.FC<SidebarProps> = ({
                 : "opacity-100 translate-x-0 max-h-8 py-1.5"
                 }`}
             >
-              Navigasi Portal
+              Site
             </div>
 
             <Tooltip
-              content="Kembali ke Beranda"
-              description="Portal utama & dokumentasi"
+              content="Back to home"
+              description="Home page and documentation"
               side="right"
               enabled={isCollapsed}
             >
@@ -180,9 +180,9 @@ export const Sidebar: React.FC<SidebarProps> = ({
                     : "opacity-100 translate-x-0 max-w-[200px]"
                     }`}
                 >
-                  <div className="text-sm truncate font-medium">Kembali ke Beranda</div>
+                  <div className="text-sm truncate font-medium">Back to home</div>
                   <p className="text-[11px] font-normal text-slate-400 dark:text-slate-500 truncate">
-                    Portal utama & dokumentasi
+                    Home page and documentation
                   </p>
                 </div>
               </Link>
@@ -201,7 +201,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
           >
             <div className="flex items-center gap-1.5 text-[11px] font-medium text-slate-500 dark:text-slate-400">
               <Cpu className="w-3.5 h-3.5 text-[#E15B46] shrink-0" />
-              <span className="whitespace-nowrap">Active Weights:</span>
+              <span className="whitespace-nowrap">Active model:</span>
             </div>
             <div className="font-mono font-semibold text-[11px] text-slate-700 dark:text-slate-300 truncate mt-0.5" title={activeModelId || "Checking..."}>
               {activeModelId || "Checking..."}
@@ -211,8 +211,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
           {/* Desktop Collapse Toggle Button */}
           {onToggleCollapse && (
             <Tooltip
-              content={isCollapsed ? "Perlebar Sidebar" : "Sembunyikan Sidebar"}
-              description={isCollapsed ? "Buka panel navigasi ke kanan" : "Tutup panel navigasi ke kiri"}
+              content={isCollapsed ? "Expand sidebar" : "Hide sidebar"}
+              description={isCollapsed ? "Open the navigation panel" : "Close the navigation panel"}
               side="right"
               enabled={isCollapsed}
             >
@@ -220,7 +220,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                 onClick={onToggleCollapse}
                 className={`hidden lg:flex w-full items-center p-2 rounded-xl text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition-all duration-200 text-xs font-medium group ${isCollapsed ? "justify-center" : "justify-between px-3"
                   }`}
-                aria-label={isCollapsed ? "Buka Sidebar" : "Sembunyikan Sidebar"}
+                aria-label={isCollapsed ? "Open sidebar" : "Hide sidebar"}
               >
                 <span
                   className={`whitespace-nowrap transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] overflow-hidden ${isCollapsed
@@ -228,7 +228,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                     : "opacity-100 translate-x-0 max-w-[160px]"
                     }`}
                 >
-                  Sembunyikan Sidebar
+                  Hide sidebar
                 </span>
                 <div
                   className={`p-1 rounded-lg transition-transform duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${isCollapsed

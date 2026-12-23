@@ -16,7 +16,7 @@ export const MacroNutrientBar: React.FC<MacroNutrientBarProps> = ({ macros }) =>
   return (
     <div className="space-y-2">
       <div className="flex justify-between items-center text-xs text-slate-500 dark:text-slate-400">
-        <span className="font-medium text-slate-700 dark:text-slate-300">Estimasi Makronutrisi Piring:</span>
+        <span className="font-medium text-slate-700 dark:text-slate-300">Macronutrients on this plate:</span>
         <span className="font-mono">{total.toFixed(1)}g total</span>
       </div>
 
@@ -30,12 +30,12 @@ export const MacroNutrientBar: React.FC<MacroNutrientBarProps> = ({ macros }) =>
         <div
           style={{ width: `${fPct}%` }}
           className="bg-amber-500 h-full transition-all duration-300"
-          title={`Lemak: ${f.toFixed(1)}g (${fPct.toFixed(0)}%)`}
+          title={`Fat: ${f.toFixed(1)}g (${fPct.toFixed(0)}%)`}
         />
         <div
           style={{ width: `${cPct}%` }}
           className="bg-emerald-500 h-full transition-all duration-300"
-          title={`Karbohidrat: ${c.toFixed(1)}g (${cPct.toFixed(0)}%)`}
+          title={`Carbohydrate: ${c.toFixed(1)}g (${cPct.toFixed(0)}%)`}
         />
       </div>
 
@@ -54,7 +54,7 @@ export const MacroNutrientBar: React.FC<MacroNutrientBarProps> = ({ macros }) =>
         <div className="bg-slate-50 dark:bg-slate-950/60 p-1.5 rounded-lg border border-slate-200 dark:border-slate-800 shadow-subtle dark:shadow-none">
           <div className="flex items-center justify-center gap-1.5 text-amber-600 dark:text-amber-400 font-sans text-[11px]">
             <span className="w-2 h-2 rounded-full bg-amber-500" />
-            Lemak
+            Fat
           </div>
           <div className="text-slate-900 dark:text-slate-200 font-semibold mt-0.5">
             {macros.fat_g !== null ? `${macros.fat_g.toFixed(1)}g` : "null"}
@@ -64,7 +64,7 @@ export const MacroNutrientBar: React.FC<MacroNutrientBarProps> = ({ macros }) =>
         <div className="bg-slate-50 dark:bg-slate-950/60 p-1.5 rounded-lg border border-slate-200 dark:border-slate-800 shadow-subtle dark:shadow-none">
           <div className="flex items-center justify-center gap-1.5 text-emerald-600 dark:text-emerald-400 font-sans text-[11px]">
             <span className="w-2 h-2 rounded-full bg-emerald-500" />
-            Karbo
+            Carbs
           </div>
           <div className="text-slate-900 dark:text-slate-200 font-semibold mt-0.5">
             {macros.carbohydrate_g !== null

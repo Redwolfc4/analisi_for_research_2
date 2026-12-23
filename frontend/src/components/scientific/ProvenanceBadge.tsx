@@ -7,12 +7,12 @@ export type { ProvenanceBadgeProps };
 export const ProvenanceBadge: React.FC<ProvenanceBadgeProps> = ({ status }) => {
   switch (status) {
     case "EMPIRICALLY_VALIDATED":
-      return <Badge variant="success">Empirical Lab Calibrated</Badge>;
+      return <Badge variant="success">Weighed in a laboratory</Badge>;
     case "RECIPE_DERIVED_PROXY":
-      return <Badge variant="warning">Verified Recipe Baseline</Badge>;
+      return <Badge variant="warning">Recipe estimate</Badge>;
     case "UNVALIDATED_THEORETICAL":
     default:
-      return <Badge variant="danger">Theoretical Model</Badge>;
+      return <Badge variant="danger">Recipe estimate</Badge>;
   }
 };
 

@@ -1,7 +1,29 @@
 {
   "registry_version": "1.3.0",
-  "default_locked_model_id": "E11_B_hard_negative_200",
+  "default_locked_model_id": "E12_gunkan_unified",
   "models": {
+    "E12_gunkan_unified": {
+      "model_id": "E12_gunkan_unified",
+      "model_name": "YOLOv8n E12 (18 classes, one gunkan_nori class)",
+      "architecture": "YOLOv8n",
+      "checkpoint_path": "backend/runs/sushi/E12_gunkan_unified/weights/best.pt",
+      "checkpoint_sha256": "523beabd791e958c5a4acb4fb5ac4d6ff16348c3dc822dacfcfbd836897b162a",
+      "epochs": 20,
+      "training_dataset_version": "sushi_v11_gunkan_unified",
+      "evaluation_dataset_version": "sushi_v11_gunkan_unified",
+      "evaluation_split": "test_internal",
+      "model_output_classes": 18,
+      "evaluated_classes": 18,
+      "unsupported_evaluation_classes": [],
+      "evaluation_metrics_source": "backend/runs/sushi/E12_gunkan_unified/evaluation_summary_api.json",
+      "metrics_key": "E12_gunkan_unified",
+      "known_scientific_limitations": [
+        "All private images come from one recording session; the test set is internal.",
+        "gunkan_nori energy (33.61 kcal) is the base energy of rice and nori without topping.",
+        "Most gunkan in real photographs from other places were missed in the per-topping check.",
+        "The torched salmon classes rest on very few physical pieces and are often confused."
+      ]
+    },
     "E11_B_hard_negative_200": {
       "model_id": "E11_B_hard_negative_200",
       "model_name": "YOLOv8n E11-B Unified 21-Class (Hard Negative Remediation)",
@@ -14,7 +36,9 @@
       "evaluation_split": "test_internal",
       "model_output_classes": 21,
       "evaluated_classes": 20,
-      "unsupported_evaluation_classes": ["gunkan_nori"],
+      "unsupported_evaluation_classes": [
+        "gunkan_nori"
+      ],
       "evaluation_metrics_source": "backend/runs/sushi/E11_B_hard_negative_200/evaluation_summary_api.json",
       "metrics_key": "E11_B_hard_negative_200",
       "known_scientific_limitations": [

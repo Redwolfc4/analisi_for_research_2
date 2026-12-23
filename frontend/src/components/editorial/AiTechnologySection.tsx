@@ -8,36 +8,36 @@ export const AiTechnologySection: React.FC = () => {
   const techs = [
     {
       icon: Cpu,
-      title: "YOLOv8n Single-Stage Detector",
-      spec: "3.2M Parameters • FP16 CUDA",
-      desc: "Model berbasis CSPDarknet dan PAN-FPN yang dioptimalkan untuk inferensi waktu-nyata berakurasi tinggi pada citra beresolusi 640x640.",
+      title: "YOLOv8n detector",
+      spec: "About 3 M parameters",
+      desc: "A small detector with a CSPDarknet backbone and a PAN-FPN neck. It reads images at 640 × 640 pixels.",
     },
     {
       icon: Layers,
-      title: "Transfer Learning Dua Tahap",
-      spec: "Public10 ➔ Private11",
-      desc: "Tahap 1 mempelajari representasi fitur tekstur umum (seafood/nasi), dilanjutkan Tahap 2 fine-tuning pada 11 kelas hidangan restoran.",
+      title: "Training",
+      spec: "COCO weights, then three steps",
+      desc: "The model starts from COCO weights and is trained in three steps on the sushi images. The checkpoint is chosen on the validation set.",
     },
     {
       icon: Zap,
-      title: "Backend FastAPI Asinkron",
-      spec: "Python 3.14 • Sub-20ms Latency",
-      desc: "Pipeline REST API ringan yang menangani pemrosesan OpenCV, supresi oklusi, dan serialisasi data Pydantic secara efisien.",
+      title: "FastAPI backend",
+      spec: "Python REST API",
+      desc: "A REST API that decodes the image, runs the detector, looks up the recipes and returns the result as JSON.",
     },
     {
       icon: Database,
-      title: "Pemetaan Gizi Kanonis",
-      spec: "USDA FDC & MEXT Japan 2020",
-      desc: "Menghubungkan setiap deteksi objek dengan basis data komposisi pangan tervalidasi secara deterministik tanpa rekayasa fiktif.",
+      title: "Recipe lookup",
+      spec: "18 reference recipes",
+      desc: "Each class has one reference recipe with its component weights and energy values.",
     },
   ];
 
   return (
     <section id="ai-technology" className="space-y-10 scroll-mt-24">
       <SectionHeading
-        badge="Arsitektur Teknologi"
-        title="Komputasi Visi & Rekayasa Nutrisi Berkinerja Tinggi"
-        description="Teknologi yang dibangun secara nyata dalam repositori untuk menjamin kecepatan, presisi deteksi, dan auditabilitas data gizi."
+        badge="Technology"
+        title="Detector, recipe table and API"
+        description="The parts of the app, from the photo to the energy record."
       />
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">

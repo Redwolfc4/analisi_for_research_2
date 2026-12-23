@@ -70,8 +70,8 @@ class Settings:
     API_TITLE: str = "Sushi AI Vision Platform API"
     API_VERSION: str = "1.0.0"
     API_DESCRIPTION: str = (
-        "Enterprise REST API for multi-stage sushi object detection (YOLOv8n) "
-        "and recipe-derived nutritional intelligence using verified USDA FDC & MEXT Japan references."
+        "REST API for sushi detection (YOLOv8n), piece counting and recipe-based energy estimates. "
+        "Gunkan energy covers the rice and nori base only."
     )
     API_PREFIX: str = "/api/v1"
 
@@ -120,7 +120,8 @@ class Settings:
 
     # Scientific Model Lock Configuration (Phase 1.1)
     MODEL_LOCK_MODE: str = os.getenv("SUSHI_MODEL_LOCK_MODE", "strict").strip().lower()
-    ACTIVE_MODEL_ID: str = os.getenv("SUSHI_ACTIVE_MODEL_ID", "E11_B_hard_negative_200").strip()
+    ACTIVE_MODEL_ID: str = os.getenv("SUSHI_ACTIVE_MODEL_ID", "E12_gunkan_unified").strip()
+    RESERVED_CLASS_PREFIX: str = "reserved_"  # class IDs retired by the gunkan merge
     MODEL_REGISTRY_PATH: Path = BACKEND_DIR / "api" / "core" / "model_registry.json"
 
     # Model & Schema Paths (Dynamically relative to BACKEND_DIR or PROJECT_ROOT)
@@ -146,16 +147,12 @@ class Settings:
                 _sp = PROJECT_ROOT / _sp
         SCHEMA_PATH: Path = _sp
     else:
-        _v4_schema = _resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference_v4.csv")
-        if _v4_schema.exists():
-            SCHEMA_PATH: Path = _v4_schema
-        else:
-            SCHEMA_PATH: Path = _resolve_asset_path("data", "schemas", "usda_verified_nutrition_reference.csv")
+        SCHEMA_PATH: Path = _resolve_asset_path("data", "schemas", "recipe_energy_reference_v5.csv")
 
     # Model Metadata & Specification (Configurable via .env)
-    MODEL_NAME: str = os.getenv("SUSHI_MODEL_NAME", "YOLOv8n E11-B Unified 21-Class (Hard Negative Remediation)")
+    MODEL_NAME: str = os.getenv("SUSHI_MODEL_NAME", "YOLOv8n E12 (18 classes, single gunkan class)")
     MODEL_ARCHITECTURE: str = os.getenv("SUSHI_MODEL_ARCHITECTURE", "YOLOv8n")
-    MODEL_TASK: str = os.getenv("SUSHI_MODEL_TASK", "Unified 21-Class Sushi Object Detection")
+    MODEL_TASK: str = os.getenv("SUSHI_MODEL_TASK", "18-class sushi object detection")
     MODEL_EPOCHS: int = int(os.getenv("SUSHI_MODEL_EPOCHS", "20"))
 
     @property

@@ -69,8 +69,7 @@ export function buildExperimentManifest(params: BuildManifestParams): ExportMani
   } = params;
 
   const scientificMetadata: ScientificProvenanceMetadata = {
-    target_journal: "JOUTICA",
-    study_phase: "Phase 1.1 - Verified Active Model Scientific Export",
+    study_phase: "Model output and recipe energy export",
     model_id: inference.parameters?.model_id || "UNKNOWN",
     model_architecture:
       inference.parameters?.model_name ||
@@ -88,15 +87,14 @@ export function buildExperimentManifest(params: BuildManifestParams): ExportMani
     estimate_type: inference.summary.estimate_type,
     provenance_schema:
       inference.parameters?.schema_path ||
-      "backend/data/schemas/usda_verified_nutrition_reference_v4.csv",
+      "backend/data/schemas/recipe_energy_reference_v5.csv",
     nutrition_provenance_summary: {
       shari: "USDA FDC 168930 (Cooked medium-grain white rice @ 130 kcal/100g)",
       nori: "MEXT Item 09004 (Roasted yaki-nori seaweed sheet @ 297 kcal/100g)",
+      gunkan: "Base energy of rice and nori only. The topping is not included.",
       sauce: "USDA FDC 171009 (Regular mayonnaise @ 680 kcal/100g)",
-      toppings: "Individual USDA FDC canonical references (Salmon 175167, Surimi 174203, Corn 169999, Cucumber 168409, Tobiko 175132)",
+      toppings: "One reference per class, listed in the topping_ref_id column of the CSV export",
     },
-    erratum_5f_reference:
-      "Erratum Notice: Real plate 0344 shari weight is 114.0g (3x kappa maki @ 12g shari). The 122.0g figure in Tahap 5F report was derived from an a priori hypothetical 7-distinct-dish scenario.",
   };
 
   return {
@@ -117,7 +115,7 @@ export function buildExperimentManifest(params: BuildManifestParams): ExportMani
     },
     checksums,
     reproducibility_boundary_statement:
-      "This manifest guarantees cryptographic artifact integrity. Full experiment replication requires access to original high-res input images, model weights best.pt, and canonical USDA reference schema.",
+      "The checksums show whether the exported files were changed. Repeating the analysis also needs the original photo, the model weights and the recipe table.",
   };
 }
 

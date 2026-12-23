@@ -61,7 +61,7 @@ describe("Sprint 3 Dashboard Metrics & Scientific Calculations", () => {
     },
     {
       detection_id: 103,
-      detected_class: "tobiko_gunkan",
+      detected_class: "kani_salad_inari",
       class_id: 3,
       detection_confidence: 0.88,
       bbox: [350, 100, 450, 200],
@@ -89,7 +89,7 @@ describe("Sprint 3 Dashboard Metrics & Scientific Calculations", () => {
     },
     {
       detection_id: 104,
-      detected_class: "gunkan_nori",
+      detected_class: "unlisted_class",
       class_id: 4,
       detection_confidence: 0.72,
       bbox: [360, 110, 440, 190],
@@ -99,11 +99,11 @@ describe("Sprint 3 Dashboard Metrics & Scientific Calculations", () => {
       estimated_kcal: null,
       contribution_to_total_kcal: 0.0,
       excluded_from_total: true,
-      suppression_reason: "SUBSUMED_INTO_GUNKAN_DISH",
+      suppression_reason: "MISSING_REFERENCE",
       components_breakdown: null,
       nutrition_provenance: "RECIPE_DERIVED_PROXY",
       weight_provenance: "UNVERIFIED_PORTION_ASSUMPTION",
-      validity_status: "AMBIGUOUS_COMPONENT",
+      validity_status: "MISSING_REFERENCE",
     },
   ];
 
@@ -122,9 +122,9 @@ describe("Sprint 3 Dashboard Metrics & Scientific Calculations", () => {
     const salmonPct = (salmonKcal / totalKcal) * 100;
     expect(salmonPct).toBeCloseTo(73.13, 1);
 
-    // tobiko_gunkan: 1 piece, 40.5 kcal
+    // kani_salad_inari: 1 piece, 40.5 kcal
     const tobikoKcal = activeDetections
-      .filter((d) => d.detected_class === "tobiko_gunkan")
+      .filter((d) => d.detected_class === "kani_salad_inari")
       .reduce((sum, d) => sum + d.contribution_to_total_kcal, 0);
 
     expect(tobikoKcal).toBeCloseTo(40.5);
@@ -161,19 +161,19 @@ describe("Sprint 3 Dashboard Metrics & Scientific Calculations", () => {
     expect(toppingWeight).toBeCloseTo(40.0);
     expect(toppingKcal).toBeCloseTo(74.24);
 
-    // Nori: 0 + 0 + 2 = 2g; 1.1 kcal (gunkan_nori excluded detection was NOT added!)
+    // Nori: 0 + 0 + 2 = 2g; 1.1 kcal (unlisted_class excluded detection was NOT added!)
     expect(noriWeight).toBeCloseTo(2.0);
     expect(noriKcal).toBeCloseTo(1.1);
   });
 
-  it("should strictly respect gunkan_nori suppression semantics", () => {
-    const noriItem = mockDetections.find((d) => d.detected_class === "gunkan_nori");
+  it("should strictly respect unlisted_class suppression semantics", () => {
+    const noriItem = mockDetections.find((d) => d.detected_class === "unlisted_class");
     expect(noriItem).toBeDefined();
     expect(noriItem?.excluded_from_total).toBe(true);
     expect(noriItem?.estimated_kcal).toBeNull();
     expect(noriItem?.contribution_to_total_kcal).toBe(0.0);
-    expect(noriItem?.suppression_reason).toBe("SUBSUMED_INTO_GUNKAN_DISH");
-    expect(noriItem?.validity_status).toBe("AMBIGUOUS_COMPONENT");
+    expect(noriItem?.suppression_reason).toBe("MISSING_REFERENCE");
+    expect(noriItem?.validity_status).toBe("MISSING_REFERENCE");
   });
 
   it("should handle zero-detection state without crashing or division by zero", () => {
@@ -212,8 +212,8 @@ describe("Sprint 3 Dashboard Metrics & Scientific Calculations", () => {
     expect(nonInferenceApproxMs).toBeCloseTo(75.5);
   });
 
-  it("should pass golden quality gate for real test plate 0344 (7 active dishes, 194.0g, 274.89 kcal)", () => {
-    // Exact 7 active detections from WIN_20260701_13_58_36_Pro_0344_jpg
+  it("should sum a fixture plate of 7 dishes (194.0 g, 274.89 kcal)", () => {
+    // Fixture values for the arithmetic; not the output of a current model
     const plate0344Detections: DishDetectionItem[] = [
       {
         detection_id: 1,
@@ -289,7 +289,7 @@ describe("Sprint 3 Dashboard Metrics & Scientific Calculations", () => {
       },
       {
         detection_id: 3,
-        detected_class: "corn_mayo_gunkan",
+        detected_class: "kani_salad_inari",
         class_id: 2,
         detection_confidence: 0.9168,
         bbox: [225.43, 401.76, 281.36, 513.7],
@@ -433,7 +433,7 @@ describe("Sprint 3 Dashboard Metrics & Scientific Calculations", () => {
       },
       {
         detection_id: 7,
-        detected_class: "tobiko_gunkan",
+        detected_class: "kani_salad_inari",
         class_id: 10,
         detection_confidence: 0.8123,
         bbox: [289.44, 252.18, 342.89, 368.12],

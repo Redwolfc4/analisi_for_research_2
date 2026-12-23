@@ -15,10 +15,8 @@ export const SiteFooter: React.FC = () => {
           <div className="lg:col-span-2 space-y-4">
             <Logo />
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed font-normal">
-              Platform komputasi visi & dekonstruksi porsi kuliner Jepang berbasis arsitektur{" "}
-              <strong className="text-slate-900 dark:text-white font-semibold">YOLOv8n E2</strong>.
-              Mendeteksi objek sushi bertingkat, mengisolasi komponen anatomis, dan menghitung estimasi
-              energi deterministik dengan basis data resmi MEXT Japan dan USDA FoodData Central.
+              Detects sushi pieces and links them to reference recipes, using{" "}
+              <strong className="text-slate-900 dark:text-white font-semibold">YOLOv8n E12</strong>. The energy per 100 g comes from published food composition data. The values are estimates, not measurements.
             </p>
           </div>
 

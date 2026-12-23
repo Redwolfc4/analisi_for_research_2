@@ -27,25 +27,13 @@ import {
 } from "@/data/goldenPlateSample";
 import {
   SUSHI_RECIPES,
-  PUBLIC10_CLASSES,
 } from "@/data/sushiRecipes";
 
 describe("Reusable Architecture & Centralized Constants Suite", () => {
   describe("Canonical Classes & Visual Tokens", () => {
-    it("should provide visual configs for all 11 canonical classes", () => {
-      const canonicalNames = [
-        "aburi_salmon_nigiri",
-        "aburi_salmon_nigiri_mayo",
-        "corn_mayo_gunkan",
-        "gunkan_nori",
-        "kani_nigiri",
-        "kani_salad_inari",
-        "kappa_maki",
-        "tamago_kani_uramaki",
-        "tamago_maki",
-        "tamago_nigiri",
-        "tobiko_gunkan",
-      ];
+    it("should provide visual configs for the 18 model classes", () => {
+      const canonicalNames = SUSHI_RECIPES.map((r) => r.canonicalClass);
+      expect(Object.keys(CANONICAL_CLASSES).sort()).toEqual([...canonicalNames].sort());
 
       for (const name of canonicalNames) {
         expect(CANONICAL_CLASSES[name]).toBeDefined();
@@ -69,8 +57,8 @@ describe("Reusable Architecture & Centralized Constants Suite", () => {
 
   describe("File Limits & Parameter Guards", () => {
     it("should validate file size limits and extensions", () => {
-      expect(MAX_FILE_SIZE_BYTES).toBe(15 * 1024 * 1024);
-      expect(MAX_FILE_SIZE_MB).toBe(15);
+      expect(MAX_FILE_SIZE_BYTES).toBe(10 * 1024 * 1024);
+      expect(MAX_FILE_SIZE_MB).toBe(10);
       expect(ALLOWED_IMAGE_EXTENSIONS).toContain("jpg");
       expect(ALLOWED_IMAGE_EXTENSIONS).toContain("png");
       expect(isAllowedImageExtension("sushi.jpg")).toBe(true);
@@ -110,18 +98,25 @@ describe("Reusable Architecture & Centralized Constants Suite", () => {
   describe("Golden Plate & Recipe Static Data Integrity", () => {
     it("should maintain Golden Plate #0344 benchmark values", () => {
       expect(GOLDEN_PLATE_METADATA.plateId).toBe("#0344");
-      expect(GOLDEN_PLATE_METADATA.totalPieces).toBe(7);
-      expect(GOLDEN_PLATE_METADATA.referenceWeightG).toBe(194.0);
-      expect(GOLDEN_PLATE_METADATA.estimatedKcalB2).toBe(274.89);
-      expect(GOLDEN_PLATE_DETECTIONS).toHaveLength(7);
+      expect(GOLDEN_PLATE_METADATA.totalPieces).toBe(8);
+      expect(GOLDEN_PLATE_METADATA.referenceWeightG).toBe(188.0);
+      expect(GOLDEN_PLATE_METADATA.estimatedKcalB2).toBe(255.23);
+      expect(GOLDEN_PLATE_DETECTIONS).toHaveLength(8);
     });
 
-    it("should contain all 11 Private11 recipes and 10 Public10 components", () => {
-      expect(SUSHI_RECIPES).toHaveLength(11);
-      expect(PUBLIC10_CLASSES).toHaveLength(10);
-      const classes = SUSHI_RECIPES.map((r) => r.canonicalClass);
-      expect(classes).toContain("aburi_salmon_nigiri");
-      expect(classes).toContain("tobiko_gunkan");
+    it("should contain 18 recipes with one class for every gunkan", () => {
+      expect(SUSHI_RECIPES).toHaveLength(18);
+      const gunkan = SUSHI_RECIPES.filter((r) => r.category === "Gunkan");
+      expect(gunkan.map((r) => r.canonicalClass)).toEqual(["gunkan_nori"]);
+      expect(gunkan[0].energyScope).toBe("BASE_WITHOUT_TOPPING");
+      expect(gunkan[0].b2Kcal).toBe(33.61);
+    });
+
+    it("should have component weights that add up to the total", () => {
+      for (const r of SUSHI_RECIPES) {
+        const sum = r.shariWeightG + r.toppingWeightG + r.noriWeightG + (r.sauceWeightG ?? 0);
+        expect(sum).toBeCloseTo(r.totalWeightG);
+      }
     });
   });
 });

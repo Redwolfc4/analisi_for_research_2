@@ -64,6 +64,10 @@ class DishDetectionItem(BaseModel):
     nutrition_provenance: str
     weight_provenance: str
     validity_status: str
+    energy_scope: str = Field(
+        default="COMPLETE_RECIPE",
+        description="COMPLETE_RECIPE, or BASE_WITHOUT_TOPPING when the topping energy is not included",
+    )
 
 
 class PlateSummaryResponse(BaseModel):
@@ -134,6 +138,7 @@ class CategorySummaryItem(BaseModel):
     unit_kcal: Optional[float] = None
     total_kcal: Optional[float] = None
     avg_confidence: float
+    energy_scope: str = "COMPLETE_RECIPE"
 
 
 class InferenceAnalyzeResponse(BaseModel):

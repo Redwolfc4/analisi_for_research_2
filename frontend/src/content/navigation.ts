@@ -3,47 +3,35 @@ import { NavItem, FooterSection } from "@/types";
 export type { NavItem, FooterSection };
 
 export const MAIN_NAV_ITEMS: NavItem[] = [
-  { label: "Beranda", href: "/" },
-  { label: "Dataset & Model", href: "/dataset-model" },
-  { label: "Hasil Evaluasi", href: "/evaluation" },
-  { label: "Dokumentasi & FAQ", href: "/docs" },
+  { label: "Home", href: "/" },
+  { label: "Dataset and model", href: "/dataset-model" },
+  { label: "Evaluation", href: "/evaluation" },
+  { label: "Documentation", href: "/docs" },
 ];
 
 export const FOOTER_SECTIONS = [
   {
-    title: "Eksplorasi Platform",
+    title: "App",
     links: [
-      { label: "Beranda", href: "/" },
-      { label: "Preview Deteksi Bounding Box", href: "/#preview-deteksi" },
-      { label: "Alur Kerja Sistem", href: "/#how-it-works" },
-      { label: "Visualizer Studio (Dashboard)", href: "/dashboard" },
+      { label: "Home", href: "/" },
+      { label: "Example detections", href: "/#preview-deteksi" },
+      { label: "How it works", href: "/#how-it-works" },
+      { label: "Studio", href: "/dashboard" },
     ],
   },
   {
-    title: "Fitur & Kapabilitas",
+    title: "Dataset and model",
     links: [
-      { label: "Deteksi Multi-Objek", href: "/#preview-deteksi" },
-      { label: "Dekonstruksi Komponen Porsi", href: "/#how-it-works" },
-      { label: "Estimasi Gizi Deterministik", href: "/#how-it-works" },
-      { label: "Studio Inferensi Langsung", href: "/dashboard" },
+      { label: "Sushi classes", href: "/dataset-model#dataset-content" },
+      { label: "YOLOv8n detector", href: "/dataset-model#arsitektur" },
+      { label: "Test results", href: "/evaluation" },
     ],
   },
   {
-    title: "Dataset & Model",
+    title: "Help",
     links: [
-      { label: "Private11 (11 Kelas Piring)", href: "/dataset-model#private11" },
-      { label: "Public10 (10 Topping Komponen)", href: "/dataset-model#public10" },
-      { label: "Arsitektur YOLOv8n", href: "/dataset-model#arsitektur" },
-      { label: "Hasil Benchmark Evaluasi", href: "/evaluation" },
-    ],
-  },
-  {
-    title: "Referensi & Bantuan",
-    links: [
-      { label: "USDA FoodData Central", href: "https://fdc.nal.usda.gov/" },
-      { label: "MEXT Japan Standard 2020", href: "https://www.mext.go.jp/" },
-      { label: "Dokumentasi Teknis & FAQ", href: "/docs" },
+      { label: "Energy data sources", href: "/#references" },
+      { label: "Documentation and FAQ", href: "/docs" },
     ],
   },
 ];
-

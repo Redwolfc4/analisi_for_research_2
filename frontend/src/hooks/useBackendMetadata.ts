@@ -32,7 +32,7 @@ export function useBackendMetadata(): BackendMetadataState {
         setHealth(healthResult.value);
       } else {
         setHealth(null);
-        setError("Backend health check gagal dihubungi.");
+        setError("The backend health check failed.");
       }
 
       if (modelResult.status === "fulfilled") {
@@ -43,7 +43,7 @@ export function useBackendMetadata(): BackendMetadataState {
     } catch (err: unknown) {
       setHealth(null);
       setModelInfo(null);
-      setError((err as Error)?.message || "Gagal menginisialisasi status server.");
+      setError((err as Error)?.message || "Could not read the server status.");
     } finally {
       setIsLoading(false);
     }

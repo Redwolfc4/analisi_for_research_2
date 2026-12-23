@@ -22,23 +22,23 @@ export default function DocsFaqPage() {
   const guideSteps = [
     {
       icon: Upload,
-      title: "1. Unggah Foto Piring Sushi",
-      desc: "Ambil foto piring sushi komersial dari sudut atas miring (45–60 derajat) dengan pencahayaan yang cukup. Format yang didukung: JPG, PNG, atau WebP (hingga 15 MB). Anda juga dapat memilih sampel instan di tab Dashboard.",
+      title: "1. Upload a photo of the plate",
+      desc: "Take the photo at an angle of 45 to 60 degrees with enough light. JPG, PNG and WebP files up to 10 MB are accepted. The Dashboard tab also has sample plates.",
     },
     {
       icon: Sliders,
-      title: "2. Konfigurasi Parameter Ambang Batas",
-      desc: "Gunakan menu Pengaturan untuk menyesuaikan Confidence Threshold (default 0.30), IoU NMS Threshold (default 0.55), dan Rasio Penyerapan Gunkan Containment (default 0.40). Pilih metode kalkulasi kalori (B0, B1, atau B2).",
+      title: "2. Set the parameters",
+      desc: "The Settings page has the confidence threshold (default 0.30), the NMS IoU threshold (default 0.55) and the energy estimator (B1 or B2). New values apply to the next photo you upload.",
     },
     {
       icon: Layers,
-      title: "3. Jalankan & Inspeksi Visualizer Canvas",
-      desc: "Klik 'Analisis Gambar'. Model YOLOv8n akan memetakan bounding box setiap hidangan. Arahkan kursor atau klik bounding box pada canvas untuk menyorot baris resep yang sesuai di tabel rincian (sinkronisasi dua arah).",
+      title: "3. Check the boxes",
+      desc: "The analysis starts when the photo is uploaded. The model draws a box around each piece. Hover over a box or click it to highlight its row in the results table, and the other way round.",
     },
     {
       icon: Download,
-      title: "4. Ekspor Data Hasil Deteksi",
-      desc: "Setelah inferensi berhasil, klik tombol 'Ekspor Hasil Deteksi'. Sistem akan mengemas berkas komprehensif: JSON hasil analisis, CSV rincian deteksi per objek, dan PNG anotasi resolusi asli.",
+      title: "4. Export the results",
+      desc: "After the analysis, select Export results. The package contains the JSON result, a CSV with one row per detection, the annotated image and a manifest with SHA-256 checksums.",
     },
   ];
 
@@ -50,15 +50,15 @@ export default function DocsFaqPage() {
         {/* Header Breadcrumb & Title */}
         <div className="space-y-4">
           <div className="flex items-center gap-2 text-xs font-mono text-slate-500">
-            <Link href="/" className="hover:text-[#E15B46]">Beranda</Link>
+            <Link href="/" className="hover:text-[#E15B46]">Home</Link>
             <span>/</span>
-            <span className="text-[#E15B46] font-semibold">Dokumentasi & FAQ</span>
+            <span className="text-[#E15B46] font-semibold">Documentation and FAQ</span>
           </div>
 
           <SectionHeading
-            badge="Dokumentasi Sistem & FAQ"
-            title="Panduan Penggunaan & Basis Pengetahuan Teknis"
-            description="Dokumentasi komprehensif untuk pengoperasian platform, arsitektur inferensi, integrasi API, dan tanya-jawab umum mengenai layanan Sushi AI."
+            badge="Documentation and FAQ"
+            title="User guide"
+            description="How to use the studio, the API endpoints and answers to common questions."
           />
         </div>
 
@@ -67,7 +67,7 @@ export default function DocsFaqPage() {
           <div className="flex items-center gap-2">
             <FileText className="w-5 h-5 text-[#E15B46]" />
             <h3 className="text-xl font-bold text-slate-900 dark:text-white">
-              Panduan Langkah-demi-Langkah Penggunaan Studio
+              Using the studio step by step
             </h3>
           </div>
 
@@ -99,7 +99,7 @@ export default function DocsFaqPage() {
           <div className="flex items-center gap-2">
             <Terminal className="w-5 h-5 text-[#E15B46]" />
             <h3 className="text-xl font-bold text-slate-900 dark:text-white">
-              Spesifikasi Endpoint FastAPI & Kode Respons
+              FastAPI endpoints
             </h3>
           </div>
 
@@ -109,7 +109,7 @@ export default function DocsFaqPage() {
                 GET /api/v1/health
               </span>
               <p className="font-sans text-slate-600 dark:text-slate-400 pt-1 leading-relaxed">
-                Memeriksa kesiapan model YOLOv8n, alokasi memori CUDA GPU/CPU, dan status engine inferensi.
+                Reports whether the model is loaded, the device in use and the engine status.
               </p>
             </div>
 
@@ -118,7 +118,7 @@ export default function DocsFaqPage() {
                 GET /api/v1/model/info
               </span>
               <p className="font-sans text-slate-600 dark:text-slate-400 pt-1 leading-relaxed">
-                Mengembalikan metadata checkpoint aktif (`E8_unified_21class_v7/best.pt`), epoch pelatihan, dan daftar 21 kelas hidangan.
+                Returns the active checkpoint, its SHA-256 checksum, the training epochs and the 18 class names.
               </p>
             </div>
 
@@ -127,7 +127,7 @@ export default function DocsFaqPage() {
                 POST /api/v1/inference/analyze
               </span>
               <p className="font-sans text-slate-600 dark:text-slate-400 pt-1 leading-relaxed">
-                Menerima citra multipart/form-data beserta parameter threshold, mengembalikan koordinat bounding box dan kalkulasi porsi B0/B1/B2.
+                Takes an image as multipart form data with the thresholds. Returns the bounding boxes, the class counts and the B1 and B2 energy estimates.
               </p>
             </div>
           </div>
@@ -138,7 +138,7 @@ export default function DocsFaqPage() {
           <div className="flex items-center gap-2 justify-center">
             <HelpCircle className="w-5 h-5 text-[#E15B46]" />
             <h3 className="text-xl font-bold text-slate-900 dark:text-white text-center">
-              Pertanyaan yang Sering Diajukan (FAQ)
+              Frequently asked questions
             </h3>
           </div>
 
@@ -149,10 +149,10 @@ export default function DocsFaqPage() {
         <div className="p-8 rounded-3xl bg-white dark:bg-[#0f172a] border border-slate-200/90 dark:border-slate-800 shadow-subtle dark:shadow-none flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="space-y-1 text-center sm:text-left">
             <h4 className="text-lg font-bold text-slate-900 dark:text-white">
-              Siap Menganalisis Piring Sushi Anda?
+              Ready to analyze a sushi plate?
             </h4>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Coba langsung antarmuka visualizer studio dengan sampel citra riil restoran.
+              Open the studio and start with a sample photo.
             </p>
           </div>
 
@@ -160,7 +160,7 @@ export default function DocsFaqPage() {
             href="/dashboard"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold bg-[#E15B46] hover:bg-[#C74431] text-white shadow-subtle shrink-0"
           >
-            <span>Mulai Sekarang</span>
+            <span>Start now</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
         </div>

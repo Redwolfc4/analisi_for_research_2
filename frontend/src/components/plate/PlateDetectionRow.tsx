@@ -2,6 +2,7 @@ import React from "react";
 import { PlateDetectionRowProps } from "@/types";
 import { Badge } from "@/components/ui/Badge";
 import { Alert, AlertDescription } from "@/components/ui/Alert";
+import { BASE_ENERGY_NOTE } from "@/content/dataset";
 import { getClassColor } from "@/lib/coordinate-math";
 import { IngredientBreakdownGrid } from "./IngredientBreakdownGrid";
 
@@ -25,7 +26,7 @@ export const PlateDetectionRow: React.FC<PlateDetectionRowProps> = ({
     <div
       tabIndex={0}
       role="button"
-      aria-label={`Pilih deteksi #${item.detection_id} ${item.detected_class}`}
+      aria-label={`Select detection #${item.detection_id} ${item.detected_class}`}
       onClick={() => onSelect(isSelected ? null : item.detection_id)}
       onMouseEnter={() => onHover(item.detection_id)}
       onMouseLeave={() => onHover(null)}
@@ -67,13 +68,13 @@ export const PlateDetectionRow: React.FC<PlateDetectionRowProps> = ({
         <div className="text-right font-mono">
           <div className="text-xs font-bold text-[#E15B46] dark:text-sky-400">
             {isSuppressed
-              ? "null (Dikecualikan)"
+              ? "excluded"
               : item.estimated_kcal !== null
               ? `${item.estimated_kcal.toFixed(2)} kcal`
-              : "null (Tidak ada)"}
+              : "not available"}
           </div>
           <div className="text-[10px] text-slate-500">
-            Ref: {item.reference_weight_g.toFixed(1)}g | Fisik:{" "}
+            Ref: {item.reference_weight_g.toFixed(1)}g | Weighed:{" "}
             <span className="text-amber-500 dark:text-amber-400/80">
               {item.actual_weight_g === null ? "null" : `${item.actual_weight_g}g`}
             </span>
@@ -85,9 +86,13 @@ export const PlateDetectionRow: React.FC<PlateDetectionRowProps> = ({
       {isSuppressed && (
         <Alert variant="warning" className="mt-2 text-[11px] py-2">
           <AlertDescription className="font-mono">
-            Komponen ini dikecualikan dari perhitungan total (alasan: {item.suppression_reason || "SUBSUMED_INTO_GUNKAN_DISH"}).
+            This detection is left out of the plate total (reason: {item.suppression_reason || "not specified"}).
           </AlertDescription>
         </Alert>
+      )}
+
+      {item.energy_scope === "BASE_WITHOUT_TOPPING" && (
+        <p className="mt-1.5 text-[11px] text-amber-700 dark:text-amber-400">{BASE_ENERGY_NOTE}</p>
       )}
 
       {/* Component breakdown (Recipe Parts - B2) */}

@@ -165,6 +165,7 @@ class BaselineCalorieEstimator:
                     "nutrition_provenance": row.get("nutrition_provenance", "RECIPE_DERIVED_PROXY"),
                     "validity_status": row.get("validity_status", "RECIPE_DERIVED_PROXY"),
                     "notes": row.get("notes", ""),
+                    "energy_scope": (row.get("energy_scope") or "COMPLETE_RECIPE").strip(),
                 }
 
     def calculate_piece_energy(
@@ -347,6 +348,7 @@ class BaselineCalorieEstimator:
                 "nutrition_provenance": n_prov,
                 "weight_provenance": w_prov,
                 "validity_status": v_stat,
+                "energy_scope": ref.get("energy_scope", "COMPLETE_RECIPE"),
                 "execution_status": "SUCCESS",
                 "estimate_type": estimate_type,
                 "empirical_validation_status": empirical_validation_status,
@@ -357,6 +359,11 @@ class BaselineCalorieEstimator:
         valid_pieces = [p for p in final_pieces if p["estimated_quantity"] > 0]
         total_pieces = len(valid_pieces)
         total_weight = sum((p["reference_weight_g"] or 0.0) for p in valid_pieces)
+
+        for cls_name in sorted({p["detected_class"] for p in valid_pieces if p["energy_scope"] == "BASE_WITHOUT_TOPPING"}):
+            warnings.append(
+                f"The energy of {cls_name} covers the rice and nori base only. The topping is not included."
+            )
 
         has_null_kcal = any(p["estimated_kcal"] is None for p in valid_pieces)
         if total_pieces == 0:

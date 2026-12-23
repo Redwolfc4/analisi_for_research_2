@@ -4,7 +4,7 @@ import { defineConfig, devices } from "@playwright/test";
  * Playwright E2E Configuration for Sushi AI Studio
  * =================================================
  * Configured for deterministic, headless execution against local Next.js frontend (3000)
- * and FastAPI backend (8000).
+ * and FastAPI backend.
  */
 export default defineConfig({
   testDir: "./tests/e2e",
@@ -20,16 +20,19 @@ export default defineConfig({
   reporter: [
     ["list"],
     ["html", { outputFolder: "playwright-report", open: "never" }],
-    ["json", { outputFile: "test-results/playwright-results.json" }],
+    ["json", { outputFile: "test-output/playwright-results.json" }],
   ],
-  outputDir: "test-results",
+  // Playwright empties this folder first; test-results/ keeps the exports of earlier experiments.
+  outputDir: "test-output",
   use: {
     baseURL: process.env.PLAYWRIGHT_BASE_URL || "http://localhost:3001",
     trace: "on-first-retry",
     screenshot: "only-on-failure",
-    video: "retain-on-failure",
+    video: process.env.PLAYWRIGHT_CHROMIUM_PATH ? "off" : "retain-on-failure",
     acceptDownloads: true,
     actionTimeout: 15000,
+    // Set PLAYWRIGHT_CHROMIUM_PATH to use a browser that is already installed.
+    launchOptions: { executablePath: process.env.PLAYWRIGHT_CHROMIUM_PATH || undefined },
   },
   projects: [
     {

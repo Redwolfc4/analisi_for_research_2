@@ -7,7 +7,6 @@
   <meta name="description" content="{{ description }}">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 120%22><rect x=%226%22 y=%226%22 width=%22108%22 height=%22108%22 rx=%2228%22 fill=%22%23FF654F%22/><path d=%22M30 65 C30 55 40 50 60 50 C80 50 90 55 90 65 C90 77 80 81 60 81 C40 81 30 77 30 65 Z%22 fill=%22white%22/><path d=%22M26 53 C26 41 42 37 62 37 C82 37 94 41 94 53 C94 60 82 66 60 66 C38 66 26 60 26 53 Z%22 fill=%22%23FFE0D9%22/></svg>">
   <!-- Lucide Icons Library -->
-  <script src="https://unpkg.com/lucide@latest"></script>
   <style>
     /* CSS Variables & Enterprise Color Palette */
     :root {
@@ -1306,10 +1305,10 @@
           <span>Enterprise Vision Platform</span>
         </div>
         <h1 class="hero-title">
-          Multi-Stage Sushi Detection & <span>Calorie Estimation</span> API
+          Sushi Detection & <span>Calorie Estimation</span> API
         </h1>
         <p class="hero-desc">
-          High-performance RESTful API powered by <strong>YOLOv8n E8</strong> deep learning models and verified recipe deconstruction. Caloric benchmarks anchored to USDA FoodData Central and MEXT Japan compositional databases.
+          REST API that detects sushi with <strong>YOLOv8n</strong>, counts the pieces and adds a recipe-based energy estimate. Gunkan energy covers the rice and nori base only.
         </p>
 
         <div class="hero-actions">
@@ -1396,21 +1395,21 @@
           </div>
           <div class="feature-card-body">
             <h3 class="feature-title">YOLOv8n Vision Engine</h3>
-            <p class="feature-desc">Unified 11-class detector with hierarchical non-maximum suppression (NMS) and Gunkan nori containment filtering.</p>
+            <p class="feature-desc">One detector with 18 classes. Every gunkan is one class, whatever its topping. Overlapping boxes are removed with non-maximum suppression.</p>
           </div>
         </div>
         <!-- Card 3 -->
         <div class="feature-card">
           <div class="feature-card-media">
-            <img src="/static/images/cards/card_nutrition.jpg" alt="Formulaic Nutrition" loading="lazy">
+            <img src="/static/images/cards/card_nutrition.jpg" alt="Recipe Energy" loading="lazy">
             <div class="feature-card-media-badge">
               <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scale"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="M7 21h10"></path><path d="M12 3v18"></path><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"></path></svg>
-              <span>USDA FDC / MEXT</span>
+              <span>Recipe energy</span>
             </div>
           </div>
           <div class="feature-card-body">
-            <h3 class="feature-title">Formulaic Nutrition</h3>
-            <p class="feature-desc">Deterministic portion-weight baselines (B0/B1/B2) verified against official USDA FDC and MEXT Japan compositional databases.</p>
+            <h3 class="feature-title">Recipe Energy</h3>
+            <p class="feature-desc">Energy is the sum of the ingredients of a reference recipe. It is an estimate, not a measurement of the plate.</p>
           </div>
         </div>
         <!-- Card 4 -->
@@ -1540,7 +1539,7 @@
             <tr class="endpoint-row" onclick="toggleDetail('row-model')">
               <td><span class="method-badge method-get">GET</span></td>
               <td><span class="endpoint-path">{{ api_prefix }}/model/info</span></td>
-              <td><span class="endpoint-desc">Model metadata, architecture, performance metrics (mAP, precision), and 11 classes.</span></td>
+              <td><span class="endpoint-desc">Model metadata, architecture, performance metrics (mAP, precision), and class list.</span></td>
               <td><span class="status-code-tag">200 OK</span></td>
               <td style="text-align: right; color: var(--accent); font-weight: 600;">Details ▾</td>
             </tr>
@@ -1563,15 +1562,11 @@
                   <div class="detail-card">
                     <h4 class="detail-title">Response Schema (ModelInfoResponse)</h4>
                     <pre style="font-family: var(--font-mono); font-size: 0.75rem; background: #0F172A; color: #E2E8F0; padding: 0.75rem; border-radius: 6px; overflow-x: auto;">{
-  "model_name": "YOLOv8n E8 Unified 21-Class",
+  "model_name": "{{ model_name }}",
   "architecture": "YOLOv8n",
-  "trained_epochs": 50,
-  "performance_metrics": {
-    "mAP50": 0.9628,
-    "precision": 0.8702,
-    "recall": 0.9692
-  },
-  "canonical_classes": ["tamago_nigiri", "tobiko_gunkan", "..."]
+  "trained_epochs": {{ trained_epochs }},
+  "performance_metrics": {"mAP50": "...", "precision": "...", "recall": "..."},
+  "canonical_classes": ["tamago_nigiri", "gunkan_nori", "..."]
 }</pre>
                   </div>
                 </div>
@@ -1598,19 +1593,15 @@
                       </li>
                       <li class="param-item">
                         <span class="param-name">conf_thresh</span>
-                        <span class="param-type">Float (default: 0.15, range 0.01 - 0.99)</span>
+                        <span class="param-type">Float (default: 0.30, range 0.01 - 0.99)</span>
                       </li>
                       <li class="param-item">
                         <span class="param-name">iou_thresh</span>
                         <span class="param-type">Float (default: 0.55, range 0.05 - 0.95)</span>
                       </li>
                       <li class="param-item">
-                        <span class="param-name">containment_thresh</span>
-                        <span class="param-type">Float (default: 0.40, range 0.05 - 0.95)</span>
-                      </li>
-                      <li class="param-item">
                         <span class="param-name">baseline_method</span>
-                        <span class="param-type">Enum: B0 | B1 | B2 (default: B2)</span>
+                        <span class="param-type">Enum: B1 | B2 (default: B2)</span>
                       </li>
                     </ul>
                   </div>
@@ -1618,13 +1609,13 @@
                     <h4 class="detail-title">Key Response Structure</h4>
                     <pre style="font-family: var(--font-mono); font-size: 0.75rem; background: #0F172A; color: #E2E8F0; padding: 0.75rem; border-radius: 6px; overflow-x: auto;">{
   "status": "SUCCESS",
-  "detections_count": 3,
-  "detections": [...],
-  "calorie_summary": {
-    "total_calories_kcal": 285.4,
-    "method_used": "B2"
+  "summary": {
+    "total_pieces_detected": 2,
+    "total_estimated_kcal": 88.76,
+    "baseline_method": "B2"
   },
-  "execution_time_ms": 14.2
+  "detections": [...],
+  "warnings": [...]
 }</pre>
                   </div>
                 </div>
@@ -1679,7 +1670,7 @@
             <div class="step-number">3</div>
             <div class="step-content">
               <h4>Consume JSON Intelligence</h4>
-              <p>Receive normalized bounding boxes, confidence scores, classified sushi labels, and B2 nutritional breakdown.</p>
+              <p>Receive normalized bounding boxes, confidence scores, classified sushi labels, and the B2 energy of each recipe part.</p>
             </div>
           </div>
         </div>
@@ -1764,14 +1755,14 @@
           <span class="metric-sub">Precision: {{ precision_pct }} | Recall: {{ recall_pct }}</span>
         </div>
         <div class="status-metric-card">
-          <span class="metric-label">Nutritional Standard</span>
-          <span class="metric-value" style="font-size: 0.95rem;">USDA FDC + MEXT Japan</span>
-          <span class="metric-sub">Baselines: B0 (Fixed), B1, B2 (Volume)</span>
+          <span class="metric-label">Energy Method</span>
+          <span class="metric-value" style="font-size: 0.95rem;">Recipe-based estimate</span>
+          <span class="metric-sub">B2 (ingredients), B1 (composite density)</span>
         </div>
         <div class="status-metric-card">
           <span class="metric-label">Target Taxonomy</span>
           <span class="metric-value">{{ classes_count }} Classes</span>
-          <span class="metric-sub">Unified 21-Class Sushi Taxonomy</span>
+          <span class="metric-sub">One class for every gunkan</span>
         </div>
       </div>
     </div>
@@ -1807,7 +1798,7 @@
             <span class="brand-title">Sushi AI Vision Platform</span>
           </div>
           <p style="font-size: 0.8rem; line-height: 1.6; color: var(--text-light-muted);">
-            Deterministic multi-stage Japanese cuisine recognition and caloric calculation platform. Benchmarked against USDA FoodData Central and MEXT Japan standards.
+            Sushi detection, piece counting and recipe-based energy estimates.
           </p>
         </div>
 
@@ -1845,65 +1836,31 @@
     const consoleData = {
       analyze: {
         status: "SUCCESS",
-        metadata: {
+        image_metadata: {
           filename: "sushi_plate_sample.jpg",
           width: 1280,
           height: 720,
           format: "JPEG"
         },
-        detections_count: 2,
-        detections: [
-          {
-            class_id: 0,
-            class_name: "tamago_nigiri",
-            confidence: 0.942,
-            box: { x1: 210, y1: 180, x2: 440, y2: 360 },
-            nutrients: {
-              calories_kcal: 140.0,
-              protein_g: 4.8,
-              fat_g: 3.2,
-              carbs_g: 22.5
-            }
-          },
-          {
-            class_id: 1,
-            class_name: "tobiko_gunkan",
-            confidence: 0.915,
-            box: { x1: 490, y1: 175, x2: 710, y2: 350 },
-            nutrients: {
-              calories_kcal: 135.0,
-              protein_g: 5.6,
-              fat_g: 2.1,
-              carbs_g: 21.0
-            }
-          }
-        ],
-        calorie_summary: {
-          total_calories_kcal: 275.0,
-          total_protein_g: 10.4,
-          total_fat_g: 5.3,
-          total_carbs_g: 43.5,
-          method_used: "B2_VOLUME_SURFACE"
+        summary: {
+          total_pieces_detected: 2,
+          total_estimated_weight_g: 60.0,
+          total_estimated_kcal: 88.76,
+          baseline_method: "B2",
+          estimate_type: "RECIPE_DERIVED_PROXY"
         },
-        execution_time_ms: 12.4
+        detections: [
+          { detected_class: "tamago_nigiri", estimated_kcal: 55.15, energy_scope: "COMPLETE_RECIPE" },
+          { detected_class: "gunkan_nori", estimated_kcal: 33.61, energy_scope: "BASE_WITHOUT_TOPPING" }
+        ],
+        warnings: ["The energy of gunkan_nori covers the rice and nori base only. The topping is not included."]
       },
       model: {
-        model_name: "YOLOv8n E8 Unified 21-Class Physical Bounds",
+        model_name: "{{ model_name }}",
         architecture: "YOLOv8n",
-        task: "Unified 21-Class Sushi Object Detection",
-        trained_epochs: 50,
-        target_classes_count: 11,
-        performance_metrics: {
-          mAP50: 0.9628,
-          mAP50_95: 0.7403,
-          precision: 0.8702,
-          recall: 0.9692
-        },
-        supported_baselines: ["B0", "B1", "B2"],
-        nutrition_standards: [
-          "USDA FoodData Central (FDC SR Legacy)",
-          "MEXT Japan Standard Tables of Food Composition"
-        ]
+        task: "18-class sushi object detection",
+        target_classes_count: {{ classes_count }},
+        supported_baselines: ["B1", "B2"]
       }
     };
 
@@ -2009,12 +1966,12 @@
       curl: `curl -X POST "http://127.0.0.1:{{ port }}{{ api_prefix }}/inference/analyze" \\
   -H "Accept: application/json" \\
   -F "image=@sushi_plate.jpg" \\
-  -F "conf_thresh=0.15" \\
+  -F "conf_thresh=0.30" \\
   -F "iou_thresh=0.55" \\
   -F "baseline_method=B2"`,
       js: `const formData = new FormData();
 formData.append("image", fileInput.files[0]);
-formData.append("conf_thresh", "0.15");
+formData.append("conf_thresh", "0.30");
 formData.append("baseline_method", "B2");
 
 const response = await fetch("http://127.0.0.1:{{ port }}{{ api_prefix }}/inference/analyze", {
@@ -2024,7 +1981,7 @@ const response = await fetch("http://127.0.0.1:{{ port }}{{ api_prefix }}/infere
 
 const result = await response.json();
 console.log("Detections:", result.detections);
-console.log("Total Calories:", result.calorie_summary.total_calories_kcal);`,
+console.log("Total Calories:", result.summary.total_estimated_kcal);`,
       python: `import requests
 
 url = "http://127.0.0.1:{{ port }}{{ api_prefix }}/inference/analyze"
@@ -2032,15 +1989,15 @@ url = "http://127.0.0.1:{{ port }}{{ api_prefix }}/inference/analyze"
 with open("sushi_plate.jpg", "rb") as f:
     files = {"image": ("sushi_plate.jpg", f, "image/jpeg")}
     data = {
-        "conf_thresh": 0.15,
+        "conf_thresh": 0.30,
         "iou_thresh": 0.55,
         "baseline_method": "B2"
     }
     response = requests.post(url, files=files, data=data)
 
 result = response.json()
-print("Detections found:", result["detections_count"])
-print("Calorie Summary:", result["calorie_summary"])`
+print("Pieces detected:", result["summary"]["total_pieces_detected"])
+print("Total energy (kcal):", result["summary"]["total_estimated_kcal"])`
     };
 
     let currentSnippet = 'curl';
@@ -2136,14 +2093,11 @@ print("Calorie Summary:", result["calorie_summary"])`
       switchCodeSnippet('curl');
       updateScrollspy();
       handleScrollTop();
-      if (window.lucide) {
-        lucide.createIcons();
-      }
     });
   </script>
 
   <!-- Floating Scroll To Top Button -->
-  <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Kembali ke atas" title="Kembali ke atas">
+  <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Back to top" title="Back to top">
     <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up">
       <path d="m5 12 7-7 7 7"></path>
       <path d="M12 19V5"></path>

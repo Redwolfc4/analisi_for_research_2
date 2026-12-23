@@ -3,8 +3,8 @@
 """
 YOLO Object Detection Service (Singleton Wrapper)
 =================================================
-Wraps Ultralytics YOLOv8n E2 Stage 2 model with thread-safe singleton loading.
-Uses canonical Private11 class mapping from sushi_ai.core.class_mapping.
+Wraps the active Ultralytics YOLOv8n model with thread-safe singleton loading.
+Class names come from the checkpoint itself.
 """
 
 import time
@@ -64,6 +64,8 @@ class YoloInferenceService:
             cls_idx = int(boxes.cls[i].cpu().numpy())
             conf = float(boxes.conf[i].cpu().numpy())
             cls_name = self._resolve_class_name(cls_idx)
+            if cls_name.startswith(settings.RESERVED_CLASS_PREFIX):  # retired IDs have no training objects
+                continue
             orig_bbox = [round(float(coord) / scale, 2) for coord in xyxy]
             detections.append({
                 "bbox": orig_bbox,

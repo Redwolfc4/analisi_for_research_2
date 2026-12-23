@@ -21,7 +21,7 @@ export function serializeInferenceToJson(
   const payload: SerializedResearchJson = {
     schema_version: "sushi_ai_research_v1",
     exported_at: exportedAt || new Date().toISOString(),
-    source_pipeline: "Sushi AI Hierarchical Multi-Stage (Option C) - YOLOv8n + B2",
+    source_pipeline: "Sushi AI - YOLOv8n single-pass detection + recipe energy",
     inference,
   };
 

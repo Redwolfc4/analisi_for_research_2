@@ -30,14 +30,14 @@ export const Header: React.FC<HeaderProps> = ({
 
   return (
     <header className="sticky top-0 z-50 w-full h-20 bg-white/90 dark:bg-[#060913]/90 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 transition-colors">
-      <div className="w-full px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <div className="w-full px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-2 sm:gap-4">
         {/* Left: Mobile Toggle & Brand Logo & Breadcrumb */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-1.5 sm:gap-3">
           {onToggleSidebar && (
             <button
               onClick={onToggleSidebar}
               className="lg:hidden p-2 rounded-xl text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
-              aria-label={isSidebarOpen ? "Tutup menu navigasi" : "Buka menu navigasi"}
+              aria-label={isSidebarOpen ? "Close navigation menu" : "Open navigation menu"}
             >
               {isSidebarOpen ? (
                 <X className="w-5 h-5 text-[#E15B46]" />
@@ -72,13 +72,13 @@ export const Header: React.FC<HeaderProps> = ({
               className="hidden sm:inline-flex items-center border-[#E15B46]/40 text-[#E15B46] hover:bg-[#FFF1EE] dark:hover:bg-rose-950/40"
             >
               <Download className="w-3.5 h-3.5 mr-1.5" />
-              Ekspor Laporan
+              Export
             </Button>
           )}
 
           {/* Backend Status Pill */}
-          <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-mono font-medium border bg-slate-100 dark:bg-slate-900 border-slate-200 dark:border-slate-800">
-            <Server className="w-3.5 h-3.5 text-slate-500 dark:text-slate-400" />
+          <div className="flex items-center gap-1.5 px-2 sm:px-2.5 py-1 rounded-full text-xs font-mono font-medium border bg-slate-100 dark:bg-slate-900 border-slate-200 dark:border-slate-800">
+            <Server className="hidden sm:inline w-3.5 h-3.5 text-slate-500 dark:text-slate-400" />
             <span className="hidden sm:inline text-slate-500 dark:text-slate-400">FastAPI:</span>
             {backendHealth?.model_loaded ? (
               <span className="flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400 font-semibold">
@@ -91,7 +91,9 @@ export const Header: React.FC<HeaderProps> = ({
             ) : (
               <span className="flex items-center gap-1.5 text-rose-500 dark:text-rose-400">
                 <span className="w-2 h-2 rounded-full bg-rose-500" />
-                {isHealthChecking ? "CHECKING..." : "OFFLINE"}
+                <span className={isHealthChecking ? "hidden sm:inline" : undefined}>
+                  {isHealthChecking ? "CHECKING..." : "OFFLINE"}
+                </span>
               </span>
             )}
           </div>
@@ -100,8 +102,8 @@ export const Header: React.FC<HeaderProps> = ({
           <button
             onClick={toggleTheme}
             className="p-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors shadow-subtle"
-            title={theme === "dark" ? "Ganti ke Mode Terang (Light Mode)" : "Ganti ke Mode Gelap (Dark Mode)"}
-            aria-label="Toggle theme mode"
+            title={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+            aria-label="Toggle theme"
           >
             {theme === "dark" ? (
               <Sun className="w-4 h-4 text-amber-400 transition-transform duration-200 hover:rotate-45" />

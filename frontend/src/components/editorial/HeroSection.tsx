@@ -15,6 +15,7 @@ import {
   GOLDEN_PLATE_DETECTIONS,
   GOLDEN_PLATE_METADATA,
 } from "@/data/goldenPlateSample";
+import { EVALUATION_METRICS } from "@/content/evaluation";
 import { getClassVisualConfig } from "@/constants/classes";
 
 export const HeroSection: React.FC = () => {
@@ -32,21 +33,21 @@ export const HeroSection: React.FC = () => {
             <span className="flex h-2 w-2 rounded-full bg-[#E15B46] animate-pulse" />
             <span className="font-semibold">Vision AI Studio</span>
             <span className="text-slate-300 dark:text-slate-600">•</span>
-            <span className="font-mono text-slate-700 dark:text-slate-300">YOLOv8 Edge Engine</span>
+            <span className="font-mono text-slate-700 dark:text-slate-300">YOLOv8n E12</span>
             <span className="text-slate-300 dark:text-slate-600">•</span>
-            <span className="font-mono font-semibold text-emerald-600 dark:text-emerald-400">91.94% Test mAP50</span>
+            <span className="font-mono font-semibold text-emerald-600 dark:text-emerald-400">{EVALUATION_METRICS.overall.map50}% test mAP50</span>
           </div>
 
           <div className="space-y-4">
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.12]">
-              Deteksi Sushi Berbasis AI & Estimasi Kalori yang{" "}
+              Sushi detection and recipe energy you can{" "}
               <span className="text-[#E15B46] bg-gradient-to-r from-[#E15B46] to-amber-500 bg-clip-text text-transparent">
-                Transparan
+                trace
               </span>
             </h1>
 
             <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed font-normal max-w-2xl">
-              Platform Computer Vision cerdas berbasis <strong className="text-slate-900 dark:text-white font-semibold">YOLOv8</strong> untuk mengenali aneka varian sushi dalam satu foto, menguraikan bahan secara akurat, dan menyajikan estimasi gizi terverifikasi standar resmi (<span className="text-slate-900 dark:text-white font-medium">MEXT Japan</span> & <span className="text-slate-900 dark:text-white font-medium">USDA FDC</span>).
+              The app uses <strong className="text-slate-900 dark:text-white font-semibold">YOLOv8n</strong> to detect the sushi pieces in one photo, link each piece to a reference recipe and add up the energy of its components (<span className="text-slate-900 dark:text-white font-medium">rice, topping, nori</span> and <span className="text-slate-900 dark:text-white font-medium">sauce</span>).
             </p>
           </div>
 
@@ -57,7 +58,7 @@ export const HeroSection: React.FC = () => {
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl text-sm sm:text-base font-semibold bg-[#E15B46] hover:bg-[#C74431] text-white shadow-lg shadow-orange-500/20 active:scale-[0.98] transition-all"
             >
               <Activity className="w-4 h-4" />
-              <span>Mulai Analisis</span>
+              <span>Start analysis</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
 
@@ -66,26 +67,26 @@ export const HeroSection: React.FC = () => {
               className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl text-sm sm:text-base font-medium border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 bg-white/60 dark:bg-transparent transition-colors"
             >
               <BookOpen className="w-4 h-4" />
-              <span>Dokumentasi Sistem</span>
+              <span>Documentation</span>
             </Link>
           </div>
 
           {/* Key Quick Indicators - Clean, Borderless & Modern */}
           <div className="pt-2 grid grid-cols-3 gap-3 text-xs">
             <div className="p-3 rounded-2xl bg-white/70 dark:bg-slate-900/60 shadow-subtle dark:shadow-none space-y-1">
-              <span className="text-slate-500 dark:text-slate-400 block text-[10px] font-medium uppercase tracking-wider">Inferensi Kilat</span>
-              <span className="font-mono font-bold text-slate-900 dark:text-white text-sm sm:text-base block">6.94 ms</span>
-              <span className="text-[10px] text-emerald-600 dark:text-emerald-400 block font-medium">CUDA GPU Warm</span>
+              <span className="text-slate-500 dark:text-slate-400 block text-[10px] font-medium uppercase tracking-wider">Detection time</span>
+              <span className="font-mono font-bold text-slate-900 dark:text-white text-sm sm:text-base block">{EVALUATION_METRICS.overall.warm_gpu_latency_ms} ms</span>
+              <span className="text-[10px] text-emerald-600 dark:text-emerald-400 block font-medium">Median on a CUDA GPU</span>
             </div>
             <div className="p-3 rounded-2xl bg-white/70 dark:bg-slate-900/60 shadow-subtle dark:shadow-none space-y-1">
-              <span className="text-slate-500 dark:text-slate-400 block text-[10px] font-medium uppercase tracking-wider">Standar Nutrisi</span>
-              <span className="font-mono font-bold text-emerald-600 dark:text-emerald-400 text-sm sm:text-base block">MEXT & USDA</span>
-              <span className="text-[10px] text-slate-500 dark:text-slate-400 block">Basis Data Resmi</span>
+              <span className="text-slate-500 dark:text-slate-400 block text-[10px] font-medium uppercase tracking-wider">Recipe table</span>
+              <span className="font-mono font-bold text-emerald-600 dark:text-emerald-400 text-sm sm:text-base block">18 recipes</span>
+              <span className="text-[10px] text-slate-500 dark:text-slate-400 block">Published energy data</span>
             </div>
             <div className="p-3 rounded-2xl bg-white/70 dark:bg-slate-900/60 shadow-subtle dark:shadow-none space-y-1">
-              <span className="text-slate-500 dark:text-slate-400 block text-[10px] font-medium uppercase tracking-wider">Cakupan Menu</span>
-              <span className="font-mono font-bold text-slate-900 dark:text-white text-sm sm:text-base block">11 Hidangan</span>
-              <span className="text-[10px] text-slate-500 dark:text-slate-400 block">10 Topping Komponen</span>
+              <span className="text-slate-500 dark:text-slate-400 block text-[10px] font-medium uppercase tracking-wider">Classes</span>
+              <span className="font-mono font-bold text-slate-900 dark:text-white text-sm sm:text-base block">18 classes</span>
+              <span className="text-[10px] text-slate-500 dark:text-slate-400 block">One class for every gunkan</span>
             </div>
           </div>
         </div>
@@ -96,7 +97,7 @@ export const HeroSection: React.FC = () => {
             {/* Real Camera Sushi Plate Image */}
             <Image
               src="/images/hero/hero-sushi-plate.jpg"
-              alt="Piring Sushi Asli dengan Deteksi YOLOv8n"
+              alt="Sushi plate with YOLOv8n detections"
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 40vw"
@@ -106,8 +107,7 @@ export const HeroSection: React.FC = () => {
             {/* Subtle Gradient Vignette */}
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-black/10 pointer-events-none" />
 
-            {/* Realistic Bounding Box Overlays (Exact Ground Truth Coordinates from Sample Data) */}
-            {GOLDEN_PLATE_DETECTIONS.slice(0, 5).map((det) => {
+            {GOLDEN_PLATE_DETECTIONS.map((det) => {
               const visual = getClassVisualConfig(det.class);
               return (
                 <div
@@ -134,10 +134,10 @@ export const HeroSection: React.FC = () => {
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-1.5 font-semibold text-white">
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>Demo Deteksi Piring Komersial {GOLDEN_PLATE_METADATA.plateId}</span>
+                  <span>Test plate {GOLDEN_PLATE_METADATA.plateId}</span>
                 </div>
                 <span className="font-mono text-[10px] text-emerald-400 bg-emerald-950/60 px-2 py-0.5 rounded-full border border-emerald-800/60">
-                  YOLOv8 Active
+                  YOLOv8n
                 </span>
               </div>
 

@@ -31,15 +31,15 @@ export default function EvaluationPage() {
         {/* Header Breadcrumb & Title */}
         <div className="space-y-4">
           <div className="flex items-center gap-2 text-xs font-mono text-slate-500">
-            <Link href="/" className="hover:text-[#E15B46]">Beranda</Link>
+            <Link href="/" className="hover:text-[#E15B46]">Home</Link>
             <span>/</span>
-            <span className="text-[#E15B46] font-semibold">Hasil Evaluasi & Benchmark</span>
+            <span className="text-[#E15B46] font-semibold">Evaluation results</span>
           </div>
 
           <SectionHeading
-            badge="Benchmark & Validation Results"
-            title="Benchmark Performa AI & Evaluasi Akurasi Model"
-            description="Pengujian kuantitatif performa model YOLOv8n E2 pada dataset sushi komersial yang merefleksikan kondisi pencahayaan dan penataan piring restoran nyata."
+            badge="Test results"
+            title="Detection results on the test set"
+            description="Results of the active E12 detector on 484 test images with 2,092 annotated pieces. The labels put every gunkan in one class."
           />
         </div>
 
@@ -47,53 +47,53 @@ export default function EvaluationPage() {
         <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           <div className="p-6 rounded-2xl bg-white dark:bg-[#0f172a] border border-slate-200/90 dark:border-slate-800 shadow-subtle dark:shadow-none space-y-2">
             <div className="flex items-center justify-between text-xs text-slate-500">
-              <span>Akurasi mAP@0.50</span>
+              <span>mAP at IoU 0.50</span>
               <Award className="w-4 h-4 text-emerald-500" />
             </div>
             <div className="text-3xl font-mono font-bold text-slate-900 dark:text-white">
               {EVALUATION_METRICS.overall.map50}%
             </div>
             <p className="text-xs text-emerald-600 dark:text-emerald-400 font-medium">
-              +7.88% dibanding Baseline E1
+              Mean over 18 classes
             </p>
           </div>
 
           <div className="p-6 rounded-2xl bg-white dark:bg-[#0f172a] border border-slate-200/90 dark:border-slate-800 shadow-subtle dark:shadow-none space-y-2">
             <div className="flex items-center justify-between text-xs text-slate-500">
-              <span>Presisi Model (Precision)</span>
+              <span>Precision</span>
               <CheckCircle2 className="w-4 h-4 text-sky-500" />
             </div>
             <div className="text-3xl font-mono font-bold text-slate-900 dark:text-white">
               {EVALUATION_METRICS.overall.precision}%
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Tingkat kesalahan false positive minimal
+              Share of detections that were correct
             </p>
           </div>
 
           <div className="p-6 rounded-2xl bg-white dark:bg-[#0f172a] border border-slate-200/90 dark:border-slate-800 shadow-subtle dark:shadow-none space-y-2">
             <div className="flex items-center justify-between text-xs text-slate-500">
-              <span>Daya Ingat (Recall)</span>
+              <span>Recall</span>
               <TrendingUp className="w-4 h-4 text-purple-500" />
             </div>
             <div className="text-3xl font-mono font-bold text-slate-900 dark:text-white">
               {EVALUATION_METRICS.overall.recall}%
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Mendeteksi 92.8% objek nyata pada piring
+              Share of annotated pieces that were found
             </p>
           </div>
 
           <div className="p-6 rounded-2xl bg-white dark:bg-[#0f172a] border border-slate-200/90 dark:border-slate-800 shadow-subtle dark:shadow-none space-y-2">
             <div className="flex items-center justify-between text-xs text-slate-500">
-              <span>Latensi Inferensi GPU</span>
+              <span>Detection time</span>
               <Zap className="w-4 h-4 text-amber-500" />
             </div>
             <div className="text-3xl font-mono font-bold text-slate-900 dark:text-white">
               {EVALUATION_METRICS.overall.warm_gpu_latency_ms} <span className="text-sm font-normal text-slate-400">ms</span>
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Real-time conveyor belt inspection ready
+              Median per image on the test computer
             </p>
           </div>
         </section>
@@ -103,7 +103,7 @@ export default function EvaluationPage() {
           <div className="flex items-center gap-2">
             <BarChart3 className="w-5 h-5 text-[#E15B46]" />
             <h3 className="text-xl font-bold text-slate-900 dark:text-white">
-              Galeri Kurva & Plot Evaluasi Asli (Ultralytics Artifacts)
+              Evaluation plots
             </h3>
           </div>
 
@@ -139,7 +139,7 @@ export default function EvaluationPage() {
                 </span>
                 <span className="flex items-center gap-1 text-[11px] font-mono text-slate-400">
                   <Maximize2 className="w-3 h-3" />
-                  Resolusi Penuh
+                  Full resolution
                 </span>
               </div>
 
@@ -160,30 +160,30 @@ export default function EvaluationPage() {
           </div>
         </section>
 
-        {/* Comparative Benchmark E1 vs E2 Table */}
+        {/* Model comparison */}
         <section className="space-y-4">
           <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-            Perbandingan Eksperimen & Evolusi Model (E1, E2, E7, E8)
+            Models scored on the same corrected test labels
           </h3>
 
           <div className="rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-[#0f172a] overflow-hidden shadow-subtle dark:shadow-none">
             <table className="w-full text-left text-xs font-mono">
               <thead className="bg-slate-50 dark:bg-slate-900/60 text-slate-500 border-b border-slate-200 dark:border-slate-800">
                 <tr>
-                  <th className="py-3 px-4 font-sans font-medium">Eksperimen</th>
+                  <th className="py-3 px-4 font-sans font-medium">Model</th>
                   <th className="py-3 px-4 font-medium">Epochs</th>
                   <th className="py-3 px-4 font-medium">mAP@50</th>
                   <th className="py-3 px-4 font-medium">Precision</th>
                   <th className="py-3 px-4 font-medium">Recall</th>
                   <th className="py-3 px-4 font-medium">F1-Score</th>
-                  <th className="py-3 px-4 font-sans font-medium">Karakteristik Model</th>
+                  <th className="py-3 px-4 font-sans font-medium">Notes</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100 dark:divide-slate-800 font-normal">
                 {EVALUATION_METRICS.experimentComparison.map((exp) => (
                   <tr
                     key={exp.experiment}
-                    className={exp.experiment.includes("Model Aktif") ? "bg-[#FFF1EE]/40 dark:bg-rose-950/20" : ""}
+                    className={exp.experiment.includes("active model") ? "bg-[#FFF1EE]/40 dark:bg-rose-950/20" : ""}
                   >
                     <td className="py-3 px-4 font-sans font-bold text-slate-900 dark:text-white">
                       {exp.experiment}
@@ -204,7 +204,7 @@ export default function EvaluationPage() {
         {/* Per-Class Metric Performance */}
         <section className="space-y-4">
           <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-            Kinerja Deteksi Per Kelas (Unified 21-Class — Test Set)
+            Results per class on the test set
           </h3>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -222,7 +222,7 @@ export default function EvaluationPage() {
                     <span className="font-bold text-[#E15B46]">{cls.map50}%</span>
                   </div>
                   <div>
-                    <span className="text-slate-400 block font-sans">Presisi</span>
+                    <span className="text-slate-400 block font-sans">Precision</span>
                     <span className="text-slate-700 dark:text-slate-300">{cls.precision}%</span>
                   </div>
                   <div>
@@ -239,10 +239,10 @@ export default function EvaluationPage() {
         <div className="p-8 rounded-3xl bg-white dark:bg-[#0f172a] border border-slate-200/90 dark:border-slate-800 shadow-subtle dark:shadow-none flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="space-y-1 text-center sm:text-left">
             <h4 className="text-lg font-bold text-slate-900 dark:text-white">
-              Ingin Menjalankan Inferensi Pada Citra Anda?
+              Want to test your own photo?
             </h4>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Akses Sushi AI Visualizer Studio untuk menguji model dengan parameter kustom.
+              Open the studio to run the model with your own thresholds.
             </p>
           </div>
 
@@ -250,7 +250,7 @@ export default function EvaluationPage() {
             href="/dashboard"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold bg-[#E15B46] hover:bg-[#C74431] text-white shadow-subtle shrink-0"
           >
-            <span>Buka Dashboard</span>
+            <span>Open dashboard</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
         </div>

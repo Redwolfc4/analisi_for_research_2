@@ -17,15 +17,15 @@ export default function TermsOfServicePage() {
         {/* Breadcrumb */}
         <div className="space-y-4">
           <div className="flex items-center gap-2 text-xs font-mono text-slate-500">
-            <Link href="/" className="hover:text-[#E15B46]">Beranda</Link>
+            <Link href="/" className="hover:text-[#E15B46]">Home</Link>
             <span>/</span>
             <span className="text-[#E15B46] font-semibold">Terms of Service</span>
           </div>
 
           <SectionHeading
-            badge="Ketentuan Layanan"
-            title="Syarat & Ketentuan (Terms of Service)"
-            description="Panduan penggunaan platform, batasan tanggung jawab komputasi visi, dan ketentuan lisensi layanan Sushi AI."
+            badge="Terms of use"
+            title="Terms of use"
+            description="What the app can and cannot be used for."
           />
         </div>
 
@@ -39,15 +39,15 @@ export default function TermsOfServicePage() {
               </div>
               <div>
                 <h3 className="text-base font-bold text-slate-900 dark:text-white">
-                  1. Ketentuan Penggunaan Layanan SaaS
+                  1. Use of the app
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400">
-                  Akses platform komputasi visi & analisis nutrisi
+                  Detection and recipe energy
                 </p>
               </div>
             </div>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-              Platform Sushi AI menyediakan teknologi Computer Vision cerdas untuk mendeteksi hidangan sushi komersial dan menyajikan estimasi nutrisi deterministik secara instan. Layanan ini dapat diakses untuk evaluasi pribadi, operasional bisnis kuliner, dan integrasi antarmuka digital.
+              Sushi AI detects sushi pieces in a photo and estimates their recipe energy. It is a research prototype for traceable food records.
             </p>
           </div>
 
@@ -59,15 +59,15 @@ export default function TermsOfServicePage() {
               </div>
               <div>
                 <h3 className="text-base font-bold text-slate-900 dark:text-white">
-                  2. Batasan Tanggung Jawab Medis & Nutrisi
+                  2. Not medical or dietary advice
                 </h3>
                 <p className="text-xs text-amber-700 dark:text-amber-400 font-medium">
-                  Pendekatan komputasi empiris — bukan saran medis klinis
+                  Recipe estimates, not measurements
                 </p>
               </div>
             </div>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-              Estimasi berat gramatur, kalori (kcal), dan rasio makronutrisi (protein, karbohidrat, lemak) yang dihasilkan oleh sistem merupakan estimasi matematis berbasis computer vision (bounding box proxy) dan basis data rujukan kanonis. Hasil estimasi tidak dapat dijadikan sebagai substitusi saran medis profesional, diagnosis dietetik klinis, penanganan alergi makanan berat, atau keputusan medis terkait kesehatan individu.
+              The weights and energy values are calculated from reference recipes. They are not measurements of the food in the photo. Do not use them for medical advice, dietary treatment, allergy decisions or other health decisions.
             </p>
           </div>
 
@@ -79,15 +79,15 @@ export default function TermsOfServicePage() {
               </div>
               <div>
                 <h3 className="text-base font-bold text-slate-900 dark:text-white">
-                  3. Karakteristik & Batasan Model YOLOv8n E2
+                  3. Limits of the detector
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400">
-                  Transparansi akurasi, oklusi, dan variasi pencahayaan
+                  Accuracy, overlap and lighting
                 </p>
               </div>
             </div>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-              Model deteksi dilatih secara spesifik pada varian sushi terdefinisi (seperti salmon roll, tuna nigiri, maki, tamago, dsb.). Tingkat keyakinan (confidence score) dan akurasi segmentasi kotak deteksi dipengaruhi oleh sudut pengambilan foto, pencahayaan, tumpang tindih objek (oklusi paruh), serta rasio skala piring referensi. Tim peneliti tidak menjamin akurasi mutlak 100% pada citra di luar domain pelatihan.
+              The model knows 18 sushi classes. The camera angle, the lighting, overlapping pieces and the size of the pieces affect its confidence and accuracy. Results on photos unlike the training images may be wrong.
             </p>
           </div>
 
@@ -99,15 +99,15 @@ export default function TermsOfServicePage() {
               </div>
               <div>
                 <h3 className="text-base font-bold text-slate-900 dark:text-white">
-                  4. Hak Kekayaan Intelektual & Layanan Digital
+                  4. Software and exports
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400">
-                  Kepemilikan aset perangkat lunak dan data analisis
+                  Ownership of the software and the results
                 </p>
               </div>
             </div>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-              Seluruh hak cipta arsitektur visual, desain antarmuka, dan pipeline integrasi model Sushi AI dilindungi undang-undang. Pengguna berhak mengunduh dan memanfaatkan laporan ekspor nutrisi untuk kebutuhan operasional pribadi maupun bisnis sesuai paket penggunaan.
+              The interface and the software belong to their authors. You may use the exported results of your own photos.
             </p>
           </div>
         </div>

@@ -48,14 +48,14 @@ export default function DashboardStudioPage() {
     try {
       const response = await fetch(sampleUrl);
       if (!response.ok) {
-        throw new Error("Gagal mengambil file sampel sushi.");
+        throw new Error("Could not fetch the sushi sample file.");
       }
       const blob = await response.blob();
       const file = new File([blob], sampleFilename, { type: "image/jpeg" });
       setFile(file);
       setActiveTab("analysis");
     } catch (err) {
-      console.error("Gagal memuat sampel:", err);
+      console.error("Could not load the sample:", err);
     } finally {
       setIsAnalyzingSample(false);
     }
@@ -69,12 +69,12 @@ export default function DashboardStudioPage() {
         isHealthChecking={isHealthChecking}
         activeTabTitle={
           activeTab === "analysis"
-            ? "Analisis Inferensi"
+            ? "Inference analysis"
             : activeTab === "dashboard"
-            ? "Ringkasan Eksekutif"
+            ? "Overview"
             : activeTab === "settings"
-            ? "Pengaturan Parameter"
-            : "Database Resep & Validasi"
+            ? "Parameter settings"
+            : "Recipes and dataset"
         }
         onOpenExportDialog={() => setIsExportDialogOpen(true)}
         canExport={Boolean(result)}
@@ -100,10 +100,10 @@ export default function DashboardStudioPage() {
           <button
             onClick={() => setMobileSidebarOpen(true)}
             className="lg:hidden fixed bottom-6 left-4 z-30 flex items-center gap-2 px-3.5 py-2.5 rounded-full bg-[#E15B46] text-white shadow-lg shadow-orange-500/25 active:scale-95 transition-all text-xs font-semibold"
-            aria-label="Buka navigasi studio"
+            aria-label="Open studio navigation"
           >
             <PanelLeft className="w-4 h-4" />
-            <span>Menu Studio</span>
+            <span>Studio menu</span>
           </button>
         )}
 

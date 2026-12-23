@@ -64,10 +64,11 @@ class TestSushiAiApi(unittest.TestCase):
         response = self.client.get("/api/v1/model/info")
         self.assertEqual(response.status_code, 200)
         data = response.json()
-        self.assertIn(data["target_classes_count"], [11, 20, 21])
-        self.assertIn(len(data["canonical_classes"]), [11, 20, 21])
+        self.assertEqual(data["target_classes_count"], 18)
+        self.assertEqual(len(data["canonical_classes"]), 18)
         self.assertIn("aburi_salmon_nigiri", data["canonical_classes"])
-        self.assertIn("tobiko_gunkan", data["canonical_classes"])
+        self.assertIn("gunkan_nori", data["canonical_classes"])
+        self.assertFalse(any(c.startswith("reserved_") for c in data["canonical_classes"]))
         self.assertGreater(data["performance_metrics"]["mAP50"], 0.90)
 
     def test_04_inference_analyze_success(self):
@@ -108,7 +109,7 @@ class TestSushiAiApi(unittest.TestCase):
         self.assertGreater(baseline_comp["b1_composite_total_kcal"], 200.0)
         self.assertGreater(baseline_comp["b2_deconstructed_total_kcal"], 200.0)
         self.assertEqual(baseline_comp["b1_status"], "DERIVED_FROM_B2")
-        self.assertIn(baseline_comp["b0_coverage_pieces"], ["5/7", "5/8"])
+        self.assertIn(baseline_comp["b0_coverage_pieces"], {f"0/{n}" for n in range(1, 20)})
 
         # 3. Detections list validation
         detections = data["detections"]
@@ -136,7 +137,7 @@ class TestSushiAiApi(unittest.TestCase):
         )
         self.assertEqual(response.status_code, 200)
         data = response.json()
-        self.assertIn(data["baseline_comparison"]["b0_coverage_pieces"], ["5/7", "5/8"])
+        self.assertIn(data["baseline_comparison"]["b0_coverage_pieces"], {f"0/{n}" for n in range(1, 20)})
         self.assertEqual(data["baseline_comparison"]["b0_status"], "INCOMPLETE_PLATE_COVERAGE")
         self.assertEqual(data["baseline_comparison"]["b0_status"], "INCOMPLETE_PLATE_COVERAGE")
 

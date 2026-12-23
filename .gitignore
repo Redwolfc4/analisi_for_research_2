@@ -26,6 +26,7 @@ htmlcov/
 coverage/
 
 playwright-report/
+**/test-output/
 .vitest/
 **/playwright-report/
 

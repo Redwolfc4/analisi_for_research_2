@@ -50,7 +50,7 @@ export const IngredientDeconstructionSummary: React.FC<
           name: comp.topping_name,
           weightG: 0,
           energyKcal: 0,
-          refId: comp.topping_ref_id || "USDA FDC Reference",
+          refId: comp.topping_ref_id || "Reference not listed",
           energyDensityKcal100g:
             comp.topping_energy_density_kcal_100g ??
             (comp.topping_weight_g > 0 ? (comp.topping_kcal / comp.topping_weight_g) * 100 : 0),
@@ -91,17 +91,17 @@ export const IngredientDeconstructionSummary: React.FC<
       <CardHeader className="py-3 flex flex-row items-center justify-between">
         <div className="flex items-center gap-2">
           <Layers className="w-4 h-4 text-[#E15B46] dark:text-sky-400" />
-          <CardTitle>Ringkasan Dekonstruksi Bahan Piring (Formula B2)</CardTitle>
+          <CardTitle>Recipe components on this plate (B2)</CardTitle>
         </div>
         <span className="text-xs font-mono text-slate-500">
-          {summary.activePiecesWithBreakdown} Hidangan Terdekonstruksi
+          {summary.activePiecesWithBreakdown} pieces included
         </span>
       </CardHeader>
 
       <CardContent className="space-y-4">
         {!hasData ? (
           <div className="text-xs text-slate-500 text-center py-4">
-            Tidak ada dekonstruksi bahan yang tersedia pada hidangan aktif.
+            No recipe components to show for the counted pieces.
           </div>
         ) : (
           <>
@@ -109,7 +109,7 @@ export const IngredientDeconstructionSummary: React.FC<
               {/* Shari */}
               <div className="bg-slate-50 dark:bg-slate-950 p-3 rounded-xl border border-slate-200 dark:border-slate-800 space-y-1">
                 <span className="text-[11px] font-sans text-slate-600 dark:text-slate-400 block font-semibold">
-                  Shari (Nasi Sushi)
+                  Rice (shari)
                 </span>
                 <div className="text-sm font-bold text-slate-900 dark:text-slate-100">
                   {summary.shariWeight.toFixed(1)}g
@@ -126,7 +126,7 @@ export const IngredientDeconstructionSummary: React.FC<
               {/* Topping */}
               <div className="bg-slate-50 dark:bg-slate-950 p-3 rounded-xl border border-slate-200 dark:border-slate-800 space-y-1">
                 <span className="text-[11px] font-sans text-slate-600 dark:text-slate-400 block font-semibold">
-                  Topping (Ikan/Lauk)
+                  Topping
                 </span>
                 <div className="text-sm font-bold text-slate-900 dark:text-slate-100">
                   {summary.toppingWeight.toFixed(1)}g
@@ -135,9 +135,9 @@ export const IngredientDeconstructionSummary: React.FC<
                   {summary.toppingKcal.toFixed(1)} kcal
                 </div>
                 <div className="pt-1 border-t border-slate-200 dark:border-slate-800/60 text-[10px] text-slate-500 dark:text-slate-400 font-sans">
-                  <span className="text-amber-700 dark:text-amber-300 font-mono block">Multi-Source FDC</span>
+                  <span className="text-amber-700 dark:text-amber-300 font-mono block">One reference each</span>
                   <span className="text-slate-500 text-[9px] block">
-                    {toppingsList.length} Bahan Spesifik
+                    {toppingsList.length} toppings
                   </span>
                 </div>
               </div>
@@ -145,7 +145,7 @@ export const IngredientDeconstructionSummary: React.FC<
               {/* Nori */}
               <div className="bg-slate-50 dark:bg-slate-950 p-3 rounded-xl border border-slate-200 dark:border-slate-800 space-y-1">
                 <span className="text-[11px] font-sans text-slate-600 dark:text-slate-400 block font-semibold">
-                  Nori (Rumput Laut)
+                  Nori
                 </span>
                 <div className="text-sm font-bold text-slate-900 dark:text-slate-100">
                   {summary.noriWeight.toFixed(1)}g
@@ -162,7 +162,7 @@ export const IngredientDeconstructionSummary: React.FC<
               {/* Sauce / Mayo */}
               <div className="bg-slate-50 dark:bg-slate-950 p-3 rounded-xl border border-slate-200 dark:border-slate-800 space-y-1">
                 <span className="text-[11px] font-sans text-slate-600 dark:text-slate-400 block font-semibold">
-                  Saus / Mayones
+                  Sauce or mayonnaise
                 </span>
                 <div className="text-sm font-bold text-slate-900 dark:text-slate-100">
                   {summary.sauceWeight.toFixed(1)}g
@@ -186,7 +186,7 @@ export const IngredientDeconstructionSummary: React.FC<
                 >
                   <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-800 dark:text-slate-300">
                     <Database className="w-3.5 h-3.5 text-amber-500 dark:text-amber-400" />
-                    <span>Atribusi Provenans Kanonis Tiap Topping ({toppingsList.length} Bahan)</span>
+                    <span>References for each topping ({toppingsList.length} items)</span>
                   </div>
                   <button
                     type="button"
@@ -211,7 +211,7 @@ export const IngredientDeconstructionSummary: React.FC<
                           <span className="font-semibold text-slate-800 dark:text-slate-200 block font-sans">
                             {top.name}{" "}
                             <span className="text-slate-500 dark:text-slate-400 text-[10px]">
-                              ({top.piecesCount} potong)
+                              ({top.piecesCount} pieces)
                             </span>
                           </span>
                           <span className="text-amber-700 dark:text-amber-400/90 text-[10px] block">
@@ -235,13 +235,8 @@ export const IngredientDeconstructionSummary: React.FC<
               <div className="flex items-start gap-2 bg-sky-50 dark:bg-slate-950/60 p-2.5 rounded-xl border border-sky-100 dark:border-slate-800 text-[11px] text-sky-900 dark:text-slate-400 leading-relaxed font-sans">
                 <Info className="w-3.5 h-3.5 text-sky-600 dark:text-sky-400 shrink-0 mt-0.5" />
                 <p>
-                  Agregasi ini dihitung secara eksklusif dari hidangan berstatus aktif. Komponen <code className="text-emerald-700 dark:text-emerald-300 font-mono font-semibold">gunkan_nori</code> yang terserap (*subsumed*) tidak dijumlahkan dua kali untuk mencegah fenomena *double-counting*.
-                </p>
-              </div>
-              <div className="flex items-start gap-2 bg-amber-50/60 dark:bg-slate-950/40 p-2.5 rounded-xl border border-amber-200/60 dark:border-slate-800/80 text-[10px] text-amber-900/80 dark:text-slate-500 leading-relaxed font-sans">
-                <span className="text-amber-700 dark:text-amber-400 font-bold shrink-0">Erratum 5F:</span>
-                <p>
-                  Bobot shari piring uji 0344 adalah 114.0g (3 potong <em>kappa_maki</em> @ 12g). Nilai 122.0g pada laporan Tahap 5F berasal dari estimasi skenario hipotetis awal 7 varian unik.
+                  These sums cover the detections that count toward the plate total. For a gunkan, only the
+                  rice and nori are included, because its topping is not identified.
                 </p>
               </div>
             </div>

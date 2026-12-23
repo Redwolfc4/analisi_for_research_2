@@ -19,8 +19,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
   const isDefault =
     parameters.baselineMethod === DEFAULT_ANALYSIS_PARAMETERS.baselineMethod &&
     Math.abs(parameters.confThresh - DEFAULT_ANALYSIS_PARAMETERS.confThresh) < 0.001 &&
-    Math.abs(parameters.iouThresh - DEFAULT_ANALYSIS_PARAMETERS.iouThresh) < 0.001 &&
-    Math.abs(parameters.containmentThresh - DEFAULT_ANALYSIS_PARAMETERS.containmentThresh) < 0.001;
+    Math.abs(parameters.iouThresh - DEFAULT_ANALYSIS_PARAMETERS.iouThresh) < 0.001;
 
   const handleResetToDefault = () => {
     onChange(DEFAULT_ANALYSIS_PARAMETERS);
@@ -37,22 +36,16 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
     description: string;
   }[] = [
       {
-        id: "B0",
-        label: "Baseline B0",
-        tag: "Survei Hidangan Utuh",
-        description: "Estimasi kalori langsung per potong sushi berdasarkan rujukan standar USDA FNDDS.",
-      },
-      {
         id: "B1",
         label: "Baseline B1",
-        tag: "Densitas Energi Komposit",
-        description: "Perkalian bobot porsi acuan dengan densitas kalori gabungan (kcal / 100g).",
+        tag: "Energy density",
+        description: "Reference weight multiplied by the energy density of the class (kcal per 100 g).",
       },
       {
         id: "B2",
-        label: "Baseline B2 (Rekomendasi Pabrik)",
-        tag: "Dekonstruksi Komponen",
-        description: "Penjumlahan deterministik dari seluruh elemen resep: Shari + Topping + Nori + Saus.",
+        label: "Baseline B2 (default)",
+        tag: "Recipe components",
+        description: "Sum of the recipe components: rice, topping, nori and sauce.",
       },
     ];
 
@@ -60,10 +53,10 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
     <div className="w-full space-y-6 sm:space-y-8 animate-fadeIn">
       {/* View Header with Reset to Default Action */}
       <ViewHeader
-        title="Pengaturan Parameter"
-        subtitle="Atur ambang batas sensitivitas model AI, filter duplikasi NMS, dan metode perhitungan kalori."
+        title="Parameter settings"
+        subtitle="Set the detection thresholds and the energy estimator."
         icon={Sliders}
-        badge={isDefault ? "Default Aktif" : "Modifikasi Kustom"}
+        badge={isDefault ? "Defaults in use" : "Custom settings"}
         actions={
           <div className="flex items-center gap-2">
             <Button
@@ -75,7 +68,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               className="text-slate-600 dark:text-slate-300 border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-50"
             >
               <RotateCcw className="w-3.5 h-3.5 mr-1.5" />
-              Reset ke Default
+              Reset to defaults
             </Button>
           </div>
         }
@@ -89,9 +82,9 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               <CheckCircle2 className="w-5 h-5" />
             </div>
             <div>
-              <span className="font-bold block text-sm">Pengaturan Berhasil Direset ke Standar Default!</span>
+              <span className="font-bold block text-sm">The default settings were restored.</span>
               <span className="text-[11px] opacity-90">
-                Nilai telah dipulihkan ke: Metode B2, Confidence {(DEFAULT_ANALYSIS_PARAMETERS.confThresh * 100).toFixed(0)}%, IoU NMS {(DEFAULT_ANALYSIS_PARAMETERS.iouThresh * 100).toFixed(0)}%, dan Gunkan Containment {(DEFAULT_ANALYSIS_PARAMETERS.containmentThresh * 100).toFixed(0)}%.
+                Current values: estimator B2, confidence {(DEFAULT_ANALYSIS_PARAMETERS.confThresh * 100).toFixed(0)}%, NMS IoU {(DEFAULT_ANALYSIS_PARAMETERS.iouThresh * 100).toFixed(0)}%.
               </span>
             </div>
           </div>
@@ -99,7 +92,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             onClick={() => setShowResetBanner(false)}
             className="text-emerald-700 dark:text-emerald-400 hover:text-emerald-900 font-semibold text-xs ml-4 px-2 py-1 rounded hover:bg-emerald-100 dark:hover:bg-emerald-900/40"
           >
-            Tutup
+            Close
           </button>
         </div>
       )}
@@ -112,10 +105,10 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <div className="flex items-center justify-between">
               <div>
                 <h3 className="text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider">
-                  Metode Perhitungan Kalori
+                  Energy estimator
                 </h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-                  Pilih formula dekonstruksi gizi yang diterapkan pada hasil deteksi objek.
+                  Choose how the energy of the detected pieces is calculated.
                 </p>
               </div>
               <span className="text-[10px] font-mono font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-500">
@@ -167,10 +160,10 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
           <div className="p-6 rounded-2xl bg-white dark:bg-[#0f172a] border border-slate-200/90 dark:border-slate-800 shadow-subtle dark:shadow-none space-y-6">
             <div>
               <h3 className="text-sm font-bold text-slate-900 dark:text-white uppercase tracking-wider">
-                Ambang Batas Inferensi (Thresholds)
+                Detection thresholds
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-                Nilai ini memengaruhi kepekaan model YOLOv8n dan eliminasi objek duplikat.
+                These values control how many detections are kept and how duplicates are removed.
               </p>
             </div>
 
@@ -200,9 +193,9 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 className="w-full h-2 bg-slate-200 dark:bg-slate-800 rounded-lg appearance-none cursor-pointer accent-[#E15B46]"
               />
               <div className="flex justify-between text-[10px] text-slate-400 font-mono">
-                <span>0.05 (Sangat Peka)</span>
-                <span>Standar Default: {DEFAULT_ANALYSIS_PARAMETERS.confThresh.toFixed(2)}</span>
-                <span>0.95 (Sangat Ketat)</span>
+                <span>0.05 (more detections)</span>
+                <span>Default: {DEFAULT_ANALYSIS_PARAMETERS.confThresh.toFixed(2)}</span>
+                <span>0.95 (fewer detections)</span>
               </div>
             </div>
 
@@ -211,7 +204,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               <div className="flex justify-between items-center text-xs">
                 <div className="flex items-center gap-2">
                   <span className="font-semibold text-slate-700 dark:text-slate-300">
-                    IoU NMS Threshold (Anti-Duplikasi Box)
+                    NMS IoU threshold
                   </span>
                   <span className="text-[10px] text-slate-400 font-mono">
                     (Default: {(DEFAULT_ANALYSIS_PARAMETERS.iouThresh * 100).toFixed(0)}%)
@@ -232,43 +225,12 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 className="w-full h-2 bg-slate-200 dark:bg-slate-800 rounded-lg appearance-none cursor-pointer accent-sky-500"
               />
               <div className="flex justify-between text-[10px] text-slate-400 font-mono">
-                <span>0.10 (Agresif Buang Duplikat)</span>
-                <span>Standar Default: {DEFAULT_ANALYSIS_PARAMETERS.iouThresh.toFixed(2)}</span>
-                <span>0.90 (Toleransi Overlap Tinggi)</span>
+                <span>0.10 (removes more overlaps)</span>
+                <span>Default: {DEFAULT_ANALYSIS_PARAMETERS.iouThresh.toFixed(2)}</span>
+                <span>0.90 (keeps more overlaps)</span>
               </div>
             </div>
 
-            {/* Slider 3: Gunkan Containment */}
-            <div className="space-y-2">
-              <div className="flex justify-between items-center text-xs">
-                <div className="flex items-center gap-2">
-                  <span className="font-semibold text-slate-700 dark:text-slate-300">
-                    Gunkan Containment Threshold (Penyerap Nori)
-                  </span>
-                  <span className="text-[10px] text-slate-400 font-mono">
-                    (Default: {(DEFAULT_ANALYSIS_PARAMETERS.containmentThresh * 100).toFixed(0)}%)
-                  </span>
-                </div>
-                <span className="font-mono font-bold text-emerald-600 dark:text-emerald-400 px-2 py-0.5 rounded bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-900/40">
-                  {(parameters.containmentThresh * 100).toFixed(0)}% ({parameters.containmentThresh.toFixed(2)})
-                </span>
-              </div>
-              <input
-                type="range"
-                min={PARAMETER_BOUNDS.containmentThresh.min}
-                max={PARAMETER_BOUNDS.containmentThresh.max}
-                step={PARAMETER_BOUNDS.containmentThresh.step}
-                value={parameters.containmentThresh}
-                onChange={(e) => onChange({ containmentThresh: parseFloat(e.target.value) })}
-                disabled={disabled}
-                className="w-full h-2 bg-slate-200 dark:bg-slate-800 rounded-lg appearance-none cursor-pointer accent-emerald-500"
-              />
-              <div className="flex justify-between text-[10px] text-slate-400 font-mono">
-                <span>0.10 (Mudah Diserap)</span>
-                <span>Standar Default: {DEFAULT_ANALYSIS_PARAMETERS.containmentThresh.toFixed(2)}</span>
-                <span>0.90 (Ketat Irisan Penuh)</span>
-              </div>
-            </div>
           </div>
         </div>
 
@@ -279,24 +241,24 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <div className="flex items-center justify-between">
               <div className="flex items-center gap-2 text-slate-900 dark:text-white font-bold text-sm">
                 <Sparkles className="w-4 h-4 text-[#E15B46]" />
-                <span>Konfigurasi Standar Pabrik</span>
+                <span>Default configuration</span>
               </div>
               <span className={`px-2 py-0.5 rounded text-[10px] font-mono font-semibold ${isDefault
                 ? "bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400 border border-emerald-300 dark:border-emerald-800"
                 : "bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-400 border border-amber-300 dark:border-amber-800"
                 }`}>
-                {isDefault ? "Aktif Sesuai Default" : "Telah Dimodifikasi"}
+                {isDefault ? "Defaults in use" : "Changed"}
               </span>
             </div>
 
             <p className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
-              Nilai standar yang diuji dan dioptimalkan untuk deteksi piring sushi menggunakan arsitektur YOLOv8n E2:
+              Default values of the app:
             </p>
 
             <div className="space-y-2 text-xs font-mono">
               <div className="flex justify-between p-2 rounded-lg bg-slate-50 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800">
-                <span className="text-slate-600 dark:text-slate-400">Metode Baseline:</span>
-                <span className="font-bold text-slate-900 dark:text-white">B2 (Dekonstruksi Resep)</span>
+                <span className="text-slate-600 dark:text-slate-400">Estimator:</span>
+                <span className="font-bold text-slate-900 dark:text-white">B2 (recipe components)</span>
               </div>
               <div className="flex justify-between p-2 rounded-lg bg-slate-50 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800">
                 <span className="text-slate-600 dark:text-slate-400">Confidence Threshold:</span>
@@ -305,15 +267,9 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 </span>
               </div>
               <div className="flex justify-between p-2 rounded-lg bg-slate-50 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800">
-                <span className="text-slate-600 dark:text-slate-400">IoU NMS Threshold:</span>
+                <span className="text-slate-600 dark:text-slate-400">NMS IoU threshold:</span>
                 <span className="font-bold text-sky-600 dark:text-sky-400">
                   {DEFAULT_ANALYSIS_PARAMETERS.iouThresh.toFixed(2)} ({(DEFAULT_ANALYSIS_PARAMETERS.iouThresh * 100).toFixed(0)}%)
-                </span>
-              </div>
-              <div className="flex justify-between p-2 rounded-lg bg-slate-50 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800">
-                <span className="text-slate-600 dark:text-slate-400">Gunkan Containment:</span>
-                <span className="font-bold text-emerald-600 dark:text-emerald-400">
-                  {DEFAULT_ANALYSIS_PARAMETERS.containmentThresh.toFixed(2)} ({(DEFAULT_ANALYSIS_PARAMETERS.containmentThresh * 100).toFixed(0)}%)
                 </span>
               </div>
             </div>
@@ -327,7 +283,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 className="w-full gap-2 text-xs shadow-subtle mt-2"
               >
                 <RefreshCw className="w-3.5 h-3.5" />
-                Pulihkan Semua ke Standar Default
+                Restore all defaults
               </Button>
             )}
           </div>
@@ -336,23 +292,18 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
           <div className="p-6 rounded-2xl bg-white dark:bg-[#0f172a] border border-slate-200/90 dark:border-slate-800 shadow-subtle dark:shadow-none space-y-4">
             <div className="flex items-center gap-2 text-slate-900 dark:text-white font-bold text-sm">
               <Info className="w-4 h-4 text-[#E15B46]" />
-              <span>Panduan Parameter Praktis</span>
+              <span>When to change a setting</span>
             </div>
 
             <div className="space-y-3 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
               <div className="p-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800 space-y-1">
-                <strong className="text-slate-900 dark:text-slate-200 block">Kapan menaikkan Confidence?</strong>
-                <p>Jika model mendeteksi objek non-makanan atau salah menebak piring sebagai sushi, naikkan ke 0.40–0.50.</p>
+                <strong className="text-slate-900 dark:text-slate-200 block">When to raise the confidence threshold</strong>
+                <p>If the model marks objects that are not sushi, raise the threshold to 0.40 or 0.50.</p>
               </div>
 
               <div className="p-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800 space-y-1">
-                <strong className="text-slate-900 dark:text-slate-200 block">Kapan menurunkan IoU NMS?</strong>
-                <p>Jika satu potong sushi terdeteksi dengan dua kotak dobel yang bertumpuk, turunkan threshold NMS agar kotak duplikat dibuang.</p>
-              </div>
-
-              <div className="p-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800 space-y-1">
-                <strong className="text-slate-900 dark:text-slate-200 block">Apa fungsi Gunkan Containment?</strong>
-                <p>Mencegah kalori rumput laut nori terhitung dua kali lipat pada hidangan gunkan yang terdeteksi bersama norinya.</p>
+                <strong className="text-slate-900 dark:text-slate-200 block">When to lower the NMS IoU threshold</strong>
+                <p>If one piece has two overlapping boxes, lower the threshold so that the duplicate is removed.</p>
               </div>
             </div>
           </div>

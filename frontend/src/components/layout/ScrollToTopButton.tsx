@@ -29,7 +29,7 @@ export const ScrollToTopButton: React.FC = () => {
   return (
     <button
       onClick={scrollToTop}
-      aria-label="Kembali ke atas"
+      aria-label="Back to top"
       className={`fixed bottom-8 right-8 z-50 p-3 rounded-xl bg-slate-900/90 dark:bg-slate-800/90 text-white backdrop-blur-md border border-slate-700/80 shadow-2xl transition-all duration-300 hover:bg-[#E15B46] hover:scale-105 active:scale-95 group ${
         isVisible
           ? "opacity-100 translate-y-0 pointer-events-auto"

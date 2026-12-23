@@ -160,6 +160,7 @@ describe("Sprint 4.1 Research Export & Provenance Quality Gate", () => {
     expect(lines[0]).toContain("topping_ref_id");
     expect(lines[0]).toContain("nori_ref_id");
     expect(lines[0]).toContain("sauce_ref_id");
+    expect(lines[0]).toContain("energy_scope");
 
     // Row 1 (valid item)
     const row1 = lines[1];
@@ -223,15 +224,13 @@ describe("Sprint 4.1 Research Export & Provenance Quality Gate", () => {
     });
 
     expect(manifest.export_id).toBe("EXP-20261119120000-TEST");
-    expect(manifest.scientific_metadata.target_journal).toBe("JOUTICA");
     expect(manifest.scientific_metadata.model_id).toBe("E11_B_hard_negative_200");
     expect(manifest.scientific_metadata.model_architecture).toBe("YOLOv8n E11-B Unified 21-Class (Hard Negative Remediation)");
     expect(manifest.scientific_metadata.checkpoint_sha256).toBe("95758a87106d2af633431b7e77e83540dc1d5c1849d4d013432f74ca80894583");
+    expect(manifest.scientific_metadata.nutrition_provenance_summary?.gunkan).toContain("not included");
     expect(manifest.scientific_metadata.nutrition_provenance_summary?.shari).toContain("USDA FDC 168930");
     expect(manifest.scientific_metadata.nutrition_provenance_summary?.nori).toContain("MEXT Item 09004");
     expect(manifest.scientific_metadata.nutrition_provenance_summary?.sauce).toContain("USDA FDC 171009");
-    expect(manifest.scientific_metadata.erratum_5f_reference).toContain("114.0g");
-    expect(manifest.scientific_metadata.erratum_5f_reference).toContain("122.0g");
     expect(manifest.checksums.input_image_sha256).toBe("a".repeat(64));
   });
 

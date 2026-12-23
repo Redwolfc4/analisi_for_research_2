@@ -102,7 +102,7 @@ def _resolve_active_classes(model_path_str: str) -> List[str]:
         if yolo_svc.model is not None and hasattr(yolo_svc.model, "names"):
             names = yolo_svc.model.names
             if isinstance(names, dict) and len(names) > 0:
-                return [str(names[k]) for k in sorted(names.keys())]
+                return [str(names[k]) for k in sorted(names.keys()) if not str(names[k]).startswith(settings.RESERVED_CLASS_PREFIX)]
             if isinstance(names, (list, tuple)) and len(names) > 0:
                 return [str(n) for n in names]
     except Exception:

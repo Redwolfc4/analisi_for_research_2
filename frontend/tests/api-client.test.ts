@@ -23,11 +23,11 @@ describe("SushiApiClient Contract & Validation", () => {
     };
 
     await expect(client.analyzeImage(invalidFile, params)).rejects.toThrow(
-      "Format file tidak didukung: .gif"
+      "Unsupported file format: .gif"
     );
   });
 
-  it("should reject files exceeding 15MB with 413 Payload Too Large", async () => {
+  it("should reject files over the size limit with 413 Payload Too Large", async () => {
     // 16 MB dummy file
     const largeContent = new Uint8Array(16 * 1024 * 1024);
     const largeFile = new File([largeContent], "large_sushi.jpg", {
@@ -42,7 +42,7 @@ describe("SushiApiClient Contract & Validation", () => {
     };
 
     await expect(client.analyzeImage(largeFile, params)).rejects.toThrow(
-      "Ukuran file terlalu besar"
+      "The file is too large"
     );
   });
 
@@ -66,7 +66,7 @@ describe("SushiApiClient Contract & Validation", () => {
     } catch (err) {
       expect(err).toBeInstanceOf(ApiError);
       expect((err as ApiError).isNetworkError).toBe(true);
-      expect((err as ApiError).message).toContain("Gagal terhubung ke backend FastAPI");
+      expect((err as ApiError).message).toContain("Could not reach the FastAPI backend");
     }
   });
 

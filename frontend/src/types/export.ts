@@ -14,7 +14,6 @@ export interface ExportChecksums {
 }
 
 export interface ScientificProvenanceMetadata {
-  target_journal: "JOUTICA";
   study_phase: string;
   model_id?: string;
   model_architecture: string;
@@ -28,7 +27,6 @@ export interface ScientificProvenanceMetadata {
   estimate_type: string;
   provenance_schema: string;
   nutrition_provenance_summary?: Record<string, string>;
-  erratum_5f_reference: string;
 }
 
 export interface ExportManifest {

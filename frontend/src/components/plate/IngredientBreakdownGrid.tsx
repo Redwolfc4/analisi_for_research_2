@@ -10,7 +10,7 @@ export const IngredientBreakdownGrid: React.FC<IngredientBreakdownGridProps> = (
   return (
     <div className={`mt-2.5 pl-4 border-l-2 border-slate-200 dark:border-slate-800 space-y-1 text-xs ${className}`}>
       <div className="text-[10px] font-semibold text-slate-500 uppercase tracking-wider">
-        Komposisi Bahan (Formula B2):
+        Recipe components (B2):
       </div>
       <div className="grid grid-cols-2 gap-1.5 font-mono text-[11px] text-slate-600 dark:text-slate-400">
         <div className="bg-slate-50 dark:bg-slate-950/50 p-1.5 rounded border border-slate-200/60 dark:border-slate-800/60">

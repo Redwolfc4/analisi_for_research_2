@@ -1,0 +1,807 @@
+split,image,source,offline_augmented,frame,gunkan_nori_boxes_now,category,finding,proposed_action
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0024_jpg.rf.38ef9b4bce06639e30aad875ad5217c5.jpg,private,yes,24,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0025_jpg.rf.b1a38e9079746a2847c26ba5c9970bac.jpg,private,yes,25,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0025_jpg.rf.c4b44ede98fe550af763efa998bdc5bd.jpg,private,yes,25,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0025_jpg.rf.cbf2ea922e0c6814d27eb257c3787bc7.jpg,private,yes,25,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0026_jpg.rf.4567f74aac321f40bd2da77024aaf932.jpg,private,yes,26,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0026_jpg.rf.9fd86e2b8e1772197bb13d1e3c64b437.jpg,private,yes,26,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0026_jpg.rf.b798ad237c8b86a793530fbb21a32e3a.jpg,private,yes,26,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0027_jpg.rf.1ef1cb56ba9e333f2780670ced8b7d0e.jpg,private,yes,27,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0027_jpg.rf.71f19f543ccef9174d9259ec207ba255.jpg,private,yes,27,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0027_jpg.rf.c893f2513d79356277b3514000d8e397.jpg,private,yes,27,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0028_jpg.rf.28cb40f9112e546309b6f2366c0b3180.jpg,private,yes,28,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0028_jpg.rf.bbe20b61857380d7966fa05ddb0e280f.jpg,private,yes,28,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0028_jpg.rf.d6128cdd6a6705f25fd46dc7234f89c3.jpg,private,yes,28,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0030_jpg.rf.34141c454a2dd1c96e5b27a91091201a.jpg,private,yes,30,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0030_jpg.rf.959ceb624177a0a59e400eed1dfc44d3.jpg,private,yes,30,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0030_jpg.rf.b17aafda1066a7d70d71898e3d8b50f6.jpg,private,yes,30,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0031_jpg.rf.45eadce4250f4dfb9ddcfd9fd1ee9590.jpg,private,yes,31,1,I,strong motion blur,manual review
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0031_jpg.rf.5631934201aba6a6171e102c3c99c709.jpg,private,yes,31,1,I,strong motion blur,manual review
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0031_jpg.rf.88e1d2493c6ff337945116f473f7c6c2.jpg,private,yes,31,1,I,strong motion blur,manual review
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0032_jpg.rf.bb1e41b7568cd391ab4f262eaff1e85a.jpg,private,yes,32,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0033_jpg.rf.1a035a9b23a53df845467cf9772c25ad.jpg,private,yes,33,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0035_jpg.rf.4d1f2aa866be7987a4882be8b7307c65.jpg,private,yes,35,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0035_jpg.rf.75f18bba1defab680b1a0888b1824922.jpg,private,yes,35,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0035_jpg.rf.f581f93d3c47392d64d836af7cbc8681.jpg,private,yes,35,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0036_jpg.rf.a49be7a5a35430db333fded633e165fd.jpg,private,yes,36,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0036_jpg.rf.c619c901dc830ef59f441704a3689866.jpg,private,yes,36,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0036_jpg.rf.ce69eaea673207a973c81a928a79b88c.jpg,private,yes,36,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0038_jpg.rf.45930147f4980a229a728c045134cea5.jpg,private,yes,38,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0038_jpg.rf.801edc9f65e7152a3cea917436eb4bca.jpg,private,yes,38,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0038_jpg.rf.b993ef8782b4dc283e449706d377d4d6.jpg,private,yes,38,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0039_jpg.rf.9b656d650bcf759e08768c9ffa3f6ab5.jpg,private,yes,39,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0040_jpg.rf.1fada747ac898b082dab293de64a1f63.jpg,private,yes,40,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0040_jpg.rf.cf2affe56b58ecb56c7847f1f280d03f.jpg,private,yes,40,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0040_jpg.rf.fdbd0ca1a585f2bb4b769d713cfdc611.jpg,private,yes,40,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0041_jpg.rf.13f54e9cfd28eed9bff6b044c8ac1487.jpg,private,yes,41,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0042_jpg.rf.463723cea9da8251e9b49d1a1cae4223.jpg,private,yes,42,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0042_jpg.rf.87132c3f7824dbac1aa0b515ef409f19.jpg,private,yes,42,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0042_jpg.rf.bc0eaf25b8e16f96c975f41d74882d8e.jpg,private,yes,42,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0044_jpg.rf.1e86670220e3cb6e4b22fe2149b186e6.jpg,private,yes,44,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0044_jpg.rf.a44fd1002572580dfef47d35c21c6649.jpg,private,yes,44,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0044_jpg.rf.fe7aeafc397c4733a708647e372d41e7.jpg,private,yes,44,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0045_jpg.rf.9073dc7181ad3c7534c8c351551807aa.jpg,private,yes,45,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0046_jpg.rf.0c0f2f078ddcb90aee4001d06fa077c8.jpg,private,yes,46,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0046_jpg.rf.663ad2cf7d8b9c1c96e7089dc89fe6f6.jpg,private,yes,46,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0046_jpg.rf.f57ac90d1c6f549981452d871b267a1a.jpg,private,yes,46,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0047_jpg.rf.001a41e389c0581c114bc8e253479084.jpg,private,yes,47,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0047_jpg.rf.6ceecf63b51357e26cc9aca074da61e6.jpg,private,yes,47,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0047_jpg.rf.d24f51436d45fdca8a1ca4d7956c2acd.jpg,private,yes,47,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0049_jpg.rf.75966c01690a21bddc0512527559396e.jpg,private,yes,49,1,I,strong motion blur,manual review
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0049_jpg.rf.cf5f0871f4391a88f69a3fc13ac4c118.jpg,private,yes,49,1,I,strong motion blur,manual review
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0049_jpg.rf.ebbba4b525dfea83627241f3791cc963.jpg,private,yes,49,1,I,strong motion blur,manual review
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0051_jpg.rf.339dc9e8f3153e4ce0cfcd16f3ea480a.jpg,private,yes,51,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0051_jpg.rf.9943ab0aa6847d52e6e05db3617bec98.jpg,private,yes,51,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0051_jpg.rf.f819bad650aef3ab051809675b5187a9.jpg,private,yes,51,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0052_jpg.rf.0d2b266921367ba5d671f73ac49dfb89.jpg,private,yes,52,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0052_jpg.rf.8f76ab2cafefdd2baa8eca9b48d199b2.jpg,private,yes,52,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0052_jpg.rf.c987b7527fe9a872e075ff6b8b3e613e.jpg,private,yes,52,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0106_jpg.rf.c55c3f151345140fb92f19c4d499d313.jpg,private,yes,106,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0107_jpg.rf.6eb48bf59303b4ebd65e359bceb72e81.jpg,private,yes,107,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0107_jpg.rf.721f87406b206cf5ace4aa24e2103910.jpg,private,yes,107,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0107_jpg.rf.a187adfcca5076ce7575ab84def2479c.jpg,private,yes,107,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0108_jpg.rf.5b65430250a9a4be0c7c9253f9169ba8.jpg,private,yes,108,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0110_jpg.rf.5f31625710bcfa9760ce6d015a75193a.jpg,private,yes,110,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0110_jpg.rf.7c298684c0f8a09d67d372b4db75fe8d.jpg,private,yes,110,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0110_jpg.rf.b04febbc7da87bde4521591cfcd0dcdd.jpg,private,yes,110,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0111_jpg.rf.598abbda143c7b0b30d02f43791f4f99.jpg,private,yes,111,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0112_jpg.rf.24d92393e14471ca67c11c7d31538579.jpg,private,yes,112,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0113_jpg.rf.916d7a4b2b9643fbb3863e33f52f0127.jpg,private,yes,113,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0114_jpg.rf.052e2b4bb97e916c6f7f6b4959e9cf52.jpg,private,yes,114,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0114_jpg.rf.21bf11c0daab6fc9bbe352d5945bfe20.jpg,private,yes,114,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0114_jpg.rf.3d8b5dd7aab702feb0919d7a088980cd.jpg,private,yes,114,1,A,"creamy topping, label consistent",keep
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0115_jpg.rf.2fcfdc757763b104a19d06db9823c5b5.jpg,private,yes,115,1,I,strong motion blur,manual review
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0115_jpg.rf.4c33d5f2250f5f5e0a4a4f6535eecde1.jpg,private,yes,115,1,I,strong motion blur,manual review
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0115_jpg.rf.cadbfe6322952d28bb3abe4cd662c732.jpg,private,yes,115,1,I,strong motion blur,manual review
+train,aug_bright_down_private__WIN_20260701_13_58_36_Pro_0116_jpg.rf.29f6def0cbfc34039a25e5bbb334fb2f.jpg,private,yes,116,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0024_jpg.rf.38ef9b4bce06639e30aad875ad5217c5.jpg,private,yes,24,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0025_jpg.rf.b1a38e9079746a2847c26ba5c9970bac.jpg,private,yes,25,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0025_jpg.rf.c4b44ede98fe550af763efa998bdc5bd.jpg,private,yes,25,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0025_jpg.rf.cbf2ea922e0c6814d27eb257c3787bc7.jpg,private,yes,25,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0026_jpg.rf.4567f74aac321f40bd2da77024aaf932.jpg,private,yes,26,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0026_jpg.rf.9fd86e2b8e1772197bb13d1e3c64b437.jpg,private,yes,26,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0026_jpg.rf.b798ad237c8b86a793530fbb21a32e3a.jpg,private,yes,26,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0027_jpg.rf.1ef1cb56ba9e333f2780670ced8b7d0e.jpg,private,yes,27,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0027_jpg.rf.71f19f543ccef9174d9259ec207ba255.jpg,private,yes,27,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0027_jpg.rf.c893f2513d79356277b3514000d8e397.jpg,private,yes,27,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0028_jpg.rf.28cb40f9112e546309b6f2366c0b3180.jpg,private,yes,28,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0028_jpg.rf.bbe20b61857380d7966fa05ddb0e280f.jpg,private,yes,28,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0028_jpg.rf.d6128cdd6a6705f25fd46dc7234f89c3.jpg,private,yes,28,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0030_jpg.rf.34141c454a2dd1c96e5b27a91091201a.jpg,private,yes,30,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0030_jpg.rf.959ceb624177a0a59e400eed1dfc44d3.jpg,private,yes,30,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0030_jpg.rf.b17aafda1066a7d70d71898e3d8b50f6.jpg,private,yes,30,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0031_jpg.rf.45eadce4250f4dfb9ddcfd9fd1ee9590.jpg,private,yes,31,1,I,strong motion blur,manual review
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0031_jpg.rf.5631934201aba6a6171e102c3c99c709.jpg,private,yes,31,1,I,strong motion blur,manual review
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0031_jpg.rf.88e1d2493c6ff337945116f473f7c6c2.jpg,private,yes,31,1,I,strong motion blur,manual review
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0032_jpg.rf.bb1e41b7568cd391ab4f262eaff1e85a.jpg,private,yes,32,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0033_jpg.rf.1a035a9b23a53df845467cf9772c25ad.jpg,private,yes,33,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0035_jpg.rf.4d1f2aa866be7987a4882be8b7307c65.jpg,private,yes,35,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0035_jpg.rf.75f18bba1defab680b1a0888b1824922.jpg,private,yes,35,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0035_jpg.rf.f581f93d3c47392d64d836af7cbc8681.jpg,private,yes,35,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0036_jpg.rf.a49be7a5a35430db333fded633e165fd.jpg,private,yes,36,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0036_jpg.rf.c619c901dc830ef59f441704a3689866.jpg,private,yes,36,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0036_jpg.rf.ce69eaea673207a973c81a928a79b88c.jpg,private,yes,36,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0038_jpg.rf.45930147f4980a229a728c045134cea5.jpg,private,yes,38,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0038_jpg.rf.801edc9f65e7152a3cea917436eb4bca.jpg,private,yes,38,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0038_jpg.rf.b993ef8782b4dc283e449706d377d4d6.jpg,private,yes,38,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0039_jpg.rf.9b656d650bcf759e08768c9ffa3f6ab5.jpg,private,yes,39,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0040_jpg.rf.1fada747ac898b082dab293de64a1f63.jpg,private,yes,40,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0040_jpg.rf.cf2affe56b58ecb56c7847f1f280d03f.jpg,private,yes,40,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0040_jpg.rf.fdbd0ca1a585f2bb4b769d713cfdc611.jpg,private,yes,40,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0041_jpg.rf.13f54e9cfd28eed9bff6b044c8ac1487.jpg,private,yes,41,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0042_jpg.rf.463723cea9da8251e9b49d1a1cae4223.jpg,private,yes,42,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0042_jpg.rf.87132c3f7824dbac1aa0b515ef409f19.jpg,private,yes,42,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0042_jpg.rf.bc0eaf25b8e16f96c975f41d74882d8e.jpg,private,yes,42,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0044_jpg.rf.1e86670220e3cb6e4b22fe2149b186e6.jpg,private,yes,44,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0044_jpg.rf.a44fd1002572580dfef47d35c21c6649.jpg,private,yes,44,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0044_jpg.rf.fe7aeafc397c4733a708647e372d41e7.jpg,private,yes,44,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0045_jpg.rf.9073dc7181ad3c7534c8c351551807aa.jpg,private,yes,45,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0046_jpg.rf.0c0f2f078ddcb90aee4001d06fa077c8.jpg,private,yes,46,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0046_jpg.rf.663ad2cf7d8b9c1c96e7089dc89fe6f6.jpg,private,yes,46,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0046_jpg.rf.f57ac90d1c6f549981452d871b267a1a.jpg,private,yes,46,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0047_jpg.rf.001a41e389c0581c114bc8e253479084.jpg,private,yes,47,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0047_jpg.rf.6ceecf63b51357e26cc9aca074da61e6.jpg,private,yes,47,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0047_jpg.rf.d24f51436d45fdca8a1ca4d7956c2acd.jpg,private,yes,47,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0049_jpg.rf.75966c01690a21bddc0512527559396e.jpg,private,yes,49,1,I,strong motion blur,manual review
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0049_jpg.rf.cf5f0871f4391a88f69a3fc13ac4c118.jpg,private,yes,49,1,I,strong motion blur,manual review
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0049_jpg.rf.ebbba4b525dfea83627241f3791cc963.jpg,private,yes,49,1,I,strong motion blur,manual review
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0051_jpg.rf.339dc9e8f3153e4ce0cfcd16f3ea480a.jpg,private,yes,51,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0051_jpg.rf.9943ab0aa6847d52e6e05db3617bec98.jpg,private,yes,51,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0051_jpg.rf.f819bad650aef3ab051809675b5187a9.jpg,private,yes,51,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0052_jpg.rf.0d2b266921367ba5d671f73ac49dfb89.jpg,private,yes,52,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0052_jpg.rf.8f76ab2cafefdd2baa8eca9b48d199b2.jpg,private,yes,52,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0052_jpg.rf.c987b7527fe9a872e075ff6b8b3e613e.jpg,private,yes,52,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0106_jpg.rf.c55c3f151345140fb92f19c4d499d313.jpg,private,yes,106,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0107_jpg.rf.6eb48bf59303b4ebd65e359bceb72e81.jpg,private,yes,107,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0107_jpg.rf.721f87406b206cf5ace4aa24e2103910.jpg,private,yes,107,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0107_jpg.rf.a187adfcca5076ce7575ab84def2479c.jpg,private,yes,107,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0108_jpg.rf.5b65430250a9a4be0c7c9253f9169ba8.jpg,private,yes,108,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0110_jpg.rf.5f31625710bcfa9760ce6d015a75193a.jpg,private,yes,110,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0110_jpg.rf.7c298684c0f8a09d67d372b4db75fe8d.jpg,private,yes,110,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0110_jpg.rf.b04febbc7da87bde4521591cfcd0dcdd.jpg,private,yes,110,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0111_jpg.rf.598abbda143c7b0b30d02f43791f4f99.jpg,private,yes,111,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0112_jpg.rf.24d92393e14471ca67c11c7d31538579.jpg,private,yes,112,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0113_jpg.rf.916d7a4b2b9643fbb3863e33f52f0127.jpg,private,yes,113,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0114_jpg.rf.052e2b4bb97e916c6f7f6b4959e9cf52.jpg,private,yes,114,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0114_jpg.rf.21bf11c0daab6fc9bbe352d5945bfe20.jpg,private,yes,114,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0114_jpg.rf.3d8b5dd7aab702feb0919d7a088980cd.jpg,private,yes,114,1,A,"creamy topping, label consistent",keep
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0115_jpg.rf.2fcfdc757763b104a19d06db9823c5b5.jpg,private,yes,115,1,I,strong motion blur,manual review
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0115_jpg.rf.4c33d5f2250f5f5e0a4a4f6535eecde1.jpg,private,yes,115,1,I,strong motion blur,manual review
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0115_jpg.rf.cadbfe6322952d28bb3abe4cd662c732.jpg,private,yes,115,1,I,strong motion blur,manual review
+train,aug_bright_up_private__WIN_20260701_13_58_36_Pro_0116_jpg.rf.29f6def0cbfc34039a25e5bbb334fb2f.jpg,private,yes,116,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0024_jpg.rf.38ef9b4bce06639e30aad875ad5217c5.jpg,private,yes,24,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0025_jpg.rf.b1a38e9079746a2847c26ba5c9970bac.jpg,private,yes,25,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0025_jpg.rf.c4b44ede98fe550af763efa998bdc5bd.jpg,private,yes,25,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0025_jpg.rf.cbf2ea922e0c6814d27eb257c3787bc7.jpg,private,yes,25,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0026_jpg.rf.4567f74aac321f40bd2da77024aaf932.jpg,private,yes,26,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0026_jpg.rf.9fd86e2b8e1772197bb13d1e3c64b437.jpg,private,yes,26,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0026_jpg.rf.b798ad237c8b86a793530fbb21a32e3a.jpg,private,yes,26,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0027_jpg.rf.1ef1cb56ba9e333f2780670ced8b7d0e.jpg,private,yes,27,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0027_jpg.rf.71f19f543ccef9174d9259ec207ba255.jpg,private,yes,27,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0027_jpg.rf.c893f2513d79356277b3514000d8e397.jpg,private,yes,27,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0028_jpg.rf.28cb40f9112e546309b6f2366c0b3180.jpg,private,yes,28,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0028_jpg.rf.bbe20b61857380d7966fa05ddb0e280f.jpg,private,yes,28,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0028_jpg.rf.d6128cdd6a6705f25fd46dc7234f89c3.jpg,private,yes,28,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0029_jpg.rf.871bfbd983d7618f685247b68a737071.jpg,private,yes,29,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0029_jpg.rf.8fa7be07f0d09b5da6b83758ad10557a.jpg,private,yes,29,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0029_jpg.rf.a27f5c3949af962b650f58467f7d38e7.jpg,private,yes,29,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0030_jpg.rf.34141c454a2dd1c96e5b27a91091201a.jpg,private,yes,30,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0030_jpg.rf.959ceb624177a0a59e400eed1dfc44d3.jpg,private,yes,30,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0030_jpg.rf.b17aafda1066a7d70d71898e3d8b50f6.jpg,private,yes,30,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0031_jpg.rf.45eadce4250f4dfb9ddcfd9fd1ee9590.jpg,private,yes,31,1,I,strong motion blur,manual review
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0031_jpg.rf.5631934201aba6a6171e102c3c99c709.jpg,private,yes,31,1,I,strong motion blur,manual review
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0031_jpg.rf.88e1d2493c6ff337945116f473f7c6c2.jpg,private,yes,31,1,I,strong motion blur,manual review
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0032_jpg.rf.bb1e41b7568cd391ab4f262eaff1e85a.jpg,private,yes,32,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0033_jpg.rf.1a035a9b23a53df845467cf9772c25ad.jpg,private,yes,33,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0034_jpg.rf.55e73a7b956c2dda356b4f10cfa9a73d.jpg,private,yes,34,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0034_jpg.rf.76f8677263b24b1e20f671bb950d1a4c.jpg,private,yes,34,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0034_jpg.rf.8a09505e70e8752475dd79a29c6c573c.jpg,private,yes,34,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0035_jpg.rf.4d1f2aa866be7987a4882be8b7307c65.jpg,private,yes,35,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0035_jpg.rf.75f18bba1defab680b1a0888b1824922.jpg,private,yes,35,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0035_jpg.rf.f581f93d3c47392d64d836af7cbc8681.jpg,private,yes,35,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0036_jpg.rf.a49be7a5a35430db333fded633e165fd.jpg,private,yes,36,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0036_jpg.rf.c619c901dc830ef59f441704a3689866.jpg,private,yes,36,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0036_jpg.rf.ce69eaea673207a973c81a928a79b88c.jpg,private,yes,36,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0037_jpg.rf.9fd71c85daf068aa8b815f3327d5f527.jpg,private,yes,37,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0037_jpg.rf.b20d4510cb710d213e173201e663c09e.jpg,private,yes,37,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0037_jpg.rf.b5faa598e07e0e5744f2584e059ca124.jpg,private,yes,37,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0038_jpg.rf.45930147f4980a229a728c045134cea5.jpg,private,yes,38,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0038_jpg.rf.801edc9f65e7152a3cea917436eb4bca.jpg,private,yes,38,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0038_jpg.rf.b993ef8782b4dc283e449706d377d4d6.jpg,private,yes,38,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0039_jpg.rf.9b656d650bcf759e08768c9ffa3f6ab5.jpg,private,yes,39,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0040_jpg.rf.1fada747ac898b082dab293de64a1f63.jpg,private,yes,40,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0040_jpg.rf.cf2affe56b58ecb56c7847f1f280d03f.jpg,private,yes,40,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0040_jpg.rf.fdbd0ca1a585f2bb4b769d713cfdc611.jpg,private,yes,40,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0041_jpg.rf.13f54e9cfd28eed9bff6b044c8ac1487.jpg,private,yes,41,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0042_jpg.rf.463723cea9da8251e9b49d1a1cae4223.jpg,private,yes,42,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0042_jpg.rf.87132c3f7824dbac1aa0b515ef409f19.jpg,private,yes,42,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0042_jpg.rf.bc0eaf25b8e16f96c975f41d74882d8e.jpg,private,yes,42,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0043_jpg.rf.409ef75547b8dbdafa79b83327a524f6.jpg,private,yes,43,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0043_jpg.rf.51bde11f63f89cdb6f36c0416aea8987.jpg,private,yes,43,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0043_jpg.rf.a39a70aee3ae507e0c87963d9c9fed03.jpg,private,yes,43,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0044_jpg.rf.1e86670220e3cb6e4b22fe2149b186e6.jpg,private,yes,44,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0044_jpg.rf.a44fd1002572580dfef47d35c21c6649.jpg,private,yes,44,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0044_jpg.rf.fe7aeafc397c4733a708647e372d41e7.jpg,private,yes,44,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0045_jpg.rf.9073dc7181ad3c7534c8c351551807aa.jpg,private,yes,45,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0046_jpg.rf.0c0f2f078ddcb90aee4001d06fa077c8.jpg,private,yes,46,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0046_jpg.rf.663ad2cf7d8b9c1c96e7089dc89fe6f6.jpg,private,yes,46,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0046_jpg.rf.f57ac90d1c6f549981452d871b267a1a.jpg,private,yes,46,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0047_jpg.rf.001a41e389c0581c114bc8e253479084.jpg,private,yes,47,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0047_jpg.rf.6ceecf63b51357e26cc9aca074da61e6.jpg,private,yes,47,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0047_jpg.rf.d24f51436d45fdca8a1ca4d7956c2acd.jpg,private,yes,47,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0049_jpg.rf.75966c01690a21bddc0512527559396e.jpg,private,yes,49,1,I,strong motion blur,manual review
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0049_jpg.rf.cf5f0871f4391a88f69a3fc13ac4c118.jpg,private,yes,49,1,I,strong motion blur,manual review
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0049_jpg.rf.ebbba4b525dfea83627241f3791cc963.jpg,private,yes,49,1,I,strong motion blur,manual review
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0051_jpg.rf.339dc9e8f3153e4ce0cfcd16f3ea480a.jpg,private,yes,51,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0051_jpg.rf.9943ab0aa6847d52e6e05db3617bec98.jpg,private,yes,51,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0051_jpg.rf.f819bad650aef3ab051809675b5187a9.jpg,private,yes,51,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0052_jpg.rf.0d2b266921367ba5d671f73ac49dfb89.jpg,private,yes,52,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0052_jpg.rf.8f76ab2cafefdd2baa8eca9b48d199b2.jpg,private,yes,52,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0052_jpg.rf.c987b7527fe9a872e075ff6b8b3e613e.jpg,private,yes,52,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0106_jpg.rf.c55c3f151345140fb92f19c4d499d313.jpg,private,yes,106,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0107_jpg.rf.6eb48bf59303b4ebd65e359bceb72e81.jpg,private,yes,107,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0107_jpg.rf.721f87406b206cf5ace4aa24e2103910.jpg,private,yes,107,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0107_jpg.rf.a187adfcca5076ce7575ab84def2479c.jpg,private,yes,107,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0108_jpg.rf.5b65430250a9a4be0c7c9253f9169ba8.jpg,private,yes,108,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0110_jpg.rf.5f31625710bcfa9760ce6d015a75193a.jpg,private,yes,110,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0110_jpg.rf.7c298684c0f8a09d67d372b4db75fe8d.jpg,private,yes,110,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0110_jpg.rf.b04febbc7da87bde4521591cfcd0dcdd.jpg,private,yes,110,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0111_jpg.rf.598abbda143c7b0b30d02f43791f4f99.jpg,private,yes,111,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0112_jpg.rf.24d92393e14471ca67c11c7d31538579.jpg,private,yes,112,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0113_jpg.rf.916d7a4b2b9643fbb3863e33f52f0127.jpg,private,yes,113,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0114_jpg.rf.052e2b4bb97e916c6f7f6b4959e9cf52.jpg,private,yes,114,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0114_jpg.rf.21bf11c0daab6fc9bbe352d5945bfe20.jpg,private,yes,114,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0114_jpg.rf.3d8b5dd7aab702feb0919d7a088980cd.jpg,private,yes,114,1,A,"creamy topping, label consistent",keep
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0115_jpg.rf.2fcfdc757763b104a19d06db9823c5b5.jpg,private,yes,115,1,I,strong motion blur,manual review
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0115_jpg.rf.4c33d5f2250f5f5e0a4a4f6535eecde1.jpg,private,yes,115,1,I,strong motion blur,manual review
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0115_jpg.rf.cadbfe6322952d28bb3abe4cd662c732.jpg,private,yes,115,1,I,strong motion blur,manual review
+train,aug_hflip_private__WIN_20260701_13_58_36_Pro_0116_jpg.rf.29f6def0cbfc34039a25e5bbb334fb2f.jpg,private,yes,116,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0024_jpg.rf.38ef9b4bce06639e30aad875ad5217c5.jpg,private,no,24,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0025_jpg.rf.b1a38e9079746a2847c26ba5c9970bac.jpg,private,no,25,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0025_jpg.rf.c4b44ede98fe550af763efa998bdc5bd.jpg,private,no,25,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0025_jpg.rf.cbf2ea922e0c6814d27eb257c3787bc7.jpg,private,no,25,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0026_jpg.rf.4567f74aac321f40bd2da77024aaf932.jpg,private,no,26,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0026_jpg.rf.9fd86e2b8e1772197bb13d1e3c64b437.jpg,private,no,26,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0026_jpg.rf.b798ad237c8b86a793530fbb21a32e3a.jpg,private,no,26,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0027_jpg.rf.1ef1cb56ba9e333f2780670ced8b7d0e.jpg,private,no,27,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0027_jpg.rf.71f19f543ccef9174d9259ec207ba255.jpg,private,no,27,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0027_jpg.rf.c893f2513d79356277b3514000d8e397.jpg,private,no,27,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0028_jpg.rf.28cb40f9112e546309b6f2366c0b3180.jpg,private,no,28,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0028_jpg.rf.bbe20b61857380d7966fa05ddb0e280f.jpg,private,no,28,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0028_jpg.rf.d6128cdd6a6705f25fd46dc7234f89c3.jpg,private,no,28,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0029_jpg.rf.871bfbd983d7618f685247b68a737071.jpg,private,no,29,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0029_jpg.rf.8fa7be07f0d09b5da6b83758ad10557a.jpg,private,no,29,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0029_jpg.rf.a27f5c3949af962b650f58467f7d38e7.jpg,private,no,29,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0030_jpg.rf.34141c454a2dd1c96e5b27a91091201a.jpg,private,no,30,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0030_jpg.rf.959ceb624177a0a59e400eed1dfc44d3.jpg,private,no,30,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0030_jpg.rf.b17aafda1066a7d70d71898e3d8b50f6.jpg,private,no,30,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0031_jpg.rf.45eadce4250f4dfb9ddcfd9fd1ee9590.jpg,private,no,31,1,I,strong motion blur,manual review
+train,private__WIN_20260701_13_58_36_Pro_0031_jpg.rf.5631934201aba6a6171e102c3c99c709.jpg,private,no,31,1,I,strong motion blur,manual review
+train,private__WIN_20260701_13_58_36_Pro_0031_jpg.rf.88e1d2493c6ff337945116f473f7c6c2.jpg,private,no,31,1,I,strong motion blur,manual review
+train,private__WIN_20260701_13_58_36_Pro_0032_jpg.rf.bb1e41b7568cd391ab4f262eaff1e85a.jpg,private,no,32,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0033_jpg.rf.1a035a9b23a53df845467cf9772c25ad.jpg,private,no,33,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0034_jpg.rf.55e73a7b956c2dda356b4f10cfa9a73d.jpg,private,no,34,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0034_jpg.rf.76f8677263b24b1e20f671bb950d1a4c.jpg,private,no,34,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0034_jpg.rf.8a09505e70e8752475dd79a29c6c573c.jpg,private,no,34,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0035_jpg.rf.4d1f2aa866be7987a4882be8b7307c65.jpg,private,no,35,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0035_jpg.rf.75f18bba1defab680b1a0888b1824922.jpg,private,no,35,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0035_jpg.rf.f581f93d3c47392d64d836af7cbc8681.jpg,private,no,35,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0036_jpg.rf.a49be7a5a35430db333fded633e165fd.jpg,private,no,36,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0036_jpg.rf.c619c901dc830ef59f441704a3689866.jpg,private,no,36,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0036_jpg.rf.ce69eaea673207a973c81a928a79b88c.jpg,private,no,36,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0037_jpg.rf.9fd71c85daf068aa8b815f3327d5f527.jpg,private,no,37,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0037_jpg.rf.b20d4510cb710d213e173201e663c09e.jpg,private,no,37,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0037_jpg.rf.b5faa598e07e0e5744f2584e059ca124.jpg,private,no,37,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0038_jpg.rf.45930147f4980a229a728c045134cea5.jpg,private,no,38,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,private__WIN_20260701_13_58_36_Pro_0038_jpg.rf.801edc9f65e7152a3cea917436eb4bca.jpg,private,no,38,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,private__WIN_20260701_13_58_36_Pro_0038_jpg.rf.b993ef8782b4dc283e449706d377d4d6.jpg,private,no,38,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,private__WIN_20260701_13_58_36_Pro_0039_jpg.rf.9b656d650bcf759e08768c9ffa3f6ab5.jpg,private,no,39,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,private__WIN_20260701_13_58_36_Pro_0040_jpg.rf.1fada747ac898b082dab293de64a1f63.jpg,private,no,40,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,private__WIN_20260701_13_58_36_Pro_0040_jpg.rf.cf2affe56b58ecb56c7847f1f280d03f.jpg,private,no,40,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,private__WIN_20260701_13_58_36_Pro_0040_jpg.rf.fdbd0ca1a585f2bb4b769d713cfdc611.jpg,private,no,40,2,F,one gunkan_nori box sits on a salmon nigiri with mayonnaise,change class of that box after manual check
+train,private__WIN_20260701_13_58_36_Pro_0041_jpg.rf.13f54e9cfd28eed9bff6b044c8ac1487.jpg,private,no,41,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0042_jpg.rf.463723cea9da8251e9b49d1a1cae4223.jpg,private,no,42,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0042_jpg.rf.87132c3f7824dbac1aa0b515ef409f19.jpg,private,no,42,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0042_jpg.rf.bc0eaf25b8e16f96c975f41d74882d8e.jpg,private,no,42,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0043_jpg.rf.409ef75547b8dbdafa79b83327a524f6.jpg,private,no,43,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0043_jpg.rf.51bde11f63f89cdb6f36c0416aea8987.jpg,private,no,43,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0043_jpg.rf.a39a70aee3ae507e0c87963d9c9fed03.jpg,private,no,43,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0044_jpg.rf.1e86670220e3cb6e4b22fe2149b186e6.jpg,private,no,44,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0044_jpg.rf.a44fd1002572580dfef47d35c21c6649.jpg,private,no,44,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0044_jpg.rf.fe7aeafc397c4733a708647e372d41e7.jpg,private,no,44,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0045_jpg.rf.9073dc7181ad3c7534c8c351551807aa.jpg,private,no,45,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0046_jpg.rf.0c0f2f078ddcb90aee4001d06fa077c8.jpg,private,no,46,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0046_jpg.rf.663ad2cf7d8b9c1c96e7089dc89fe6f6.jpg,private,no,46,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0046_jpg.rf.f57ac90d1c6f549981452d871b267a1a.jpg,private,no,46,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0047_jpg.rf.001a41e389c0581c114bc8e253479084.jpg,private,no,47,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0047_jpg.rf.6ceecf63b51357e26cc9aca074da61e6.jpg,private,no,47,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0047_jpg.rf.d24f51436d45fdca8a1ca4d7956c2acd.jpg,private,no,47,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0048_jpg.rf.06c64fa129a2a4b3ba47d75924516070.jpg,private,no,48,0,G,creamy gunkan visible but has no box (cut by the frame edge),draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0048_jpg.rf.317bcac52acdb2c71e2f200726ed32e0.jpg,private,no,48,0,G,creamy gunkan visible but has no box (cut by the frame edge),draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0048_jpg.rf.68c9f89c570220f11b98b278892346b3.jpg,private,no,48,0,G,creamy gunkan visible but has no box (cut by the frame edge),draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0049_jpg.rf.75966c01690a21bddc0512527559396e.jpg,private,no,49,1,I,strong motion blur,manual review
+train,private__WIN_20260701_13_58_36_Pro_0049_jpg.rf.cf5f0871f4391a88f69a3fc13ac4c118.jpg,private,no,49,1,I,strong motion blur,manual review
+train,private__WIN_20260701_13_58_36_Pro_0049_jpg.rf.ebbba4b525dfea83627241f3791cc963.jpg,private,no,49,1,I,strong motion blur,manual review
+train,private__WIN_20260701_13_58_36_Pro_0050_jpg.rf.0c24f939e9a5c307cfe38b2a3564fa9a.jpg,private,no,50,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0050_jpg.rf.81ee6e2a624fa1165159fa83fd118c0a.jpg,private,no,50,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0050_jpg.rf.f07d919fc53055690c4f10eeaaf89227.jpg,private,no,50,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0051_jpg.rf.339dc9e8f3153e4ce0cfcd16f3ea480a.jpg,private,no,51,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0051_jpg.rf.9943ab0aa6847d52e6e05db3617bec98.jpg,private,no,51,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0051_jpg.rf.f819bad650aef3ab051809675b5187a9.jpg,private,no,51,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0052_jpg.rf.0d2b266921367ba5d671f73ac49dfb89.jpg,private,no,52,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0052_jpg.rf.8f76ab2cafefdd2baa8eca9b48d199b2.jpg,private,no,52,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0052_jpg.rf.c987b7527fe9a872e075ff6b8b3e613e.jpg,private,no,52,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0106_jpg.rf.c55c3f151345140fb92f19c4d499d313.jpg,private,no,106,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0107_jpg.rf.6eb48bf59303b4ebd65e359bceb72e81.jpg,private,no,107,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0107_jpg.rf.721f87406b206cf5ace4aa24e2103910.jpg,private,no,107,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0107_jpg.rf.a187adfcca5076ce7575ab84def2479c.jpg,private,no,107,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0108_jpg.rf.5b65430250a9a4be0c7c9253f9169ba8.jpg,private,no,108,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0109_jpg.rf.6d17987de67fb05decd1d88d707a90fb.jpg,private,no,109,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0109_jpg.rf.a9cd77cc9217382a415294801dded16b.jpg,private,no,109,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0109_jpg.rf.d8a93d3bb593f0f8e15a55a00a981451.jpg,private,no,109,0,G,creamy gunkan visible but has no box,draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0110_jpg.rf.5f31625710bcfa9760ce6d015a75193a.jpg,private,no,110,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0110_jpg.rf.7c298684c0f8a09d67d372b4db75fe8d.jpg,private,no,110,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0110_jpg.rf.b04febbc7da87bde4521591cfcd0dcdd.jpg,private,no,110,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0111_jpg.rf.598abbda143c7b0b30d02f43791f4f99.jpg,private,no,111,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0112_jpg.rf.24d92393e14471ca67c11c7d31538579.jpg,private,no,112,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0113_jpg.rf.916d7a4b2b9643fbb3863e33f52f0127.jpg,private,no,113,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0114_jpg.rf.052e2b4bb97e916c6f7f6b4959e9cf52.jpg,private,no,114,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0114_jpg.rf.21bf11c0daab6fc9bbe352d5945bfe20.jpg,private,no,114,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0114_jpg.rf.3d8b5dd7aab702feb0919d7a088980cd.jpg,private,no,114,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0115_jpg.rf.2fcfdc757763b104a19d06db9823c5b5.jpg,private,no,115,1,I,strong motion blur,manual review
+train,private__WIN_20260701_13_58_36_Pro_0115_jpg.rf.4c33d5f2250f5f5e0a4a4f6535eecde1.jpg,private,no,115,1,I,strong motion blur,manual review
+train,private__WIN_20260701_13_58_36_Pro_0115_jpg.rf.cadbfe6322952d28bb3abe4cd662c732.jpg,private,no,115,1,I,strong motion blur,manual review
+train,private__WIN_20260701_13_58_36_Pro_0116_jpg.rf.29f6def0cbfc34039a25e5bbb334fb2f.jpg,private,no,116,1,A,"creamy topping, label consistent",keep
+train,private__WIN_20260701_13_58_36_Pro_0117_jpg.rf.1ca91e26f1416923cf104ddbfb734b96.jpg,private,no,117,0,G,creamy gunkan visible but has no box (cut by the frame edge),draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0117_jpg.rf.3ffc797801848c7a47a650d2ca9b2925.jpg,private,no,117,0,G,creamy gunkan visible but has no box (cut by the frame edge),draw a new box by hand
+train,private__WIN_20260701_13_58_36_Pro_0117_jpg.rf.64d70371384b3ec5639a1b4486e8794b.jpg,private,no,117,0,G,creamy gunkan visible but has no box (cut by the frame edge),draw a new box by hand
+train,syn_aug_blur_contrast_syn_gunkan_nori_01.jpg,other,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_aug_bright_down_syn_gunkan_nori_01.jpg,other,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_aug_bright_up_syn_gunkan_nori_01.jpg,other,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_aug_hflip_bright_syn_gunkan_nori_01.jpg,other,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_aug_hflip_syn_gunkan_nori_01.jpg,other,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0001.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0002.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0003.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0004.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0005.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0006.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0007.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0008.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0009.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0010.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0011.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0012.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0013.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0014.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0015.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0016.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0017.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0018.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0019.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0020.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0021.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0022.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0023.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0024.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0025.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0026.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0027.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0028.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0029.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0030.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0031.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0032.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0033.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0034.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0035.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0036.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0037.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0038.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0039.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0040.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0041.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0042.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0043.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0044.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0045.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0046.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0047.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0048.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0049.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0050.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0051.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0052.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0053.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0054.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0055.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0056.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0057.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0058.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0059.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0060.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0061.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0062.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0063.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0064.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0065.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0066.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0067.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0068.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0069.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0070.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0071.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0072.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0073.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0074.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0075.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0076.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0077.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0078.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0079.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0080.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0081.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0082.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0083.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0084.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0085.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0086.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0087.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0088.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0089.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0090.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0091.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0092.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0093.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0094.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0095.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0096.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0097.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0098.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0099.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0100.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0101.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0102.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0103.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0104.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0105.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0106.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0107.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0108.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0109.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0110.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0111.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0112.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0113.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0114.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0115.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0116.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0117.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0118.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0119.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0120.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0121.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0122.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0123.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0124.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0125.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0126.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0127.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0128.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0129.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0130.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0131.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0132.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0133.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0134.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0135.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0136.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0137.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0138.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0139.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0140.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0141.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0142.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0143.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0144.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0145.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0146.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0147.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0148.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0149.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0150.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0151.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0152.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0153.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0154.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0155.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0156.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0157.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0158.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0159.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0160.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0161.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0162.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0163.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0164.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0165.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0166.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0167.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0168.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0169.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0170.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0171.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0172.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0173.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0174.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0175.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0176.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0177.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0178.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0179.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0180.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0181.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0182.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0183.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0184.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0185.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0186.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0187.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0188.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0189.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0190.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0191.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0192.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0193.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0194.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0195.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0196.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0197.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0198.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0199.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0200.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0201.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0202.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0203.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0204.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0205.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0206.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0207.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0208.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0209.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0210.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0211.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0212.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0213.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0214.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0215.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0216.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0217.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0218.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0219.jpg,syn_gn,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gn_0220.jpg,syn_gn,no,,2,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_gunkan_nori_01.jpg,other,no,,1,D,"no topping, label consistent in the inspected sample",keep after a full visual pass
+train,syn_hn_0001.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0002.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0003.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0004.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0005.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0006.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0007.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0008.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0009.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0010.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0011.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0012.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0013.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0014.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0015.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0016.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0017.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0018.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0019.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0020.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0021.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0022.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0023.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0024.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0025.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0026.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0027.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0028.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0029.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0030.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0031.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0032.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0033.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0034.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0035.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0036.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0037.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0038.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0039.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0040.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0041.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0042.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0043.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0044.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0045.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0046.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0047.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0048.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0049.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0050.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0051.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0052.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0053.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0054.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0055.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0056.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0057.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0058.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0059.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0060.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0061.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0062.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0063.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0064.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0065.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0066.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0067.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0068.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0069.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0070.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0071.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0072.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0073.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0074.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0075.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0076.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0077.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0078.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0079.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0080.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0081.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0082.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0083.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0084.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0085.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0086.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0087.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0088.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0089.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0090.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0091.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0092.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0093.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0094.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0095.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0096.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0097.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0098.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0099.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0100.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0101.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0102.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0103.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0104.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0105.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0106.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0107.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0108.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0109.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0110.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0111.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0112.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0113.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0114.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0115.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0116.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0117.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0118.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0119.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0120.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0121.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0122.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0123.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0124.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0125.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0126.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0127.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0128.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0129.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0130.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0131.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0132.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0133.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0134.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0135.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0136.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0137.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0138.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0139.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0140.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0141.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0142.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0143.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0144.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0145.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0146.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0147.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0148.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0149.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0150.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0151.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0152.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0153.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0154.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0155.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0156.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0157.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0158.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0159.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0160.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0161.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0162.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0163.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0164.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0165.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0166.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0167.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0168.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0169.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0170.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0171.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0172.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0173.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0174.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0175.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0176.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0177.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0178.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0179.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0180.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0181.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0182.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0183.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0184.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0185.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0186.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0187.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0188.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0189.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0190.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0191.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0192.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0193.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0194.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0195.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0196.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0197.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0198.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0199.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0200.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0201.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0202.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0203.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0204.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0205.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0206.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0207.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0208.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0209.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+train,syn_hn_0210.jpg,syn_hn,no,,0,G*,synthetic topped gunkan with an empty label; positive under the new definition,decision needed: annotate or drop from training
+valid,private__WIN_20260701_13_58_36_Pro_0000_jpg.rf.1065af25acaa4d1af5aa43eea980c4a6.jpg,private,no,0,1,I,strong motion blur,manual review
+valid,private__WIN_20260701_13_58_36_Pro_0000_jpg.rf.a5a643e499d3aa3582cead1b225f2a0a.jpg,private,no,0,1,I,strong motion blur,manual review
+valid,private__WIN_20260701_13_58_36_Pro_0000_jpg.rf.b83b888fa15018ffd33151d7ed81f3b9.jpg,private,no,0,1,I,strong motion blur,manual review
+valid,private__WIN_20260701_13_58_36_Pro_0001_jpg.rf.875bc879a1103c92bbd1ccc2a49a3668.jpg,private,no,1,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0002_jpg.rf.21ad527768c914e03b9fa30d41d0bb0a.jpg,private,no,2,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0002_jpg.rf.9a70f883873949d86e90d41c8a970e96.jpg,private,no,2,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0002_jpg.rf.f16b5605510440d985f3983ea59adbbc.jpg,private,no,2,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0003_jpg.rf.572cf633e4145e77cfaac1689127e2db.jpg,private,no,3,1,I,strong motion blur,manual review
+valid,private__WIN_20260701_13_58_36_Pro_0003_jpg.rf.704983d0b4262d8de0d5aa90731594e2.jpg,private,no,3,1,I,strong motion blur,manual review
+valid,private__WIN_20260701_13_58_36_Pro_0003_jpg.rf.81a25d2c91a6364b1f30654a74e98177.jpg,private,no,3,1,I,strong motion blur,manual review
+valid,private__WIN_20260701_13_58_36_Pro_0004_jpg.rf.5b87dcc7766006f65d44d1ae4949f384.jpg,private,no,4,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0004_jpg.rf.98d818dd4ad6fd768c81769e48383cce.jpg,private,no,4,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0004_jpg.rf.f1fd3452f59c329bf3ce817a7b1828f0.jpg,private,no,4,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0005_jpg.rf.1ff6095e55a8974b92da1a396461143d.jpg,private,no,5,1,I,strong motion blur,manual review
+valid,private__WIN_20260701_13_58_36_Pro_0005_jpg.rf.431467b2291168ee4937f657da56abf9.jpg,private,no,5,1,I,strong motion blur,manual review
+valid,private__WIN_20260701_13_58_36_Pro_0005_jpg.rf.e1473146d766fff3be28b65b148008d4.jpg,private,no,5,1,I,strong motion blur,manual review
+valid,private__WIN_20260701_13_58_36_Pro_0006_jpg.rf.f4ecfab95c4b07b493cd8c36114cdb87.jpg,private,no,6,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0007_jpg.rf.e7b6cc34e3d70c9e0a33efe57aef60b4.jpg,private,no,7,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0008_jpg.rf.08638e67eca91778e4efe583f735ef32.jpg,private,no,8,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0008_jpg.rf.1ebe6a806415c4b0024582bf11ec04b4.jpg,private,no,8,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0008_jpg.rf.b4e091fdfb708423dd1857bb09fe84f8.jpg,private,no,8,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0009_jpg.rf.0a2798f8adff98439dda6a2dd29abaf1.jpg,private,no,9,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0009_jpg.rf.87a2048665e071db97c9f729ada01419.jpg,private,no,9,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0009_jpg.rf.8c422652621825a0dcaac098bf1d153b.jpg,private,no,9,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0010_jpg.rf.3e9a9c2c2356fb50928679fa62fc7376.jpg,private,no,10,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0011_jpg.rf.8103fe125edc2962ce665160b5a66226.jpg,private,no,11,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0012_jpg.rf.b4011793f73d98b82c3552de18d72374.jpg,private,no,12,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0013_jpg.rf.3427d4e5122c68833141146382235d88.jpg,private,no,13,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0013_jpg.rf.856027c8f9a0df2ea43ba8e96989604c.jpg,private,no,13,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0013_jpg.rf.d6195fafe99e595f520c597aac4a5397.jpg,private,no,13,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0014_jpg.rf.602a6a7c1ad128f5bf92bb1b14ceb731.jpg,private,no,14,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0015_jpg.rf.0e41edc97c34feec4c1c724a494e0481.jpg,private,no,15,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0015_jpg.rf.1f760bb920ddec68907df40812632c67.jpg,private,no,15,1,A,"creamy topping, label consistent",keep
+valid,private__WIN_20260701_13_58_36_Pro_0015_jpg.rf.dff4307df983a53595bce12f00a2208b.jpg,private,no,15,1,A,"creamy topping, label consistent",keep

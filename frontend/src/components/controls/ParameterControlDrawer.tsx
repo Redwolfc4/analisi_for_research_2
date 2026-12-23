@@ -18,23 +18,23 @@ export const ParameterControlDrawer: React.FC<ParameterControlDrawerProps> = ({
         <div className="flex items-center gap-2">
           <Sliders className="w-4 h-4 text-[#E15B46] dark:text-sky-400" />
           <h4 className="text-xs font-semibold text-slate-800 dark:text-slate-200 tracking-wide uppercase">
-            Parameter Inferensi & Ambang Batas
+            Inference parameters
           </h4>
         </div>
-        <span className="text-[11px] font-mono text-slate-400">FastAPI Pipeline</span>
+        <span className="text-[11px] font-mono text-slate-400">FastAPI</span>
       </div>
 
       <div className="space-y-3">
         {/* Baseline Method Selection */}
         <div>
           <div className="flex justify-between items-center text-xs mb-1.5">
-            <label className="font-medium text-slate-700 dark:text-slate-300">Metode Baseline Kalori:</label>
+            <label className="font-medium text-slate-700 dark:text-slate-300">Energy estimator:</label>
             <span className="font-mono text-[#E15B46] dark:text-sky-400 font-semibold">
               {parameters.baselineMethod}
             </span>
           </div>
           <div className="grid grid-cols-3 gap-2">
-            {(["B0", "B1", "B2"] as BaselineMethod[]).map((method) => (
+            {(["B1", "B2"] as BaselineMethod[]).map((method) => (
               <button
                 key={method}
                 type="button"
@@ -51,9 +51,8 @@ export const ParameterControlDrawer: React.FC<ParameterControlDrawerProps> = ({
             ))}
           </div>
           <p className="text-[10px] text-slate-500 mt-1">
-            {parameters.baselineMethod === "B0" && "B0: Kalori langsung per potong (survei hidangan utuh)."}
-            {parameters.baselineMethod === "B1" && "B1: Densitas energi hidangan × berat porsi referensi."}
-            {parameters.baselineMethod === "B2" && "B2: Penjumlahan komponen resep (topping + nasi + nori)."}
+            {parameters.baselineMethod === "B1" && "B1: energy density of the class × reference weight."}
+            {parameters.baselineMethod === "B2" && "B2: sum of the recipe components (rice, topping, nori and sauce)."}
           </p>
         </div>
 
@@ -82,7 +81,7 @@ export const ParameterControlDrawer: React.FC<ParameterControlDrawerProps> = ({
         {/* IoU NMS Threshold */}
         <div>
           <div className="flex justify-between items-center text-xs mb-1">
-            <span className="text-slate-700 dark:text-slate-300">IoU NMS Threshold:</span>
+            <span className="text-slate-700 dark:text-slate-300">NMS IoU threshold:</span>
             <span className="font-mono text-sky-600 dark:text-sky-400">
               {parameters.iouThresh.toFixed(2)}
             </span>
@@ -101,30 +100,6 @@ export const ParameterControlDrawer: React.FC<ParameterControlDrawerProps> = ({
           />
         </div>
 
-        {/* Containment Threshold */}
-        <div>
-          <div className="flex justify-between items-center text-xs mb-1">
-            <span className="text-slate-700 dark:text-slate-300">Gunkan Containment Threshold:</span>
-            <span className="font-mono text-emerald-600 dark:text-emerald-400">
-              {parameters.containmentThresh.toFixed(2)}
-            </span>
-          </div>
-          <input
-            type="range"
-            min={PARAMETER_BOUNDS.containmentThresh.min}
-            max={PARAMETER_BOUNDS.containmentThresh.max}
-            step={PARAMETER_BOUNDS.containmentThresh.step}
-            value={parameters.containmentThresh}
-            onChange={(e) =>
-              onChange({ containmentThresh: parseFloat(e.target.value) })
-            }
-            disabled={disabled}
-            className="w-full h-1.5 bg-slate-200 dark:bg-slate-800 rounded-lg appearance-none cursor-pointer accent-emerald-500 disabled:opacity-50"
-          />
-          <p className="text-[10px] text-slate-500 mt-0.5">
-            Ambang batas heuristik penyerapan gunkan_nori ke dalam hidangan gunkan.
-          </p>
-        </div>
       </div>
     </div>
   );

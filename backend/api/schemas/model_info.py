@@ -36,30 +36,30 @@ class CanonicalClassItem(BaseModel):
 class ModelInfoResponse(BaseModel):
     """Schema for GET /api/v1/model/info."""
 
-    active_model_id: str = "E11_B_hard_negative_200"
-    model_name: str = "YOLOv8n E9-D Unified 21-Class (Phase 1 Locked)"
+    active_model_id: str = "E12_gunkan_unified"
+    model_name: str = "YOLOv8n E12 (18 classes, single gunkan class)"
     architecture: str = "YOLOv8n"
     checkpoint_path: str
     checkpoint_sha256: str = ""
-    task: str = "Unified 21-Class Sushi Object Detection"
+    task: str = "18-class sushi object detection"
     trained_epochs: int = 20
-    target_classes_count: int = 21
-    model_output_classes: int = 21
-    evaluated_classes: int = 20
-    unsupported_evaluation_classes: List[str] = ["gunkan_nori"]
-    dataset_version: str = "sushi_v7_remediated"
+    target_classes_count: int = 18
+    model_output_classes: int = 18
+    evaluated_classes: int = 18
+    unsupported_evaluation_classes: List[str] = []
+    dataset_version: str = "sushi_v11_gunkan_unified"
     evaluation_split: str = "test_internal"
     evaluation_status: str = "VERIFIED"
     canonical_classes: List[str]
     performance_metrics: Dict[str, float] = Field(default_factory=dict)
-    supported_baselines: List[str] = ["B0", "B1", "B2"]
+    supported_baselines: List[str] = ["B1", "B2"]
     nutrition_standards: List[str] = [
-        "USDA FoodData Central (FDC SR Legacy)",
-        "MEXT Japan Standard Tables of Food Composition",
+        "Fukagawa et al., Am. J. Clin. Nutr. 115(3), 619-624, 2022 (USDA FoodData Central)",
+        "Watanabe and Kawai, Food Chemistry 238, 16-21, 2018 (Standard Tables of Food Composition in Japan)",
     ]
     known_scientific_limitations: List[str] = Field(default_factory=list)
     scientific_notice: str = (
-        "Nutritional values are calculated using verified recipe deconstruction models "
-        "benchmarked against USDA FoodData Central and MEXT Japan standards."
+        "Energy is a recipe-based estimate from reference masses, not a measurement. "
+        "Gunkan energy covers the rice and nori base only; the topping is not included."
     )
 
