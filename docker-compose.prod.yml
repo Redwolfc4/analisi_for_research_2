@@ -8,6 +8,7 @@ services:
       SUSHI_PORT: 8008
       SUSHI_ACTIVE_MODEL_ID: E14_piece_labels
       SUSHI_MODEL_PATH: backend/runs/sushi/E14_piece_labels/weights/best.pt
+      SUSHI_SCHEMA_PATH: backend/data/schemas/recipe_energy_reference_v5.csv
     expose: ["8008"]
     restart: unless-stopped
     mem_limit: 2g
