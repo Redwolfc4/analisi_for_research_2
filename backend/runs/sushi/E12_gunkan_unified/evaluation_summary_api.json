@@ -1,0 +1,11 @@
+{
+ "source": "backend/reports/gunkan_nori_audit_20261223/evaluation/E12_seed42.json",
+ "test_internal_v7_metrics": {
+  "E12_gunkan_unified": {
+   "map50": 0.9583,
+   "map50_95": 0.7541,
+   "precision": 0.859,
+   "recall": 0.9391
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "source": "backend/reports/e14_piece_labels/evaluation/new/E14_seed42.json",
+ "test_internal_v7_metrics": {
+  "E14_piece_labels": {
+   "map50": 0.9557,
+   "map50_95": 0.6539,
+   "precision": 0.8834,
+   "recall": 0.9134
+  }
+ }
+}
