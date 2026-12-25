@@ -32,9 +32,19 @@ jobs:
           USER: ${{ secrets.INSTABOX_USER }}
           PROD_ENV: ${{ secrets.PROD_ENV_FILE }}
         run: |
+          # Langkah upload ke server InstaBox:
+          # 1. Bungkus seluruh repo ke satu arsip. Folder data besar (datasets, extracted),
+          #    .git, dan .env.prod tidak ikut, supaya arsip kecil dan rahasia tidak bocor.
           tar --exclude=.git --exclude=.env.prod --exclude='frontend/node_modules' --exclude='frontend/.next' --exclude='backend/datasets' --exclude='backend/extracted' -czf /tmp/sushi-ai-deploy.tgz .
+          # 2. Kirim arsip ke /tmp di server lewat SCP. Port dan user dari secret GitHub.
+          #    accept-new menerima host key baru sekali saja (tidak memverifikasi ulang).
           scp -o StrictHostKeyChecking=accept-new -i ~/.ssh/instabox_key -P "$PORT" /tmp/sushi-ai-deploy.tgz "$USER@$HOST:/tmp/sushi-ai-deploy.tgz"
+          # 3. Kirim isi PROD_ENV_FILE lewat stdin ke $HOME/sushi-ai/.env.prod (mode 077).
+          #    Isi .env tidak pernah masuk ke perintah atau log.
           printf '%s\n' "$PROD_ENV" | ssh -o StrictHostKeyChecking=accept-new -i ~/.ssh/instabox_key -p "$PORT" "$USER@$HOST" 'DEPLOY_DIR="$HOME/sushi-ai"; mkdir -p "$DEPLOY_DIR"; umask 077; cat > "$DEPLOY_DIR/.env.prod"'
+          # 4. Di server: ekstrak arsip ke $HOME/sushi-ai, hapus arsip sementara, lalu build dan jalankan ulang
+          #    container lewat docker compose. Tidak ada pengecekan disk dan error di sini (lihat catatan
+          #    deploy gagal: image gagal diekstrak karena disk penuh, tetapi langkah ini tetap dianggap sukses).
           ssh -o StrictHostKeyChecking=accept-new -i ~/.ssh/instabox_key -p "$PORT" "$USER@$HOST" 'DEPLOY_DIR="$HOME/sushi-ai"; tar -xzf /tmp/sushi-ai-deploy.tgz -C "$DEPLOY_DIR"; rm -f /tmp/sushi-ai-deploy.tgz; cd "$DEPLOY_DIR"; docker compose -f docker-compose.prod.yml up -d --build --remove-orphans; docker compose -f docker-compose.prod.yml ps'
       - name: Verify production health
         env:
