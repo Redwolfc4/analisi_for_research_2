@@ -78,7 +78,7 @@ export const AnalysisView: React.FC<AnalysisViewProps> = ({
         title="Analysis"
         subtitle="Sushi detection and recipe energy"
         icon={Microscope}
-        badge="18 classes"
+        badge="16 classes"
         actions={
           <div className="flex items-center gap-2">
             <Button

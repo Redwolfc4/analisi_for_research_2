@@ -87,7 +87,7 @@ export default function TermsOfServicePage() {
               </div>
             </div>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-              The model knows 18 sushi classes. The camera angle, the lighting, overlapping pieces and the size of the pieces affect its confidence and accuracy. Results on photos unlike the training images may be wrong.
+              The model knows 16 sushi classes. The camera angle, the lighting, overlapping pieces and the size of the pieces affect its confidence and accuracy. Results on photos unlike the training images may be wrong.
             </p>
           </div>
 

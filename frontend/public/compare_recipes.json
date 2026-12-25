@@ -1,0 +1,340 @@
+{
+ "hokkigai_surf_clam_nigiri": {
+  "kcal": 38.04,
+  "parts": [
+   [
+    "nasi",
+    20.0,
+    130.0
+   ],
+   [
+    "Clam mixed species raw (surf clam proxy)",
+    14.0,
+    86.0
+   ]
+  ],
+  "base": false
+ },
+ "crab_meat_nigiri": {
+  "kcal": 39.76,
+  "parts": [
+   [
+    "nasi",
+    20.0,
+    130.0
+   ],
+   [
+    "Crab blue cooked moist heat",
+    13.0,
+    83.0
+   ],
+   [
+    "nori",
+    1.0,
+    297.0
+   ]
+  ],
+  "base": false
+ },
+ "plain_inari": {
+  "kcal": 79.8,
+  "parts": [
+   [
+    "nasi",
+    24.0,
+    130.0
+   ],
+   [
+    "Inari fried pouch seasoned",
+    18.0,
+    270.0
+   ]
+  ],
+  "base": false
+ },
+ "tako_octopus_nigiri": {
+  "kcal": 51.93,
+  "parts": [
+   [
+    "nasi",
+    20.0,
+    130.0
+   ],
+   [
+    "Octopus common cooked moist heat",
+    14.0,
+    164.0
+   ],
+   [
+    "nori",
+    1.0,
+    297.0
+   ]
+  ],
+  "base": false
+ },
+ "salmon_nigiri": {
+  "kcal": 55.12,
+  "parts": [
+   [
+    "nasi",
+    20.0,
+    130.0
+   ],
+   [
+    "Atlantic salmon raw",
+    14.0,
+    208.0
+   ]
+  ],
+  "base": false
+ },
+ "ebi_shrimp_nigiri": {
+  "kcal": 38.87,
+  "parts": [
+   [
+    "nasi",
+    20.0,
+    130.0
+   ],
+   [
+    "Crustaceans shrimp cooked",
+    13.0,
+    99.0
+   ]
+  ],
+  "base": false
+ },
+ "tamago_nigiri_classic": {
+  "kcal": 55.15,
+  "parts": [
+   [
+    "nasi",
+    20.0,
+    130.0
+   ],
+   [
+    "Egg omelet cooked",
+    17.0,
+    154.0
+   ],
+   [
+    "nori",
+    1.0,
+    297.0
+   ]
+  ],
+  "base": false
+ },
+ "tilapia_nigiri": {
+  "kcal": 39.44,
+  "parts": [
+   [
+    "nasi",
+    20.0,
+    130.0
+   ],
+   [
+    "Tilapia raw",
+    14.0,
+    96.0
+   ]
+  ],
+  "base": false
+ },
+ "maguro_tuna_nigiri": {
+  "kcal": 41.26,
+  "parts": [
+   [
+    "nasi",
+    20.0,
+    130.0
+   ],
+   [
+    "Tuna yellowfin fresh raw",
+    14.0,
+    109.0
+   ]
+  ],
+  "base": false
+ },
+ "aburi_salmon_nigiri": {
+  "kcal": 55.12,
+  "parts": [
+   [
+    "nasi",
+    20.0,
+    130.0
+   ],
+   [
+    "Atlantic salmon raw/seared",
+    14.0,
+    208.0
+   ]
+  ],
+  "base": false
+ },
+ "aburi_salmon_nigiri_mayo": {
+  "kcal": 82.32,
+  "parts": [
+   [
+    "nasi",
+    20.0,
+    130.0
+   ],
+   [
+    "Atlantic salmon seared",
+    14.0,
+    208.0
+   ],
+   [
+    "Mayonnaise regular",
+    4.0,
+    680.0
+   ]
+  ],
+  "base": false
+ },
+ "gunkan_nori": {
+  "kcal": 33.61,
+  "parts": [
+   [
+    "nasi",
+    19.0,
+    130.0
+   ],
+   [
+    "nori",
+    3.0,
+    297.0
+   ]
+  ],
+  "base": true
+ },
+ "kani_nigiri": {
+  "kcal": 41.32,
+  "parts": [
+   [
+    "nasi",
+    20.0,
+    130.0
+   ],
+   [
+    "Surimi imitation crab",
+    13.0,
+    95.0
+   ],
+   [
+    "nori",
+    1.0,
+    297.0
+   ]
+  ],
+  "base": false
+ },
+ "kani_salad_inari": {
+  "kcal": 109.2,
+  "parts": [
+   [
+    "nasi",
+    24.0,
+    130.0
+   ],
+   [
+    "Inari fried pouch 16g + surimi 8g",
+    24.0,
+    211.67
+   ],
+   [
+    "Mayonnaise regular",
+    4.0,
+    680.0
+   ]
+  ],
+  "base": false
+ },
+ "kappa_maki": {
+  "kcal": 19.32,
+  "parts": [
+   [
+    "nasi",
+    12.0,
+    130.0
+   ],
+   [
+    "Cucumber with peel raw",
+    5.0,
+    15.0
+   ],
+   [
+    "nori",
+    1.0,
+    297.0
+   ]
+  ],
+  "base": false
+ },
+ "tamago_kani_uramaki": {
+  "kcal": 40.36,
+  "parts": [
+   [
+    "nasi",
+    18.0,
+    130.0
+   ],
+   [
+    "Tamago 6g + surimi 5g",
+    11.0,
+    127.18
+   ],
+   [
+    "nori",
+    1.0,
+    297.0
+   ]
+  ],
+  "base": false
+ },
+ "tamago_maki": {
+  "kcal": 27.81,
+  "parts": [
+   [
+    "nasi",
+    12.0,
+    130.0
+   ],
+   [
+    "Egg omelet cooked",
+    6.0,
+    154.0
+   ],
+   [
+    "nori",
+    1.0,
+    297.0
+   ]
+  ],
+  "base": false
+ },
+ "tamago_nigiri": {
+  "kcal": 55.15,
+  "parts": [
+   [
+    "nasi",
+    20.0,
+    130.0
+   ],
+   [
+    "Egg omelet cooked",
+    17.0,
+    154.0
+   ],
+   [
+    "nori",
+    1.0,
+    297.0
+   ]
+  ],
+  "base": false
+ }
+}

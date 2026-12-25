@@ -36,12 +36,12 @@ class CanonicalClassItem(BaseModel):
 class ModelInfoResponse(BaseModel):
     """Schema for GET /api/v1/model/info."""
 
-    active_model_id: str = "E12_gunkan_unified"
-    model_name: str = "YOLOv8n E12 (18 classes, single gunkan class)"
+    active_model_id: str = "E14_piece_labels"
+    model_name: str = "YOLOv8n E14 (16 classes, one box per piece)"
     architecture: str = "YOLOv8n"
     checkpoint_path: str
     checkpoint_sha256: str = ""
-    task: str = "18-class sushi object detection"
+    task: str = "16-class sushi object detection"
     trained_epochs: int = 20
     target_classes_count: int = 18
     model_output_classes: int = 18

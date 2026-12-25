@@ -27,7 +27,7 @@ test("[REAL] 19-20 the four export files match the manifest checksums and the pl
   expect(calculateSha256(json)).toBe(manifest.checksums.json_export_sha256);
   expect(calculateSha256(csv)).toBe(manifest.checksums.csv_export_sha256);
   expect(calculateSha256(png)).toBe(manifest.checksums.annotated_png_sha256);
-  expect(manifest.scientific_metadata.model_id).toBe("E12_gunkan_unified");
+  expect(manifest.scientific_metadata.model_id).toBe("E14_piece_labels");
   expect(manifest.scientific_metadata.provenance_schema).toContain("recipe_energy_reference_v5.csv");
 
   const lines = csv.toString("utf-8").trim().split("\n");

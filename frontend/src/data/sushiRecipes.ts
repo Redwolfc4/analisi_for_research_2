@@ -24,23 +24,6 @@ export const SUSHI_RECIPES: RecipeRow[] = [
     "energyScope": "COMPLETE_RECIPE"
   },
   {
-    "classId": 2,
-    "canonicalClass": "crab_meat_nigiri",
-    "category": "Nigiri",
-    "shariWeightG": 20.0,
-    "toppingName": "Crab blue cooked moist heat",
-    "toppingWeightG": 13.0,
-    "noriWeightG": 1.0,
-    "totalWeightG": 34.0,
-    "b2Kcal": 39.76,
-    "b1DensityKcal100g": 116.941,
-    "refIdShari": "FDC 168930",
-    "refIdTopping": "FDC 174205",
-    "refIdNori": "MEXT 09004",
-    "refIdSauce": "none",
-    "energyScope": "COMPLETE_RECIPE"
-  },
-  {
     "classId": 3,
     "canonicalClass": "plain_inari",
     "category": "Inari",
@@ -105,23 +88,6 @@ export const SUSHI_RECIPES: RecipeRow[] = [
     "refIdShari": "FDC 168930",
     "refIdTopping": "FDC 175180",
     "refIdNori": "none",
-    "refIdSauce": "none",
-    "energyScope": "COMPLETE_RECIPE"
-  },
-  {
-    "classId": 7,
-    "canonicalClass": "tamago_nigiri_classic",
-    "category": "Nigiri",
-    "shariWeightG": 20.0,
-    "toppingName": "Egg omelet cooked",
-    "toppingWeightG": 17.0,
-    "noriWeightG": 1.0,
-    "totalWeightG": 38.0,
-    "b2Kcal": 55.15,
-    "b1DensityKcal100g": 145.132,
-    "refIdShari": "FDC 168930",
-    "refIdTopping": "FDC 172185",
-    "refIdNori": "MEXT 09004",
     "refIdSauce": "none",
     "energyScope": "COMPLETE_RECIPE"
   },

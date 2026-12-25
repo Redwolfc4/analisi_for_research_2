@@ -24,16 +24,18 @@ Validasi E12: F1 95,30 ± 0,66, mAP50 97,60 ± 0,23.
 
 ## Tingkat catatan, confidence 0,30, satu gambar per foto sumber
 
+Energi potong yang terpotong tepi foto dihitung sesuai bagian yang terlihat (diperbarui 24 Desember 2026).
+
 | Model | Semua kelas tepat (%) | MAE energi (kcal) | MAPE (%) | Tepat, privat (%) | Tepat, publik (%) |
 |---|---|---|---|---|---|
-| E12 seed 42 | 61,21 | 24,45 | 18,72 | 24,59 | 75,82 |
-| E12 seed 123 | 63,08 | 21,34 | 18,84 | 34,43 | 74,51 |
-| E12 seed 2026 | 62,15 | 22,88 | 17,98 | 39,34 | 71,24 |
-| E11-B, jarak 30 (v10), seed 42 | 68,69 | 20,87 | 17,84 | 54,10 | 74,51 |
-| E11-B, jarak 30 (v10), seed 123 | 62,15 | 20,48 | 16,01 | 27,87 | 75,82 |
-| E11-B, jarak 30 (v10), seed 2026 | 69,16 | 18,64 | 15,25 | 55,74 | 74,51 |
-| E11-B asli (v9) | 67,76 | 17,89 | 14,62 | 54,10 | 73,20 |
-| E11-control (v8) | 69,16 | 16,39 | 14,48 | 54,10 | 75,16 |
+| E12 seed 42 | 61,21 | 22,62 | 16,66 | 24,59 | 75,82 |
+| E12 seed 123 | 63,08 | 19,85 | 16,86 | 34,43 | 74,51 |
+| E12 seed 2026 | 62,15 | 21,86 | 16,94 | 39,34 | 71,24 |
+| E11-B, jarak 30 (v10), seed 42 | 68,69 | 19,43 | 16,15 | 54,10 | 74,51 |
+| E11-B, jarak 30 (v10), seed 123 | 62,15 | 19,57 | 14,52 | 27,87 | 75,82 |
+| E11-B, jarak 30 (v10), seed 2026 | 69,16 | 17,28 | 13,45 | 55,74 | 74,51 |
+| E11-B asli (v9) | 67,76 | 17,04 | 13,27 | 54,10 | 73,20 |
+| E11-control (v8) | 69,16 | 15,04 | 12,82 | 54,10 | 75,16 |
 
 **Yang menurunkan hasil**
 - Seed 42 membaca satu nigiri salmon bakar mayo sebagai `kani_salad_inari` 31 kali; seed 123 tiga kali dan seed 2026 tujuh kali.

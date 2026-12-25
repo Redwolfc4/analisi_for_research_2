@@ -83,7 +83,7 @@ def photo():
         for x, t, ha in ((0.09, d["cls"]+("*" if d["cls"] == "gunkan_nori" else ""), "left"), (0.66, f"{d['conf']:.2f}", "right"), (0.83, f"{d['kcal']:.2f}", "right"), (1, f"{d['iou']:.2f}" if d["tp"] else "–", "right")): p.text(x, y, t, fontsize=7.5, ha=ha, va="center")
         y -= 0.066
     p.plot([0, 1], [y+0.03]*2, color="black", lw=0.8); y -= 0.01
-    p.text(0.09, y, f"Total: {S['total_pieces_detected']} pieces, {len({d['cls'] for d in dets})} classes, {S['total_estimated_weight_g']:.0f} g", fontsize=7.5, fontweight="bold", va="center"); p.text(0.83, y, f"{S['total_estimated_kcal']:.2f}", fontsize=7.5, fontweight="bold", ha="right", va="center")
+    p.text(0.09, y, f"Total: {S['total_pieces_detected']} pieces, {len({d['cls'] for d in dets})} classes, {S['total_estimated_weight_g']:.1f} g", fontsize=7.5, fontweight="bold", va="center"); p.text(0.83, y, f"{S['total_estimated_kcal']:.2f}", fontsize=7.5, fontweight="bold", ha="right", va="center")
     y -= 0.07; p.add_patch(Rectangle((0, y-0.018), 0.07, 0.036, fill=False, ec=BLUE, lw=1.6)); p.text(0.1, y, f"Matches an annotation (IoU ≥ 0.50, same class): {good:.2f} kcal", fontsize=7, va="center")
     y -= 0.055; p.add_patch(Rectangle((0, y-0.018), 0.07, 0.036, fill=False, ec=ORANGE, lw=1.6, ls=(0, (3, 2)))); p.text(0.1, y, "No annotation: item cut by the image border", fontsize=7, va="center")
     y -= 0.055; p.text(0, y, "* Base energy of rice and nori; the topping is not included.", fontsize=7, color="#444444", va="center")

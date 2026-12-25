@@ -53,7 +53,7 @@ export default function DatasetModelPage() {
           <div className="flex items-center gap-2">
             <Cpu className="w-5 h-5 text-[#E15B46]" />
             <h3 className="text-xl font-bold text-slate-900 dark:text-white">
-              YOLOv8n detector (E12)
+              YOLOv8n detector (E14)
             </h3>
           </div>
 
@@ -94,7 +94,7 @@ export default function DatasetModelPage() {
         <section id="dataset-content" className="space-y-6 scroll-mt-24">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
-              <h3 className="text-base font-bold text-slate-900 dark:text-white">18 sushi classes</h3>
+              <h3 className="text-base font-bold text-slate-900 dark:text-white">16 sushi classes</h3>
               <p className="text-xs text-slate-500 dark:text-slate-400">
                 Train {DATASET_SPLITS.train.images} images, validation {DATASET_SPLITS.validation.images},
                 test {DATASET_SPLITS.test.images}. Each photo shows the category, not the exact class.

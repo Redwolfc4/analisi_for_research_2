@@ -39,7 +39,7 @@ export default function EvaluationPage() {
           <SectionHeading
             badge="Test results"
             title="Detection results on the test set"
-            description="Results of the active E12 detector on 484 test images with 2,092 annotated pieces. The labels put every gunkan in one class."
+            description="Results of the active E14 detector on 484 test images with 2,800 annotated pieces. Every visible piece has its own box, and every gunkan is in one class."
           />
         </div>
 
@@ -54,7 +54,7 @@ export default function EvaluationPage() {
               {EVALUATION_METRICS.overall.map50}%
             </div>
             <p className="text-xs text-emerald-600 dark:text-emerald-400 font-medium">
-              Mean over 18 classes
+              Mean over 16 classes
             </p>
           </div>
 

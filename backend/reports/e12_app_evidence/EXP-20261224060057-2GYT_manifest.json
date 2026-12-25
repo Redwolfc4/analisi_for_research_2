@@ -1,0 +1,63 @@
+{
+  "manifest_version": "1.0.0",
+  "export_id": "EXP-20261224060057-2GYT",
+  "timestamp": "2026-12-24T06:00:57.605Z",
+  "client_environment": {
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/153.0.8010.12 Safari/537.36"
+  },
+  "scientific_metadata": {
+    "study_phase": "Model output and recipe energy export",
+    "model_id": "E12_gunkan_unified",
+    "model_architecture": "YOLOv8n E12 (18 classes, one gunkan_nori class)",
+    "model_checkpoint": "backend/runs/sushi/E12_gunkan_unified/weights/best.pt",
+    "checkpoint_sha256": "523beabd791e958c5a4acb4fb5ac4d6ff16348c3dc822dacfcfbd836897b162a",
+    "baseline_engine": "B2",
+    "conf_threshold": 0.3,
+    "iou_threshold": 0.55,
+    "containment_threshold": 0.4,
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "provenance_schema": "backend/data/schemas/recipe_energy_reference_v5.csv",
+    "nutrition_provenance_summary": {
+      "shari": "USDA FDC 168930 (Cooked medium-grain white rice @ 130 kcal/100g)",
+      "nori": "MEXT Item 09004 (Roasted yaki-nori seaweed sheet @ 297 kcal/100g)",
+      "gunkan": "Base energy of rice and nori only. The topping is not included.",
+      "sauce": "USDA FDC 171009 (Regular mayonnaise @ 680 kcal/100g)",
+      "toppings": "One reference per class, listed in the topping_ref_id column of the CSV export"
+    }
+  },
+  "plate_summary": {
+    "total_pieces_detected": 8,
+    "total_estimated_weight_g": 186.46,
+    "total_estimated_kcal": 252.88,
+    "baseline_method": "B2",
+    "execution_status": "SUCCESS",
+    "estimate_type": "RECIPE_DERIVED_PROXY",
+    "empirical_validation_status": "NOT_VALIDATED_AGAINST_PHYSICAL_GROUND_TRUTH",
+    "has_unverified_assumptions": true,
+    "has_missing_references": false,
+    "ground_truth_status": "proxy_baseline_heuristic_not_ground_truth"
+  },
+  "image_metadata": {
+    "filename": "golden_plate_0344.jpg",
+    "width": 640,
+    "height": 640,
+    "channels": 3,
+    "inference_time_ms": 9.8,
+    "scale_factor": 1,
+    "is_auto_adapted": false
+  },
+  "artifacts": {
+    "json_filename": "EXP-20261224060057-2GYT_inference.json",
+    "csv_filename": "EXP-20261224060057-2GYT_detections.csv",
+    "annotated_png_filename": "EXP-20261224060057-2GYT_annotated.png",
+    "input_image_filename": "golden_plate_0344.jpg"
+  },
+  "checksums": {
+    "input_image_sha256": "3752bb778bc0e5c4f609a69fc93ae3101741e3d79a3f98901e12a73b21a6fa12",
+    "json_export_sha256": "0f6d1aa3584f40f59862bbae1a0f31d577ee80dd01287213ba32da40a6730e15",
+    "csv_export_sha256": "206c305af4d504da0615f4cbb82f3e95fd019845550e4d8ca2bb7a327a2e0549",
+    "annotated_png_sha256": "19f339471dd74bb830ffe98c529c7711c24663d756d269e4cb5d0397f1a4a946"
+  },
+  "reproducibility_boundary_statement": "The checksums show whether the exported files were changed. Repeating the analysis also needs the original photo, the model weights and the recipe table."
+}

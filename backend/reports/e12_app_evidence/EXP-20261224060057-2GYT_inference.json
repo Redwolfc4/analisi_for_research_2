@@ -1,6 +1,6 @@
 {
   "schema_version": "sushi_ai_research_v1",
-  "exported_at": "2026-12-23T08:47:31.427Z",
+  "exported_at": "2026-12-24T06:00:57.605Z",
   "source_pipeline": "Sushi AI - YOLOv8n single-pass detection + recipe energy",
   "inference": {
     "status": "SUCCESS",
@@ -9,7 +9,7 @@
       "width": 640,
       "height": 640,
       "channels": 3,
-      "inference_time_ms": 138.58,
+      "inference_time_ms": 9.8,
       "scale_factor": 1,
       "is_auto_adapted": false
     },
@@ -30,8 +30,8 @@
     },
     "summary": {
       "total_pieces_detected": 8,
-      "total_estimated_weight_g": 188,
-      "total_estimated_kcal": 255.23,
+      "total_estimated_weight_g": 186.46,
+      "total_estimated_kcal": 252.88,
       "baseline_method": "B2",
       "execution_status": "SUCCESS",
       "estimate_type": "RECIPE_DERIVED_PROXY",
@@ -44,9 +44,9 @@
       "b0_direct_total_kcal": null,
       "b0_coverage_pieces": "0/8",
       "b0_status": "INCOMPLETE_PLATE_COVERAGE",
-      "b1_composite_total_kcal": 255.23,
+      "b1_composite_total_kcal": 252.88,
       "b1_status": "DERIVED_FROM_B2",
-      "b2_deconstructed_total_kcal": 255.23,
+      "b2_deconstructed_total_kcal": 252.88,
       "b2_status": "RECIPE_DERIVED_PROXY"
     },
     "category_summary": [
@@ -55,9 +55,9 @@
         "class_id": 13,
         "quantity": 3,
         "unit_weight_g": 22,
-        "total_weight_g": 66,
+        "total_weight_g": 64.46,
         "unit_kcal": 33.61,
-        "total_kcal": 100.83,
+        "total_kcal": 98.48,
         "avg_confidence": 0.745,
         "energy_scope": "BASE_WITHOUT_TOPPING"
       },
@@ -108,6 +108,7 @@
           179.1
         ],
         "estimated_quantity": 1,
+        "visible_portion": 1,
         "reference_weight_g": 22,
         "actual_weight_g": null,
         "estimated_kcal": 33.61,
@@ -150,6 +151,7 @@
           515.38
         ],
         "estimated_quantity": 1,
+        "visible_portion": 1,
         "reference_weight_g": 22,
         "actual_weight_g": null,
         "estimated_kcal": 33.61,
@@ -192,6 +194,7 @@
           362.51
         ],
         "estimated_quantity": 1,
+        "visible_portion": 1,
         "reference_weight_g": 18,
         "actual_weight_g": null,
         "estimated_kcal": 19.32,
@@ -234,6 +237,7 @@
           403.68
         ],
         "estimated_quantity": 1,
+        "visible_portion": 1,
         "reference_weight_g": 18,
         "actual_weight_g": null,
         "estimated_kcal": 19.32,
@@ -276,6 +280,7 @@
           334.99
         ],
         "estimated_quantity": 1,
+        "visible_portion": 1,
         "reference_weight_g": 18,
         "actual_weight_g": null,
         "estimated_kcal": 19.32,
@@ -318,6 +323,7 @@
           254.86
         ],
         "estimated_quantity": 1,
+        "visible_portion": 1,
         "reference_weight_g": 34,
         "actual_weight_g": null,
         "estimated_kcal": 41.32,
@@ -360,6 +366,7 @@
           550.24
         ],
         "estimated_quantity": 1,
+        "visible_portion": 1,
         "reference_weight_g": 34,
         "actual_weight_g": null,
         "estimated_kcal": 55.12,
@@ -402,15 +409,16 @@
           78.88
         ],
         "estimated_quantity": 1,
-        "reference_weight_g": 22,
+        "visible_portion": 0.93,
+        "reference_weight_g": 20.46,
         "actual_weight_g": null,
-        "estimated_kcal": 33.61,
-        "contribution_to_total_kcal": 33.61,
+        "estimated_kcal": 31.26,
+        "contribution_to_total_kcal": 31.26,
         "excluded_from_total": false,
         "suppression_reason": null,
         "components_breakdown": {
-          "shari_weight_g": 19,
-          "shari_kcal": 24.7,
+          "shari_weight_g": 17.67,
+          "shari_kcal": 22.97,
           "shari_ref_id": "USDA FDC 168930",
           "shari_energy_density_kcal_100g": 130,
           "topping_weight_g": 0,
@@ -418,8 +426,8 @@
           "topping_kcal": 0,
           "topping_ref_id": null,
           "topping_energy_density_kcal_100g": null,
-          "nori_weight_g": 3,
-          "nori_kcal": 8.91,
+          "nori_weight_g": 2.79,
+          "nori_kcal": 8.29,
           "nori_ref_id": "MEXT Item 09004 (Roasted Yaki-Nori)",
           "nori_energy_density_kcal_100g": 297,
           "sauce_weight_g": 0,
@@ -434,12 +442,13 @@
       }
     ],
     "warnings": [
-      "The energy of gunkan_nori covers the rice and nori base only. The topping is not included."
+      "The energy of gunkan_nori covers the rice and nori base only. The topping is not included.",
+      "1 piece is cut off by the image edge. The energy covers the visible portion only."
     ],
     "client_performance": {
-      "http_duration_ms": 180.8,
-      "inference_time_ms": 138.58,
-      "non_inference_request_time_approx_ms": 42.2
+      "http_duration_ms": 20.8,
+      "inference_time_ms": 9.8,
+      "non_inference_request_time_approx_ms": 11
     }
   }
 }

@@ -1,6 +1,6 @@
 {
  "tests": {
-  "total": 75,
+  "total": 81,
   "failures": 0,
   "errors": 0,
   "skipped": 0,
@@ -16,14 +16,15 @@
    "test_pipelines_dry_run": 5,
    "test_portion": 8,
    "test_quality_gate_5c1": 7,
-   "test_security_mitigations": 9
+   "test_security_mitigations": 9,
+   "test_visible_portion": 6
   },
-  "duration_s": 3.7
+  "duration_s": 3.87
  },
  "line_coverage": {
-  "statements": 1147,
-  "covered": 1024,
-  "coverage_pct": 89.3,
+  "statements": 1155,
+  "covered": 1032,
+  "coverage_pct": 89.4,
   "per_file": [
    {
     "file": "backend/api/__init__.py",
@@ -145,8 +146,8 @@
    },
    {
     "file": "backend/api/routers/inference.py",
-    "statements": 174,
-    "covered": 159,
+    "statements": 175,
+    "covered": 160,
     "coverage_pct": 91.4,
     "functions": 3,
     "max_cc": 18,
@@ -165,7 +166,7 @@
      182,
      183,
      184,
-     215
+     216
     ]
    },
    {
@@ -251,8 +252,8 @@
    },
    {
     "file": "backend/api/schemas/inference.py",
-    "statements": 114,
-    "covered": 114,
+    "statements": 115,
+    "covered": 115,
     "coverage_pct": 100.0,
     "functions": 0,
     "max_cc": 0,
@@ -278,15 +279,15 @@
    },
    {
     "file": "backend/machine_learning/calorie_service.py",
-    "statements": 165,
-    "covered": 162,
+    "statements": 171,
+    "covered": 168,
     "coverage_pct": 98.2,
     "functions": 3,
-    "max_cc": 25,
+    "max_cc": 26,
     "uncovered_lines": [
      33,
-     91,
-     139
+     96,
+     145
     ]
    },
    {
@@ -314,15 +315,15 @@
  },
  "complexity": {
   "functions": 35,
-  "mean_cc": 5.91,
-  "max_cc": 25,
+  "mean_cc": 5.94,
+  "max_cc": 26,
   "cc_over_10": 5,
   "top": [
    {
     "file": "backend/machine_learning/calorie_service.py",
     "function": "process_plate",
     "line": 45,
-    "cc": 25
+    "cc": 26
    },
    {
     "file": "backend/api/routers/inference.py",
@@ -368,5 +369,5 @@
    }
   ]
  },
- "generated_at": "2026-12-23T16:01:31"
+ "generated_at": "2026-12-24T12:54:44"
 }

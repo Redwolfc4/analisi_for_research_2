@@ -1,0 +1,297 @@
+{
+ "E12_42": {
+  "first_box": {
+   "P": 85.33,
+   "R": 69.8,
+   "F1": 76.79,
+   "mAP50": 72.58,
+   "mAP50_95": 40.74
+  },
+  "scene": {
+   "match": [
+    75,
+    1.3
+   ],
+   "none": [
+    78,
+    6.4
+   ]
+  },
+  "private_exact": 18,
+  "gunkan_first": [
+   162,
+   226
+  ],
+  "extra": {
+   "private_elsewhere": 25,
+   "private_iou.1-.5": 4,
+   "private_iou>=.5": 1,
+   "public_elsewhere": 9,
+   "public_iou.1-.5": 18
+  },
+  "private_exact_ignoring_salmon": 38,
+  "valid_conf": {
+   "0.3": [
+    16.7,
+    66.97
+   ],
+   "0.5": [
+    17.1,
+    69.18
+   ]
+  },
+  "tilapia": {
+   "valid:maguro_tuna_nigiri": 1,
+   "valid:missed": 77,
+   "valid:tilapia_nigiri": 56,
+   "test_internal:missed": 22,
+   "test_internal:tilapia_nigiri": 16
+  }
+ },
+ "E12_123": {
+  "first_box": {
+   "P": 90.93,
+   "R": 69.39,
+   "F1": 78.71,
+   "mAP50": 72.69,
+   "mAP50_95": 39.88
+  },
+  "scene": {
+   "match": [
+    75,
+    1.3
+   ],
+   "none": [
+    78,
+    3.8
+   ]
+  },
+  "private_exact": 21,
+  "gunkan_first": [
+   164,
+   226
+  ],
+  "extra": {
+   "private_elsewhere": 20,
+   "private_iou.1-.5": 5,
+   "public_iou.1-.5": 14,
+   "public_elsewhere": 8,
+   "public_iou>=.5": 2
+  },
+  "private_exact_ignoring_salmon": 36,
+  "valid_conf": {
+   "0.3": [
+    16.2,
+    66.84
+   ],
+   "0.5": [
+    16.2,
+    68.86
+   ]
+  },
+  "tilapia": {
+   "valid:missed": 78,
+   "valid:tilapia_nigiri": 56,
+   "test_internal:missed": 22,
+   "test_internal:tilapia_nigiri": 15,
+   "test_internal:kani_nigiri": 1
+  }
+ },
+ "E12_2026": {
+  "first_box": {
+   "P": 87.89,
+   "R": 68.55,
+   "F1": 77.02,
+   "mAP50": 71.62,
+   "mAP50_95": 40.03
+  },
+  "scene": {
+   "match": [
+    75,
+    1.3
+   ],
+   "none": [
+    78,
+    5.1
+   ]
+  },
+  "private_exact": 26,
+  "gunkan_first": [
+   169,
+   226
+  ],
+  "extra": {
+   "private_elsewhere": 24,
+   "private_iou>=.5": 1,
+   "private_iou.1-.5": 1,
+   "public_iou.1-.5": 15,
+   "public_elsewhere": 5
+  },
+  "private_exact_ignoring_salmon": 37,
+  "valid_conf": {
+   "0.3": [
+    18.9,
+    65.91
+   ],
+   "0.5": [
+    17.1,
+    68.87
+   ]
+  },
+  "tilapia": {
+   "valid:missed": 74,
+   "valid:gunkan_nori": 2,
+   "valid:tilapia_nigiri": 57,
+   "valid:kani_nigiri": 1,
+   "test_internal:missed": 22,
+   "test_internal:tilapia_nigiri": 16
+  }
+ },
+ "E14_42": {
+  "first_box": {
+   "P": 92.2,
+   "R": 88.4,
+   "F1": 90.26,
+   "mAP50": 95.2,
+   "mAP50_95": 67.08
+  },
+  "scene": {
+   "match": [
+    75,
+    57.3
+   ],
+   "none": [
+    78,
+    53.8
+   ]
+  },
+  "private_exact": 20,
+  "gunkan_first": [
+   209,
+   226
+  ],
+  "extra": {
+   "private_elsewhere": 29,
+   "private_iou>=.5": 4,
+   "private_iou.1-.5": 2,
+   "public_iou>=.5": 18,
+   "public_elsewhere": 30,
+   "public_iou.1-.5": 31
+  },
+  "private_exact_ignoring_salmon": 37,
+  "valid_conf": {
+   "0.3": [
+    63.1,
+    23.1
+   ],
+   "0.5": [
+    62.6,
+    24.14
+   ]
+  },
+  "tilapia": {
+   "valid:missed": 31,
+   "valid:gunkan_nori": 1,
+   "valid:tilapia_nigiri": 102,
+   "test_internal:tilapia_nigiri": 34,
+   "test_internal:missed": 4
+  }
+ },
+ "E14_123": {
+  "first_box": {
+   "P": 92.98,
+   "R": 89.05,
+   "F1": 90.97,
+   "mAP50": 95.22,
+   "mAP50_95": 67.26
+  },
+  "scene": {
+   "match": [
+    75,
+    57.3
+   ],
+   "none": [
+    78,
+    57.7
+   ]
+  },
+  "private_exact": 25,
+  "gunkan_first": [
+   213,
+   226
+  ],
+  "extra": {
+   "private_elsewhere": 28,
+   "private_iou.1-.5": 3,
+   "public_iou.1-.5": 36,
+   "public_elsewhere": 29,
+   "public_iou>=.5": 13
+  },
+  "private_exact_ignoring_salmon": 37,
+  "valid_conf": {
+   "0.3": [
+    63.1,
+    21.44
+   ],
+   "0.5": [
+    65.3,
+    20.23
+   ]
+  },
+  "tilapia": {
+   "valid:missed": 29,
+   "valid:tilapia_nigiri": 105,
+   "test_internal:tilapia_nigiri": 31,
+   "test_internal:missed": 7
+  }
+ },
+ "E14_2026": {
+  "first_box": {
+   "P": 90.28,
+   "R": 91.2,
+   "F1": 90.74,
+   "mAP50": 95.12,
+   "mAP50_95": 67.43
+  },
+  "scene": {
+   "match": [
+    75,
+    48.0
+   ],
+   "none": [
+    78,
+    60.3
+   ]
+  },
+  "private_exact": 20,
+  "gunkan_first": [
+   214,
+   226
+  ],
+  "extra": {
+   "private_elsewhere": 28,
+   "private_iou.1-.5": 3,
+   "private_iou>=.5": 4,
+   "public_iou.1-.5": 33,
+   "public_iou>=.5": 15,
+   "public_elsewhere": 34
+  },
+  "private_exact_ignoring_salmon": 35,
+  "valid_conf": {
+   "0.3": [
+    66.2,
+    22.37
+   ],
+   "0.5": [
+    67.6,
+    20.29
+   ]
+  },
+  "tilapia": {
+   "valid:missed": 31,
+   "valid:tilapia_nigiri": 103,
+   "test_internal:tilapia_nigiri": 31,
+   "test_internal:missed": 7
+  }
+ }
+}

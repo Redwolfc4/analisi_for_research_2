@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sebelum dan sekarang</title>
+<style>
+body{font:15px/1.45 system-ui,sans-serif;margin:0;padding:20px;background:#0b1120;color:#e2e8f0}
+h1{font-size:22px;margin:0 0 4px}p{margin:0 0 14px;color:#94a3b8}
+#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px;margin-top:16px}
+.card{background:#111a2e;border:1px solid #24304a;border-radius:10px;padding:12px}
+.card h2{font-size:16px;margin:0}.id{font:12px monospace;color:#94a3b8}
+canvas{width:100%;border-radius:6px;margin-top:8px;background:#000}
+.sum{font-size:18px;font-weight:600;margin-top:8px}.calc{font-size:13px;margin-top:8px}.cls{border-top:1px solid #24304a;padding:8px 0}.cls b{font-size:14px}.muted{color:#94a3b8}.tot{border-top:2px solid #475569;padding-top:8px;font-size:14px}.bad{color:#f87171}
+#how{background:#111a2e;border:1px solid #24304a;border-radius:10px;padding:10px 14px;margin-top:14px;font-size:14px}#how li{margin:3px 0}
+</style>
+<h1>Uji foto yang sama: model sebelum dan sekarang</h1>
+<p>Pilih satu foto. Kedua kartu memakai YOLOv8n. Yang berbeda hanya anotasi latihnya. Nama model dibaca langsung dari server.</p>
+<input type="file" id="file" aria-label="Foto sushi" accept="image/jpeg,image/png,image/webp">
+<div id="how"><b>Cara menghitung</b>
+<ol><li><b>Kalori 1 potong</b> = jumlah (berat bahan × kalori per 100 g ÷ 100), dari tabel resep.</li>
+<li><b>Kalori per jenis</b> = jumlah potong × kalori 1 potong. Satu kotak dihitung satu potong penuh.</li>
+<li><b>Total</b> = jumlah semua jenis.</li></ol>
+<span class="muted">Berat bahan adalah asumsi, tidak ditimbang. Potong yang terpotong tepi foto atau sudah digigit tetap dihitung 1.</span></div>
+<div id="grid"></div>
+<script>
+const recipes=fetch('compare_recipes.json').then(r=>r.json());
+const num=(v,n=2)=>v.toLocaleString('id-ID',{minimumFractionDigits:n,maximumFractionDigits:n});
+function explain(box,D,R){
+  const groups={};let total=0,ok=true;
+  D.forEach((d,i)=>(groups[d.detected_class]??=[]).push(i));
+  for(const [k,ids] of Object.entries(groups)){
+    const r=R[k],g=el('div',box,'cls'),sub=ids.reduce((s,i)=>s+D[i].estimated_kcal,0);el('b',g).textContent=`${ids.length}× ${k}`;
+    el('div',g).textContent='1 potong: '+r.parts.map(([n,w,e])=>`${n} ${num(w,0)} g × ${num(e,e%1?2:0)}/100 = ${num(w*e/100)}`).join(' + ')+` → ${num(r.kcal)} kcal`;
+    if(r.base)el('div',g,'muted').textContent='Hanya nasi dan nori. Isi atasnya tidak dihitung.';
+    el('div',g).textContent=`${ids.length} × ${num(r.kcal)} = ${num(sub)} kcal`;
+    ok&&=Math.abs(sub-ids.length*r.kcal)<=.0101*ids.length;total+=sub;
+  }
+  if(D.length)el('div',box,'tot').textContent=`Total: ${Object.values(groups).map(ids=>num(ids.reduce((s,i)=>s+D[i].estimated_kcal,0))).join(' + ')} = ${num(total)} kcal`;
+  if(!ok)el('div',box,'bad').textContent='Hitungan halaman ini tidak cocok dengan server. Periksa tabel resepnya.';
+  return total;
+}
+// Each port runs the same API with another SUSHI_ACTIVE_MODEL_ID.
+const PORTS=[8009,8008],grid=document.getElementById('grid'),cards={};
+const el=(t,p,c)=>{const e=document.createElement(t);if(c)e.className=c;p.append(e);return e};
+for(const p of PORTS){
+  const d=el('div',grid,'card'),c=cards[p]={h:el('h2',d),id:el('div',d,'id'),cv:el('canvas',d),sum:el('div',d,'sum'),calc:el('div',d,'calc')};
+  fetch(`http://localhost:${p}/api/v1/model/info`).then(r=>r.json()).then(j=>{c.h.textContent=j.architecture+(j.active_model_id.startsWith('E12')?' sebelum (anotasi lama)':' sekarang (anotasi per potong)');c.id.textContent=j.active_model_id})
+    .catch(()=>{c.h.textContent=`Port ${p} tidak menyala`});
+}
+document.getElementById('file').onchange=async ev=>{
+  const f=ev.target.files[0];if(!f)return;
+  const img=await createImageBitmap(f);
+  await Promise.all(PORTS.map(async p=>{
+    const c=cards[p];c.sum.textContent='Memproses…';c.calc.textContent='';
+    c.cv.width=img.width;c.cv.height=img.height;const g=c.cv.getContext('2d');g.drawImage(img,0,0);
+    try{
+      const b=new FormData();b.append('image',f);
+      const r=await fetch(`http://localhost:${p}/api/v1/inference/analyze`,{method:'POST',body:b});
+      if(!r.ok)throw Error('HTTP '+r.status);
+      const D=(await r.json()).detections,s=Math.max(img.width,img.height);
+      for(const [i,d] of D.entries()){
+        const [x,y,X,Y]=d.bbox,hue=d.class_id*47%360;
+        g.lineWidth=s/200;g.strokeStyle=`hsl(${hue} 90% 55%)`;g.strokeRect(x,y,X-x,Y-y);
+        g.font=`600 ${s/42}px system-ui`;const t=`#${i+1} ${d.detected_class} ${Math.round(d.detection_confidence*100)}%`,w=g.measureText(t).width,ty=Math.max(y,s/32),tx=Math.max(0,Math.min(x,img.width-w-6));
+        g.fillStyle='#000c';g.fillRect(tx,ty-s/32,w+6,s/32);g.fillStyle='#fff';g.fillText(t,tx+3,ty-s/120);
+      }
+      const kcal=explain(c.calc,D,await recipes);c.sum.textContent=`${D.length} potong · ${num(kcal)} kcal`;
+    }catch(e){c.sum.textContent='Gagal: '+e.message}
+  }));
+};
+</script>
+</html>

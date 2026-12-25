@@ -27,7 +27,7 @@ export const AiTechnologySection: React.FC = () => {
     {
       icon: Database,
       title: "Recipe lookup",
-      spec: "18 reference recipes",
+      spec: "16 reference recipes",
       desc: "Each class has one reference recipe with its component weights and energy values.",
     },
   ];

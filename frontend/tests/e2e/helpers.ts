@@ -1,8 +1,8 @@
 import { expect, type Page } from "@playwright/test";
 import { TEST_IMAGES } from "./fixtures";
 
-/** Values the active detector (E12_gunkan_unified, seed 42) returns for plate 0344 at the default thresholds. */
-export const PLATE_0344 = { pieces: 8, weight: "188.0", kcal: "255.23", kappaMaki: 3, gunkan: 3 };
+/** Values the active detector (E14_piece_labels, seed 42) returns for plate 0344 at the default thresholds. */
+export const PLATE_0344 = { pieces: 8, weight: "218.0", kcal: "330.82", kappaMaki: 3, gunkan: 2 };
 
 /** The studio opens on the dashboard tab when it has no photo; the upload field sits on the analysis tab. */
 export async function openAnalysis(page: Page) {

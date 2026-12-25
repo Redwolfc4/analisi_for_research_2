@@ -1,40 +1,40 @@
 #!/usr/bin/env python3
 """Write src/content/evaluation.ts and src/data/goldenPlateSample.ts from the stored evaluation results.
 
-Inputs: backend/reports/gunkan_nori_audit_20261223/evaluation/*.json (box metrics),
-        backend/reports/e12_system_testing/accuracy.json (timed run through the API),
-        backend/reports/e12_app_evidence/raw_api_response_0344.json (application output for photograph 0344).
+Inputs: backend/reports/e14_piece_labels/evaluation/new/*.json (box metrics),
+        backend/reports/e14_piece_labels/system_testing/accuracy.json (timed run through the API),
+        backend/reports/e14_piece_labels/app_evidence/raw_api_response_0344.json (application output for photograph 0344).
 """
 import json, statistics as st
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]; F = ROOT/"frontend/src"; B = ROOT/"backend"
-E = B/"reports/gunkan_nori_audit_20261223/evaluation"; load = lambda p: json.loads(p.read_text())
+E = B/"reports/e14_piece_labels/evaluation/new"; load = lambda p: json.loads(p.read_text())
 import csv
 NAMES = {int(r["class_id"]): r["canonical_class"] for r in csv.DictReader(open(B/"data/schemas/recipe_energy_reference_v5.csv"))}
 r2 = lambda v: round(v, 2)
-main = load(E/"E12_seed42.json"); t, v = main["box"]["test"], main["box"]["valid"]
-lat = load(B/"reports/e12_system_testing/accuracy.json")["latency_ms"]
+main = load(E/"E14_seed42.json"); t, v = main["box"]["test"], main["box"]["valid"]
+lat = load(B/"reports/e14_piece_labels/system_testing/accuracy.json")["latency_ms"]
 row = lambda name, b, ep, note: dict(experiment=name, epochs=ep, map50=r2(b["mAP50"]), precision=r2(b["P"]), recall=r2(b["R"]), f1_score=r2(b["F1"]), note=note)
-comp = [row("E11-B", load(E/"E11B_original.json")["box"]["test"], "20 + 30 + 20", "Earlier model, 21 classes, original split; gunkan predictions mapped to gunkan_nori"),
-        row("E11-B retrained, gap 30", load(E/"E11B_v10.json")["box"]["test"], "20 + 30 + 20", "Same recipe, training frames at least 30 frame numbers from any test frame"),
-        row("E12, seed 42 (active model)", t, "20 + 30 + 20", "18 classes, corrected gunkan labels, gap of 30 frame numbers")]
-seeds = [load(E/f"E12_seed{s}.json")["box"]["test"] for s in (42, 123, 2026) if (E/f"E12_seed{s}.json").exists()]
-if len(seeds) == 3:
-    comp.append(row("E12, mean of 3 seeds", {k: st.mean(s[k] for s in seeds) for k in ("mAP50", "P", "R", "F1")}, "20 + 30 + 20", f"Sample SD: mAP50 {st.stdev(s['mAP50'] for s in seeds):.2f}, F1 {st.stdev(s['F1'] for s in seeds):.2f} points"))
+seeds = lambda n: [load(E/f"{n}_seed{s}.json")["box"]["test"] for s in (42, 123, 2026)]
+def mean_row(name, n, text):
+    S = seeds(n); return row(name, {k: st.mean(s[k] for s in S) for k in ("mAP50", "P", "R", "F1")}, "20 + 30 + 20", f"{text}; sample SD: mAP50 {st.stdev(s['mAP50'] for s in S):.2f}, F1 {st.stdev(s['F1'] for s in S):.2f} points")
+comp = [mean_row("E12, mean of 3 seeds (before)", "E12", "Trained on the earlier labels, where touching pieces often shared one box"),
+        mean_row("E14, mean of 3 seeds (now)", "E14", "Same model and recipe, trained with one box per visible piece"),
+        row("E14, seed 42 (active model)", t, "20 + 30 + 20", "16 classes; all rows are scored on the new labels of the same test images")]
 data = dict(
     overall=dict(map50=r2(t["mAP50"]), map50_95=r2(t["mAP50_95"]), precision=r2(t["P"]), recall=r2(t["R"]), f1_score=r2(t["F1"]), val_map50=r2(v["mAP50"]),
-                 warm_gpu_latency_ms=lat["model_inference_warm"]["median"], e2e_http_latency_ms=lat["http_roundtrip_warm"]["median"], test_images_count=484, test_instances_count=2092),
+                 warm_gpu_latency_ms=lat["model_inference_warm"]["median"], e2e_http_latency_ms=lat["http_roundtrip_warm"]["median"], test_images_count=484, test_instances_count=2800),
     experimentComparison=comp,
     perClassPerformance=sorted((dict(name=NAMES[int(c)], precision=r2(p["P"]), recall=r2(p["R"]), map50=r2(p["AP50"])) for c, p in t["per_class"].items()), key=lambda x: -x["map50"]),
     evaluationPlots=[
-        dict(title="Precision-recall and F1 curves", src="/evaluation/curves_test.png", alt="Precision-recall and F1-confidence curves of E12 on the test set", caption="Mean over 18 classes on the 484 test images. The F1 curve shows how the confidence threshold trades missed pieces for false ones."),
-        dict(title="Confusion matrix", src="/evaluation/confusion_matrix_test.png", alt="Normalized confusion matrix of E12 on the test set", caption="Each column shows what the annotated pieces of one class were detected as. The torched salmon classes are confused most often."),
-        dict(title="Results per gunkan topping", src="/evaluation/topping_recall.png", alt="Recall of gunkan_nori per topping", caption="Share of gunkan found per topping, on the internal test set and on real photographs from other places."),
+        dict(title="Precision-recall and F1 curves", src="/evaluation/curves_test.png", alt="Precision-recall and F1-confidence curves of E14 on the test set", caption="Mean over 16 classes on the 484 test images. The F1 curve shows how the confidence threshold trades missed pieces for false ones."),
+        dict(title="Confusion matrix", src="/evaluation/confusion_matrix_test.png", alt="Normalized confusion matrix of E14 on the test set", caption="Each column shows what the annotated pieces of one class were detected as."),
+        dict(title="Results per gunkan topping", src="/evaluation/topping_recall.png", alt="Recall of gunkan_nori per topping", caption="Share of gunkan found per topping, on the internal test set and on photographs from other places."),
     ])
 (F/"content/evaluation.ts").write_text("// Generated by scripts/generate_evaluation_data.py from the stored evaluation results. Do not edit by hand.\nexport const EVALUATION_METRICS = "+json.dumps(data, indent=2)+";\n")
 
-api = load(B/"reports/e12_app_evidence/raw_api_response_0344.json"); W, H = api["image_metadata"]["width"], api["image_metadata"]["height"]
+api = load(B/"reports/e14_piece_labels/app_evidence/raw_api_response_0344.json"); W, H = api["image_metadata"]["width"], api["image_metadata"]["height"]
 dets = []
 for d in api["detections"]:
     x0, y0, x1, y1 = d["bbox"]; c = d["components_breakdown"]; p = lambda a, n: round(100*a/n, 1)
@@ -42,7 +42,7 @@ for d in api["detections"]:
                      weightG=d["reference_weight_g"], kcal=d["estimated_kcal"], shariG=c["shari_weight_g"], toppingG=c["topping_weight_g"], toppingName=c["topping_name"], noriG=c["nori_weight_g"], fdcId=c["topping_ref_id"] or ""))
 s = api["summary"]
 meta = dict(plateId="#0344", filename="private__WIN_20260701_13_58_36_Pro_0344_jpg.rf.08ad30a796eee349efa1308af0a97cae.jpg", totalPieces=s["total_pieces_detected"], referenceWeightG=s["total_estimated_weight_g"], estimatedKcalB2=s["total_estimated_kcal"], sampleImageUrl="/images/hero/hero-sushi-plate.jpg")
-(F/"data/goldenPlateSample.ts").write_text("// Generated by scripts/generate_evaluation_data.py: output of the application (E12, confidence 0.30) for test photograph 0344.\n"
+(F/"data/goldenPlateSample.ts").write_text("// Generated by scripts/generate_evaluation_data.py: output of the application (E14, confidence 0.30) for test photograph 0344.\n"
     'import { GoldenPlateDetection, GoldenPlateMetadata } from "@/types";\n\nexport type { GoldenPlateDetection, GoldenPlateMetadata };\n\n'
     "export const GOLDEN_PLATE_METADATA = "+json.dumps(meta, indent=2)+" as const;\n\nexport const GOLDEN_PLATE_DETECTIONS: GoldenPlateDetection[] = "+json.dumps(dets, indent=2)+";\n")
 print(data["overall"], comp, meta)

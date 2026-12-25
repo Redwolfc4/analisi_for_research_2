@@ -73775,15 +73775,15 @@
    "exact_total": 66.11570247933884,
    "exact_class": 59.50413223140496,
    "count_mae": 0.42768595041322316,
-   "kcal_mae": 25.176219008264464,
-   "mape": 19.494960747017448,
+   "kcal_mae": 23.591280991735537,
+   "mape": 17.31780611651542,
    "median_ape": 0.0,
-   "within_5": 61.570247933884296,
-   "within_10": 65.9090909090909,
-   "within_20": 76.03305785123968,
-   "total_gt_kcal": 87091.8,
-   "total_pred_kcal": 92298.19,
-   "total_diff_pct": 5.9780484500262965,
+   "within_5": 60.743801652892564,
+   "within_10": 67.76859504132231,
+   "within_20": 78.30578512396694,
+   "total_gt_kcal": 86227.69,
+   "total_pred_kcal": 90654.11,
+   "total_diff_pct": 5.133409001215261,
    "tp": 1934,
    "sub": 61,
    "extra": 158,
@@ -73791,9 +73791,11 @@
    "piece_precision": 89.82814677194612,
    "piece_recall": 92.44741873804972,
    "class_accuracy": 96.94235588972431,
-   "dk_extra": 8338.23,
-   "dk_miss": -4585.8,
-   "dk_sub": 1453.9600000000003
+   "dk_extra": 7478.58,
+   "dk_miss": -4418.13,
+   "dk_sub": 1453.9600000000003,
+   "dk_sub_abs": 1893.1200000000003,
+   "dk_portion": -87.99000000000002
   },
   "one_per_source": {
    "images": 214,
@@ -73802,15 +73804,15 @@
    "exact_total": 68.69158878504673,
    "exact_class": 61.21495327102804,
    "count_mae": 0.4158878504672897,
-   "kcal_mae": 24.452897196261684,
-   "mape": 18.722552546660538,
+   "kcal_mae": 22.623551401869157,
+   "mape": 16.664186349533587,
    "median_ape": 0.0,
    "within_5": 63.08411214953271,
-   "within_10": 68.22429906542057,
-   "within_20": 77.57009345794393,
-   "total_gt_kcal": 37675.83,
-   "total_pred_kcal": 40557.75,
-   "total_diff_pct": 7.649254177014808,
+   "within_10": 71.02803738317758,
+   "within_20": 79.90654205607477,
+   "total_gt_kcal": 37362.29,
+   "total_pred_kcal": 39837.729999999996,
+   "total_diff_pct": 6.625503950641121,
    "tp": 836,
    "sub": 30,
    "extra": 73,
@@ -73818,9 +73820,11 @@
    "piece_precision": 89.03088391906283,
    "piece_recall": 92.6829268292683,
    "class_accuracy": 96.53579676674364,
-   "dk_extra": 3735.86,
-   "dk_miss": -1579.72,
-   "dk_sub": 725.7800000000002
+   "dk_extra": 3311.44,
+   "dk_miss": -1516.6,
+   "dk_sub": 725.7800000000002,
+   "dk_sub_abs": 855.7000000000002,
+   "dk_portion": -45.18000000000001
   },
   "public": {
    "images": 153,
@@ -73829,15 +73833,15 @@
    "exact_total": 78.43137254901961,
    "exact_class": 75.81699346405229,
    "count_mae": 0.24183006535947713,
-   "kcal_mae": 12.481568627450983,
-   "mape": 17.46159640521652,
+   "kcal_mae": 10.785751633986928,
+   "mape": 14.778185493697206,
    "median_ape": 0.0,
    "within_5": 75.81699346405229,
-   "within_10": 76.47058823529412,
-   "within_20": 78.43137254901961,
-   "total_gt_kcal": 13963.99,
-   "total_pred_kcal": 15087.09,
-   "total_diff_pct": 8.04283016530376,
+   "within_10": 77.77777777777777,
+   "within_20": 81.04575163398692,
+   "total_gt_kcal": 13808.789999999999,
+   "total_pred_kcal": 14574.369999999999,
+   "total_diff_pct": 5.544149777062302,
    "tp": 288,
    "sub": 2,
    "extra": 31,
@@ -73845,9 +73849,11 @@
    "piece_precision": 89.7196261682243,
    "piece_recall": 96.0,
    "class_accuracy": 99.3103448275862,
-   "dk_extra": 1572.62,
-   "dk_miss": -449.52,
-   "dk_sub": 0.0
+   "dk_extra": 1226.04,
+   "dk_miss": -429.69,
+   "dk_sub": 0.0,
+   "dk_sub_abs": 32.5,
+   "dk_portion": -30.770000000000007
   },
   "private": {
    "images": 61,
@@ -73856,15 +73862,15 @@
    "exact_total": 44.26229508196721,
    "exact_class": 24.59016393442623,
    "count_mae": 0.8524590163934426,
-   "kcal_mae": 54.47934426229507,
-   "mape": 21.885278606347992,
-   "median_ape": 10.50722447252282,
+   "kcal_mae": 52.31508196721311,
+   "mape": 21.394647512533023,
+   "median_ape": 8.385408597152653,
    "within_5": 31.147540983606557,
-   "within_10": 47.540983606557376,
-   "within_20": 75.40983606557377,
-   "total_gt_kcal": 23711.84,
-   "total_pred_kcal": 25470.66,
-   "total_diff_pct": 7.4174758264225815,
+   "within_10": 54.09836065573771,
+   "within_20": 77.04918032786885,
+   "total_gt_kcal": 23553.5,
+   "total_pred_kcal": 25263.36,
+   "total_diff_pct": 7.25947311439914,
    "tp": 548,
    "sub": 28,
    "extra": 42,
@@ -73872,9 +73878,11 @@
    "piece_precision": 88.67313915857605,
    "piece_recall": 91.0299003322259,
    "class_accuracy": 95.13888888888889,
-   "dk_extra": 2163.24,
-   "dk_miss": -1130.2,
-   "dk_sub": 725.7800000000002
+   "dk_extra": 2085.4,
+   "dk_miss": -1086.9099999999999,
+   "dk_sub": 725.7800000000002,
+   "dk_sub_abs": 823.2000000000002,
+   "dk_portion": -14.410000000000004
   },
   "ci95": {
    "one_per_source": {
@@ -73891,12 +73899,12 @@
      0.5186915887850467
     ],
     "kcal_mae": [
-     18.955872663551403,
-     30.423811915887846
+     17.334051401869164,
+     28.442485981308423
     ],
     "mape": [
-     13.128301235396764,
-     25.553430401776247
+     11.497268680998795,
+     23.191463309226037
     ]
    },
    "public": {
@@ -73913,12 +73921,12 @@
      0.3202614379084967
     ],
     "kcal_mae": [
-     8.620596405228756,
-     16.6129885620915
+     7.3564362745098,
+     14.470295751633985
     ],
     "mape": [
-     11.815697230325362,
-     23.676346238732783
+     9.82125456057604,
+     20.26586171455175
     ]
    },
    "private": {
@@ -73935,12 +73943,12 @@
      1.1311475409836065
     ],
     "kcal_mae": [
-     40.62074590163936,
-     70.07065163934426
+     38.58154508196722,
+     67.71877868852458
     ],
     "mape": [
-     11.016474844211272,
-     41.095517212518374
+     10.568714103415706,
+     40.52568253943022
     ]
    }
   },
@@ -74070,15 +74078,17 @@
     "n_gt": 7,
     "n_pred": 8,
     "kcal_gt": 221.62,
-    "kcal_pred": 255.23,
+    "kcal_pred": 252.88,
     "class_match": false,
     "tp": 7,
     "sub": 0,
     "extra": 1,
     "miss": 0,
-    "dk_extra": 33.61,
+    "dk_extra": 31.26,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0344_jpg.rf.45c9514e6cac704c35f95545a5d86fab.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0344_jpg",
@@ -74093,7 +74103,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0344_jpg.rf.a6fe69e6c5b16a1af047d44643a7fc5a.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0344_jpg",
@@ -74108,7 +74120,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0345_jpg.rf.467ca0897c767deadb4e95ebf1225b14.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0345_jpg",
@@ -74123,7 +74137,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0346_jpg.rf.70b6a8256452a17a778a9c0ce46b83ac.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0346_jpg",
@@ -74138,44 +74154,50 @@
     "miss": 0,
     "dk_extra": 57.96,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0346_jpg.rf.a051bdaf95b7e55f218742967ea5e4e8.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0346_jpg",
     "n_gt": 5,
     "n_pred": 8,
     "kcal_gt": 272.86,
-    "kcal_pred": 330.82,
+    "kcal_pred": 317.3,
     "class_match": false,
     "tp": 5,
     "sub": 0,
     "extra": 3,
     "miss": 0,
-    "dk_extra": 57.96,
+    "dk_extra": 44.44,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0346_jpg.rf.ebbb6d53b9dc3dcc54e5af06bd543d5e.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0346_jpg",
     "n_gt": 5,
     "n_pred": 7,
     "kcal_gt": 272.86,
-    "kcal_pred": 311.5,
+    "kcal_pred": 277.88,
     "class_match": false,
     "tp": 5,
     "sub": 0,
     "extra": 2,
     "miss": 0,
-    "dk_extra": 38.64,
+    "dk_extra": 5.02,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0347_jpg.rf.c2a56f459bf9b10314df83c339952397.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0347_jpg",
     "n_gt": 7,
     "n_pred": 7,
-    "kcal_gt": 311.5,
-    "kcal_pred": 311.5,
+    "kcal_gt": 281.75,
+    "kcal_pred": 281.36,
     "class_match": true,
     "tp": 7,
     "sub": 0,
@@ -74183,14 +74205,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -0.3899999999999997
    },
    "private__WIN_20260701_13_58_36_Pro_0348_jpg.rf.e9a2ea2eadf232972ad48c846c6b2a18.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0348_jpg",
     "n_gt": 7,
     "n_pred": 8,
     "kcal_gt": 289.5,
-    "kcal_pred": 330.82,
+    "kcal_pred": 327.73,
     "class_match": false,
     "tp": 7,
     "sub": 0,
@@ -74198,13 +74222,15 @@
     "miss": 0,
     "dk_extra": 41.32,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -3.09
    },
    "private__WIN_20260701_13_58_36_Pro_0349_jpg.rf.706f2d3f243bbe6e4ff5f4e63e901c12.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0349_jpg",
     "n_gt": 8,
     "n_pred": 7,
-    "kcal_gt": 330.82,
+    "kcal_gt": 311.4,
     "kcal_pred": 289.5,
     "class_match": false,
     "tp": 6,
@@ -74212,15 +74238,17 @@
     "extra": 1,
     "miss": 2,
     "dk_extra": 19.32,
-    "dk_miss": -60.64,
-    "dk_sub": 0
+    "dk_miss": -41.22,
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0349_jpg.rf.92b0443c6f836a5b9c83af4800a7feaf.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0349_jpg",
     "n_gt": 8,
     "n_pred": 8,
-    "kcal_gt": 330.82,
-    "kcal_pred": 330.82,
+    "kcal_gt": 318.5,
+    "kcal_pred": 326.35,
     "class_match": true,
     "tp": 8,
     "sub": 0,
@@ -74228,13 +74256,15 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 7.849999999999994
    },
    "private__WIN_20260701_13_58_36_Pro_0349_jpg.rf.f685a8909f6608096174848f9e864446.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0349_jpg",
     "n_gt": 8,
     "n_pred": 7,
-    "kcal_gt": 330.82,
+    "kcal_gt": 318.01,
     "kcal_pred": 297.99,
     "class_match": false,
     "tp": 6,
@@ -74242,15 +74272,17 @@
     "extra": 1,
     "miss": 2,
     "dk_extra": 27.81,
-    "dk_miss": -60.64,
-    "dk_sub": 0
+    "dk_miss": -47.83,
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0350_jpg.rf.1f580f38ecfb8aab79fc580755c137af.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0350_jpg",
     "n_gt": 8,
     "n_pred": 8,
-    "kcal_gt": 330.82,
-    "kcal_pred": 330.82,
+    "kcal_gt": 310.65,
+    "kcal_pred": 322.0,
     "class_match": true,
     "tp": 8,
     "sub": 0,
@@ -74258,14 +74290,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 11.35
    },
    "private__WIN_20260701_13_58_36_Pro_0350_jpg.rf.8d546a5db147d6cabb271f966a514abf.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0350_jpg",
     "n_gt": 7,
     "n_pred": 6,
     "kcal_gt": 289.5,
-    "kcal_pred": 234.38,
+    "kcal_pred": 221.25,
     "class_match": false,
     "tp": 6,
     "sub": 0,
@@ -74273,13 +74307,15 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -55.12,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -13.129999999999999
    },
    "private__WIN_20260701_13_58_36_Pro_0350_jpg.rf.adaf6192f190269906c921d577a9949e.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0350_jpg",
     "n_gt": 8,
     "n_pred": 5,
-    "kcal_gt": 330.82,
+    "kcal_gt": 306.44,
     "kcal_pred": 250.86,
     "class_match": false,
     "tp": 5,
@@ -74287,23 +74323,27 @@
     "extra": 0,
     "miss": 3,
     "dk_extra": 0,
-    "dk_miss": -79.96000000000001,
-    "dk_sub": 0
+    "dk_miss": -55.58,
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0351_jpg.rf.6f5885ce494207a05c2fd62b74f39992.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0351_jpg",
     "n_gt": 7,
     "n_pred": 8,
     "kcal_gt": 289.5,
-    "kcal_pred": 330.82,
+    "kcal_pred": 309.33,
     "class_match": false,
     "tp": 7,
     "sub": 0,
     "extra": 1,
     "miss": 0,
-    "dk_extra": 41.32,
+    "dk_extra": 19.83,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0351_jpg.rf.7062544b14efa8b20c829f754f16ace3.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0351_jpg",
@@ -74318,14 +74358,16 @@
     "miss": 0,
     "dk_extra": 55.12,
     "dk_miss": 0,
-    "dk_sub": 27.199999999999996
+    "dk_sub": 27.199999999999996,
+    "dk_sub_abs": 27.199999999999996,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0351_jpg.rf.fb338eed8d4896621259e6b6cb6a016a.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0351_jpg",
     "n_gt": 7,
     "n_pred": 7,
-    "kcal_gt": 289.5,
-    "kcal_pred": 289.5,
+    "kcal_gt": 285.44,
+    "kcal_pred": 286.02,
     "class_match": true,
     "tp": 7,
     "sub": 0,
@@ -74333,7 +74375,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.5800000000000001
    },
    "private__WIN_20260701_13_58_36_Pro_0352_jpg.rf.7e39d694f6cc6e58a30a09f5e682709d.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0352_jpg",
@@ -74348,7 +74392,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -19.32,
-    "dk_sub": 54.080000000000005
+    "dk_sub": 54.080000000000005,
+    "dk_sub_abs": 54.080000000000005,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0352_jpg.rf.88e4178a4fe671071fe53c7f215b1ef2.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0352_jpg",
@@ -74363,14 +74409,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0352_jpg.rf.96c4123ffec2c70aaf09bcbb890c7312.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0352_jpg",
     "n_gt": 8,
     "n_pred": 8,
-    "kcal_gt": 330.82,
-    "kcal_pred": 384.9,
+    "kcal_gt": 321.74,
+    "kcal_pred": 374.85,
     "class_match": false,
     "tp": 7,
     "sub": 1,
@@ -74378,7 +74426,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 54.080000000000005
+    "dk_sub": 54.080000000000005,
+    "dk_sub_abs": 54.080000000000005,
+    "dk_portion": -0.9700000000000006
    },
    "private__WIN_20260701_13_58_36_Pro_0353_jpg.rf.8495534db300f4004816de291cac3039.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0353_jpg",
@@ -74393,14 +74443,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0353_jpg.rf.e2e8af57e5a564833dd2b2e9cd5c76e9.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0353_jpg",
     "n_gt": 8,
     "n_pred": 8,
-    "kcal_gt": 330.82,
-    "kcal_pred": 330.82,
+    "kcal_gt": 327.73,
+    "kcal_pred": 330.24,
     "class_match": true,
     "tp": 7,
     "sub": 0,
@@ -74408,7 +74460,9 @@
     "miss": 1,
     "dk_extra": 41.32,
     "dk_miss": -41.32,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 2.509999999999998
    },
    "private__WIN_20260701_13_58_36_Pro_0353_jpg.rf.fbb0bc140052f0b9c975bfa6ed5f3125.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0353_jpg",
@@ -74423,14 +74477,16 @@
     "miss": 1,
     "dk_extra": 41.32,
     "dk_miss": -41.32,
-    "dk_sub": 54.080000000000005
+    "dk_sub": 54.080000000000005,
+    "dk_sub_abs": 54.080000000000005,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0354_jpg.rf.0750761eea099c1e144c92b4b9b539ac.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0354_jpg",
     "n_gt": 6,
     "n_pred": 7,
-    "kcal_gt": 277.89,
-    "kcal_pred": 311.5,
+    "kcal_gt": 275.87,
+    "kcal_pred": 302.09,
     "class_match": false,
     "tp": 6,
     "sub": 0,
@@ -74438,29 +74494,33 @@
     "miss": 0,
     "dk_extra": 33.61,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -7.390000000000001
    },
    "private__WIN_20260701_13_58_36_Pro_0355_jpg.rf.a3c9060f8b46455728b6a289f3b21d8b.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0355_jpg",
     "n_gt": 8,
     "n_pred": 9,
-    "kcal_gt": 330.82,
-    "kcal_pred": 404.22,
+    "kcal_gt": 307.37,
+    "kcal_pred": 367.97,
     "class_match": false,
     "tp": 7,
     "sub": 1,
     "extra": 1,
     "miss": 0,
-    "dk_extra": 19.32,
+    "dk_extra": 6.76,
     "dk_miss": 0,
-    "dk_sub": 54.080000000000005
+    "dk_sub": 54.080000000000005,
+    "dk_sub_abs": 54.080000000000005,
+    "dk_portion": -0.23999999999999844
    },
    "private__WIN_20260701_13_58_36_Pro_0355_jpg.rf.a8d0e50fd259d16c3c40261bf8f1516c.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0355_jpg",
     "n_gt": 8,
     "n_pred": 8,
-    "kcal_gt": 330.82,
-    "kcal_pred": 384.9,
+    "kcal_gt": 316.39,
+    "kcal_pred": 369.4,
     "class_match": false,
     "tp": 6,
     "sub": 1,
@@ -74468,14 +74528,16 @@
     "miss": 1,
     "dk_extra": 41.32,
     "dk_miss": -41.32,
-    "dk_sub": 54.080000000000005
+    "dk_sub": 54.080000000000005,
+    "dk_sub_abs": 54.080000000000005,
+    "dk_portion": -1.0699999999999985
    },
    "private__WIN_20260701_13_58_36_Pro_0355_jpg.rf.ad372d65f7da5124f9663657db8f2baa.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0355_jpg",
     "n_gt": 8,
     "n_pred": 8,
-    "kcal_gt": 330.82,
-    "kcal_pred": 330.82,
+    "kcal_gt": 328.8,
+    "kcal_pred": 327.12,
     "class_match": true,
     "tp": 8,
     "sub": 0,
@@ -74483,14 +74545,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -1.6799999999999997
    },
    "private__WIN_20260701_13_58_36_Pro_0356_jpg.rf.160bfb2b883ab40d4642eae4f67d0b40.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0356_jpg",
     "n_gt": 8,
     "n_pred": 8,
-    "kcal_gt": 330.82,
-    "kcal_pred": 330.82,
+    "kcal_gt": 329.81,
+    "kcal_pred": 322.75,
     "class_match": true,
     "tp": 8,
     "sub": 0,
@@ -74498,7 +74562,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -7.060000000000002
    },
    "private__WIN_20260701_13_58_36_Pro_0356_jpg.rf.c0d0ee16b02338c0d7649835e218cd51.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0356_jpg",
@@ -74513,14 +74579,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0356_jpg.rf.d96a77eca003afe1d726137f05fc11d0.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0356_jpg",
     "n_gt": 8,
     "n_pred": 9,
     "kcal_gt": 330.82,
-    "kcal_pred": 385.94,
+    "kcal_pred": 364.77,
     "class_match": false,
     "tp": 7,
     "sub": 0,
@@ -74528,7 +74596,9 @@
     "miss": 1,
     "dk_extra": 96.44,
     "dk_miss": -41.32,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -21.17
    },
    "private__WIN_20260701_13_58_36_Pro_0357_jpg.rf.440c8ebb57698eeb0c521ca98afbc6f8.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0357_jpg",
@@ -74543,7 +74613,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -41.32,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0358_jpg.rf.5419abdb1c99a16d87cd01d7f51363bd.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0358_jpg",
@@ -74558,7 +74630,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0358_jpg.rf.8ecb8b7c4420163f01127c8ddab9d689.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0358_jpg",
@@ -74573,7 +74647,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0358_jpg.rf.cec1aec7556e959e0cf9b92ef3b68b0f.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0358_jpg",
@@ -74588,13 +74664,15 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -41.32,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0359_jpg.rf.356f973a8d82428da4bf29366ecf98b3.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0359_jpg",
     "n_gt": 5,
     "n_pred": 5,
-    "kcal_gt": 272.86,
+    "kcal_gt": 270.79,
     "kcal_pred": 272.86,
     "class_match": true,
     "tp": 5,
@@ -74603,7 +74681,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 2.0700000000000003
    },
    "private__WIN_20260701_13_58_36_Pro_0359_jpg.rf.3dc5ce931b46137d353851b591b9e261.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0359_jpg",
@@ -74618,7 +74698,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0359_jpg.rf.56939305c21c45bf0b3a81bf50ccff09.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0359_jpg",
@@ -74633,14 +74715,16 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -55.12,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0360_jpg.rf.16356bd05645957289f2c80c13ab1afb.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0360_jpg",
     "n_gt": 8,
     "n_pred": 9,
-    "kcal_gt": 330.82,
-    "kcal_pred": 440.02,
+    "kcal_gt": 322.51,
+    "kcal_pred": 431.91,
     "class_match": false,
     "tp": 7,
     "sub": 1,
@@ -74648,7 +74732,9 @@
     "miss": 0,
     "dk_extra": 55.12,
     "dk_miss": 0,
-    "dk_sub": 54.080000000000005
+    "dk_sub": 54.080000000000005,
+    "dk_sub_abs": 54.080000000000005,
+    "dk_portion": 0.20000000000000107
    },
    "private__WIN_20260701_13_58_36_Pro_0361_jpg.rf.5adb5c49cf9a75d8ad4e121a3329ce25.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0361_jpg",
@@ -74663,7 +74749,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0361_jpg.rf.604d4bf748dfb75bd051eb6a4d435d59.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0361_jpg",
@@ -74678,7 +74766,9 @@
     "miss": 0,
     "dk_extra": 55.12,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0361_jpg.rf.d2f6ea16db7c50643cf882e821e0e66c.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0361_jpg",
@@ -74693,7 +74783,9 @@
     "miss": 0,
     "dk_extra": 109.2,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0362_jpg.rf.10f9cc28545c48988fd9f72d8705310c.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0362_jpg",
@@ -74708,7 +74800,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0362_jpg.rf.84522d053531ffd9aff35a9be699bbc9.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0362_jpg",
@@ -74723,7 +74817,9 @@
     "miss": 0,
     "dk_extra": 55.12,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0362_jpg.rf.c0890562a5a84d11c1aea1a819fb4b2a.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0362_jpg",
@@ -74738,7 +74834,9 @@
     "miss": 0,
     "dk_extra": 55.12,
     "dk_miss": 0,
-    "dk_sub": 54.080000000000005
+    "dk_sub": 54.080000000000005,
+    "dk_sub_abs": 54.080000000000005,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0363_jpg.rf.d6bb99dc3ba340d821f5aa25b3891091.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0363_jpg",
@@ -74753,7 +74851,9 @@
     "miss": 0,
     "dk_extra": 55.12,
     "dk_miss": 0,
-    "dk_sub": 54.080000000000005
+    "dk_sub": 54.080000000000005,
+    "dk_sub_abs": 54.080000000000005,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0364_jpg.rf.2dbc6dafc6d7889810bdec6d784e33a3.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0364_jpg",
@@ -74768,7 +74868,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0364_jpg.rf.b7acc287a4924bce4b9d65167eb7b00e.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0364_jpg",
@@ -74783,7 +74885,9 @@
     "miss": 0,
     "dk_extra": 55.12,
     "dk_miss": 0,
-    "dk_sub": 54.080000000000005
+    "dk_sub": 54.080000000000005,
+    "dk_sub_abs": 54.080000000000005,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0364_jpg.rf.ffbd87e8cc9d4da5ea3c748386fc8f83.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0364_jpg",
@@ -74798,7 +74902,9 @@
     "miss": 0,
     "dk_extra": 55.12,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0365_jpg.rf.7060b82ce1564871eeef09a212e719d8.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0365_jpg",
@@ -74813,7 +74919,9 @@
     "miss": 0,
     "dk_extra": 109.2,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0365_jpg.rf.77e95183fc29349b01e3ee909c462f03.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0365_jpg",
@@ -74828,7 +74936,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0365_jpg.rf.8602abf7ac787c2519e558625e932d0c.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0365_jpg",
@@ -74843,7 +74953,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -55.12,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0366_jpg.rf.4a7c3a98a867bf09b05b0e2c02348959.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0366_jpg",
@@ -74858,7 +74970,9 @@
     "miss": 0,
     "dk_extra": 109.2,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0367_jpg.rf.825398cfc7ab4063a8542d6da3b30075.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0367_jpg",
@@ -74873,7 +74987,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -55.12,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0367_jpg.rf.8f8b19b246ea9892112774478aa64eb6.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0367_jpg",
@@ -74888,7 +75004,9 @@
     "miss": 0,
     "dk_extra": 55.12,
     "dk_miss": 0,
-    "dk_sub": 54.080000000000005
+    "dk_sub": 54.080000000000005,
+    "dk_sub_abs": 54.080000000000005,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0367_jpg.rf.e9fdb5cd5c881ee8860cd8dad84b2334.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0367_jpg",
@@ -74903,7 +75021,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -55.12,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0371_jpg.rf.3fa4cd9e949cddcc84946a580a8d05f3.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0371_jpg",
@@ -74918,7 +75038,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0372_jpg.rf.0e8d3e887ade41bff8e8d63f86ab78b1.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0372_jpg",
@@ -74933,7 +75055,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0373_jpg.rf.192f6c58dce19757fbf7b784da8fa225.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0373_jpg",
@@ -74948,7 +75072,9 @@
     "miss": 0,
     "dk_extra": 164.32,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0373_jpg.rf.2aef16f967c75dafd6998e7085d9fd40.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0373_jpg",
@@ -74963,7 +75089,9 @@
     "miss": 0,
     "dk_extra": 82.32,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0373_jpg.rf.900f95a55dff8a731a55663efcf548a1.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0373_jpg",
@@ -74978,7 +75106,9 @@
     "miss": 0,
     "dk_extra": 55.12,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0374_jpg.rf.81c2f63bd860e11d2711cd0a076dd78c.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0374_jpg",
@@ -74993,7 +75123,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0375_jpg.rf.c6df2f0db3d13e493281ea8bfa5fe326.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0375_jpg",
@@ -75008,7 +75140,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0404_jpg.rf.a95190767c13394d6e6174d71255c180.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0404_jpg",
@@ -75023,7 +75157,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0405_jpg.rf.3a403bbbc4cd0a85667ed517ccac4f23.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0405_jpg",
@@ -75038,7 +75174,9 @@
     "miss": 0,
     "dk_extra": 55.15,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0405_jpg.rf.3d41168350bc0b7561e46dbe67aaff9f.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0405_jpg",
@@ -75053,7 +75191,9 @@
     "miss": 2,
     "dk_extra": 0,
     "dk_miss": -115.92999999999999,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0405_jpg.rf.3d4190027fe97d7b1d2da1c7a4b81994.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0405_jpg",
@@ -75068,7 +75208,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0406_jpg.rf.b17038b3cef3b44d8ac96abcbcf4df07.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0406_jpg",
@@ -75083,7 +75225,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0407_jpg.rf.58e81e09fe0afdff15ba699267388d3b.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0407_jpg",
@@ -75098,7 +75242,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0407_jpg.rf.5ac08acdb715047f9ee55f79b6ee55e5.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0407_jpg",
@@ -75113,7 +75259,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0407_jpg.rf.61f1eb265216cf2be2459c0253d349c5.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0407_jpg",
@@ -75128,7 +75276,9 @@
     "miss": 0,
     "dk_extra": 82.32,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0408_jpg.rf.0426dd2e834fe7704f3ede4daeef1131.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0408_jpg",
@@ -75143,22 +75293,26 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0408_jpg.rf.0bb2c66e61380c6c05e5b3afd5a6707a.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0408_jpg",
     "n_gt": 15,
     "n_pred": 17,
-    "kcal_gt": 528.55,
-    "kcal_pred": 665.56,
+    "kcal_gt": 500.18,
+    "kcal_pred": 620.51,
     "class_match": false,
     "tp": 14,
     "sub": 1,
     "extra": 2,
     "miss": 0,
-    "dk_extra": 110.13,
+    "dk_extra": 95.10999999999999,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": -1.6600000000000001
    },
    "private__WIN_20260701_13_58_36_Pro_0408_jpg.rf.7937887368ff68cd9ee72616f72e55e2.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0408_jpg",
@@ -75173,29 +75327,33 @@
     "miss": 2,
     "dk_extra": 0,
     "dk_miss": -137.44,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0409_jpg.rf.4ff530f0075af9a2c44fce07cea0d20a.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0409_jpg",
     "n_gt": 15,
     "n_pred": 14,
-    "kcal_gt": 528.55,
-    "kcal_pred": 513.33,
+    "kcal_gt": 493.51,
+    "kcal_pred": 494.14,
     "class_match": false,
     "tp": 12,
     "sub": 1,
     "extra": 1,
     "miss": 2,
     "dk_extra": 19.32,
-    "dk_miss": -61.42,
-    "dk_sub": 26.88000000000001
+    "dk_miss": -43.07,
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": -2.5
    },
    "private__WIN_20260701_13_58_36_Pro_0409_jpg.rf.5757fe43703a78e03a921b57b7e7c57f.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0409_jpg",
     "n_gt": 15,
     "n_pred": 14,
-    "kcal_gt": 528.55,
-    "kcal_pred": 473.43,
+    "kcal_gt": 511.59,
+    "kcal_pred": 451.46,
     "class_match": false,
     "tp": 13,
     "sub": 1,
@@ -75203,7 +75361,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -82.32,
-    "dk_sub": 27.199999999999996
+    "dk_sub": 27.199999999999996,
+    "dk_sub_abs": 27.199999999999996,
+    "dk_portion": -5.009999999999998
    },
    "private__WIN_20260701_13_58_36_Pro_0409_jpg.rf.aaaad75bfb747fbb7aa1eec88249e46b.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0409_jpg",
@@ -75218,7 +75378,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0410_jpg.rf.84551a89f532217c9ea979cb0ae440d4.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0410_jpg",
@@ -75233,7 +75395,9 @@
     "miss": 2,
     "dk_extra": 33.61,
     "dk_miss": -110.13,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0410_jpg.rf.953d427182bacc46e43333f9eebf8d6a.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0410_jpg",
@@ -75248,22 +75412,26 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0410_jpg.rf.d18dc6021ef09c372d13707e70a2d164.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0410_jpg",
     "n_gt": 15,
     "n_pred": 15,
-    "kcal_gt": 528.55,
-    "kcal_pred": 534.35,
+    "kcal_gt": 454.02,
+    "kcal_pred": 482.9,
     "class_match": false,
     "tp": 14,
     "sub": 0,
     "extra": 1,
     "miss": 1,
     "dk_extra": 33.61,
-    "dk_miss": -27.81,
-    "dk_sub": 0
+    "dk_miss": -1.95,
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -2.780000000000002
    },
    "private__WIN_20260701_13_58_36_Pro_0411_jpg.rf.96a3b25149ec9c08807677282c0aa187.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0411_jpg",
@@ -75278,7 +75446,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0412_jpg.rf.4acefcbc79c8cf60e79d687ac1ff2947.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0412_jpg",
@@ -75293,7 +75463,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0413_jpg.rf.442f28684af38ef153c48648e4a0e784.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0413_jpg",
@@ -75308,7 +75480,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -82.32,
-    "dk_sub": 27.199999999999996
+    "dk_sub": 27.199999999999996,
+    "dk_sub_abs": 27.199999999999996,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0413_jpg.rf.64006ef23d1b2b6b5d8aceec69a04b2d.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0413_jpg",
@@ -75323,7 +75497,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -82.32,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0413_jpg.rf.85a43522afddffcc1007454e73904e76.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0413_jpg",
@@ -75338,7 +75514,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0414_jpg.rf.e675d9bed2e3d4a5e7fb5cf096c548d8.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0414_jpg",
@@ -75353,7 +75531,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0415_jpg.rf.25618a67a0bc35cc6a2fd62e3badca9f.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0415_jpg",
@@ -75368,14 +75548,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0415_jpg.rf.74752b9365e37cd78b85a84bd5ce9134.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0415_jpg",
     "n_gt": 15,
     "n_pred": 15,
-    "kcal_gt": 528.55,
-    "kcal_pred": 528.55,
+    "kcal_gt": 511.03,
+    "kcal_pred": 506.3,
     "class_match": true,
     "tp": 15,
     "sub": 0,
@@ -75383,14 +75565,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -4.73
    },
    "private__WIN_20260701_13_58_36_Pro_0415_jpg.rf.aef839bca42e721184710039bdfe8118.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0415_jpg",
     "n_gt": 15,
     "n_pred": 14,
-    "kcal_gt": 528.55,
-    "kcal_pred": 446.23,
+    "kcal_gt": 522.99,
+    "kcal_pred": 431.49,
     "class_match": false,
     "tp": 14,
     "sub": 0,
@@ -75398,7 +75582,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -82.32,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -9.18
    },
    "private__WIN_20260701_13_58_36_Pro_0416_jpg.rf.29c578cdfab4914201c8a4731ec35f58.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0416_jpg",
@@ -75413,7 +75599,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": -48.709999999999994
+    "dk_sub": -48.709999999999994,
+    "dk_sub_abs": 48.709999999999994,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0416_jpg.rf.ae2b44bf2c95493e8d7301d7027a5ffb.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0416_jpg",
@@ -75428,7 +75616,9 @@
     "miss": 2,
     "dk_extra": 0,
     "dk_miss": -137.44,
-    "dk_sub": 13.5
+    "dk_sub": 13.5,
+    "dk_sub_abs": 13.5,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0416_jpg.rf.d83c2e82c018df13f552f093e113575a.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0416_jpg",
@@ -75443,7 +75633,9 @@
     "miss": 0,
     "dk_extra": 109.2,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0417_jpg.rf.207b37e97f69c2ee4a1d1afe93a845f6.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0417_jpg",
@@ -75458,7 +75650,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -82.32,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0417_jpg.rf.dc85adb8d1058b5e7a2420aa90b216eb.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0417_jpg",
@@ -75473,22 +75667,26 @@
     "miss": 0,
     "dk_extra": 109.2,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0417_jpg.rf.e9c569dbe50fb997d6cc74396bcbefb0.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0417_jpg",
     "n_gt": 14,
     "n_pred": 14,
-    "kcal_gt": 580.89,
-    "kcal_pred": 528.23,
+    "kcal_gt": 572.32,
+    "kcal_pred": 520.51,
     "class_match": false,
     "tp": 10,
     "sub": 1,
     "extra": 3,
     "miss": 3,
     "dk_extra": 121.08,
-    "dk_miss": -165.25,
-    "dk_sub": -8.489999999999998
+    "dk_miss": -163.29999999999998,
+    "dk_sub": -8.489999999999998,
+    "dk_sub_abs": 8.489999999999998,
+    "dk_portion": -1.1000000000000014
    },
    "private__WIN_20260701_13_58_36_Pro_0418_jpg.rf.5bffd1b5371f764f208a88250d54fb11.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0418_jpg",
@@ -75503,7 +75701,9 @@
     "miss": 0,
     "dk_extra": 109.2,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0419_jpg.rf.97b0227e71511b80075a84a2a9cc0884.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0419_jpg",
@@ -75518,7 +75718,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0419_jpg.rf.ddee406a34c11f096c18909b3e9e6024.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0419_jpg",
@@ -75533,7 +75735,9 @@
     "miss": 0,
     "dk_extra": 82.32,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0419_jpg.rf.e474857455846fdfc101081abb428eb8.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0419_jpg",
@@ -75548,7 +75752,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -82.32,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0420_jpg.rf.35c60f43db3a6d0b21dd69a89614b9bd.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0420_jpg",
@@ -75563,7 +75769,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0420_jpg.rf.42ebd1485cfa634c3b6d7bf43e6e0fcb.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0420_jpg",
@@ -75578,7 +75786,9 @@
     "miss": 1,
     "dk_extra": 27.81,
     "dk_miss": -27.81,
-    "dk_sub": -21.509999999999998
+    "dk_sub": -21.509999999999998,
+    "dk_sub_abs": 75.91,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0420_jpg.rf.8e32ff7ef2f7e930a51e6ca5ecc3d562.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0420_jpg",
@@ -75593,7 +75803,9 @@
     "miss": 0,
     "dk_extra": 109.2,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0421_jpg.rf.3c96583802f50950dd30264c4f173cd3.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0421_jpg",
@@ -75608,7 +75820,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -33.61,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0421_jpg.rf.48fa30c065a47a323ea5c45ecedad8a0.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0421_jpg",
@@ -75623,7 +75837,9 @@
     "miss": 0,
     "dk_extra": 109.2,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0421_jpg.rf.5fc73f2e5c0cf87fb90a51eca90437f2.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0421_jpg",
@@ -75638,22 +75854,26 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -82.32,
-    "dk_sub": 54.080000000000005
+    "dk_sub": 54.080000000000005,
+    "dk_sub_abs": 54.080000000000005,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0422_jpg.rf.12e5968fabcdfbb732e48b554d9e5b11.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0422_jpg",
     "n_gt": 10,
     "n_pred": 13,
     "kcal_gt": 469.65,
-    "kcal_pred": 634.47,
+    "kcal_pred": 593.03,
     "class_match": false,
     "tp": 10,
     "sub": 0,
     "extra": 3,
     "miss": 0,
-    "dk_extra": 164.82,
+    "dk_extra": 123.38000000000001,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0423_jpg.rf.3c1b69479f067df46812736f2a0d5805.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0423_jpg",
@@ -75668,7 +75888,9 @@
     "miss": 0,
     "dk_extra": 109.2,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0424_jpg.rf.354665296b09d73c4fea2ec41e413f1f.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0424_jpg",
@@ -75683,7 +75905,9 @@
     "miss": 0,
     "dk_extra": 165.28,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0425_jpg.rf.7bc1fcd7fdecf93fee2724d8f078caf5.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0425_jpg",
@@ -75698,7 +75922,9 @@
     "miss": 3,
     "dk_extra": 33.61,
     "dk_miss": -177.79999999999998,
-    "dk_sub": 13.5
+    "dk_sub": 13.5,
+    "dk_sub_abs": 13.5,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0425_jpg.rf.e8813d7b4b1048cc5f2847c67b97a824.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0425_jpg",
@@ -75713,7 +75939,9 @@
     "miss": 1,
     "dk_extra": 55.12,
     "dk_miss": -82.32,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0425_jpg.rf.f92503f616ffe105847439e3b2de1910.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0425_jpg",
@@ -75728,7 +75956,9 @@
     "miss": 0,
     "dk_extra": 109.2,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0426_jpg.rf.044c8ea0bef2c22801c240980ca3b833.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0426_jpg",
@@ -75743,7 +75973,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0426_jpg.rf.1adb5e11b9a22403aecbd31d4de3a018.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0426_jpg",
@@ -75758,7 +75990,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -82.32,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0426_jpg.rf.ef00564d746201cbca6b639857cfa5ec.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0426_jpg",
@@ -75773,7 +76007,9 @@
     "miss": 0,
     "dk_extra": 82.32,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0427_jpg.rf.fdc3f8911f98b019897d7f07fb03c438.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0427_jpg",
@@ -75788,7 +76024,9 @@
     "miss": 2,
     "dk_extra": 221.07,
     "dk_miss": -67.22,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0428_jpg.rf.244c5615ee6ee03eb3bf6f791f69205b.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0428_jpg",
@@ -75803,14 +76041,16 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -27.81,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0428_jpg.rf.9d78227d0bfedaf8ee75b42327df4ecc.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0428_jpg",
     "n_gt": 12,
     "n_pred": 11,
-    "kcal_gt": 462.15,
-    "kcal_pred": 433.88,
+    "kcal_gt": 456.17,
+    "kcal_pred": 427.51,
     "class_match": false,
     "tp": 9,
     "sub": 1,
@@ -75818,7 +76058,9 @@
     "miss": 2,
     "dk_extra": 27.81,
     "dk_miss": -82.96,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": -0.3899999999999988
    },
    "private__WIN_20260701_13_58_36_Pro_0428_jpg.rf.a32e9c4c07e9969cbdbd2870ff2ca0cc.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0428_jpg",
@@ -75833,14 +76075,16 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -27.81,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0429_jpg.rf.72034ec0334340aa3d92e16a7fc8ffc3.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0429_jpg",
     "n_gt": 14,
     "n_pred": 15,
-    "kcal_gt": 517.77,
-    "kcal_pred": 585.01,
+    "kcal_gt": 515.01,
+    "kcal_pred": 566.07,
     "class_match": false,
     "tp": 12,
     "sub": 2,
@@ -75848,7 +76092,9 @@
     "miss": 0,
     "dk_extra": 33.61,
     "dk_miss": 0,
-    "dk_sub": 33.63000000000001
+    "dk_sub": 33.63000000000001,
+    "dk_sub_abs": 33.63000000000001,
+    "dk_portion": -16.180000000000003
    },
    "private__WIN_20260701_13_58_36_Pro_0429_jpg.rf.a84e7cc6c2db83b07c13ebcbff10c584.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0429_jpg",
@@ -75863,7 +76109,9 @@
     "miss": 1,
     "dk_extra": 109.2,
     "dk_miss": -55.12,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0429_jpg.rf.b821710ef88b71e1077fb0871f5b9ed1.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0429_jpg",
@@ -75878,7 +76126,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0430_jpg.rf.4a996c1b1bd125e3b5c7d3bdf03b0556.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0430_jpg",
@@ -75893,7 +76143,9 @@
     "miss": 0,
     "dk_extra": 258.55,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0430_jpg.rf.6176d7fd9313e13dce7f2e94cc577872.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0430_jpg",
@@ -75908,7 +76160,9 @@
     "miss": 0,
     "dk_extra": 121.08,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0430_jpg.rf.dd7352cd856da807c7a9b56f04c385a6.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0430_jpg",
@@ -75923,13 +76177,15 @@
     "miss": 0,
     "dk_extra": 216.59,
     "dk_miss": 0,
-    "dk_sub": -48.709999999999994
+    "dk_sub": -48.709999999999994,
+    "dk_sub_abs": 48.709999999999994,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0431_jpg.rf.1fe2926edfb5558e2565c224f4113c7a.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0431_jpg",
     "n_gt": 14,
     "n_pred": 13,
-    "kcal_gt": 552.31,
+    "kcal_gt": 543.49,
     "kcal_pred": 532.53,
     "class_match": false,
     "tp": 11,
@@ -75938,7 +76194,9 @@
     "miss": 2,
     "dk_extra": 27.81,
     "dk_miss": -74.47,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 8.82
    },
    "private__WIN_20260701_13_58_36_Pro_0431_jpg.rf.96c295c4f3fccb8afac8c3439885135a.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0431_jpg",
@@ -75953,7 +76211,9 @@
     "miss": 0,
     "dk_extra": 109.2,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0431_jpg.rf.9fa9c013dcdb404cf21a6eeb5b8d5f48.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0431_jpg",
@@ -75968,7 +76228,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0432_jpg.rf.27bd99b0543b2f96e55506741063d586.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0432_jpg",
@@ -75983,7 +76245,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0432_jpg.rf.338239e02da4b64628dbbdd19e6ccb5c.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0432_jpg",
@@ -75998,7 +76262,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 5.370000000000012
+    "dk_sub": 5.370000000000012,
+    "dk_sub_abs": 102.78999999999999,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0432_jpg.rf.4f2f353a089dd2525502b8da6961229b.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0432_jpg",
@@ -76013,7 +76279,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -55.15,
-    "dk_sub": 26.88000000000001
+    "dk_sub": 26.88000000000001,
+    "dk_sub_abs": 26.88000000000001,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0433_jpg.rf.2d64ca6677c5802f41da608cbe5322eb.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0433_jpg",
@@ -76028,7 +76296,9 @@
     "miss": 4,
     "dk_extra": 55.15,
     "dk_miss": -141.19,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0433_jpg.rf.79adaeb5fbe089f973e10192608f03c1.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0433_jpg",
@@ -76043,7 +76313,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -40.36,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0433_jpg.rf.cd6421324a59e421ef5b9c946dad4642.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0433_jpg",
@@ -76058,13 +76330,15 @@
     "miss": 2,
     "dk_extra": 0,
     "dk_miss": -73.97,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0434_jpg.rf.0eda2b813c54c3a627887a300d6eb59b.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0434_jpg",
     "n_gt": 9,
     "n_pred": 7,
-    "kcal_gt": 309.45,
+    "kcal_gt": 303.93,
     "kcal_pred": 213.94,
     "class_match": false,
     "tp": 7,
@@ -76072,8 +76346,10 @@
     "extra": 0,
     "miss": 2,
     "dk_extra": 0,
-    "dk_miss": -95.50999999999999,
-    "dk_sub": 0
+    "dk_miss": -89.99000000000001,
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0434_jpg.rf.53bb7abedc829be5ce9ce7756422db4d.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0434_jpg",
@@ -76088,7 +76364,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -40.36,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0434_jpg.rf.9bafe62354d87ecb32e0eb27680ef6ee.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0434_jpg",
@@ -76103,7 +76381,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -40.36,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "private__WIN_20260701_13_58_36_Pro_0435_jpg.rf.5ea3da8329ff89cc99ca4f2f81dac674.jpg": {
     "source": "private__WIN_20260701_13_58_36_Pro_0435_jpg",
@@ -76118,7 +76398,9 @@
     "miss": 0,
     "dk_extra": 137.44,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4404_JPG.rf.cccf5bd86ee14657600de56b8260ab51.jpg": {
     "source": "public__IMG_4404_JPG",
@@ -76133,7 +76415,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4405_JPG.rf.f2bb1e9473cd880a9cbd45229b0cfc82.jpg": {
     "source": "public__IMG_4405_JPG",
@@ -76148,7 +76432,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4406_JPG.rf.6ef88d0fb0df37102a100de86c775f45.jpg": {
     "source": "public__IMG_4406_JPG",
@@ -76163,7 +76449,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4406_JPG.rf.9dea2c834a02377899c2eed45e5629e0.jpg": {
     "source": "public__IMG_4406_JPG",
@@ -76178,7 +76466,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4406_JPG.rf.adfe947cd41f95336755d82da116db9e.jpg": {
     "source": "public__IMG_4406_JPG",
@@ -76193,7 +76483,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4407_JPG.rf.62cad5cf77aa9292195f2515ccddbac3.jpg": {
     "source": "public__IMG_4407_JPG",
@@ -76208,7 +76500,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -38.87,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4407_JPG.rf.a1641554baac9d639d542cb0dbd6a618.jpg": {
     "source": "public__IMG_4407_JPG",
@@ -76223,7 +76517,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -38.87,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4407_JPG.rf.fd3b7e19bd9a793396a801b4d98c6b4a.jpg": {
     "source": "public__IMG_4407_JPG",
@@ -76238,7 +76534,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -38.87,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4408_JPG.rf.10807a608ee3431a67d03f7cb44f413d.jpg": {
     "source": "public__IMG_4408_JPG",
@@ -76253,7 +76551,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4408_JPG.rf.1b72a3a428d860e7b25f6e62f010b05c.jpg": {
     "source": "public__IMG_4408_JPG",
@@ -76268,7 +76568,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4408_JPG.rf.80e0bb03fa4f9acbca1736e674dde551.jpg": {
     "source": "public__IMG_4408_JPG",
@@ -76283,7 +76585,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4409_JPG.rf.45bd3bf16bbff88f774b7bcd0fe9916b.jpg": {
     "source": "public__IMG_4409_JPG",
@@ -76298,7 +76602,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4409_JPG.rf.85b280abb83cef996344a5c8bc9e2547.jpg": {
     "source": "public__IMG_4409_JPG",
@@ -76313,7 +76619,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4409_JPG.rf.bbba56ea1e5c730168c66afa68f66fc9.jpg": {
     "source": "public__IMG_4409_JPG",
@@ -76328,7 +76636,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4410_JPG.rf.396aaa82f002cfc605b9bd42bd655cae.jpg": {
     "source": "public__IMG_4410_JPG",
@@ -76343,7 +76653,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4410_JPG.rf.cc4670792a002ec01f02ac3ca22b3a03.jpg": {
     "source": "public__IMG_4410_JPG",
@@ -76358,7 +76670,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4410_JPG.rf.f1c650af7e24ec0aa04b6de870291899.jpg": {
     "source": "public__IMG_4410_JPG",
@@ -76373,7 +76687,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4411_JPG.rf.900f0103ac8050a7efe5180923bd8c20.jpg": {
     "source": "public__IMG_4411_JPG",
@@ -76388,7 +76704,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4411_JPG.rf.e091f83ba2d9283a2d33102ab47b04bb.jpg": {
     "source": "public__IMG_4411_JPG",
@@ -76403,7 +76721,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4411_JPG.rf.e69153658fde18abbe56fe6f5d2da19c.jpg": {
     "source": "public__IMG_4411_JPG",
@@ -76418,7 +76738,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4412_JPG.rf.7729dff015bb9b6f9f35b858e6f6df8e.jpg": {
     "source": "public__IMG_4412_JPG",
@@ -76433,22 +76755,26 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4413_JPG.rf.4a2306535d92689ed034f1c1d159c73d.jpg": {
     "source": "public__IMG_4413_JPG",
     "n_gt": 2,
     "n_pred": 2,
     "kcal_gt": 77.74,
-    "kcal_pred": 72.48,
+    "kcal_pred": 54.33,
     "class_match": false,
     "tp": 1,
     "sub": 0,
     "extra": 1,
     "miss": 1,
-    "dk_extra": 33.61,
+    "dk_extra": 15.46,
     "dk_miss": -38.87,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4413_JPG.rf.76ba2a6df19ba0a681376488b999bc89.jpg": {
     "source": "public__IMG_4413_JPG",
@@ -76463,7 +76789,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -38.87,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4413_JPG.rf.8798ca4c812226247700b9d113777f1f.jpg": {
     "source": "public__IMG_4413_JPG",
@@ -76478,22 +76806,26 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -38.87,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4414_JPG.rf.2bf5ce7002f7fd8556fdaddba071fa47.jpg": {
     "source": "public__IMG_4414_JPG",
     "n_gt": 2,
     "n_pred": 4,
     "kcal_gt": 89.97,
-    "kcal_pred": 197.05,
+    "kcal_pred": 177.75,
     "class_match": false,
     "tp": 2,
     "sub": 0,
     "extra": 2,
     "miss": 0,
-    "dk_extra": 107.08,
+    "dk_extra": 87.78,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4414_JPG.rf.81167e74863fb4e1c697e1b45d743d0f.jpg": {
     "source": "public__IMG_4414_JPG",
@@ -76508,7 +76840,9 @@
     "miss": 0,
     "dk_extra": 39.76,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4414_JPG.rf.e4564daceb1e172fc388ba9e2084e4a4.jpg": {
     "source": "public__IMG_4414_JPG",
@@ -76523,22 +76857,26 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4415_JPG.rf.287fea0a9290c22a4e051b9414418d20.jpg": {
     "source": "public__IMG_4415_JPG",
     "n_gt": 2,
     "n_pred": 4,
     "kcal_gt": 89.97,
-    "kcal_pred": 180.77,
+    "kcal_pred": 146.18,
     "class_match": false,
     "tp": 2,
     "sub": 0,
     "extra": 2,
     "miss": 0,
-    "dk_extra": 90.8,
+    "dk_extra": 56.21,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4415_JPG.rf.b8d5d0d6904a82a8234d78f5522c5475.jpg": {
     "source": "public__IMG_4415_JPG",
@@ -76553,7 +76891,9 @@
     "miss": 0,
     "dk_extra": 51.93,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4415_JPG.rf.cf82256223c2bb8044550fccef52b2ce.jpg": {
     "source": "public__IMG_4415_JPG",
@@ -76568,7 +76908,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4416_JPG.rf.25f4ab1d27e2cd3f0e2f3f36be2ce0b2.jpg": {
     "source": "public__IMG_4416_JPG",
@@ -76583,7 +76925,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4416_JPG.rf.703eee876d1c13aca32d4d85c9cbdf4d.jpg": {
     "source": "public__IMG_4416_JPG",
@@ -76598,7 +76942,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4416_JPG.rf.eb1366b6884ceb21366cc2c72cd20f32.jpg": {
     "source": "public__IMG_4416_JPG",
@@ -76613,7 +76959,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4417_JPG.rf.88c199eb9da6e006d015c0bb5005a52c.jpg": {
     "source": "public__IMG_4417_JPG",
@@ -76628,7 +76976,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4417_JPG.rf.c31476d411a4cff4e190f2681377d839.jpg": {
     "source": "public__IMG_4417_JPG",
@@ -76643,7 +76993,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4417_JPG.rf.d72be1d333c7c55fef93b4ee79b065f7.jpg": {
     "source": "public__IMG_4417_JPG",
@@ -76658,7 +77010,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4418_JPG.rf.bf42c0c13a9769764ab49da68873e629.jpg": {
     "source": "public__IMG_4418_JPG",
@@ -76673,7 +77027,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4419_JPG.rf.1ad13190361d3c4197e8d6a6d3105b32.jpg": {
     "source": "public__IMG_4419_JPG",
@@ -76688,7 +77044,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4419_JPG.rf.352c4c596ab81bb8a430fb99f76f08e2.jpg": {
     "source": "public__IMG_4419_JPG",
@@ -76703,7 +77061,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4419_JPG.rf.9b481ee79e0374dc6d314f49f2228fb1.jpg": {
     "source": "public__IMG_4419_JPG",
@@ -76718,7 +77078,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4420_JPG.rf.114617373996079a2ff6e866a79b0702.jpg": {
     "source": "public__IMG_4420_JPG",
@@ -76733,7 +77095,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4420_JPG.rf.74261b89755654ee3eaa545cc8808307.jpg": {
     "source": "public__IMG_4420_JPG",
@@ -76748,7 +77112,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4420_JPG.rf.87d66da61cb3a792334589847c75fc5a.jpg": {
     "source": "public__IMG_4420_JPG",
@@ -76763,37 +77129,43 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4421_JPG.rf.649a522eec4bdee871c8ec4d126d279d.jpg": {
     "source": "public__IMG_4421_JPG",
     "n_gt": 2,
     "n_pred": 3,
     "kcal_gt": 89.97,
-    "kcal_pred": 145.12,
+    "kcal_pred": 124.16,
     "class_match": false,
     "tp": 2,
     "sub": 0,
     "extra": 1,
     "miss": 0,
-    "dk_extra": 55.15,
+    "dk_extra": 34.19,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4421_JPG.rf.95060b496996ddd5ee76eadc74514e22.jpg": {
     "source": "public__IMG_4421_JPG",
     "n_gt": 2,
     "n_pred": 3,
     "kcal_gt": 89.97,
-    "kcal_pred": 145.12,
+    "kcal_pred": 98.79,
     "class_match": false,
     "tp": 2,
     "sub": 0,
     "extra": 1,
     "miss": 0,
-    "dk_extra": 55.15,
+    "dk_extra": 8.82,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4421_JPG.rf.e4a62fe81ca67afce11796fc31dca7c9.jpg": {
     "source": "public__IMG_4421_JPG",
@@ -76808,7 +77180,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4422_JPG.rf.fe81ab53306db538e24ea5c1bef40c91.jpg": {
     "source": "public__IMG_4422_JPG",
@@ -76823,7 +77197,9 @@
     "miss": 0,
     "dk_extra": 79.8,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4423_JPG.rf.09871f26ce14638c4d66f986c61b1864.jpg": {
     "source": "public__IMG_4423_JPG",
@@ -76838,7 +77214,9 @@
     "miss": 0,
     "dk_extra": 79.8,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4423_JPG.rf.a4e65cbdc32dc9a3708ee4d17ba1e315.jpg": {
     "source": "public__IMG_4423_JPG",
@@ -76853,7 +77231,9 @@
     "miss": 0,
     "dk_extra": 79.8,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4423_JPG.rf.ad13bc52387b0467160ab705b51fc066.jpg": {
     "source": "public__IMG_4423_JPG",
@@ -76868,7 +77248,9 @@
     "miss": 0,
     "dk_extra": 79.8,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4424_JPG.rf.18ca57f4b39a2d5402c0ebdfb9e0497b.jpg": {
     "source": "public__IMG_4424_JPG",
@@ -76883,7 +77265,9 @@
     "miss": 0,
     "dk_extra": 79.8,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4424_JPG.rf.265f22c44e08fc46dcfc8cda15ae7d84.jpg": {
     "source": "public__IMG_4424_JPG",
@@ -76898,7 +77282,9 @@
     "miss": 0,
     "dk_extra": 79.8,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4424_JPG.rf.c029dad199b406b12e7be227ef96a7f0.jpg": {
     "source": "public__IMG_4424_JPG",
@@ -76913,7 +77299,9 @@
     "miss": 0,
     "dk_extra": 79.8,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4425_JPG.rf.276dd9751f79bedf7fa5bb25568850cf.jpg": {
     "source": "public__IMG_4425_JPG",
@@ -76928,7 +77316,9 @@
     "miss": 0,
     "dk_extra": 79.8,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4425_JPG.rf.73b4fd889fe8c19d3ac963db35ed5b97.jpg": {
     "source": "public__IMG_4425_JPG",
@@ -76943,7 +77333,9 @@
     "miss": 0,
     "dk_extra": 79.8,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4425_JPG.rf.bfa176a27e0993fa871652629d27859f.jpg": {
     "source": "public__IMG_4425_JPG",
@@ -76958,7 +77350,9 @@
     "miss": 0,
     "dk_extra": 79.8,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4426_JPG.rf.5fd947b52d9c4b3a03ae069cb65b1125.jpg": {
     "source": "public__IMG_4426_JPG",
@@ -76973,7 +77367,9 @@
     "miss": 0,
     "dk_extra": 79.8,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4426_JPG.rf.b049ef1698692d21814004128045226b.jpg": {
     "source": "public__IMG_4426_JPG",
@@ -76988,7 +77384,9 @@
     "miss": 0,
     "dk_extra": 79.8,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4426_JPG.rf.de830c8e7c379c8a453dc1d4e01afd74.jpg": {
     "source": "public__IMG_4426_JPG",
@@ -77003,7 +77401,9 @@
     "miss": 0,
     "dk_extra": 79.8,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4427_JPG.rf.c3c38e0a044e9aef09d558bc44617157.jpg": {
     "source": "public__IMG_4427_JPG",
@@ -77018,7 +77418,9 @@
     "miss": 0,
     "dk_extra": 79.8,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4428_JPG.rf.7fc24fd953fb2687a7ade06e81cd29f2.jpg": {
     "source": "public__IMG_4428_JPG",
@@ -77033,7 +77435,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4429_JPG.rf.0d500b1fb5b31cf495772229b0bdb6fb.jpg": {
     "source": "public__IMG_4429_JPG",
@@ -77048,7 +77452,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4429_JPG.rf.78a705c7e4da032ee68f400ba6df346b.jpg": {
     "source": "public__IMG_4429_JPG",
@@ -77063,7 +77469,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4429_JPG.rf.82632dadffed53a9800d808503a21223.jpg": {
     "source": "public__IMG_4429_JPG",
@@ -77078,7 +77486,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -55.12,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4430_JPG.rf.7230428f91b235a13244057cfabe1184.jpg": {
     "source": "public__IMG_4430_JPG",
@@ -77093,7 +77503,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4430_JPG.rf.93d03045dfc3cabb0937fecefdd4be6a.jpg": {
     "source": "public__IMG_4430_JPG",
@@ -77108,7 +77520,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4430_JPG.rf.ab94e3760f71dd5bb3220b36adb84e66.jpg": {
     "source": "public__IMG_4430_JPG",
@@ -77123,7 +77537,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -55.12,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4431_JPG.rf.365a376ee12c65cb0d393156099d314a.jpg": {
     "source": "public__IMG_4431_JPG",
@@ -77138,7 +77554,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4431_JPG.rf.8ccefd0d90e75842fb55e34679fb46fa.jpg": {
     "source": "public__IMG_4431_JPG",
@@ -77153,7 +77571,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4431_JPG.rf.f31e3a646e175d42c2ccc8dcdf0e0af5.jpg": {
     "source": "public__IMG_4431_JPG",
@@ -77168,7 +77588,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4432_JPG.rf.ea301c95c464c7f39afa7d2bf9925e8e.jpg": {
     "source": "public__IMG_4432_JPG",
@@ -77183,22 +77605,26 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4433_JPG.rf.cea46b611d78e559d95d211f351a562d.jpg": {
     "source": "public__IMG_4433_JPG",
     "n_gt": 1,
     "n_pred": 2,
     "kcal_gt": 55.12,
-    "kcal_pred": 110.24,
+    "kcal_pred": 60.63,
     "class_match": false,
     "tp": 1,
     "sub": 0,
     "extra": 1,
     "miss": 0,
-    "dk_extra": 55.12,
+    "dk_extra": 5.51,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4434_JPG.rf.556f80da9e32a2861760f197f08e826b.jpg": {
     "source": "public__IMG_4434_JPG",
@@ -77213,14 +77639,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4434_JPG.rf.5e083ca11d37cfb14dd65bdd7eef73b2.jpg": {
     "source": "public__IMG_4434_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 110.24,
-    "kcal_pred": 110.24,
+    "kcal_gt": 89.29,
+    "kcal_pred": 89.85,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -77228,14 +77656,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.5599999999999952
    },
    "public__IMG_4434_JPG.rf.be9edca84d5c5deea8cb6728aeec22ce.jpg": {
     "source": "public__IMG_4434_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 110.24,
-    "kcal_pred": 110.24,
+    "kcal_gt": 85.99,
+    "kcal_pred": 85.99,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -77243,7 +77673,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4435_JPG.rf.a5c3f4455ab15a40bb20630514ca7f61.jpg": {
     "source": "public__IMG_4435_JPG",
@@ -77258,7 +77690,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4435_JPG.rf.aa5d6e3ede4a31912afbb37848430442.jpg": {
     "source": "public__IMG_4435_JPG",
@@ -77273,14 +77707,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4435_JPG.rf.ea11be28d4124f9a3ea03ca81cdbab1b.jpg": {
     "source": "public__IMG_4435_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 110.24,
-    "kcal_pred": 110.24,
+    "kcal_gt": 91.5,
+    "kcal_pred": 94.26,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -77288,14 +77724,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 2.759999999999998
    },
    "public__IMG_4436_JPG.rf.9cc4e1198adf121faa8b8b893c150fd1.jpg": {
     "source": "public__IMG_4436_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 110.24,
-    "kcal_pred": 110.24,
+    "kcal_gt": 90.4,
+    "kcal_pred": 90.4,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -77303,7 +77741,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4437_JPG.rf.64023525c7286facb16b2526a314de12.jpg": {
     "source": "public__IMG_4437_JPG",
@@ -77318,14 +77758,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4437_JPG.rf.dfd832c0f8217b42058ed39959af0795.jpg": {
     "source": "public__IMG_4437_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 110.24,
-    "kcal_pred": 110.24,
+    "kcal_gt": 103.63,
+    "kcal_pred": 95.36,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -77333,14 +77775,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -8.269999999999996
    },
    "public__IMG_4437_JPG.rf.f040f8bd0e076ebb24e4dba8752cc573.jpg": {
     "source": "public__IMG_4437_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 110.24,
-    "kcal_pred": 110.24,
+    "kcal_gt": 98.11,
+    "kcal_pred": 94.26,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -77348,14 +77792,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -3.8500000000000014
    },
    "public__IMG_4438_JPG.rf.589f1664e8c897bbfabddd6762bc0adf.jpg": {
     "source": "public__IMG_4438_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 110.24,
-    "kcal_pred": 110.24,
+    "kcal_gt": 106.93,
+    "kcal_pred": 106.38,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -77363,14 +77809,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -0.5500000000000043
    },
    "public__IMG_4438_JPG.rf.ac8f2f3b9ebe599260b51e490b4f73ef.jpg": {
     "source": "public__IMG_4438_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 110.24,
-    "kcal_pred": 110.24,
+    "kcal_gt": 108.04,
+    "kcal_pred": 107.48,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -77378,14 +77826,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -0.5600000000000023
    },
    "public__IMG_4438_JPG.rf.da8cd8cc381e9f2635624087c1f7c5c7.jpg": {
     "source": "public__IMG_4438_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 110.24,
-    "kcal_pred": 110.24,
+    "kcal_gt": 109.14,
+    "kcal_pred": 105.28,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -77393,7 +77843,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -3.8600000000000065
    },
    "public__IMG_4439_JPG.rf.9a3209963e7966fb3671012df4c62116.jpg": {
     "source": "public__IMG_4439_JPG",
@@ -77408,7 +77860,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4439_JPG.rf.abda74377ecfaed140c1ff947bbb6415.jpg": {
     "source": "public__IMG_4439_JPG",
@@ -77423,14 +77877,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4439_JPG.rf.e6d860bbf9e659b472c7c558e70a7745.jpg": {
     "source": "public__IMG_4439_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 110.24,
-    "kcal_pred": 110.24,
+    "kcal_gt": 103.63,
+    "kcal_pred": 101.97,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -77438,14 +77894,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -1.6599999999999966
    },
    "public__IMG_4440_JPG.rf.5dceb3df5a0c8faecd682f5548c0ebef.jpg": {
     "source": "public__IMG_4440_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 110.24,
-    "kcal_pred": 110.24,
+    "kcal_gt": 81.03,
+    "kcal_pred": 79.37,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -77453,14 +77911,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -1.6600000000000001
    },
    "public__IMG_4440_JPG.rf.70c1c861695566de85f30946e621f4f0.jpg": {
     "source": "public__IMG_4440_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 110.24,
-    "kcal_pred": 110.24,
+    "kcal_gt": 81.03,
+    "kcal_pred": 79.92,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -77468,7 +77928,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -1.1099999999999994
    },
    "public__IMG_4440_JPG.rf.90b5ce1949e36b8aa05543473884433e.jpg": {
     "source": "public__IMG_4440_JPG",
@@ -77483,7 +77945,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4441_JPG.rf.c73c684ca25e6192171cd9aefbbe05bf.jpg": {
     "source": "public__IMG_4441_JPG",
@@ -77498,7 +77962,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4442_JPG.rf.0f55b56df13c024292d0142cfc5c1eed.jpg": {
     "source": "public__IMG_4442_JPG",
@@ -77513,7 +77979,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4442_JPG.rf.ea04d4d5b89a5349ac4c52ef7bf9fbd3.jpg": {
     "source": "public__IMG_4442_JPG",
@@ -77528,7 +77996,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4443_JPG.rf.88fd200057477ce92d168135f3de74ed.jpg": {
     "source": "public__IMG_4443_JPG",
@@ -77543,7 +78013,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4443_JPG.rf.ef2d0b86350200c505029e2fdd3c3c91.jpg": {
     "source": "public__IMG_4443_JPG",
@@ -77558,7 +78030,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4443_JPG.rf.f48e4f1a5d75ad1ead1d7084c47ff2ae.jpg": {
     "source": "public__IMG_4443_JPG",
@@ -77573,7 +78047,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4444_JPG.rf.4d74a2d4dc6956ff7b0001b3a6c1125c.jpg": {
     "source": "public__IMG_4444_JPG",
@@ -77588,7 +78064,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4445_JPG.rf.781834489ea97536a61c7d5827971740.jpg": {
     "source": "public__IMG_4445_JPG",
@@ -77603,7 +78081,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4446_JPG.rf.115af37a62bac68898387d91c8571fd5.jpg": {
     "source": "public__IMG_4446_JPG",
@@ -77618,7 +78098,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4446_JPG.rf.46d667977e8f643582cbcbe16484b8aa.jpg": {
     "source": "public__IMG_4446_JPG",
@@ -77633,7 +78115,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4446_JPG.rf.7d60a92f7795467130b070edc54d23bb.jpg": {
     "source": "public__IMG_4446_JPG",
@@ -77648,7 +78132,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4447_JPG.rf.bbff24c710efaea461453cea653d1c45.jpg": {
     "source": "public__IMG_4447_JPG",
@@ -77663,7 +78149,9 @@
     "miss": 0,
     "dk_extra": 55.12,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4447_JPG.rf.d4c4d45341092e5085a5a44971d6c43b.jpg": {
     "source": "public__IMG_4447_JPG",
@@ -77678,7 +78166,9 @@
     "miss": 0,
     "dk_extra": 55.12,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4447_JPG.rf.f63b7b5c2c8cac722c3a2225ea1a6c9c.jpg": {
     "source": "public__IMG_4447_JPG",
@@ -77693,7 +78183,9 @@
     "miss": 0,
     "dk_extra": 55.12,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4448_JPG.rf.d25e856fcbfd0301f6a4dfe07c2fa084.jpg": {
     "source": "public__IMG_4448_JPG",
@@ -77708,7 +78200,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4449_JPG.rf.a64bc4c82cde25a492150d08572c3497.jpg": {
     "source": "public__IMG_4449_JPG",
@@ -77723,7 +78217,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4450_JPG.rf.f311deaff9102e527913f579c4dd261b.jpg": {
     "source": "public__IMG_4450_JPG",
@@ -77738,7 +78234,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4451_JPG.rf.a3584bb5807e15d85b954d3d344e9321.jpg": {
     "source": "public__IMG_4451_JPG",
@@ -77753,7 +78251,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -79.8,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4452_JPG.rf.10c98817bb9be073e58aff251d4c02b4.jpg": {
     "source": "public__IMG_4452_JPG",
@@ -77768,7 +78268,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -79.8,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4452_JPG.rf.43de34aef56b3f8e8a941273208bfba3.jpg": {
     "source": "public__IMG_4452_JPG",
@@ -77783,7 +78285,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -79.8,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4452_JPG.rf.85b6c4d003599dc810ebb734b1fc5c82.jpg": {
     "source": "public__IMG_4452_JPG",
@@ -77798,14 +78302,16 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -79.8,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4453_JPG.rf.1d59cc7a34cf90e93365290de50b142d.jpg": {
     "source": "public__IMG_4453_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 159.6,
-    "kcal_pred": 159.6,
+    "kcal_gt": 155.61,
+    "kcal_pred": 142.84,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -77813,7 +78319,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -12.770000000000003
    },
    "public__IMG_4454_JPG.rf.6ac0ccebcfe6c7cafdae52bdd13d0eb2.jpg": {
     "source": "public__IMG_4454_JPG",
@@ -77828,7 +78336,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4454_JPG.rf.f3f12ffa2e1964554283f951cbeae9e0.jpg": {
     "source": "public__IMG_4454_JPG",
@@ -77843,7 +78353,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4454_JPG.rf.fd30472d004714c5641acc1c0edb6f7c.jpg": {
     "source": "public__IMG_4454_JPG",
@@ -77858,7 +78370,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4455_JPG.rf.a6ea4711a9478c580a856d3ffc96ba1b.jpg": {
     "source": "public__IMG_4455_JPG",
@@ -77873,7 +78387,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4456_JPG.rf.52e22141951fedcdb5a73651928c5ac7.jpg": {
     "source": "public__IMG_4456_JPG",
@@ -77888,7 +78404,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4456_JPG.rf.6ff4f0d26772da0ac91325cc4cc53c46.jpg": {
     "source": "public__IMG_4456_JPG",
@@ -77903,14 +78421,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4456_JPG.rf.ab8dc0a0310562f57e25ae2dc69d3202.jpg": {
     "source": "public__IMG_4456_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 159.6,
-    "kcal_pred": 159.6,
+    "kcal_gt": 154.01,
+    "kcal_pred": 152.42,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -77918,7 +78438,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -1.5899999999999892
    },
    "public__IMG_4457_JPG.rf.472fc1bff92bba8c7efac7a2da565dd2.jpg": {
     "source": "public__IMG_4457_JPG",
@@ -77933,7 +78455,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4457_JPG.rf.86ce0bb8a0af68116d437b2588fa4080.jpg": {
     "source": "public__IMG_4457_JPG",
@@ -77948,7 +78472,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4457_JPG.rf.b1ce73a170e22a00f3750bb886ce158e.jpg": {
     "source": "public__IMG_4457_JPG",
@@ -77963,7 +78489,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4458_JPG.rf.30594558a1d947150a50b5d391ee1731.jpg": {
     "source": "public__IMG_4458_JPG",
@@ -77978,7 +78506,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4458_JPG.rf.953a17def244de39abfb37be01b05b8b.jpg": {
     "source": "public__IMG_4458_JPG",
@@ -77993,7 +78523,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4458_JPG.rf.b64ca26c11dc752165262f261bf3b2a1.jpg": {
     "source": "public__IMG_4458_JPG",
@@ -78008,7 +78540,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4459_JPG.rf.226da8294fe6011235fc1cdc83cf2243.jpg": {
     "source": "public__IMG_4459_JPG",
@@ -78023,7 +78557,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4459_JPG.rf.8952228ba55797bfebe3b5c609c2a5cd.jpg": {
     "source": "public__IMG_4459_JPG",
@@ -78038,7 +78574,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4459_JPG.rf.cb544cb4da03193d73c91258ade31fe4.jpg": {
     "source": "public__IMG_4459_JPG",
@@ -78053,13 +78591,15 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4460_JPG.rf.7320aa4b66210f514c7de21a601127ea.jpg": {
     "source": "public__IMG_4460_JPG",
     "n_gt": 3,
     "n_pred": 2,
-    "kcal_gt": 111.35,
+    "kcal_gt": 91.52,
     "kcal_pred": 77.74,
     "class_match": false,
     "tp": 2,
@@ -78067,14 +78607,16 @@
     "extra": 0,
     "miss": 1,
     "dk_extra": 0,
-    "dk_miss": -33.61,
-    "dk_sub": 0
+    "dk_miss": -13.78,
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4460_JPG.rf.887f5d49214cf1e4f10448ada19a0664.jpg": {
     "source": "public__IMG_4460_JPG",
     "n_gt": 3,
     "n_pred": 2,
-    "kcal_gt": 111.35,
+    "kcal_gt": 90.85,
     "kcal_pred": 77.74,
     "class_match": false,
     "tp": 2,
@@ -78082,8 +78624,10 @@
     "extra": 0,
     "miss": 1,
     "dk_extra": 0,
-    "dk_miss": -33.61,
-    "dk_sub": 0
+    "dk_miss": -13.11,
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4460_JPG.rf.a2a047bdc07a6f4d088cd7a9bab8832a.jpg": {
     "source": "public__IMG_4460_JPG",
@@ -78098,7 +78642,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -33.61,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4461_JPG.rf.4dd6818452f569dbfe3373596a9c4559.jpg": {
     "source": "public__IMG_4461_JPG",
@@ -78113,7 +78659,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4461_JPG.rf.768a9c88b4b7471518c9e8ae441d3649.jpg": {
     "source": "public__IMG_4461_JPG",
@@ -78128,7 +78676,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4461_JPG.rf.a0ecc08b0ffd996bfe23c595e6b1c254.jpg": {
     "source": "public__IMG_4461_JPG",
@@ -78143,7 +78693,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4462_JPG.rf.03306ccd0c870aecf452303e79c9e29f.jpg": {
     "source": "public__IMG_4462_JPG",
@@ -78158,7 +78710,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4463_JPG.rf.a7a29a4d23a7a406457604d9b86aed9d.jpg": {
     "source": "public__IMG_4463_JPG",
@@ -78173,29 +78727,33 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4464_JPG.rf.6a0861865ac09f1483f7c7d44549b6a0.jpg": {
     "source": "public__IMG_4464_JPG",
     "n_gt": 3,
     "n_pred": 4,
     "kcal_gt": 111.35,
-    "kcal_pred": 144.96,
+    "kcal_pred": 116.39,
     "class_match": false,
     "tp": 3,
     "sub": 0,
     "extra": 1,
     "miss": 0,
-    "dk_extra": 33.61,
+    "dk_extra": 5.04,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4465_JPG.rf.37dd7589d707ea13ef15618a94f29252.jpg": {
     "source": "public__IMG_4465_JPG",
     "n_gt": 3,
     "n_pred": 3,
-    "kcal_gt": 111.35,
-    "kcal_pred": 111.35,
+    "kcal_gt": 95.89,
+    "kcal_pred": 96.23,
     "class_match": true,
     "tp": 3,
     "sub": 0,
@@ -78203,14 +78761,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.33999999999999986
    },
    "public__IMG_4465_JPG.rf.53dc828368cd17fee927eb3b952dc8fa.jpg": {
     "source": "public__IMG_4465_JPG",
     "n_gt": 3,
     "n_pred": 3,
-    "kcal_gt": 111.35,
-    "kcal_pred": 111.35,
+    "kcal_gt": 96.23,
+    "kcal_pred": 95.22,
     "class_match": true,
     "tp": 3,
     "sub": 0,
@@ -78218,7 +78778,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -1.009999999999998
    },
    "public__IMG_4467_JPG.rf.55ae92ed11dfb0ded80ab76a4d16f77f.jpg": {
     "source": "public__IMG_4467_JPG",
@@ -78233,7 +78795,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4468_JPG.rf.0b1c07c4a4b24278a85469bb9dda6e8d.jpg": {
     "source": "public__IMG_4468_JPG",
@@ -78248,7 +78812,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4468_JPG.rf.b1673e6042f5c9fdfcf3ddf49736bc6b.jpg": {
     "source": "public__IMG_4468_JPG",
@@ -78263,7 +78829,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4468_JPG.rf.dc8ef22b61b561f7309fe3dc517b01a4.jpg": {
     "source": "public__IMG_4468_JPG",
@@ -78278,7 +78846,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4469_JPG.rf.7e2120aac92e8a2c7316c4c92701f2f2.jpg": {
     "source": "public__IMG_4469_JPG",
@@ -78293,7 +78863,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4469_JPG.rf.906ea884a438a2706251db03174baaf9.jpg": {
     "source": "public__IMG_4469_JPG",
@@ -78308,7 +78880,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4469_JPG.rf.b9acb1a08b45e978ce08665b06e316a5.jpg": {
     "source": "public__IMG_4469_JPG",
@@ -78323,59 +78897,67 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4470_JPG.rf.3c2c1bde1e04b4842fdbd94b887f7ab0.jpg": {
     "source": "public__IMG_4470_JPG",
     "n_gt": 2,
     "n_pred": 3,
     "kcal_gt": 72.48,
-    "kcal_pred": 106.09,
+    "kcal_pred": 80.55,
     "class_match": false,
     "tp": 2,
     "sub": 0,
     "extra": 1,
     "miss": 0,
-    "dk_extra": 33.61,
+    "dk_extra": 8.07,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4470_JPG.rf.809ad3d43df2218ded1b954cc645925a.jpg": {
     "source": "public__IMG_4470_JPG",
     "n_gt": 2,
     "n_pred": 4,
     "kcal_gt": 72.48,
-    "kcal_pred": 144.96,
+    "kcal_pred": 85.96,
     "class_match": false,
     "tp": 2,
     "sub": 0,
     "extra": 2,
     "miss": 0,
-    "dk_extra": 72.47999999999999,
+    "dk_extra": 13.48,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4470_JPG.rf.bca256aca752e33d69c1223c618a9366.jpg": {
     "source": "public__IMG_4470_JPG",
     "n_gt": 2,
     "n_pred": 3,
     "kcal_gt": 72.48,
-    "kcal_pred": 106.09,
+    "kcal_pred": 78.19,
     "class_match": false,
     "tp": 2,
     "sub": 0,
     "extra": 1,
     "miss": 0,
-    "dk_extra": 33.61,
+    "dk_extra": 5.71,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4471_JPG.rf.7baa21df91c580479f8dbc5d7c5a41d8.jpg": {
     "source": "public__IMG_4471_JPG",
     "n_gt": 4,
     "n_pred": 3,
     "kcal_gt": 139.7,
-    "kcal_pred": 106.09,
+    "kcal_pred": 101.05,
     "class_match": false,
     "tp": 3,
     "sub": 0,
@@ -78383,14 +78965,16 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -33.61,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -5.039999999999999
    },
    "public__IMG_4472_JPG.rf.6e3365ef558022847d7b0ccd1ee510ee.jpg": {
     "source": "public__IMG_4472_JPG",
     "n_gt": 4,
     "n_pred": 3,
     "kcal_gt": 139.7,
-    "kcal_pred": 106.09,
+    "kcal_pred": 97.15,
     "class_match": false,
     "tp": 3,
     "sub": 0,
@@ -78398,14 +78982,16 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -33.61,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -8.939999999999998
    },
    "public__IMG_4472_JPG.rf.8763c194f34ef41d0182b9c963bfd53b.jpg": {
     "source": "public__IMG_4472_JPG",
     "n_gt": 4,
     "n_pred": 3,
     "kcal_gt": 139.7,
-    "kcal_pred": 106.09,
+    "kcal_pred": 98.32,
     "class_match": false,
     "tp": 3,
     "sub": 0,
@@ -78413,14 +78999,16 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -33.61,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -7.769999999999996
    },
    "public__IMG_4472_JPG.rf.9d3d7798ec2a5a98acadf4cce9e2ed46.jpg": {
     "source": "public__IMG_4472_JPG",
     "n_gt": 4,
     "n_pred": 3,
     "kcal_gt": 139.7,
-    "kcal_pred": 106.09,
+    "kcal_pred": 99.48,
     "class_match": false,
     "tp": 3,
     "sub": 0,
@@ -78428,7 +79016,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -33.61,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -6.609999999999999
    },
    "public__IMG_4473_JPG.rf.c4041bb4bf1676042c5d2044a281a375.jpg": {
     "source": "public__IMG_4473_JPG",
@@ -78443,7 +79033,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4473_JPG.rf.df5efc6cc7401919fdcf4fce904b1c5f.jpg": {
     "source": "public__IMG_4473_JPG",
@@ -78458,7 +79050,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4473_JPG.rf.ea9ba40b95d3630a5cd4963cc3164fb4.jpg": {
     "source": "public__IMG_4473_JPG",
@@ -78473,7 +79067,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4474_JPG.rf.40f27fd99b97468b25f3d3e77c4634d7.jpg": {
     "source": "public__IMG_4474_JPG",
@@ -78488,7 +79084,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4474_JPG.rf.72713ff3ba014f9aac11ae887d9b4b26.jpg": {
     "source": "public__IMG_4474_JPG",
@@ -78503,7 +79101,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4474_JPG.rf.b43296ae8b949a1462566427feb8e155.jpg": {
     "source": "public__IMG_4474_JPG",
@@ -78518,22 +79118,26 @@
     "miss": 0,
     "dk_extra": 73.37,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4475_JPG.rf.24da38b9f7391ff1842b6b0391543e6d.jpg": {
     "source": "public__IMG_4475_JPG",
     "n_gt": 3,
     "n_pred": 3,
     "kcal_gt": 116.61,
-    "kcal_pred": 132.86,
+    "kcal_pred": 98.69,
     "class_match": false,
     "tp": 2,
     "sub": 0,
     "extra": 1,
     "miss": 1,
-    "dk_extra": 55.12,
+    "dk_extra": 20.95,
     "dk_miss": -38.87,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4476_JPG.rf.1e5619ef5f745224dd5cf12cb9141ca3.jpg": {
     "source": "public__IMG_4476_JPG",
@@ -78548,7 +79152,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4476_JPG.rf.51d51febf2a86eb55286d1cbcd4976b2.jpg": {
     "source": "public__IMG_4476_JPG",
@@ -78563,7 +79169,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4476_JPG.rf.6e4f4641dd1328b35222267c6c66a1b7.jpg": {
     "source": "public__IMG_4476_JPG",
@@ -78578,7 +79186,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4477_JPG.rf.1691123cb84c065034495d4a8a10c672.jpg": {
     "source": "public__IMG_4477_JPG",
@@ -78593,7 +79203,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4477_JPG.rf.fa4ee032b0438fbdc14c96189224ef1c.jpg": {
     "source": "public__IMG_4477_JPG",
@@ -78608,7 +79220,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4478_JPG.rf.08d084299ca6aa5d41cca2bc2dee2c5b.jpg": {
     "source": "public__IMG_4478_JPG",
@@ -78623,7 +79237,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4478_JPG.rf.0f953ed3ed71f779a4c9d69f59cd707f.jpg": {
     "source": "public__IMG_4478_JPG",
@@ -78638,7 +79254,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4478_JPG.rf.34ebb41da28b58cf879bf3a4d623d8db.jpg": {
     "source": "public__IMG_4478_JPG",
@@ -78653,7 +79271,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4479_JPG.rf.2cbcfaa69b158e88a7094592e14c89cc.jpg": {
     "source": "public__IMG_4479_JPG",
@@ -78668,14 +79288,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4479_JPG.rf.43388070b765b712117b5e60e1d73049.jpg": {
     "source": "public__IMG_4479_JPG",
     "n_gt": 3,
     "n_pred": 3,
-    "kcal_gt": 132.86,
-    "kcal_pred": 132.86,
+    "kcal_gt": 101.99,
+    "kcal_pred": 112.47,
     "class_match": true,
     "tp": 3,
     "sub": 0,
@@ -78683,13 +79305,15 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 10.479999999999997
    },
    "public__IMG_4479_JPG.rf.85b829fa801e2566cd3a116a7bb72a55.jpg": {
     "source": "public__IMG_4479_JPG",
     "n_gt": 3,
     "n_pred": 3,
-    "kcal_gt": 132.86,
+    "kcal_gt": 102.54,
     "kcal_pred": 132.86,
     "class_match": true,
     "tp": 3,
@@ -78698,7 +79322,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 30.319999999999997
    },
    "public__IMG_4480_JPG.rf.6726d87b77cfc7119f7edec7d7399f6a.jpg": {
     "source": "public__IMG_4480_JPG",
@@ -78713,7 +79339,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 16.25
+    "dk_sub": 16.25,
+    "dk_sub_abs": 16.25,
+    "dk_portion": 0.0
    },
    "public__IMG_4480_JPG.rf.72bc6514d2ba56f74fa6c08136e7194f.jpg": {
     "source": "public__IMG_4480_JPG",
@@ -78728,7 +79356,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 16.25
+    "dk_sub": 16.25,
+    "dk_sub_abs": 16.25,
+    "dk_portion": 0.0
    },
    "public__IMG_4480_JPG.rf.adb3e789f6cba96faf69429087c43c9d.jpg": {
     "source": "public__IMG_4480_JPG",
@@ -78743,7 +79373,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 16.25
+    "dk_sub": 16.25,
+    "dk_sub_abs": 16.25,
+    "dk_portion": 0.0
    },
    "public__IMG_4481_JPG.rf.5141fe634056781b9a2a3c81212f2c5d.jpg": {
     "source": "public__IMG_4481_JPG",
@@ -78758,7 +79390,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4481_JPG.rf.57ae51ab0da1bd85655bc7273c0e610c.jpg": {
     "source": "public__IMG_4481_JPG",
@@ -78773,7 +79407,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4481_JPG.rf.aeb908058d53e9b5af2c179c670f8b07.jpg": {
     "source": "public__IMG_4481_JPG",
@@ -78788,7 +79424,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4482_JPG.rf.f90dbcb112b1b4445210364a66290909.jpg": {
     "source": "public__IMG_4482_JPG",
@@ -78803,7 +79441,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4483_JPG.rf.2a1561560674102455c15916ce90315b.jpg": {
     "source": "public__IMG_4483_JPG",
@@ -78818,7 +79458,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4483_JPG.rf.31bcfc3a718a27210c2eafa9c8a1a1bc.jpg": {
     "source": "public__IMG_4483_JPG",
@@ -78833,7 +79475,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4483_JPG.rf.8f9aa4a9e12f020176af62c73c63786a.jpg": {
     "source": "public__IMG_4483_JPG",
@@ -78848,7 +79492,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4484_JPG.rf.165d9c016df650adcce9af5a21b90c16.jpg": {
     "source": "public__IMG_4484_JPG",
@@ -78863,7 +79509,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4484_JPG.rf.272b1eb8090604cad528dd06c0e76f8a.jpg": {
     "source": "public__IMG_4484_JPG",
@@ -78878,7 +79526,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4484_JPG.rf.3a068f6bf0ed76c7245e0731a58e0dcc.jpg": {
     "source": "public__IMG_4484_JPG",
@@ -78893,7 +79543,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4485_JPG.rf.9b6c4fe935d3707270ead189c133928c.jpg": {
     "source": "public__IMG_4485_JPG",
@@ -78908,7 +79560,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4485_JPG.rf.af35e5c7134a0fb7fde631eef02ddaf8.jpg": {
     "source": "public__IMG_4485_JPG",
@@ -78923,7 +79577,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4485_JPG.rf.cb1a00bd848bc96ffbe11f74f439868c.jpg": {
     "source": "public__IMG_4485_JPG",
@@ -78938,7 +79594,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4486_JPG.rf.2b7948b58c639547a5c581e940e47a08.jpg": {
     "source": "public__IMG_4486_JPG",
@@ -78953,7 +79611,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4486_JPG.rf.77bff8444a27bcea003ab59423e6a164.jpg": {
     "source": "public__IMG_4486_JPG",
@@ -78968,7 +79628,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4486_JPG.rf.f41c7d3770bd346cf3af65bd272e35e7.jpg": {
     "source": "public__IMG_4486_JPG",
@@ -78983,7 +79645,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4487_JPG.rf.802fbc1feb2161ec02d5f876ccfbb278.jpg": {
     "source": "public__IMG_4487_JPG",
@@ -78998,7 +79662,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4487_JPG.rf.c49ad968fa447744a916f61fe11c695a.jpg": {
     "source": "public__IMG_4487_JPG",
@@ -79013,7 +79679,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4487_JPG.rf.e6124d665d95bebe612e6403712bbdf7.jpg": {
     "source": "public__IMG_4487_JPG",
@@ -79028,7 +79696,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4488_JPG.rf.30f686fdd44c4d3887d1f5c5052191d5.jpg": {
     "source": "public__IMG_4488_JPG",
@@ -79043,7 +79713,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4488_JPG.rf.d80c1fcca651618d2d8b7f91ab227b21.jpg": {
     "source": "public__IMG_4488_JPG",
@@ -79058,7 +79730,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4488_JPG.rf.d96f2d5a647cc38e8bbadbf17468b8ff.jpg": {
     "source": "public__IMG_4488_JPG",
@@ -79073,7 +79747,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4489_JPG.rf.3be113f735039765ed6427c02be25f62.jpg": {
     "source": "public__IMG_4489_JPG",
@@ -79088,7 +79764,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4489_JPG.rf.4bd038838cccdc591d242d91e20c3869.jpg": {
     "source": "public__IMG_4489_JPG",
@@ -79103,7 +79781,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4489_JPG.rf.6c21ff6e48df229c7302c3426f836cf8.jpg": {
     "source": "public__IMG_4489_JPG",
@@ -79118,7 +79798,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4490_JPG.rf.95107e53a13c5887ea40b2ab1d1544de.jpg": {
     "source": "public__IMG_4490_JPG",
@@ -79133,7 +79815,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4491_JPG.rf.765e2540f9fbdb715015e5a66694ae4f.jpg": {
     "source": "public__IMG_4491_JPG",
@@ -79148,7 +79832,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4491_JPG.rf.95af609e0716a422dcc8e7a5b8b61bf6.jpg": {
     "source": "public__IMG_4491_JPG",
@@ -79163,7 +79849,9 @@
     "miss": 0,
     "dk_extra": 39.44,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4491_JPG.rf.ba5781c3464a04fca5a1a8ef0f706abd.jpg": {
     "source": "public__IMG_4491_JPG",
@@ -79178,7 +79866,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4492_JPG.rf.c9a0ddaaa9efb6e2e6f812c4be5c7f53.jpg": {
     "source": "public__IMG_4492_JPG",
@@ -79193,7 +79883,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4492_JPG.rf.dbc679164bcbf646d37bcdb164f9a7d4.jpg": {
     "source": "public__IMG_4492_JPG",
@@ -79208,7 +79900,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4492_JPG.rf.f41bc3cde7597f2a0d35457e12cdf936.jpg": {
     "source": "public__IMG_4492_JPG",
@@ -79223,7 +79917,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4493_JPG.rf.b53d0dcc961ba8fc28846e9c65b988da.jpg": {
     "source": "public__IMG_4493_JPG",
@@ -79238,37 +79934,43 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4494_JPG.rf.7a9ffe2825bb7d73b0be779e5785512a.jpg": {
     "source": "public__IMG_4494_JPG",
     "n_gt": 1,
     "n_pred": 2,
     "kcal_gt": 38.04,
-    "kcal_pred": 89.97,
+    "kcal_pred": 60.89,
     "class_match": false,
     "tp": 1,
     "sub": 0,
     "extra": 1,
     "miss": 0,
-    "dk_extra": 51.93,
+    "dk_extra": 22.85,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4494_JPG.rf.d1b6870faba80ed45da4b5c2e37cab1e.jpg": {
     "source": "public__IMG_4494_JPG",
     "n_gt": 1,
     "n_pred": 2,
     "kcal_gt": 38.04,
-    "kcal_pred": 89.97,
+    "kcal_pred": 57.77,
     "class_match": false,
     "tp": 1,
     "sub": 0,
     "extra": 1,
     "miss": 0,
-    "dk_extra": 51.93,
+    "dk_extra": 19.73,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4494_JPG.rf.d48c80b84638ad23c5fe1dff9c761348.jpg": {
     "source": "public__IMG_4494_JPG",
@@ -79283,52 +79985,60 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4495_JPG.rf.3821d7c78c8d26b87a50b4073636be8d.jpg": {
     "source": "public__IMG_4495_JPG",
     "n_gt": 1,
     "n_pred": 2,
     "kcal_gt": 38.04,
-    "kcal_pred": 89.97,
+    "kcal_pred": 60.89,
     "class_match": false,
     "tp": 1,
     "sub": 0,
     "extra": 1,
     "miss": 0,
-    "dk_extra": 51.93,
+    "dk_extra": 22.85,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4495_JPG.rf.f2e1eb2f3a0fdf9ad365aa9be9c62518.jpg": {
     "source": "public__IMG_4495_JPG",
     "n_gt": 1,
     "n_pred": 3,
     "kcal_gt": 38.04,
-    "kcal_pred": 169.77,
+    "kcal_pred": 72.93,
     "class_match": false,
     "tp": 1,
     "sub": 0,
     "extra": 2,
     "miss": 0,
-    "dk_extra": 131.73,
+    "dk_extra": 34.89,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4495_JPG.rf.feca1cd00cf612945f89ba667dfba29a.jpg": {
     "source": "public__IMG_4495_JPG",
     "n_gt": 1,
     "n_pred": 2,
     "kcal_gt": 38.04,
-    "kcal_pred": 89.97,
+    "kcal_pred": 57.77,
     "class_match": false,
     "tp": 1,
     "sub": 0,
     "extra": 1,
     "miss": 0,
-    "dk_extra": 51.93,
+    "dk_extra": 19.73,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4496_JPG.rf.24b5437262b12f1fb32c03fd2e4d2387.jpg": {
     "source": "public__IMG_4496_JPG",
@@ -79343,7 +80053,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4496_JPG.rf.44a377a2e9b111156191c208847f3a72.jpg": {
     "source": "public__IMG_4496_JPG",
@@ -79358,7 +80070,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4496_JPG.rf.a2c412603fda0969a8f9193a88627415.jpg": {
     "source": "public__IMG_4496_JPG",
@@ -79373,7 +80087,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4497_JPG.rf.424cc37d8f416ff0bf671781180cee40.jpg": {
     "source": "public__IMG_4497_JPG",
@@ -79388,7 +80104,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4498_JPG.rf.45fd8fbaeb2bfdbe25694b29742df7b7.jpg": {
     "source": "public__IMG_4498_JPG",
@@ -79403,7 +80121,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4498_JPG.rf.7d40b2bbf9874d40d208d5412531360f.jpg": {
     "source": "public__IMG_4498_JPG",
@@ -79418,7 +80138,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4498_JPG.rf.7f87321739706441c78404101e209cda.jpg": {
     "source": "public__IMG_4498_JPG",
@@ -79433,7 +80155,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4499_JPG.rf.114b1d12fa3ced45e62ab0f83fdb1313.jpg": {
     "source": "public__IMG_4499_JPG",
@@ -79448,7 +80172,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4499_JPG.rf.9663ced253c9c2f6d1ef0d50580bb4af.jpg": {
     "source": "public__IMG_4499_JPG",
@@ -79463,7 +80189,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4499_JPG.rf.aabdff29685ba7e9b34d2146292485e0.jpg": {
     "source": "public__IMG_4499_JPG",
@@ -79478,7 +80206,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4500_JPG.rf.61f4dc13bad3f71bcef2cefd1a739130.jpg": {
     "source": "public__IMG_4500_JPG",
@@ -79493,7 +80223,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4501_JPG.rf.05dd607ab89a99231eb3a95f79d2fd2c.jpg": {
     "source": "public__IMG_4501_JPG",
@@ -79508,7 +80240,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4501_JPG.rf.2d8a4a750816cab170b4bcf71eadd865.jpg": {
     "source": "public__IMG_4501_JPG",
@@ -79523,7 +80257,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -51.93,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4501_JPG.rf.d195ffa1cac06aaa6e7c1b67b7c40c7e.jpg": {
     "source": "public__IMG_4501_JPG",
@@ -79538,7 +80274,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4502_JPG.rf.d7b9a8e85c8fec28cfc3a0a5f8244c7d.jpg": {
     "source": "public__IMG_4502_JPG",
@@ -79553,7 +80291,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4504_JPG.rf.3781e2819f3d2d0bb8a118a703866fd1.jpg": {
     "source": "public__IMG_4504_JPG",
@@ -79568,7 +80308,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4504_JPG.rf.413e6c3ae64ed630f4aaf6b58b854f91.jpg": {
     "source": "public__IMG_4504_JPG",
@@ -79583,7 +80325,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4504_JPG.rf.92a089dc08fde341d95290904ca21241.jpg": {
     "source": "public__IMG_4504_JPG",
@@ -79598,7 +80342,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4505_JPG.rf.688e403be1dc5656e359b7c5065ea8c7.jpg": {
     "source": "public__IMG_4505_JPG",
@@ -79613,7 +80359,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4505_JPG.rf.c0570240fce959e5b59c160c10c611ba.jpg": {
     "source": "public__IMG_4505_JPG",
@@ -79628,7 +80376,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4505_JPG.rf.ff746822913b334d9f7018bb7c8d1569.jpg": {
     "source": "public__IMG_4505_JPG",
@@ -79643,7 +80393,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4506_JPG.rf.f55a55bc86e58412f7af8a05a9f947d1.jpg": {
     "source": "public__IMG_4506_JPG",
@@ -79658,7 +80410,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4507_JPG.rf.2ac9c090530057bb947f536832616951.jpg": {
     "source": "public__IMG_4507_JPG",
@@ -79673,7 +80427,9 @@
     "miss": 0,
     "dk_extra": 77.74,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4507_JPG.rf.58badc4cdd1a5f2e07bc42e043a8c2c8.jpg": {
     "source": "public__IMG_4507_JPG",
@@ -79688,7 +80444,9 @@
     "miss": 0,
     "dk_extra": 38.87,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4507_JPG.rf.8e9442e12a5b66e0fcdc6b0d4a1b3666.jpg": {
     "source": "public__IMG_4507_JPG",
@@ -79703,7 +80461,9 @@
     "miss": 0,
     "dk_extra": 77.74,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4508_JPG.rf.763089ea27cd61bcbcac71975880189c.jpg": {
     "source": "public__IMG_4508_JPG",
@@ -79718,7 +80478,9 @@
     "miss": 0,
     "dk_extra": 38.87,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4508_JPG.rf.9ad761e484b5e78c2038d0a81ba30f4a.jpg": {
     "source": "public__IMG_4508_JPG",
@@ -79733,7 +80495,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4508_JPG.rf.f4115b7a67fa1dc2e29f95adbbb4da79.jpg": {
     "source": "public__IMG_4508_JPG",
@@ -79748,7 +80512,9 @@
     "miss": 0,
     "dk_extra": 38.87,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4509_JPG.rf.80963fafca3147b0a14280df09066d8c.jpg": {
     "source": "public__IMG_4509_JPG",
@@ -79763,7 +80529,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4510_JPG.rf.a1f945bd08a5c314145311f8b77927ca.jpg": {
     "source": "public__IMG_4510_JPG",
@@ -79778,7 +80546,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4510_JPG.rf.d959358105b830caa80193b52ed8d2c0.jpg": {
     "source": "public__IMG_4510_JPG",
@@ -79793,7 +80563,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4510_JPG.rf.ec22e3bf912c278be9c51ef63f236839.jpg": {
     "source": "public__IMG_4510_JPG",
@@ -79808,7 +80580,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4512_JPG.rf.2278f72330e623077c57f02100b87ab7.jpg": {
     "source": "public__IMG_4512_JPG",
@@ -79823,7 +80597,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4513_JPG.rf.7bf29c7aee2bbfa79c0ce8e0d8b830e7.jpg": {
     "source": "public__IMG_4513_JPG",
@@ -79838,7 +80614,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4514_JPG.rf.44f1220ac9062798d74a555e2e89a76f.jpg": {
     "source": "public__IMG_4514_JPG",
@@ -79853,7 +80631,9 @@
     "miss": 0,
     "dk_extra": 41.26,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4515_JPG.rf.48d9af5f98f79a49680286e7e057a259.jpg": {
     "source": "public__IMG_4515_JPG",
@@ -79868,7 +80648,9 @@
     "miss": 0,
     "dk_extra": 41.26,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4515_JPG.rf.7dc5857bf50a6daa9cc0c5af272f04f7.jpg": {
     "source": "public__IMG_4515_JPG",
@@ -79883,7 +80665,9 @@
     "miss": 0,
     "dk_extra": 41.26,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4515_JPG.rf.ac8e1871ea018e17b75f090b26c8de59.jpg": {
     "source": "public__IMG_4515_JPG",
@@ -79898,7 +80682,9 @@
     "miss": 0,
     "dk_extra": 41.26,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4516_JPG.rf.34e8d7b8608a80931c45b4f89468b0f2.jpg": {
     "source": "public__IMG_4516_JPG",
@@ -79913,52 +80699,60 @@
     "miss": 0,
     "dk_extra": 38.87,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4516_JPG.rf.8c9b76142db00169c8ac741f09f71994.jpg": {
     "source": "public__IMG_4516_JPG",
     "n_gt": 4,
     "n_pred": 6,
     "kcal_gt": 171.73,
-    "kcal_pred": 249.47,
+    "kcal_pred": 225.76,
     "class_match": false,
     "tp": 4,
     "sub": 0,
     "extra": 2,
     "miss": 0,
-    "dk_extra": 77.74,
+    "dk_extra": 54.03,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4516_JPG.rf.f74909800157dffb50429211bf1f421a.jpg": {
     "source": "public__IMG_4516_JPG",
     "n_gt": 4,
     "n_pred": 5,
     "kcal_gt": 171.73,
-    "kcal_pred": 210.6,
+    "kcal_pred": 187.28,
     "class_match": false,
     "tp": 3,
     "sub": 0,
     "extra": 2,
     "miss": 1,
-    "dk_extra": 77.74,
+    "dk_extra": 54.42,
     "dk_miss": -38.87,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4517_JPG.rf.4b3d9841ddda0294cec31f7f3b7b4ec4.jpg": {
     "source": "public__IMG_4517_JPG",
     "n_gt": 2,
     "n_pred": 3,
     "kcal_gt": 93.99,
-    "kcal_pred": 132.86,
+    "kcal_pred": 102.15,
     "class_match": false,
     "tp": 2,
     "sub": 0,
     "extra": 1,
     "miss": 0,
-    "dk_extra": 38.87,
+    "dk_extra": 8.16,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4517_JPG.rf.6f6a1561e09425890889d17e144f89cf.jpg": {
     "source": "public__IMG_4517_JPG",
@@ -79973,22 +80767,26 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4518_JPG.rf.f6f475347806db6ac010f7064d1aba5f.jpg": {
     "source": "public__IMG_4518_JPG",
     "n_gt": 2,
     "n_pred": 4,
     "kcal_gt": 93.99,
-    "kcal_pred": 171.73,
+    "kcal_pred": 144.91,
     "class_match": false,
     "tp": 2,
     "sub": 0,
     "extra": 2,
     "miss": 0,
-    "dk_extra": 77.74,
+    "dk_extra": 50.92,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4519_JPG.rf.4ed742e31291ddaef08eb51dfc5d444d.jpg": {
     "source": "public__IMG_4519_JPG",
@@ -80003,7 +80801,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": -16.25
+    "dk_sub": -16.25,
+    "dk_sub_abs": 16.25,
+    "dk_portion": 0.0
    },
    "public__IMG_4520_JPG.rf.393640ac1a5390012b7d270af44f197d.jpg": {
     "source": "public__IMG_4520_JPG",
@@ -80018,7 +80818,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4520_JPG.rf.a96a19249156fd6447f9c2b2ad43e2b0.jpg": {
     "source": "public__IMG_4520_JPG",
@@ -80033,7 +80835,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4520_JPG.rf.b631d4d747663b4d8f1b53e0632fc9a3.jpg": {
     "source": "public__IMG_4520_JPG",
@@ -80048,7 +80852,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4521_JPG.rf.869018dab8acde60ae2e8c68f39c9a8f.jpg": {
     "source": "public__IMG_4521_JPG",
@@ -80063,7 +80869,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4521_JPG.rf.ae8a07db1bd03c3d5091206b02f01b09.jpg": {
     "source": "public__IMG_4521_JPG",
@@ -80078,7 +80886,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4521_JPG.rf.b7422cf8e7f13fb07cf4a210851587bc.jpg": {
     "source": "public__IMG_4521_JPG",
@@ -80093,7 +80903,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4522_JPG.rf.130122bac205eb683320604a5834264e.jpg": {
     "source": "public__IMG_4522_JPG",
@@ -80108,7 +80920,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4522_JPG.rf.5f18dfe2925da139c80be2861876433c.jpg": {
     "source": "public__IMG_4522_JPG",
@@ -80123,7 +80937,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4522_JPG.rf.76ce0f6a8a7b21e1a9c5c5204f89b21c.jpg": {
     "source": "public__IMG_4522_JPG",
@@ -80138,7 +80954,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4523_JPG.rf.a28f4629998a9c5abb6068ce1450cfc7.jpg": {
     "source": "public__IMG_4523_JPG",
@@ -80153,7 +80971,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4523_JPG.rf.be9918fc449012807b3832d4de028a38.jpg": {
     "source": "public__IMG_4523_JPG",
@@ -80168,7 +80988,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4523_JPG.rf.d089d0dc7b13435c019d1ca450d9db00.jpg": {
     "source": "public__IMG_4523_JPG",
@@ -80183,7 +81005,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4524_JPG.rf.0e74befb5b1dc754d96a293522d6b9d7.jpg": {
     "source": "public__IMG_4524_JPG",
@@ -80198,7 +81022,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4525_JPG.rf.2d599cd262910d0d2618f4f9d413b060.jpg": {
     "source": "public__IMG_4525_JPG",
@@ -80213,7 +81039,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4525_JPG.rf.a149ffe86ae10d5628de1e29f96aed4e.jpg": {
     "source": "public__IMG_4525_JPG",
@@ -80228,7 +81056,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4525_JPG.rf.d14e6d255aa2328e79c07ebb15d905ac.jpg": {
     "source": "public__IMG_4525_JPG",
@@ -80243,14 +81073,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4526_JPG.rf.5aa149e6cb29eba54088eb68caaafb9b.jpg": {
     "source": "public__IMG_4526_JPG",
     "n_gt": 3,
     "n_pred": 3,
-    "kcal_gt": 116.61,
-    "kcal_pred": 116.61,
+    "kcal_gt": 108.06,
+    "kcal_pred": 105.73,
     "class_match": true,
     "tp": 3,
     "sub": 0,
@@ -80258,14 +81090,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -2.330000000000002
    },
    "public__IMG_4526_JPG.rf.ca7b6e568534770d8e68748f04331448.jpg": {
     "source": "public__IMG_4526_JPG",
     "n_gt": 3,
     "n_pred": 3,
-    "kcal_gt": 116.61,
-    "kcal_pred": 116.61,
+    "kcal_gt": 108.45,
+    "kcal_pred": 105.73,
     "class_match": true,
     "tp": 3,
     "sub": 0,
@@ -80273,14 +81107,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -2.7200000000000024
    },
    "public__IMG_4527_JPG.rf.1dcf8dc8c36952252c8d68b4355e4a1b.jpg": {
     "source": "public__IMG_4527_JPG",
     "n_gt": 3,
     "n_pred": 3,
-    "kcal_gt": 116.61,
-    "kcal_pred": 116.61,
+    "kcal_gt": 97.56,
+    "kcal_pred": 96.4,
     "class_match": true,
     "tp": 3,
     "sub": 0,
@@ -80288,14 +81124,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -1.1600000000000001
    },
    "public__IMG_4527_JPG.rf.3c10c1cab03c164d6344d7edc3d38a6c.jpg": {
     "source": "public__IMG_4527_JPG",
     "n_gt": 3,
     "n_pred": 3,
-    "kcal_gt": 116.61,
-    "kcal_pred": 116.61,
+    "kcal_gt": 96.79,
+    "kcal_pred": 94.07,
     "class_match": true,
     "tp": 3,
     "sub": 0,
@@ -80303,13 +81141,15 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -2.7200000000000024
    },
    "public__IMG_4527_JPG.rf.bc4f845549c424276c80791cebd0b045.jpg": {
     "source": "public__IMG_4527_JPG",
     "n_gt": 3,
     "n_pred": 2,
-    "kcal_gt": 116.61,
+    "kcal_gt": 97.56,
     "kcal_pred": 77.74,
     "class_match": false,
     "tp": 2,
@@ -80317,8 +81157,10 @@
     "extra": 0,
     "miss": 1,
     "dk_extra": 0,
-    "dk_miss": -38.87,
-    "dk_sub": 0
+    "dk_miss": -19.82,
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4528_JPG.rf.d51303d312553fd4d7f624b01787cc85.jpg": {
     "source": "public__IMG_4528_JPG",
@@ -80333,7 +81175,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4529_JPG.rf.f5f2b4a5e4333571605eb2d476676c50.jpg": {
     "source": "public__IMG_4529_JPG",
@@ -80348,7 +81192,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4530_JPG.rf.7bc14ceba9421f6bb69274d045774607.jpg": {
     "source": "public__IMG_4530_JPG",
@@ -80363,7 +81209,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4531_JPG.rf.b4ddb07aea99983f1c9ff650a4dfd88d.jpg": {
     "source": "public__IMG_4531_JPG",
@@ -80378,7 +81226,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4532_JPG.rf.73c049474106514cea8bc49a74fd1abf.jpg": {
     "source": "public__IMG_4532_JPG",
@@ -80393,7 +81243,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4532_JPG.rf.aa1e558cab734a5d105d634e7fd4357f.jpg": {
     "source": "public__IMG_4532_JPG",
@@ -80408,7 +81260,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4533_JPG.rf.04cd2d764e3cfc6cf45db5afbeb208a3.jpg": {
     "source": "public__IMG_4533_JPG",
@@ -80423,7 +81277,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4534_JPG.rf.77518a2c5a55f55f5e0611b49ddde299.jpg": {
     "source": "public__IMG_4534_JPG",
@@ -80438,7 +81294,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4535_JPG.rf.32828e0358516c2ababf8f578145565d.jpg": {
     "source": "public__IMG_4535_JPG",
@@ -80453,7 +81311,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -38.87,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4535_JPG.rf.e8290a7a08d2dabd18376511862232e6.jpg": {
     "source": "public__IMG_4535_JPG",
@@ -80468,7 +81328,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -38.87,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4535_JPG.rf.eef6c7443f4fbdd98aa6c84593d7f115.jpg": {
     "source": "public__IMG_4535_JPG",
@@ -80483,7 +81345,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -38.87,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4536_JPG.rf.470717341476eb80184b026b18c66361.jpg": {
     "source": "public__IMG_4536_JPG",
@@ -80498,7 +81362,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4537_JPG.rf.0e7f9b99ddf53f2f3869c36fb23e0266.jpg": {
     "source": "public__IMG_4537_JPG",
@@ -80513,7 +81379,9 @@
     "miss": 0,
     "dk_extra": 41.26,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4537_JPG.rf.1df9c93b8eea6921a269ea58bc880ad9.jpg": {
     "source": "public__IMG_4537_JPG",
@@ -80528,7 +81396,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4537_JPG.rf.55d49e01322830601757cdf69205ab9e.jpg": {
     "source": "public__IMG_4537_JPG",
@@ -80543,7 +81413,9 @@
     "miss": 0,
     "dk_extra": 41.26,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4538_JPG.rf.3d7d3d71be50b0fcc4c05966882bc8cd.jpg": {
     "source": "public__IMG_4538_JPG",
@@ -80558,7 +81430,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4538_JPG.rf.4562d19e4b2fffba1f1fbdd4876a7cc9.jpg": {
     "source": "public__IMG_4538_JPG",
@@ -80573,7 +81447,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4538_JPG.rf.daa61dc206722d1571e1259eed0d07aa.jpg": {
     "source": "public__IMG_4538_JPG",
@@ -80588,7 +81464,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4539_JPG.rf.726669de0cb73f6581a75797d6cb8d69.jpg": {
     "source": "public__IMG_4539_JPG",
@@ -80603,7 +81481,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4539_JPG.rf.ab62c82bd5ff2ceeb61d714a57757e42.jpg": {
     "source": "public__IMG_4539_JPG",
@@ -80618,7 +81498,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4539_JPG.rf.c0d968fb1ee93221cce7e823977e739f.jpg": {
     "source": "public__IMG_4539_JPG",
@@ -80633,7 +81515,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4540_JPG.rf.0519a6735817cfce7eb5d1629d508e8d.jpg": {
     "source": "public__IMG_4540_JPG",
@@ -80648,22 +81532,26 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4540_JPG.rf.a45779a7f6ed11fc9e6c7063218f9957.jpg": {
     "source": "public__IMG_4540_JPG",
     "n_gt": 2,
     "n_pred": 3,
     "kcal_gt": 82.52,
-    "kcal_pred": 120.56,
+    "kcal_pred": 88.99,
     "class_match": false,
     "tp": 2,
     "sub": 0,
     "extra": 1,
     "miss": 0,
-    "dk_extra": 38.04,
+    "dk_extra": 6.47,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4540_JPG.rf.a5f7bcf28634397c7d42951df52fd516.jpg": {
     "source": "public__IMG_4540_JPG",
@@ -80678,7 +81566,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4541_JPG.rf.494de01c1595a716cb144972fe5b15a6.jpg": {
     "source": "public__IMG_4541_JPG",
@@ -80693,7 +81583,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4542_JPG.rf.34912f42929172ae548b1e04eff12b95.jpg": {
     "source": "public__IMG_4542_JPG",
@@ -80708,7 +81600,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4543_JPG.rf.4c643108fe9056da1cc686ef808b4027.jpg": {
     "source": "public__IMG_4543_JPG",
@@ -80723,7 +81617,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4543_JPG.rf.7345ab04fceced64ea3141d105bf5d59.jpg": {
     "source": "public__IMG_4543_JPG",
@@ -80738,7 +81634,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4543_JPG.rf.f0b3835a22a9614df83f08859a8061ad.jpg": {
     "source": "public__IMG_4543_JPG",
@@ -80753,7 +81651,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4544_JPG.rf.285312708d6c37bb6b51561a29155c54.jpg": {
     "source": "public__IMG_4544_JPG",
@@ -80768,7 +81668,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4544_JPG.rf.6b3feb7b4c1fd7ae70a636bc11615749.jpg": {
     "source": "public__IMG_4544_JPG",
@@ -80783,7 +81685,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4544_JPG.rf.e0a7e9c8d0cdcd295860a40cebb757d4.jpg": {
     "source": "public__IMG_4544_JPG",
@@ -80798,7 +81702,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4545_JPG.rf.a7f717f6ebab9064ac08fb7319ae7521.jpg": {
     "source": "public__IMG_4545_JPG",
@@ -80813,7 +81719,9 @@
     "miss": 0,
     "dk_extra": 41.26,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4804_JPG.rf.13c1e0767bb6d4e422c786fe0deafa6f.jpg": {
     "source": "public__IMG_4804_JPG",
@@ -80828,7 +81736,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -33.61,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4804_JPG.rf.5c8b51f3fbf6b6ef5ddd95621f8a25a4.jpg": {
     "source": "public__IMG_4804_JPG",
@@ -80843,7 +81753,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -33.61,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4804_JPG.rf.bc8100ea4a699ddaf287365ed589aca6.jpg": {
     "source": "public__IMG_4804_JPG",
@@ -80858,7 +81770,9 @@
     "miss": 1,
     "dk_extra": 0,
     "dk_miss": -33.61,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4805_JPG.rf.0ee392a8d4c1eb9f756d798649304e4f.jpg": {
     "source": "public__IMG_4805_JPG",
@@ -80873,7 +81787,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4805_JPG.rf.3420ea11c82229d00792e8ac2672842f.jpg": {
     "source": "public__IMG_4805_JPG",
@@ -80888,7 +81804,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4805_JPG.rf.ae0d669afe76c873274399cb8bf2af45.jpg": {
     "source": "public__IMG_4805_JPG",
@@ -80903,14 +81821,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4806_JPG.rf.5dc886bf9295b845faefd965c0804750.jpg": {
     "source": "public__IMG_4806_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 72.48,
-    "kcal_pred": 72.48,
+    "kcal_gt": 49.29,
+    "kcal_pred": 48.95,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -80918,14 +81838,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -0.33999999999999986
    },
    "public__IMG_4806_JPG.rf.9407a6960558d001c7b72f3816cd7122.jpg": {
     "source": "public__IMG_4806_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 72.48,
-    "kcal_pred": 72.48,
+    "kcal_gt": 50.3,
+    "kcal_pred": 49.63,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -80933,7 +81855,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": -0.6699999999999999
    },
    "public__IMG_4806_JPG.rf.ad058ae3694e71ead2858f6635ded855.jpg": {
     "source": "public__IMG_4806_JPG",
@@ -80948,14 +81872,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4807_JPG.rf.9720678e1a7f28a0e39247cce520879d.jpg": {
     "source": "public__IMG_4807_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 72.48,
-    "kcal_pred": 72.48,
+    "kcal_gt": 59.71,
+    "kcal_pred": 61.39,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -80963,14 +81889,16 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 1.6799999999999997
    },
    "public__IMG_4807_JPG.rf.b2900f7f53d5e3108d44a9901ef3f781.jpg": {
     "source": "public__IMG_4807_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 72.48,
-    "kcal_pred": 72.48,
+    "kcal_gt": 58.7,
+    "kcal_pred": 62.4,
     "class_match": true,
     "tp": 2,
     "sub": 0,
@@ -80978,7 +81906,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 3.700000000000003
    },
    "public__IMG_4807_JPG.rf.c4286ceca373f2a3796088654d30ec30.jpg": {
     "source": "public__IMG_4807_JPG",
@@ -80993,7 +81923,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4808_JPG.rf.096bf4be511626ad7cc9a70bbcdfad8a.jpg": {
     "source": "public__IMG_4808_JPG",
@@ -81008,7 +81940,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4808_JPG.rf.26f68e31c9a3d7c4457da16eeaae9ee9.jpg": {
     "source": "public__IMG_4808_JPG",
@@ -81023,7 +81957,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4808_JPG.rf.3ca44475ad6fe8da2a7dd28a581f367c.jpg": {
     "source": "public__IMG_4808_JPG",
@@ -81038,7 +81974,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4809_JPG.rf.75522855632c1a3e223d117c16b0e5d6.jpg": {
     "source": "public__IMG_4809_JPG",
@@ -81053,7 +81991,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4809_JPG.rf.76fd7fc4a686da2276229151467d5762.jpg": {
     "source": "public__IMG_4809_JPG",
@@ -81068,7 +82008,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4809_JPG.rf.9049396291c5e22de12fc6027d0d938c.jpg": {
     "source": "public__IMG_4809_JPG",
@@ -81083,7 +82025,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4810_JPG.rf.62386ac4ccb64906fb157a3e45eb64bb.jpg": {
     "source": "public__IMG_4810_JPG",
@@ -81098,7 +82042,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4810_JPG.rf.87793b5557928ad94fb14073e4c56a97.jpg": {
     "source": "public__IMG_4810_JPG",
@@ -81113,7 +82059,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4810_JPG.rf.d95b132ccc11c0ed5612fd5371a69274.jpg": {
     "source": "public__IMG_4810_JPG",
@@ -81128,7 +82076,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4811_JPG.rf.38f7bd487be09eba9ee3a761151cdf59.jpg": {
     "source": "public__IMG_4811_JPG",
@@ -81143,13 +82093,15 @@
     "miss": 0,
     "dk_extra": 33.61,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4811_JPG.rf.4b0ac3cacd03952bab6c3024fde07ce1.jpg": {
     "source": "public__IMG_4811_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 72.48,
+    "kcal_gt": 70.46,
     "kcal_pred": 72.48,
     "class_match": true,
     "tp": 2,
@@ -81158,13 +82110,15 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 2.0199999999999996
    },
    "public__IMG_4811_JPG.rf.7aab53a71b521473d758e519165210d6.jpg": {
     "source": "public__IMG_4811_JPG",
     "n_gt": 2,
     "n_pred": 2,
-    "kcal_gt": 72.48,
+    "kcal_gt": 70.8,
     "kcal_pred": 72.48,
     "class_match": true,
     "tp": 2,
@@ -81173,7 +82127,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 1.6799999999999997
    },
    "public__IMG_4812_JPG.rf.6cce73c4488e28de1b51512c8d9653cf.jpg": {
     "source": "public__IMG_4812_JPG",
@@ -81188,7 +82144,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4812_JPG.rf.71e8ff2148a88cdf27d51584b86e7157.jpg": {
     "source": "public__IMG_4812_JPG",
@@ -81203,7 +82161,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4812_JPG.rf.e439478614f4cfcc632dbf9997c9e538.jpg": {
     "source": "public__IMG_4812_JPG",
@@ -81218,7 +82178,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4813_JPG.rf.f3b423d9ca81b328e1ceefc45fb09749.jpg": {
     "source": "public__IMG_4813_JPG",
@@ -81233,7 +82195,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4814_JPG.rf.0f66322e066c6e20f3e828705d33b2c8.jpg": {
     "source": "public__IMG_4814_JPG",
@@ -81248,7 +82212,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4815_JPG.rf.11b2f9bb5def2d9d8cb54d38c870c493.jpg": {
     "source": "public__IMG_4815_JPG",
@@ -81263,7 +82229,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4815_JPG.rf.225402c5ae90f8be4c88c9219d899bd4.jpg": {
     "source": "public__IMG_4815_JPG",
@@ -81278,7 +82246,9 @@
     "miss": 0,
     "dk_extra": 38.87,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4815_JPG.rf.24b0da50b46b9884c1a001b1170ef6bb.jpg": {
     "source": "public__IMG_4815_JPG",
@@ -81293,7 +82263,9 @@
     "miss": 0,
     "dk_extra": 38.87,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4816_JPG.rf.d884823855ccc143b887fe3879d566e4.jpg": {
     "source": "public__IMG_4816_JPG",
@@ -81308,7 +82280,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    },
    "public__IMG_4817_JPG.rf.ec937c79dd7deb478730b32ce6b580ac.jpg": {
     "source": "public__IMG_4817_JPG",
@@ -81323,7 +82297,9 @@
     "miss": 0,
     "dk_extra": 0,
     "dk_miss": 0,
-    "dk_sub": 0
+    "dk_sub": 0,
+    "dk_sub_abs": 0,
+    "dk_portion": 0.0
    }
   }
  },

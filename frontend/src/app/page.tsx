@@ -71,7 +71,7 @@ export default function HomePage() {
                 Several pieces in one photo
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed font-normal">
-                YOLOv8n detects 18 sushi classes in a single photo and marks each piece with a box, a class and a confidence score.
+                YOLOv8n detects 16 sushi classes in a single photo and marks each piece with a box, a class and a confidence score.
               </p>
             </div>
 
@@ -125,9 +125,9 @@ export default function HomePage() {
               <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800 space-y-1">
                 <div className="text-[10px] uppercase font-bold text-slate-500">Detection</div>
                 <div className="text-xs sm:text-sm font-semibold text-emerald-600 dark:text-emerald-400">
-                  YOLOv8n E12, {EVALUATION_METRICS.overall.map50}% test mAP50
+                  YOLOv8n E14, {EVALUATION_METRICS.overall.map50}% test mAP50
                 </div>
-                <p className="text-[11px] text-slate-500">18 sushi classes</p>
+                <p className="text-[11px] text-slate-500">16 sushi classes</p>
               </div>
               <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800 space-y-1">
                 <div className="text-[10px] uppercase font-bold text-slate-500">Recipe</div>
@@ -165,7 +165,7 @@ export default function HomePage() {
                 {EVALUATION_METRICS.overall.map50}%
               </div>
               <p className="text-xs text-emerald-600 dark:text-emerald-400 font-medium">
-                Mean over 18 classes
+                Mean over 16 classes
               </p>
             </div>
 

@@ -28,8 +28,14 @@ MODELS = {"E11B_original": R/"sushi/E11_B_hard_negative_200/weights/best.pt",
           "E11B_v10": R/"sushi_revised_e11b_chain/S3_E11B_v10/weights/best.pt",
           **{f"E11B_v10_seed{s}": R/f"sushi_v11_ablation/v10/S3_seed{s}/weights/best.pt" for s in (123, 2026)},
           **{f"E12_seed{s}": R/f"sushi_v11/S3_seed{s}/weights/best.pt" for s in (42, 123, 2026)},
-          **{f"E12_nogap_seed{s}": R/f"sushi_v11_nogap/S3_seed{s}/weights/best.pt" for s in (42, 123, 2026)}}
-G = 13; OLD = (1, 12, 20)
+          **{f"E12_nogap_seed{s}": R/f"sushi_v11_nogap/S3_seed{s}/weights/best.pt" for s in (42, 123, 2026)},
+          **{f"{n}_v12_seed{s}": R/f"sushi_v12/{n}/S3_seed{s}/weights/best.pt" for n in ("yolov8n", "yolov8s", "yolo11s") for s in (42, 123, 2026)},
+          **{f"{n}_v13_seed{s}": R/f"sushi_v13/{n}/S3_seed{s}/weights/best.pt" for n in ("yolov8n", "yolov8s", "yolo11s") for s in (42, 123, 2026)},
+          "yolov8s_v11_seed42": R/"sushi_v12/yolov8s_v11data/S3_seed42/weights/best.pt"}
+CROSS_CLASS_IOU = 1.01  # off; evaluate_v14.py uses the value of the application
+PUBLIC_TOPPING_UNKNOWN = False  # True for the piece labels: the added public gunkan have no topping label
+G = 13; MERGE = {1: 13, 12: 13, 20: 13}
+MAIN = ("E11B_original", "E12_seed42")  # models with curves and the draws of one image per source
 NAMES = yaml.safe_load((DS/"data.yaml").read_text())["names"]
 ENERGY = {int(r["class_id"]): float(r["b2_calculated_kcal"]) for r in csv.DictReader(open(B/"data/schemas/recipe_energy_reference_v5.csv"))}
 OLD_TOPPING = {1: "roe", 20: "roe", 12: "cream"}
@@ -41,7 +47,7 @@ class MergedValidator(DetectionValidator):
         out = super().postprocess(preds)
         for d in out:
             c = d["cls"].clone()
-            for o in OLD: c[c == o] = G
+            for o, n in MERGE.items(): c[c == o] = n
             keep = batched_nms(d["bboxes"].float(), d["conf"].float(), c, self.args.iou)
             d["cls"] = c
             for k in d: d[k] = d[k][keep]
@@ -81,9 +87,22 @@ def predict(model, path, conf=0.30):
     img = cv2.imdecode(np.fromfile(path, np.uint8), cv2.IMREAD_COLOR); H, W = img.shape[:2]
     b = model.predict(img, conf=conf, iou=0.55, imgsz=640, device=0, verbose=False)[0].boxes
     c = b.cls.clone()
-    for o in OLD: c[c == o] = G
+    for o, n in MERGE.items(): c[c == o] = n
     k = batched_nms(b.xyxy.float(), b.conf.float(), c, 0.55)
-    return [(int(c[i]), [round(float(v), 2) for v in b.xyxy[i]], float(b.conf[i])) for i in k], W, H
+    return one_class_per_piece([(int(c[i]), [round(float(v), 2) for v in b.xyxy[i]], float(b.conf[i])) for i in k], CROSS_CLASS_IOU), W, H
+
+
+def one_class_per_piece(boxes, t):
+    """Of two boxes of different classes on the same piece (IoU >= t), keep the one with the higher confidence."""
+    keep = []
+    for q in sorted(boxes, key=lambda q: -q[2]):
+        if all(q[0] == k[0] or iou(q[1], k[1]) < t for k in keep): keep.append(q)
+    return keep
+
+
+def energies(boxes):
+    """Recipe energy of each box: one detected piece counts as one full piece, as in the application."""
+    return [ENERGY[b[0]] for b in boxes]
 
 
 def match(pred, gt):
@@ -104,7 +123,7 @@ def summary(L):
                 **{f"within_{t}": 100*sum(a <= t for a in ape)/len(ape) for t in (5, 10, 20)},
                 total_gt_kcal=S("kcal_gt"), total_pred_kcal=S("kcal_pred"), total_diff_pct=100*(S("kcal_pred")/S("kcal_gt")-1),
                 tp=tp, sub=sub, extra=ex, miss=ms, piece_precision=100*tp/(tp+sub+ex), piece_recall=100*tp/(tp+sub+ms), class_accuracy=100*tp/(tp+sub),
-                dk_extra=S("dk_extra"), dk_miss=S("dk_miss"), dk_sub=S("dk_sub"))
+                dk_extra=S("dk_extra"), dk_miss=S("dk_miss"), dk_sub=S("dk_sub"), dk_sub_abs=S("dk_sub_abs"))
 
 
 def ci(L, B_=10000):
@@ -123,7 +142,7 @@ def main():
     for p in test: groups[SRC(p.name)].append(p)
     first = {v[0].name for v in groups.values()}
     for name in sys.argv[2:]:
-        m = YOLO(str(MODELS[name])); main_model = name in ("E11B_original", "E12_seed42"); res = dict(model=name, weights=str(MODELS[name].relative_to(B)))
+        m = YOLO(str(MODELS[name])); main_model = name in MAIN; res = dict(model=name, weights=str(MODELS[name].relative_to(B)))
         with tempfile.TemporaryDirectory() as t:
             t = Path(t)
             res["box"] = dict(test=val(m, test, t, curves=main_model), test_iou06=val(m, test, t, iou=0.6), valid=val(m, valid, t, curves=main_model),
@@ -135,7 +154,7 @@ def main():
         rec = {}; pc = defaultdict(Counter); conf_pairs = Counter(); top = defaultdict(Counter)
         for p in test:
             pred, W, H = predict(m, p); lab = DS/"test_internal/labels"/(p.stem+".txt"); gt = boxes_of(lab, W, H)
-            mt, ex, ms = match(pred, gt); E = ENERGY; ok = [(i, j) for i, j in mt if pred[i][0] == gt[j][0]]; sb = [(i, j) for i, j in mt if pred[i][0] != gt[j][0]]
+            mt, ex, ms = match(pred, gt); ep, eg = energies(pred), energies(gt); ok = [(i, j) for i, j in mt if pred[i][0] == gt[j][0]]; sb = [(i, j) for i, j in mt if pred[i][0] != gt[j][0]]
             for i, j in ok: pc[gt[j][0]]["TP"] += 1
             for i, j in sb: pc[gt[j][0]]["FN"] += 1; pc[pred[i][0]]["FP"] += 1; conf_pairs[f"{NAMES[gt[j][0]]} -> {NAMES[pred[i][0]]}"] += 1
             for i in ex: pc[pred[i][0]]["FP"] += 1
@@ -144,12 +163,14 @@ def main():
             old = [g for g in boxes_of(V9/"test_internal/labels"/(p.stem+".txt"), W, H) if g[0] in OLD_TOPPING]; hit = {j for _, j in ok}
             for j, g in enumerate(gt):
                 if g[0] != G: continue
+                if PUBLIC_TOPPING_UNKNOWN and p.name.startswith("public"): top["public_any"]["total"] += 1; top["public_any"]["found"] += j in hit; continue
                 near = max(old, key=lambda o: iou(o[1], g[1]), default=None)
                 k = OLD_TOPPING[near[0]] if near and iou(near[1], g[1]) > 0.9 else "roe"  # the 9 added boxes were checked by eye: all roe
                 top[k]["total"] += 1; top[k]["found"] += j in hit
-            rec[p.name] = dict(source=SRC(p.name), n_gt=len(gt), n_pred=len(pred), kcal_gt=round(sum(E[g[0]] for g in gt), 2), kcal_pred=round(sum(E[q[0]] for q in pred), 2),
+            rec[p.name] = dict(source=SRC(p.name), n_gt=len(gt), n_pred=len(pred), kcal_gt=round(sum(eg), 2), kcal_pred=round(sum(ep), 2),
                                class_match=Counter(g[0] for g in gt) == Counter(q[0] for q in pred), tp=len(ok), sub=len(sb), extra=len(ex), miss=len(ms),
-                               dk_extra=sum(E[pred[i][0]] for i in ex), dk_miss=-sum(E[gt[j][0]] for j in ms), dk_sub=sum(E[pred[i][0]]-E[gt[j][0]] for i, j in sb))
+                               dk_extra=sum(ep[i] for i in ex), dk_miss=-sum(eg[j] for j in ms), dk_sub=sum(ep[i]-eg[j] for i, j in sb),
+                               dk_sub_abs=sum(abs(ep[i]-eg[j]) for i, j in sb))
         F = [rec[k] for k in sorted(first)]; sub = lambda s: [r for r in F if r["source"].startswith(s)]
         res["records"] = dict(all=summary(list(rec.values())), one_per_source=summary(F), public=summary(sub("public")), private=summary(sub("private")),
                               ci95=dict(one_per_source=ci(F), public=ci(sub("public")), private=ci(sub("private"))),

@@ -31,7 +31,7 @@ import {
 
 describe("Reusable Architecture & Centralized Constants Suite", () => {
   describe("Canonical Classes & Visual Tokens", () => {
-    it("should provide visual configs for the 18 model classes", () => {
+    it("should provide visual configs for the 16 model classes", () => {
       const canonicalNames = SUSHI_RECIPES.map((r) => r.canonicalClass);
       expect(Object.keys(CANONICAL_CLASSES).sort()).toEqual([...canonicalNames].sort());
 
@@ -99,13 +99,13 @@ describe("Reusable Architecture & Centralized Constants Suite", () => {
     it("should maintain Golden Plate #0344 benchmark values", () => {
       expect(GOLDEN_PLATE_METADATA.plateId).toBe("#0344");
       expect(GOLDEN_PLATE_METADATA.totalPieces).toBe(8);
-      expect(GOLDEN_PLATE_METADATA.referenceWeightG).toBe(188.0);
-      expect(GOLDEN_PLATE_METADATA.estimatedKcalB2).toBe(255.23);
+      expect(GOLDEN_PLATE_METADATA.referenceWeightG).toBe(218.0);
+      expect(GOLDEN_PLATE_METADATA.estimatedKcalB2).toBe(330.82);
       expect(GOLDEN_PLATE_DETECTIONS).toHaveLength(8);
     });
 
-    it("should contain 18 recipes with one class for every gunkan", () => {
-      expect(SUSHI_RECIPES).toHaveLength(18);
+    it("should contain 16 recipes with one class for every gunkan", () => {
+      expect(SUSHI_RECIPES).toHaveLength(16);
       const gunkan = SUSHI_RECIPES.filter((r) => r.category === "Gunkan");
       expect(gunkan.map((r) => r.canonicalClass)).toEqual(["gunkan_nori"]);
       expect(gunkan[0].energyScope).toBe("BASE_WITHOUT_TOPPING");

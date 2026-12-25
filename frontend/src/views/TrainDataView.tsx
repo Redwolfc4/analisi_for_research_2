@@ -74,7 +74,7 @@ export const TrainDataView: React.FC = () => {
         title="Dataset and recipes"
         subtitle="How the active model was trained, and the reference recipe of each class."
         icon={Database}
-        badge="18 classes"
+        badge="16 classes"
       />
 
       {/* Training steps */}
@@ -113,7 +113,7 @@ export const TrainDataView: React.FC = () => {
               <div className="flex flex-col sm:flex-row sm:items-center gap-2">
                 <div className="flex items-center gap-2">
                   <Layers className="w-4 h-4 text-[#E15B46]" />
-                  <CardTitle>Reference recipes (18 classes)</CardTitle>
+                  <CardTitle>Reference recipes (16 classes)</CardTitle>
                 </div>
                 <span className="text-[11px] text-slate-500 dark:text-slate-400 font-normal hidden xl:inline-flex items-center gap-1 bg-slate-100 dark:bg-slate-800/80 px-2 py-0.5 rounded-full border border-slate-200/60 dark:border-slate-700/60">
                   <MousePointerClick className="w-3 h-3 text-[#E15B46]" />

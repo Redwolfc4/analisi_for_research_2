@@ -19,7 +19,7 @@ export const DatasetGallery: React.FC = () => {
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <SectionHeading
           badge="Sushi classes"
-          title="The 18 classes in the app"
+          title="The 16 classes in the app"
           description="Each photo shows the category, not the exact class. Any gunkan belongs to one class because the topping varies."
         />
 

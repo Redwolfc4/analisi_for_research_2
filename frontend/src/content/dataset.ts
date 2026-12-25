@@ -19,9 +19,9 @@ export const SUSHI_CLASSES: SushiClassItem[] = SUSHI_RECIPES.map((recipe) => ({
 }));
 
 export const DATASET_SPLITS = {
-  train: { images: 2664, boxes: 8382 },
-  validation: { images: 549, boxes: 1531 },
-  test: { images: 484, boxes: 2092 },
+  train: { images: 2664, boxes: 12812 },
+  validation: { images: 549, boxes: 2345 },
+  test: { images: 484, boxes: 2800 },
 } as const;
 
 /** Shown wherever the energy of a gunkan is displayed. */

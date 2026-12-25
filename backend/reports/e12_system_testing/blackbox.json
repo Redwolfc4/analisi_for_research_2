@@ -287,8 +287,8 @@
    "id": "BB35",
    "case": "Sum of detection kcal equals summary total",
    "technique": "Contract",
-   "expected": 255.23,
-   "actual": 255.23,
+   "expected": 252.88,
+   "actual": 252.88,
    "pass": true
   },
   {
@@ -327,8 +327,8 @@
    "id": "BB40",
    "case": "B1 total equals B2 total",
    "technique": "Contract",
-   "expected": 255.23,
-   "actual": 255.23,
+   "expected": 252.88,
+   "actual": 252.88,
    "pass": true
   },
   {
@@ -356,5 +356,5 @@
    "pass": true
   }
  ],
- "generated_at": "2026-12-23T16:00:26"
+ "generated_at": "2026-12-24T12:59:48"
 }

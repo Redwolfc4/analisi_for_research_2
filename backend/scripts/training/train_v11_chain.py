@@ -3,8 +3,9 @@
   step 1: train without the synthetic gunkan images   (recipe of E9-D)
   step 2: full v11 train                              (recipe of E10)
   step 3: full v11 train, lower learning rate         (recipe of E11-control / E11-B)
-Checkpoints are chosen on validation only. Usage: train_v11_chain.py DATASET_DIR OUT_DIR SEED [SEED ...]"""
-import json, sys
+Checkpoints are chosen on validation only. Usage: train_v11_chain.py DATASET_DIR OUT_DIR SEED [SEED ...]
+The start weights are weights/yolov8n.pt unless the variable INIT names another file in weights/."""
+import json, os, sys
 from pathlib import Path
 import yaml
 from ultralytics import YOLO
@@ -18,7 +19,7 @@ def main():
     ds, out, seeds = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve(), [int(s) for s in sys.argv[3:]]
     names = yaml.safe_load((ds/"data.yaml").read_text())["names"]; out.mkdir(parents=True, exist_ok=True)
     for seed in seeds:
-        w = B/"weights/yolov8n.pt"; log = []
+        w = B/"weights"/os.environ.get("INIT", "yolov8n.pt"); log = []
         for step, orig, skip in STEPS:
             name = f"{step}_seed{seed}"; assert not (out/name).exists(), name
             imgs = sorted(p for p in (ds/"train/images").iterdir() if not (skip and p.name.startswith(skip)))

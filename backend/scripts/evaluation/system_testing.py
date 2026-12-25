@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""System testing of Sushi AI for the journal manuscript (E12, dataset v11).
+"""System testing of Sushi AI for the journal manuscript (E14, dataset v14).
 
-Three independent modes, each writing one JSON file to backend/reports/e12_system_testing/:
+Three independent modes, each writing one JSON file to backend/reports/e14_piece_labels/system_testing/:
 
   whitebox  Runs the backend unit-test suite in-process and measures line coverage of the
             application code (backend/api, backend/machine_learning) with sys.monitoring.
@@ -40,10 +40,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 BACKEND = ROOT / "backend"
-OUT = BACKEND / "reports" / "e12_system_testing"
-DATA = BACKEND / "data" / "sushi_v11_gunkan_unified"
+OUT = BACKEND / "reports" / "e14_piece_labels" / "system_testing"
+DATA = BACKEND / "data" / "sushi_v14_relabel"
 ENERGY_CSV = BACKEND / "data" / "schemas" / "recipe_energy_reference_v5.csv"
-OFFLINE = BACKEND / "reports/gunkan_nori_audit_20261223/evaluation/E12_seed42.json"
+OFFLINE = BACKEND / "reports/e14_piece_labels/evaluation/new/E14_seed42.json"
 GOLDEN = BACKEND / (
     "extracted/sushi_dua_tahap/private11/test/images/"
     "private__WIN_20260701_13_58_36_Pro_0344_jpg.rf.08ad30a796eee349efa1308af0a97cae.jpg"
@@ -208,8 +208,8 @@ def run_blackbox(api: str) -> dict:
     get("GET / reports ONLINE", "Functional", "/", 200, lambda r: r.json().get("status") == "ONLINE")
     health = get("GET /health reports HEALTHY, model loaded", "Functional", "/api/v1/health", 200,
                  lambda r: r.json().get("status") == "HEALTHY" and r.json().get("model_loaded") is True)
-    get("GET /model/info lists 18 classes", "Functional", "/api/v1/model/info", 200,
-        lambda r: len(r.json().get("canonical_classes", [])) == 18)
+    get("GET /model/info lists 16 classes", "Functional", "/api/v1/model/info", 200,
+        lambda r: len(r.json().get("canonical_classes", [])) == 16)
     sec = {k.lower(): v for k, v in health.headers.items()}
     cases.append({"id": f"BB{len(cases) + 1:02d}", "case": "Security headers present on /health",
                   "technique": "Security", "expected": "nosniff + frame deny",

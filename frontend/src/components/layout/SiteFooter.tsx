@@ -16,7 +16,7 @@ export const SiteFooter: React.FC = () => {
             <Logo />
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed font-normal">
               Detects sushi pieces and links them to reference recipes, using{" "}
-              <strong className="text-slate-900 dark:text-white font-semibold">YOLOv8n E12</strong>. The energy per 100 g comes from published food composition data. The values are estimates, not measurements.
+              <strong className="text-slate-900 dark:text-white font-semibold">YOLOv8n E14</strong>. The energy per 100 g comes from published food composition data. The values are estimates, not measurements.
             </p>
           </div>
 

@@ -118,7 +118,7 @@ export default function DocsFaqPage() {
                 GET /api/v1/model/info
               </span>
               <p className="font-sans text-slate-600 dark:text-slate-400 pt-1 leading-relaxed">
-                Returns the active checkpoint, its SHA-256 checksum, the training epochs and the 18 class names.
+                Returns the active checkpoint, its SHA-256 checksum, the training epochs and the 16 class names.
               </p>
             </div>
 

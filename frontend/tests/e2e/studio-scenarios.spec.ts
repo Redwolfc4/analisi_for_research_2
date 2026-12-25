@@ -10,7 +10,7 @@ test.describe("Studio scenarios", () => {
   test("[REAL] 01 the studio opens with the backend online and the active model", async ({ page }) => {
     await expect(page.getByText("No photo loaded yet")).toBeVisible();
     await expect(page.locator("header").first()).toContainText("ONLINE");
-    await expect(page.getByText("E12_gunkan_unified").first()).toBeVisible();
+    await expect(page.getByText("E14_piece_labels").first()).toBeVisible();
   });
 
   test("[REAL] 02 a JPG is previewed and Reset becomes available", async ({ page }) => {
@@ -72,7 +72,7 @@ test.describe("Studio scenarios", () => {
 
   test("[REAL] 12 a higher confidence threshold removes the weakest box", async ({ page }) => {
     await page.getByRole("button", { name: /^Settings/ }).first().click();
-    await page.locator("input[type='range']").first().fill("0.5");
+    await page.locator("input[type='range']").first().fill("0.8");
     await page.getByRole("button", { name: /^Analysis/ }).first().click();
     await uploadAndWait(page);
     await expect(boxes(page)).toHaveCount(PLATE_0344.pieces - 1);

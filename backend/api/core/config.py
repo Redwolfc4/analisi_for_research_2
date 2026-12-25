@@ -120,8 +120,9 @@ class Settings:
 
     # Scientific Model Lock Configuration (Phase 1.1)
     MODEL_LOCK_MODE: str = os.getenv("SUSHI_MODEL_LOCK_MODE", "strict").strip().lower()
-    ACTIVE_MODEL_ID: str = os.getenv("SUSHI_ACTIVE_MODEL_ID", "E12_gunkan_unified").strip()
-    RESERVED_CLASS_PREFIX: str = "reserved_"  # class IDs retired by the gunkan merge
+    ACTIVE_MODEL_ID: str = os.getenv("SUSHI_ACTIVE_MODEL_ID", "E14_piece_labels").strip()
+    RESERVED_CLASS_PREFIX: str = "reserved_"  # class IDs retired by class merges
+    CROSS_CLASS_IOU: float = 0.80  # boxes of two classes above this IoU are one piece; chosen on the validation split
     MODEL_REGISTRY_PATH: Path = BACKEND_DIR / "api" / "core" / "model_registry.json"
 
     # Model & Schema Paths (Dynamically relative to BACKEND_DIR or PROJECT_ROOT)
@@ -150,9 +151,9 @@ class Settings:
         SCHEMA_PATH: Path = _resolve_asset_path("data", "schemas", "recipe_energy_reference_v5.csv")
 
     # Model Metadata & Specification (Configurable via .env)
-    MODEL_NAME: str = os.getenv("SUSHI_MODEL_NAME", "YOLOv8n E12 (18 classes, single gunkan class)")
+    MODEL_NAME: str = os.getenv("SUSHI_MODEL_NAME", "YOLOv8n E14 (16 classes, one box per piece)")
     MODEL_ARCHITECTURE: str = os.getenv("SUSHI_MODEL_ARCHITECTURE", "YOLOv8n")
-    MODEL_TASK: str = os.getenv("SUSHI_MODEL_TASK", "18-class sushi object detection")
+    MODEL_TASK: str = os.getenv("SUSHI_MODEL_TASK", "16-class sushi object detection")
     MODEL_EPOCHS: int = int(os.getenv("SUSHI_MODEL_EPOCHS", "20"))
 
     @property

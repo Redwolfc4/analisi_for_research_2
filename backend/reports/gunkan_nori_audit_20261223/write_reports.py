@@ -64,7 +64,7 @@ Dari 102 kotak baru, 80 berasal dari usulan detektor yang diperiksa satu per sat
 
 **Perlu diketahui**
 - Koreksi test dilakukan setelah model lama pernah dinilai pada gambar itu. Naskah menyebutkannya.
-- Semua koreksi masih harus diperiksa penulis atau orang kedua.
+- Penulis pertama menyatakan pada 24 Desember 2026 bahwa ia sudah memeriksa kotak yang dikoreksi. Orang kedua belum memeriksanya.
 
 **Bukti sebelum dan sesudah** (oranye = kotak yang berubah)
 

@@ -1,7 +1,30 @@
 {
   "registry_version": "1.3.0",
-  "default_locked_model_id": "E12_gunkan_unified",
+  "default_locked_model_id": "E14_piece_labels",
   "models": {
+    "E14_piece_labels": {
+      "model_id": "E14_piece_labels",
+      "model_name": "YOLOv8n E14 (16 classes, one box per piece)",
+      "architecture": "YOLOv8n",
+      "checkpoint_path": "backend/runs/sushi/E14_piece_labels/weights/best.pt",
+      "checkpoint_sha256": "c2a5fcefac7dca9ff1c5b4a6ff6dc38cbeca7a63781dccbadf329431b51c8d79",
+      "epochs": 20,
+      "training_dataset_version": "sushi_v14_relabel",
+      "evaluation_dataset_version": "sushi_v14_relabel",
+      "evaluation_split": "test_internal",
+      "model_output_classes": 16,
+      "evaluated_classes": 16,
+      "unsupported_evaluation_classes": [],
+      "evaluation_metrics_source": "backend/runs/sushi/E14_piece_labels/evaluation_summary_api.json",
+      "metrics_key": "E14_piece_labels",
+      "known_scientific_limitations": [
+        "All private images come from one recording session; the test set is internal.",
+        "gunkan_nori energy (33.61 kcal) is the base energy of rice and nori without topping.",
+        "kappa_maki also holds nori rolls with other fillings; its energy is that of the cucumber recipe.",
+        "Each detected piece counts as one full piece, also when the image edge cuts it off.",
+        "Most gunkan in photographs from other places were missed in the per-topping check."
+      ]
+    },
     "E12_gunkan_unified": {
       "model_id": "E12_gunkan_unified",
       "model_name": "YOLOv8n E12 (18 classes, one gunkan_nori class)",
@@ -173,6 +196,66 @@
       "metrics_key": "overall_metrics",
       "known_scientific_limitations": [
         "Historical baseline with potential lineage/temporal overlap in sushi_v6_curated."
+      ]
+    },
+    "E13_yolov8n_closeup": {
+      "model_id": "E13_yolov8n_closeup",
+      "model_name": "YOLOv8n E13 (18 classes, close-up training views)",
+      "architecture": "YOLOv8n",
+      "checkpoint_path": "backend/runs/sushi/E13_yolov8n_closeup/weights/best.pt",
+      "checkpoint_sha256": "5d8ec968409af58b93b4ab976e3aed205c3f0df371f7c774550bd09e55cf619a",
+      "epochs": 20,
+      "training_dataset_version": "sushi_v12_closeup",
+      "evaluation_dataset_version": "sushi_v11_gunkan_unified",
+      "evaluation_split": "test_internal",
+      "model_output_classes": 18,
+      "evaluated_classes": 18,
+      "unsupported_evaluation_classes": [],
+      "evaluation_metrics_source": "backend/runs/sushi/E13_yolov8n_closeup/evaluation_summary_api.json",
+      "metrics_key": "E13_yolov8n_closeup",
+      "known_scientific_limitations": [
+        "Comparison model, one seed; not the default model.",
+        "22 of 41 gunkan were found on 22 photographs from other places."
+      ]
+    },
+    "E13_yolo11s_closeup": {
+      "model_id": "E13_yolo11s_closeup",
+      "model_name": "YOLO11s E13 (18 classes, close-up training views)",
+      "architecture": "YOLO11s",
+      "checkpoint_path": "backend/runs/sushi/E13_yolo11s_closeup/weights/best.pt",
+      "checkpoint_sha256": "ffb1ed909363d4242e79d55ff6f7c1ae236360bba9632d39892a70772b2fe854",
+      "epochs": 20,
+      "training_dataset_version": "sushi_v12_closeup",
+      "evaluation_dataset_version": "sushi_v11_gunkan_unified",
+      "evaluation_split": "test_internal",
+      "model_output_classes": 18,
+      "evaluated_classes": 18,
+      "unsupported_evaluation_classes": [],
+      "evaluation_metrics_source": "backend/runs/sushi/E13_yolo11s_closeup/evaluation_summary_api.json",
+      "metrics_key": "E13_yolo11s_closeup",
+      "known_scientific_limitations": [
+        "Comparison model, one seed; not the default model.",
+        "7 of 41 gunkan were found on 22 photographs from other places."
+      ]
+    },
+    "E13_yolov8s_closeup": {
+      "model_id": "E13_yolov8s_closeup",
+      "model_name": "YOLOv8s E13 (18 classes, close-up training views)",
+      "architecture": "YOLOv8s",
+      "checkpoint_path": "backend/runs/sushi/E13_yolov8s_closeup/weights/best.pt",
+      "checkpoint_sha256": "f6e8141773f3f287d8e49ea022512b938d274ae5eee8c989b3c5d88099694460",
+      "epochs": 20,
+      "training_dataset_version": "sushi_v12_closeup",
+      "evaluation_dataset_version": "sushi_v11_gunkan_unified",
+      "evaluation_split": "test_internal",
+      "model_output_classes": 18,
+      "evaluated_classes": 18,
+      "unsupported_evaluation_classes": [],
+      "evaluation_metrics_source": "backend/runs/sushi/E13_yolov8s_closeup/evaluation_summary_api.json",
+      "metrics_key": "E13_yolov8s_closeup",
+      "known_scientific_limitations": [
+        "Comparison model, one seed; not the default model.",
+        "16 of 41 gunkan were found on 22 photographs from other places."
       ]
     }
   }

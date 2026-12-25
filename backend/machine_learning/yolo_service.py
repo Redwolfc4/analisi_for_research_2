@@ -17,6 +17,7 @@ from ultralytics import YOLO
 
 from backend.api.core.config import settings
 from sushi_ai.core.class_mapping import load_canonical_private11_mapping
+from sushi_ai.portion.calorie import calculate_iou_bbox
 
 
 class YoloInferenceService:
@@ -73,7 +74,19 @@ class YoloInferenceService:
                 "class_name": cls_name,
                 "confidence": round(conf, 4),
             })
-        return detections
+        return self._one_class_per_piece(detections)
+
+    @staticmethod
+    def _one_class_per_piece(detections: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        """Class-wise NMS keeps two boxes when one piece gets two class names; keep the more confident one."""
+        kept: List[Dict[str, Any]] = []
+        for det in sorted(detections, key=lambda d: d["confidence"], reverse=True):
+            if all(
+                det["class_id"] == k["class_id"] or calculate_iou_bbox(det["bbox"], k["bbox"]) < settings.CROSS_CLASS_IOU
+                for k in kept
+            ):
+                kept.append(det)
+        return kept
 
     @overload
     def predict(

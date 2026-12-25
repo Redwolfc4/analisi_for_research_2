@@ -19,19 +19,6 @@ export const CANONICAL_CLASSES: Record<string, ClassVisualConfig> = {
       "badgeBorder": "border-rose-400/70"
     }
   },
-  "crab_meat_nigiri": {
-    "id": 2,
-    "canonicalName": "crab_meat_nigiri",
-    "displayName": "Crab Meat Nigiri",
-    "category": "Nigiri",
-    "hexColor": "#ef4444",
-    "tailwind": {
-      "border": "border-red-500",
-      "bg": "bg-red-500/15",
-      "text": "text-red-500",
-      "badgeBorder": "border-red-500/70"
-    }
-  },
   "plain_inari": {
     "id": 3,
     "canonicalName": "plain_inari",
@@ -82,19 +69,6 @@ export const CANONICAL_CLASSES: Record<string, ClassVisualConfig> = {
       "bg": "bg-pink-400/15",
       "text": "text-pink-400",
       "badgeBorder": "border-pink-400/70"
-    }
-  },
-  "tamago_nigiri_classic": {
-    "id": 7,
-    "canonicalName": "tamago_nigiri_classic",
-    "displayName": "Tamago Nigiri Classic",
-    "category": "Nigiri",
-    "hexColor": "#facc15",
-    "tailwind": {
-      "border": "border-yellow-400",
-      "bg": "bg-yellow-400/15",
-      "text": "text-yellow-400",
-      "badgeBorder": "border-yellow-400/70"
     }
   },
   "tilapia_nigiri": {

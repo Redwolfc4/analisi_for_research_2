@@ -33,7 +33,7 @@ export const HeroSection: React.FC = () => {
             <span className="flex h-2 w-2 rounded-full bg-[#E15B46] animate-pulse" />
             <span className="font-semibold">Vision AI Studio</span>
             <span className="text-slate-300 dark:text-slate-600">•</span>
-            <span className="font-mono text-slate-700 dark:text-slate-300">YOLOv8n E12</span>
+            <span className="font-mono text-slate-700 dark:text-slate-300">YOLOv8n E14</span>
             <span className="text-slate-300 dark:text-slate-600">•</span>
             <span className="font-mono font-semibold text-emerald-600 dark:text-emerald-400">{EVALUATION_METRICS.overall.map50}% test mAP50</span>
           </div>
@@ -80,12 +80,12 @@ export const HeroSection: React.FC = () => {
             </div>
             <div className="p-3 rounded-2xl bg-white/70 dark:bg-slate-900/60 shadow-subtle dark:shadow-none space-y-1">
               <span className="text-slate-500 dark:text-slate-400 block text-[10px] font-medium uppercase tracking-wider">Recipe table</span>
-              <span className="font-mono font-bold text-emerald-600 dark:text-emerald-400 text-sm sm:text-base block">18 recipes</span>
+              <span className="font-mono font-bold text-emerald-600 dark:text-emerald-400 text-sm sm:text-base block">16 recipes</span>
               <span className="text-[10px] text-slate-500 dark:text-slate-400 block">Published energy data</span>
             </div>
             <div className="p-3 rounded-2xl bg-white/70 dark:bg-slate-900/60 shadow-subtle dark:shadow-none space-y-1">
               <span className="text-slate-500 dark:text-slate-400 block text-[10px] font-medium uppercase tracking-wider">Classes</span>
-              <span className="font-mono font-bold text-slate-900 dark:text-white text-sm sm:text-base block">18 classes</span>
+              <span className="font-mono font-bold text-slate-900 dark:text-white text-sm sm:text-base block">16 classes</span>
               <span className="text-[10px] text-slate-500 dark:text-slate-400 block">One class for every gunkan</span>
             </div>
           </div>
