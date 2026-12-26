@@ -26,19 +26,19 @@ const TRAINING_STEPS = [
   {
     title: "Step 1",
     epochs: 20,
-    images: "2,444",
+    images: "2,304",
     description: "Starts from COCO weights. The synthetic gunkan images are left out.",
   },
   {
     title: "Step 2",
     epochs: 30,
-    images: "2,664",
+    images: "2,734",
     description: "Continues from step 1 on the full training set.",
   },
   {
     title: "Step 3",
     epochs: 20,
-    images: "2,664",
+    images: "2,734",
     description: "Continues from step 2 on the same images with a lower learning rate.",
   },
 ];

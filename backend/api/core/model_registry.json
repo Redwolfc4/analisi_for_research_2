@@ -1,7 +1,30 @@
 {
   "registry_version": "1.3.0",
-  "default_locked_model_id": "E14_piece_labels",
+  "default_locked_model_id": "E17_split801505",
   "models": {
+    "E17_split801505": {
+      "model_id": "E17_split801505",
+      "model_name": "YOLOv8n E17 (16 classes, one box per piece)",
+      "architecture": "YOLOv8n",
+      "checkpoint_path": "backend/runs/sushi/E17_split801505/weights/best.pt",
+      "checkpoint_sha256": "de8d2560768938f74cd9c79fd71240b05544a9bd4817c0f55503cfc6064b16d9",
+      "epochs": 20,
+      "training_dataset_version": "sushi_v18_split801505",
+      "evaluation_dataset_version": "sushi_v18_split801505",
+      "evaluation_split": "test_internal",
+      "model_output_classes": 16,
+      "evaluated_classes": 16,
+      "unsupported_evaluation_classes": [],
+      "evaluation_metrics_source": "backend/runs/sushi/E17_split801505/evaluation_summary_api.json",
+      "metrics_key": "E17_split801505",
+      "known_scientific_limitations": [
+        "All private images come from one recording session; the test set is internal.",
+        "gunkan_nori energy (33.61 kcal) is the base energy of rice and nori without topping.",
+        "kappa_maki also holds nori rolls with other fillings; its energy is that of the cucumber recipe.",
+        "Each detected piece counts as one full piece, also when the image edge cuts it off.",
+        "Most gunkan in photographs from other places were missed in the per-topping check."
+      ]
+    },
     "E14_piece_labels": {
       "model_id": "E14_piece_labels",
       "model_name": "YOLOv8n E14 (16 classes, one box per piece)",

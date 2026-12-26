@@ -74,7 +74,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
 
           <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed font-normal">
             Detects sushi pieces and links them to reference recipes, using{" "}
-            <strong className="text-slate-900 dark:text-white font-semibold">{modelInfo?.model_name || "YOLOv8n E14"}</strong>. The app detects sushi pieces, links each piece to a reference recipe (rice, topping, nori and sauce) and adds up the energy from the data described by{" "}
+            <strong className="text-slate-900 dark:text-white font-semibold">{modelInfo?.model_name || "YOLOv8n E17"}</strong>. The app detects sushi pieces, links each piece to a reference recipe (rice, topping, nori and sauce) and adds up the energy from the data described by{" "}
             <span className="text-slate-900 dark:text-white font-medium">Fukagawa et al. (2022)</span> and{" "}
             <span className="text-slate-900 dark:text-white font-medium">Watanabe and Kawai (2018)</span>.
           </p>
@@ -112,7 +112,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               {modelInfo?.architecture || "YOLOv8n"}
             </div>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              {modelInfo?.active_model_id || "E14_piece_labels"}
+              {modelInfo?.active_model_id || "E17_split801505"}
             </p>
           </CardContent>
         </Card>
@@ -130,7 +130,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               {EVALUATION_METRICS.overall.map50}%
             </div>
             <p className="text-xs text-emerald-600 dark:text-emerald-400 font-medium">
-              Test set of 484 images
+              Test set of 518 images
             </p>
           </CardContent>
         </Card>

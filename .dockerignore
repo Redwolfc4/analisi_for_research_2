@@ -9,6 +9,6 @@
 **/extracted
 **/playwright-report
 backend/runs/*
-!backend/runs/sushi/E14_piece_labels/
-!backend/runs/sushi/E14_piece_labels/weights/
-!backend/runs/sushi/E14_piece_labels/weights/best.pt
+!backend/runs/sushi/E17_split801505/
+!backend/runs/sushi/E17_split801505/weights/
+!backend/runs/sushi/E17_split801505/weights/best.pt

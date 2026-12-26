@@ -33,7 +33,7 @@ export const HeroSection: React.FC = () => {
             <span className="flex h-2 w-2 rounded-full bg-[#E15B46] animate-pulse" />
             <span className="font-semibold">Vision AI Studio</span>
             <span className="text-slate-300 dark:text-slate-600">•</span>
-            <span className="font-mono text-slate-700 dark:text-slate-300">YOLOv8n E14</span>
+            <span className="font-mono text-slate-700 dark:text-slate-300">YOLOv8n E17</span>
             <span className="text-slate-300 dark:text-slate-600">•</span>
             <span className="font-mono font-semibold text-emerald-600 dark:text-emerald-400">{EVALUATION_METRICS.overall.map50}% test mAP50</span>
           </div>

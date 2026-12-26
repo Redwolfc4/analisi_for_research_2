@@ -1,0 +1,372 @@
+{
+ "tests": {
+  "total": 78,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "per_module": {
+   "test_api": 8,
+   "test_baseline_calorie_5e": 18,
+   "test_config": 3,
+   "test_fusion": 1,
+   "test_geometry": 5,
+   "test_gunkan_energy_scope": 4,
+   "test_model_lock_and_metadata": 5,
+   "test_nutrition": 2,
+   "test_one_class_per_piece": 3,
+   "test_pipelines_dry_run": 5,
+   "test_portion": 8,
+   "test_quality_gate_5c1": 7,
+   "test_security_mitigations": 9
+  },
+  "duration_s": 3.66
+ },
+ "line_coverage": {
+  "statements": 1158,
+  "covered": 1036,
+  "coverage_pct": 89.5,
+  "per_file": [
+   {
+    "file": "backend/api/__init__.py",
+    "statements": 2,
+    "covered": 2,
+    "coverage_pct": 100.0,
+    "functions": 0,
+    "max_cc": 0,
+    "uncovered_lines": []
+   },
+   {
+    "file": "backend/api/core/__init__.py",
+    "statements": 2,
+    "covered": 2,
+    "coverage_pct": 100.0,
+    "functions": 0,
+    "max_cc": 0,
+    "uncovered_lines": []
+   },
+   {
+    "file": "backend/api/core/config.py",
+    "statements": 144,
+    "covered": 125,
+    "coverage_pct": 86.8,
+    "functions": 6,
+    "max_cc": 11,
+    "uncovered_lines": [
+     24,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     53,
+     54,
+     87,
+     134,
+     139,
+     146,
+     151,
+     164,
+     165,
+     170,
+     210
+    ]
+   },
+   {
+    "file": "backend/api/core/errors.py",
+    "statements": 54,
+    "covered": 53,
+    "coverage_pct": 98.1,
+    "functions": 3,
+    "max_cc": 8,
+    "uncovered_lines": [
+     46
+    ]
+   },
+   {
+    "file": "backend/api/core/rate_limit.py",
+    "statements": 28,
+    "covered": 27,
+    "coverage_pct": 96.4,
+    "functions": 3,
+    "max_cc": 5,
+    "uncovered_lines": [
+     37
+    ]
+   },
+   {
+    "file": "backend/api/main.py",
+    "statements": 134,
+    "covered": 113,
+    "coverage_pct": 84.3,
+    "functions": 4,
+    "max_cc": 12,
+    "uncovered_lines": [
+     18,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     60,
+     61,
+     62,
+     64,
+     66,
+     109,
+     159,
+     160,
+     193,
+     194,
+     195,
+     196,
+     197,
+     198
+    ]
+   },
+   {
+    "file": "backend/api/routers/__init__.py",
+    "statements": 4,
+    "covered": 4,
+    "coverage_pct": 100.0,
+    "functions": 0,
+    "max_cc": 0,
+    "uncovered_lines": []
+   },
+   {
+    "file": "backend/api/routers/health.py",
+    "statements": 19,
+    "covered": 19,
+    "coverage_pct": 100.0,
+    "functions": 1,
+    "max_cc": 1,
+    "uncovered_lines": []
+   },
+   {
+    "file": "backend/api/routers/inference.py",
+    "statements": 174,
+    "covered": 159,
+    "coverage_pct": 91.4,
+    "functions": 3,
+    "max_cc": 18,
+    "uncovered_lines": [
+     45,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     182,
+     183,
+     184,
+     215
+    ]
+   },
+   {
+    "file": "backend/api/routers/model.py",
+    "statements": 142,
+    "covered": 89,
+    "coverage_pct": 62.7,
+    "functions": 5,
+    "max_cc": 16,
+    "uncovered_lines": [
+     44,
+     45,
+     63,
+     77,
+     93,
+     106,
+     107,
+     108,
+     109,
+     111,
+     112,
+     113,
+     114,
+     115,
+     116,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143,
+     144,
+     145,
+     146,
+     147,
+     148,
+     149,
+     150,
+     154,
+     155,
+     156,
+     157,
+     158,
+     159,
+     160,
+     161,
+     162,
+     163,
+     164,
+     165,
+     166,
+     167,
+     168,
+     169,
+     170,
+     171,
+     177,
+     178
+    ]
+   },
+   {
+    "file": "backend/api/schemas/__init__.py",
+    "statements": 4,
+    "covered": 4,
+    "coverage_pct": 100.0,
+    "functions": 0,
+    "max_cc": 0,
+    "uncovered_lines": []
+   },
+   {
+    "file": "backend/api/schemas/common.py",
+    "statements": 21,
+    "covered": 21,
+    "coverage_pct": 100.0,
+    "functions": 0,
+    "max_cc": 0,
+    "uncovered_lines": []
+   },
+   {
+    "file": "backend/api/schemas/inference.py",
+    "statements": 114,
+    "covered": 114,
+    "coverage_pct": 100.0,
+    "functions": 0,
+    "max_cc": 0,
+    "uncovered_lines": []
+   },
+   {
+    "file": "backend/api/schemas/model_info.py",
+    "statements": 46,
+    "covered": 46,
+    "coverage_pct": 100.0,
+    "functions": 0,
+    "max_cc": 0,
+    "uncovered_lines": []
+   },
+   {
+    "file": "backend/machine_learning/__init__.py",
+    "statements": 5,
+    "covered": 5,
+    "coverage_pct": 100.0,
+    "functions": 0,
+    "max_cc": 0,
+    "uncovered_lines": []
+   },
+   {
+    "file": "backend/machine_learning/calorie_service.py",
+    "statements": 165,
+    "covered": 163,
+    "coverage_pct": 98.8,
+    "functions": 3,
+    "max_cc": 25,
+    "uncovered_lines": [
+     33,
+     91
+    ]
+   },
+   {
+    "file": "backend/machine_learning/yolo_service.py",
+    "statements": 100,
+    "covered": 90,
+    "coverage_pct": 90.0,
+    "functions": 8,
+    "max_cc": 7,
+    "uncovered_lines": [
+     31,
+     54,
+     62,
+     69,
+     99,
+     110,
+     145,
+     146,
+     147,
+     181
+    ]
+   }
+  ],
+  "method": "sys.monitoring LINE events; executable lines from co_lines()"
+ },
+ "complexity": {
+  "functions": 36,
+  "mean_cc": 5.89,
+  "max_cc": 25,
+  "cc_over_10": 5,
+  "top": [
+   {
+    "file": "backend/machine_learning/calorie_service.py",
+    "function": "process_plate",
+    "line": 45,
+    "cc": 25
+   },
+   {
+    "file": "backend/api/routers/inference.py",
+    "function": "analyze_sushi_image",
+    "line": 82,
+    "cc": 18
+   },
+   {
+    "file": "backend/api/routers/model.py",
+    "function": "_resolve_active_classes",
+    "line": 98,
+    "cc": 16
+   },
+   {
+    "file": "backend/api/main.py",
+    "function": "create_app",
+    "line": 69,
+    "cc": 12
+   },
+   {
+    "file": "backend/api/core/config.py",
+    "function": "validate_model_lock",
+    "line": 182,
+    "cc": 11
+   },
+   {
+    "file": "backend/api/core/config.py",
+    "function": "_load_env_file",
+    "line": 38,
+    "cc": 8
+   },
+   {
+    "file": "backend/api/core/errors.py",
+    "function": "setup_exception_handlers",
+    "line": 35,
+    "cc": 8
+   },
+   {
+    "file": "backend/api/routers/inference.py",
+    "function": "_validate_image_dimensions_from_header",
+    "line": 49,
+    "cc": 8
+   }
+  ]
+ },
+ "generated_at": "2026-12-26T12:32:24"
+}

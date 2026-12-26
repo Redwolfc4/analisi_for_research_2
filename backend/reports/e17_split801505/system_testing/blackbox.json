@@ -1,0 +1,360 @@
+{
+ "api_url": "http://127.0.0.1:8008",
+ "total": 43,
+ "passed": 43,
+ "failed": 0,
+ "cases": [
+  {
+   "id": "BB01",
+   "case": "GET / reports ONLINE",
+   "technique": "Functional",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB02",
+   "case": "GET /health reports HEALTHY, model loaded",
+   "technique": "Functional",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB03",
+   "case": "GET /model/info lists 16 classes",
+   "technique": "Functional",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB04",
+   "case": "Security headers present on /health",
+   "technique": "Security",
+   "expected": "nosniff + frame deny",
+   "actual": "nosniff / DENY",
+   "pass": true
+  },
+  {
+   "id": "BB05",
+   "case": "Valid JPEG, default parameters",
+   "technique": "Equivalence (valid)",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB06",
+   "case": "Valid PNG",
+   "technique": "Equivalence (valid)",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB07",
+   "case": "Valid WebP",
+   "technique": "Equivalence (valid)",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB08",
+   "case": "Method B0",
+   "technique": "Equivalence (valid)",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB09",
+   "case": "Method B1",
+   "technique": "Equivalence (valid)",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB10",
+   "case": "Method B2",
+   "technique": "Equivalence (valid)",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB11",
+   "case": "Plate with no sushi (blank image)",
+   "technique": "Equivalence (valid)",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB12",
+   "case": "Filename with path traversal",
+   "technique": "Security",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB13",
+   "case": "conf_thresh = 0.01 (lower bound)",
+   "technique": "Boundary value",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB14",
+   "case": "conf_thresh = 0.99 (upper bound)",
+   "technique": "Boundary value",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB15",
+   "case": "conf_thresh = 0.00 (below lower bound)",
+   "technique": "Boundary value",
+   "expected": 422,
+   "actual": 422,
+   "pass": true
+  },
+  {
+   "id": "BB16",
+   "case": "conf_thresh = 1.00 (above upper bound)",
+   "technique": "Boundary value",
+   "expected": 422,
+   "actual": 422,
+   "pass": true
+  },
+  {
+   "id": "BB17",
+   "case": "iou_thresh = 0.05 (lower bound)",
+   "technique": "Boundary value",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB18",
+   "case": "iou_thresh = 0.95 (upper bound)",
+   "technique": "Boundary value",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB19",
+   "case": "iou_thresh = 0.04 (below lower bound)",
+   "technique": "Boundary value",
+   "expected": 422,
+   "actual": 422,
+   "pass": true
+  },
+  {
+   "id": "BB20",
+   "case": "iou_thresh = 0.96 (above upper bound)",
+   "technique": "Boundary value",
+   "expected": 422,
+   "actual": 422,
+   "pass": true
+  },
+  {
+   "id": "BB21",
+   "case": "containment_thresh = 0.05 (lower bound)",
+   "technique": "Boundary value",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB22",
+   "case": "containment_thresh = 0.95 (upper bound)",
+   "technique": "Boundary value",
+   "expected": 200,
+   "actual": 200,
+   "pass": true
+  },
+  {
+   "id": "BB23",
+   "case": "containment_thresh = 0.04 (below lower bound)",
+   "technique": "Boundary value",
+   "expected": 422,
+   "actual": 422,
+   "pass": true
+  },
+  {
+   "id": "BB24",
+   "case": "containment_thresh = 0.96 (above upper bound)",
+   "technique": "Boundary value",
+   "expected": 422,
+   "actual": 422,
+   "pass": true
+  },
+  {
+   "id": "BB25",
+   "case": "Unknown method 'B9'",
+   "technique": "Equivalence (invalid)",
+   "expected": 422,
+   "actual": 422,
+   "pass": true
+  },
+  {
+   "id": "BB26",
+   "case": "Request without an image part",
+   "technique": "Equivalence (invalid)",
+   "expected": 422,
+   "actual": 422,
+   "pass": true
+  },
+  {
+   "id": "BB27",
+   "case": "Extension .txt",
+   "technique": "Equivalence (invalid)",
+   "expected": 400,
+   "actual": 400,
+   "pass": true
+  },
+  {
+   "id": "BB28",
+   "case": "Extension .gif",
+   "technique": "Equivalence (invalid)",
+   "expected": 400,
+   "actual": 400,
+   "pass": true
+  },
+  {
+   "id": "BB29",
+   "case": "Text content named .jpg (bad magic bytes)",
+   "technique": "Equivalence (invalid)",
+   "expected": 422,
+   "actual": 422,
+   "pass": true
+  },
+  {
+   "id": "BB30",
+   "case": "Truncated JPEG (valid header, broken body)",
+   "technique": "Equivalence (invalid)",
+   "expected": 422,
+   "actual": 422,
+   "pass": true
+  },
+  {
+   "id": "BB31",
+   "case": "Empty file",
+   "technique": "Boundary value",
+   "expected": 422,
+   "actual": 422,
+   "pass": true
+  },
+  {
+   "id": "BB32",
+   "case": "Width 8193 px (one over the 8192 limit)",
+   "technique": "Boundary value",
+   "expected": 422,
+   "actual": 422,
+   "pass": true
+  },
+  {
+   "id": "BB33",
+   "case": "Upload of 10 MB + 1 byte",
+   "technique": "Boundary value",
+   "expected": 413,
+   "actual": 413,
+   "pass": true
+  },
+  {
+   "id": "BB34",
+   "case": "Response lists every top-level field",
+   "technique": "Contract",
+   "expected": "6 fields",
+   "actual": [
+    "baseline_comparison",
+    "detections",
+    "image_metadata",
+    "parameters",
+    "status",
+    "summary"
+   ],
+   "pass": true
+  },
+  {
+   "id": "BB35",
+   "case": "Sum of detection kcal equals summary total",
+   "technique": "Contract",
+   "expected": 275.7,
+   "actual": 275.7,
+   "pass": true
+  },
+  {
+   "id": "BB36",
+   "case": "Estimate is labelled a recipe proxy, not validated",
+   "technique": "Contract",
+   "expected": "RECIPE_DERIVED_PROXY",
+   "actual": "RECIPE_DERIVED_PROXY",
+   "pass": true
+  },
+  {
+   "id": "BB37",
+   "case": "Measured weight stays null (no fabricated weight)",
+   "technique": "Contract",
+   "expected": "all null",
+   "actual": 0,
+   "pass": true
+  },
+  {
+   "id": "BB38",
+   "case": "Checkpoint SHA-256 in response matches the model registry",
+   "technique": "Contract",
+   "expected": "match",
+   "actual": true,
+   "pass": true
+  },
+  {
+   "id": "BB39",
+   "case": "Same image twice gives the same record",
+   "technique": "Contract",
+   "expected": "identical",
+   "actual": "identical",
+   "pass": true
+  },
+  {
+   "id": "BB40",
+   "case": "B1 total equals B2 total",
+   "technique": "Contract",
+   "expected": 275.7,
+   "actual": 275.7,
+   "pass": true
+  },
+  {
+   "id": "BB41",
+   "case": "B0 reports incomplete plate coverage",
+   "technique": "Contract",
+   "expected": "INCOMPLETE_PLATE_COVERAGE",
+   "actual": "INCOMPLETE_PLATE_COVERAGE",
+   "pass": true
+  },
+  {
+   "id": "BB42",
+   "case": "Path-traversal filename is sanitized in the response",
+   "technique": "Security",
+   "expected": "no slash or '..'",
+   "actual": "passwd.jpg",
+   "pass": true
+  },
+  {
+   "id": "BB43",
+   "case": "Rate limit returns 429 on the 31st counted request in a 60 s window",
+   "technique": "Security",
+   "expected": "429 at request 31",
+   "actual": "429 at request 31",
+   "pass": true
+  }
+ ],
+ "generated_at": "2026-12-26T12:34:00"
+}

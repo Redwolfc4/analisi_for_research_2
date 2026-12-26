@@ -53,7 +53,7 @@ export default function DatasetModelPage() {
           <div className="flex items-center gap-2">
             <Cpu className="w-5 h-5 text-[#E15B46]" />
             <h3 className="text-xl font-bold text-slate-900 dark:text-white">
-              YOLOv8n detector (E14)
+              YOLOv8n detector (E17)
             </h3>
           </div>
 

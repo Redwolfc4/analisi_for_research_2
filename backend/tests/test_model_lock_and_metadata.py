@@ -24,6 +24,7 @@ from backend.api.routers.model import _load_metrics_from_entry, _match_registry_
 class TestModelRegistryAndStrictLock(unittest.TestCase):
     def test_01_registry_metrics_exact_for_all_models(self):
         expected = {
+            "E17_split801505": 0.9456,
             "E14_piece_labels": 0.9557,
             "E12_gunkan_unified": 0.9583,
             "E11_B_hard_negative_200": 0.9683,
@@ -80,7 +81,7 @@ class TestModelRegistryAndStrictLock(unittest.TestCase):
         # Valid locked model passes
         res = settings.validate_model_lock()
         self.assertTrue(res["verified"])
-        self.assertEqual(res["active_model_id"], "E14_piece_labels")
+        self.assertEqual(res["active_model_id"], "E17_split801505")
 
         # Invalid model ID fails loudly
         with self.assertRaises(RuntimeError):

@@ -125,7 +125,7 @@ export default function HomePage() {
               <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800 space-y-1">
                 <div className="text-[10px] uppercase font-bold text-slate-500">Detection</div>
                 <div className="text-xs sm:text-sm font-semibold text-emerald-600 dark:text-emerald-400">
-                  YOLOv8n E14, {EVALUATION_METRICS.overall.map50}% test mAP50
+                  YOLOv8n E17, {EVALUATION_METRICS.overall.map50}% test mAP50
                 </div>
                 <p className="text-[11px] text-slate-500">16 sushi classes</p>
               </div>
@@ -152,7 +152,7 @@ export default function HomePage() {
           <SectionHeading
             badge="Test results"
             title="Results of the active detector"
-            description="Measured on 484 test images. The photos come from the same sources as the training images, so results on other plates may be lower."
+            description="Measured on 518 test images. The photos come from the same sources as the training images, so results on other plates may be lower."
           />
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">

@@ -26,7 +26,7 @@ export const InteractiveDetectionPreview: React.FC = () => {
       <SectionHeading
         badge="Example"
         title="Detections on a test plate"
-        description="Output of the E14 detector on one plate from the test set, with the recipe energy of each piece."
+        description="Output of the E17 detector on one plate from the test set, with the recipe energy of each piece."
       />
 
       {/* Mode Selector Tabs */}
@@ -69,7 +69,7 @@ export const InteractiveDetectionPreview: React.FC = () => {
 
         <div className="hidden sm:flex items-center gap-2 text-xs font-mono text-slate-500">
           <Cpu className="w-3.5 h-3.5 text-[#E15B46]" />
-          <span>YOLOv8n E14</span>
+          <span>YOLOv8n E17</span>
         </div>
       </div>
 
@@ -172,7 +172,7 @@ export const InteractiveDetectionPreview: React.FC = () => {
           <div className="space-y-2">
             <div className="flex items-center gap-2">
               <Badge variant="outline" size="sm">
-                YOLOv8n E14
+                YOLOv8n E17
               </Badge>
               <span className="text-[11px] font-mono text-emerald-600 dark:text-emerald-400 font-medium">
                 Recipe energy

@@ -9,7 +9,7 @@ COPY --chown=app:app backend/api ./backend/api
 COPY --chown=app:app backend/machine_learning ./backend/machine_learning
 COPY --chown=app:app backend/sushi_ai ./backend/sushi_ai
 COPY --chown=app:app backend/data/schemas ./backend/data/schemas
-COPY --chown=app:app backend/runs/sushi/E14_piece_labels/weights/best.pt ./backend/runs/sushi/E14_piece_labels/weights/best.pt
+COPY --chown=app:app backend/runs/sushi/E17_split801505/weights/best.pt ./backend/runs/sushi/E17_split801505/weights/best.pt
 USER app
 EXPOSE 8008
 HEALTHCHECK --interval=30s --timeout=10s --start-period=60s --retries=3 CMD python -c "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8008/api/v1/health')"

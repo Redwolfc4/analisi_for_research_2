@@ -98,10 +98,10 @@ describe("Reusable Architecture & Centralized Constants Suite", () => {
   describe("Golden Plate & Recipe Static Data Integrity", () => {
     it("should maintain Golden Plate #0344 benchmark values", () => {
       expect(GOLDEN_PLATE_METADATA.plateId).toBe("#0344");
-      expect(GOLDEN_PLATE_METADATA.totalPieces).toBe(8);
-      expect(GOLDEN_PLATE_METADATA.referenceWeightG).toBe(218.0);
-      expect(GOLDEN_PLATE_METADATA.estimatedKcalB2).toBe(330.82);
-      expect(GOLDEN_PLATE_DETECTIONS).toHaveLength(8);
+      expect(GOLDEN_PLATE_METADATA.totalPieces).toBe(7);
+      expect(GOLDEN_PLATE_METADATA.referenceWeightG).toBe(184.0);
+      expect(GOLDEN_PLATE_METADATA.estimatedKcalB2).toBe(275.7);
+      expect(GOLDEN_PLATE_DETECTIONS).toHaveLength(7);
     });
 
     it("should contain 16 recipes with one class for every gunkan", () => {

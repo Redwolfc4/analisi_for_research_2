@@ -2,9 +2,9 @@ datasets
 extracted
 runs/*
 runs/sushi/*
-!runs/sushi/E14_piece_labels/
-!runs/sushi/E14_piece_labels/weights/
-!runs/sushi/E14_piece_labels/weights/best.pt
+!runs/sushi/E17_split801505/
+!runs/sushi/E17_split801505/weights/
+!runs/sushi/E17_split801505/weights/best.pt
 __pycache__
 *.pyc
 .env*

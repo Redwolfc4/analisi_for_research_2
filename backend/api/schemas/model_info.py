@@ -36,8 +36,8 @@ class CanonicalClassItem(BaseModel):
 class ModelInfoResponse(BaseModel):
     """Schema for GET /api/v1/model/info."""
 
-    active_model_id: str = "E14_piece_labels"
-    model_name: str = "YOLOv8n E14 (16 classes, one box per piece)"
+    active_model_id: str = "E17_split801505"
+    model_name: str = "YOLOv8n E17 (16 classes, one box per piece)"
     architecture: str = "YOLOv8n"
     checkpoint_path: str
     checkpoint_sha256: str = ""

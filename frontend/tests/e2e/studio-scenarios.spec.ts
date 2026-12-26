@@ -10,7 +10,7 @@ test.describe("Studio scenarios", () => {
   test("[REAL] 01 the studio opens with the backend online and the active model", async ({ page }) => {
     await expect(page.getByText("No photo loaded yet")).toBeVisible();
     await expect(page.locator("header").first()).toContainText("ONLINE");
-    await expect(page.getByText("E14_piece_labels").first()).toBeVisible();
+    await expect(page.getByText("E17_split801505").first()).toBeVisible();
   });
 
   test("[REAL] 02 a JPG is previewed and Reset becomes available", async ({ page }) => {

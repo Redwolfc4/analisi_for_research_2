@@ -13,7 +13,7 @@ export const FAQ_LIST: FAQItem[] = [
     category: "Model",
     question: "Which model does the app use?",
     answer:
-      "The app uses YOLOv8n, checkpoint E14. The model was trained from COCO weights in three steps and detects 16 sushi classes. It predicts all pieces in one pass.",
+      "The app uses YOLOv8n, checkpoint E17. The model was trained from COCO weights in three steps and detects 16 sushi classes. It predicts all pieces in one pass.",
   },
   {
     category: "Energy",

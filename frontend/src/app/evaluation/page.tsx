@@ -39,7 +39,7 @@ export default function EvaluationPage() {
           <SectionHeading
             badge="Test results"
             title="Detection results on the test set"
-            description="Results of the active E14 detector on 484 test images with 2,800 annotated pieces. Every visible piece has its own box, and every gunkan is in one class."
+            description="Results of the active E17 detector on 518 test images with 2,149 annotated pieces. Every visible piece has its own box, and every gunkan is in one class."
           />
         </div>
 
